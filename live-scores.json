@@ -1,6 +1,6 @@
 {
   "date": "2026-11-28",
-  "updated_at_utc": "2026-11-28T19:07:52.849953+00:00",
+  "updated_at_utc": "2026-11-28T22:33:35.344128+00:00",
   "source": "espn-public-unofficial",
   "errors_count": 0,
   "matches": [
@@ -9,26 +9,28 @@
       "index": 0,
       "home": "Paris Saint-Germain",
       "away": "Lorient",
-      "state": "scheduled",
+      "state": "final",
       "fixture_id": "espn:football:fra.1:401876387",
-      "score": "0:0",
+      "score": "2:0",
       "source": "espn-public-unofficial",
       "event_id": "401876387",
       "league": "fra.1",
-      "minute": null
+      "minute": null,
+      "result_status": "promašen"
     },
     {
       "ticket": "B",
       "index": 1,
       "home": "Internazionale",
       "away": "Genoa",
-      "state": "scheduled",
+      "state": "final",
       "fixture_id": "espn:football:ita.1:401874977",
-      "score": "0:0",
+      "score": "4:0",
       "source": "espn-public-unofficial",
       "event_id": "401874977",
       "league": "ita.1",
-      "minute": null
+      "minute": null,
+      "result_status": "pogođen"
     },
     {
       "ticket": "A",
@@ -63,14 +65,16 @@
       "index": 0,
       "home": "Orlando Magic",
       "away": "Washington Wizards",
-      "state": "scheduled",
+      "state": "live",
+      "points_line": 11.5,
+      "period": 1,
+      "game_clock": "1:24",
       "source": "espn-public-unofficial",
-      "sport": "basketball",
       "event_id": "401910046",
       "player_id": "4702382",
-      "points_line": 11.5,
-      "period": null,
-      "game_clock": null
+      "sport": "basketball",
+      "score": "5",
+      "player_points": 5
     },
     {
       "ticket": "C",
