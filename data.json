@@ -93,7 +93,9 @@
           "final_probability_pct": 68,
           "final_ev_pct": 4.04,
           "odds_verified": false,
-          "analysis": "Leeds mora pobijediti Coventry. Remi ili pobjeda gosta čine zajedno oko 32% prema procjeni za ovaj tip. FairXG 68% na kvoti 1,53. EV +4,04%."
+          "analysis": "Leeds mora pobijediti Coventry. Remi ili pobjeda gosta čine zajedno oko 32% prema procjeni za ovaj tip. FairXG 68% na kvoti 1,53. EV +4,04%.",
+          "result_status": "pogođen",
+          "final_score": "3:0"
         },
         {
           "fixture_id": "espn:football:ger.1:401884722",
@@ -113,12 +115,15 @@
           "final_probability_pct": 79,
           "final_ev_pct": 4.28,
           "odds_verified": false,
-          "analysis": "Bayern mora pobijediti u Hamburgu. FairXG daje oko 21% za preostale ishode. Procenat za pobjedu uključuje tržišne podatke. FairXG 79% na kvoti 1,32. EV +4,28%."
+          "analysis": "Bayern mora pobijediti u Hamburgu. FairXG daje oko 21% za preostale ishode. Procenat za pobjedu uključuje tržišne podatke. FairXG 79% na kvoti 1,32. EV +4,28%.",
+          "result_status": "promašen",
+          "final_score": "0:0"
         }
       ],
       "stake": 21.5,
-      "status": "objavljen",
-      "payout": 0
+      "status": "izgubljen",
+      "payout": 0.0,
+      "settled_at_utc": "2026-11-28T18:29:01.592076+00:00"
     },
     {
       "id": "C",
