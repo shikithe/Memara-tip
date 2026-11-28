@@ -1,11 +1,11 @@
 {
   "date": "2026-11-28",
   "source": "Memara-tip/data.json",
-  "both_published": true,
+  "both_published": false,
   "A": {
-    "published": true,
-    "matches": 2,
-    "status": "objavljen",
+    "published": false,
+    "matches": 0,
+    "status": "not_published",
     "duplicate_entries": false
   },
   "B": {
@@ -14,7 +14,9 @@
     "status": "objavljen",
     "duplicate_entries": false
   },
-  "state": "both_published",
-  "missing": [],
-  "checked_at_sarajevo": "2026-11-28T17:28:56.153144+01:00"
+  "state": "missing_publication",
+  "missing": [
+    "A"
+  ],
+  "checked_at_sarajevo": "2026-11-28T23:33:16.075090+01:00"
 }
