@@ -1,6 +1,6 @@
 {
   "date": "2026-11-29",
-  "updated_at_utc": "2026-11-29T12:59:48.404880+00:00",
+  "updated_at_utc": "2026-11-29T14:20:44.374799+00:00",
   "source": "espn-public-unofficial",
   "errors_count": 0,
   "matches": [
@@ -9,7 +9,13 @@
       "index": 0,
       "home": "Feyenoord",
       "away": "Ajax",
-      "state": "unverified"
+      "state": "live",
+      "fixture_id": "fairxg:feyenoord-vs-ajax:2026-11-29",
+      "score": "1:1",
+      "source": "espn-public-unofficial",
+      "event_id": "401875535",
+      "league": "ned.1",
+      "minute": "40"
     },
     {
       "ticket": "B",
@@ -17,6 +23,7 @@
       "home": "PEC Zwolle",
       "away": "AZ Alkmaar",
       "state": "scheduled",
+      "fixture_id": "fairxg:zwolle-vs-az-alkmaar:2026-11-29",
       "score": "0:0",
       "source": "espn-public-unofficial",
       "event_id": "401875532",
@@ -29,6 +36,7 @@
       "home": "Roma",
       "away": "Monza",
       "state": "scheduled",
+      "fixture_id": "fairxg:roma-vs-monza:2026-11-29",
       "score": "0:0",
       "source": "espn-public-unofficial",
       "event_id": "401874769",
@@ -40,12 +48,13 @@
       "index": 1,
       "home": "Sassuolo",
       "away": "Napoli",
-      "state": "scheduled",
+      "state": "live",
+      "fixture_id": "fairxg:sassuolo-vs-napoli:2026-11-29",
       "score": "0:0",
       "source": "espn-public-unofficial",
       "event_id": "401874992",
       "league": "ita.1",
-      "minute": null
+      "minute": "20"
     }
   ],
   "bank_unchanged": true
