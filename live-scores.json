@@ -1,6 +1,6 @@
 {
   "date": "2026-11-29",
-  "updated_at_utc": "2026-11-29T16:43:58.152234+00:00",
+  "updated_at_utc": "2026-11-29T21:11:26.170983+00:00",
   "source": "espn-public-unofficial",
   "errors_count": 0,
   "matches": [
@@ -23,27 +23,28 @@
       "index": 1,
       "home": "PEC Zwolle",
       "away": "AZ Alkmaar",
-      "state": "live",
+      "state": "final",
       "fixture_id": "fairxg:zwolle-vs-az-alkmaar:2026-11-29",
-      "score": "1:0",
+      "score": "1:1",
       "source": "espn-public-unofficial",
       "event_id": "401875532",
       "league": "ned.1",
-      "minute": "45+1",
-      "match_phase": "half_time"
+      "minute": null,
+      "result_status": "promašen"
     },
     {
       "ticket": "A",
       "index": 0,
       "home": "Roma",
       "away": "Monza",
-      "state": "scheduled",
+      "state": "final",
       "fixture_id": "fairxg:roma-vs-monza:2026-11-29",
-      "score": "0:0",
+      "score": "4:0",
       "source": "espn-public-unofficial",
       "event_id": "401874769",
       "league": "ita.1",
-      "minute": null
+      "minute": null,
+      "result_status": "pogođen"
     },
     {
       "ticket": "A",

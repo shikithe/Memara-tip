@@ -6,8 +6,8 @@
   "daily_stake": 26.79,
   "bank_after": 288.5,
   "bank_after_stakes": 288.5,
-  "provisional": true,
-  "settled": false,
+  "provisional": false,
+  "settled": true,
   "odds_verified": false,
   "tickets": [
     {
@@ -58,7 +58,9 @@
           "analysis": "Zwolle je dao osam, a AZ devet golova u zadnjih pet utakmica. Prijavljeni problemi s Floranusom kod Zwollea i Hornkampom kod AZ-a djeluju u različitim smjerovima za ukupne golove. Sastavi su očekivani.",
           "research_sources": [
             "https://www.fotmob.com/matches/pec-zwolle-vs-az-alkmaar/2agdqo"
-          ]
+          ],
+          "result_status": "promašen",
+          "final_score": "1:1"
         }
       ],
       "stake": 7.44,
@@ -92,7 +94,9 @@
           "research_sources": [
             "https://www.fotmob.com/matches/monza-vs-roma/1wp34b",
             "https://footballwhispers.com/blog/roma-vs-monza-prediction-29-11-2026"
-          ]
+          ],
+          "result_status": "pogođen",
+          "final_score": "4:0"
         },
         {
           "fixture_id": "fairxg:sassuolo-vs-napoli:2026-11-29",
@@ -126,7 +130,7 @@
     }
   ],
   "total_payout": 0.0,
-  "net_change": null,
+  "net_change": -26.79,
   "analysis_status": "Prethodni tiket je u arhivi. Današnji tiketi još nisu objavljeni.",
   "selection_method": "Manual ChatGPT analysis from collector; no Python selection filter",
   "published_at_utc": "2026-11-29T09:52:28.757752+00:00",
