@@ -1,4 +1,4 @@
-name: MemaraSix A/B — ESPN-only AI-approved publication
+name: MemaraSix A/B — Direct FairXG AI-approved publication
 on:
   push:
     branches: [main]
@@ -22,21 +22,33 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
-      - name: Verify ESPN-only publication contract
+      - name: Verify A/B publication contract
         run: python3 -m unittest -v test_memarasix_espn_ab_publish.py
-      - name: Publish only independently AI-approved A/B (no Kvoter)
-        run: python3 memarasix_espn_ab_publish.py
-      - name: Commit publisher-owned result only
+      - name: Publish approved A/B against the latest ledger
         run: |
           set -euo pipefail
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -- data.json memarasix-1455-audit.json
-          if ! git diff --cached --quiet; then
-            git commit -m "MemaraSix: ESPN-only A/B approval result [skip ci]"
-            git pull --rebase origin main
-            git push origin HEAD:main
-          fi
+          for attempt in 1 2 3; do
+            git fetch --no-tags origin main
+            git switch --detach FETCH_HEAD
+            python3 memarasix_espn_ab_publish.py
+            publication_status=$(jq -er '.status' memarasix-1455-audit.json)
+            git add -- data.json memarasix-1455-audit.json
+            if ! git diff --cached --quiet; then
+              git commit -m "MemaraSix: A/B publication result [skip ci]"
+            fi
+            if git push origin HEAD:main; then
+              if [ "$publication_status" = blocked ]; then
+                jq -r '.reason' memarasix-1455-audit.json >&2
+                exit 1
+              fi
+              exit 0
+            fi
+            sleep "$attempt"
+          done
+          echo "Unable to save publication result to main" >&2
+          exit 1
       - name: Dispatch live score/clock tracking immediately after publication
         if: success()
         continue-on-error: true
