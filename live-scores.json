@@ -1,6 +1,6 @@
 {
   "date": "2026-11-28",
-  "updated_at_utc": "2026-11-29T00:35:59.746863+00:00",
+  "updated_at_utc": "2026-11-29T03:59:30.795578+00:00",
   "source": "espn-public-unofficial",
   "errors_count": 0,
   "matches": [
@@ -82,14 +82,17 @@
       "index": 1,
       "home": "Oklahoma City Thunder",
       "away": "Milwaukee Bucks",
-      "state": "scheduled",
-      "source": "espn-public-unofficial",
-      "sport": "basketball",
-      "event_id": "401910049",
-      "player_id": "4900671",
+      "state": "final",
       "points_line": 18.5,
       "period": null,
-      "game_clock": null
+      "game_clock": "",
+      "source": "espn-public-unofficial",
+      "event_id": "401910049",
+      "player_id": "4900671",
+      "sport": "basketball",
+      "score": "24",
+      "player_points": 24,
+      "result_status": "promašen"
     }
   ],
   "bank_unchanged": true
