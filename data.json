@@ -35,7 +35,9 @@
           "analysis": "Ajax je dao 13 golova u zadnjih pet utakmica, Feyenoord pet. FotMob navodi probleme Feyenoorda u odbrani i prijavljene povrede kod Ajaxa. Slabiji skorašnji napad Feyenoorda i neizvjestan sastav povećavaju rizik.",
           "research_sources": [
             "https://www.fotmob.com/matches/ajax-vs-feyenoord/2xjee7"
-          ]
+          ],
+          "result_status": "promašen",
+          "final_score": "1:1"
         },
         {
           "fixture_id": "fairxg:zwolle-vs-az-alkmaar:2026-11-29",
@@ -60,8 +62,9 @@
         }
       ],
       "stake": 7.44,
-      "status": "objavljen",
-      "payout": 0
+      "status": "izgubljen",
+      "payout": 0.0,
+      "settled_at_utc": "2026-11-29T16:43:58.152234+00:00"
     },
     {
       "id": "A",
@@ -111,12 +114,15 @@
           "research_sources": [
             "https://www.fotmob.com/matches/sassuolo-vs-napoli/2mirhu",
             "https://www.goal.com/en/news/watch-sassuolo-vs-napoli-live-today-tv-channel-and-live-stream-details/bltff4e6e9fb348a852"
-          ]
+          ],
+          "result_status": "promašen",
+          "final_score": "0:0"
         }
       ],
       "stake": 19.35,
-      "status": "objavljen",
-      "payout": 0
+      "status": "izgubljen",
+      "payout": 0.0,
+      "settled_at_utc": "2026-11-29T16:43:58.152234+00:00"
     }
   ],
   "total_payout": 0.0,
