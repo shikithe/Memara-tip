@@ -1,8 +1,52 @@
 {
   "date": "2026-11-29",
-  "updated_at_utc": "2026-11-29T07:58:00.533904+00:00",
+  "updated_at_utc": "2026-11-29T09:52:38.738127+00:00",
   "source": "espn-public-unofficial",
   "errors_count": 0,
-  "matches": [],
+  "matches": [
+    {
+      "ticket": "B",
+      "index": 0,
+      "home": "Feyenoord",
+      "away": "Ajax",
+      "state": "unverified"
+    },
+    {
+      "ticket": "B",
+      "index": 1,
+      "home": "PEC Zwolle",
+      "away": "AZ Alkmaar",
+      "state": "scheduled",
+      "score": "0:0",
+      "source": "espn-public-unofficial",
+      "event_id": "401875532",
+      "league": "ned.1",
+      "minute": null
+    },
+    {
+      "ticket": "A",
+      "index": 0,
+      "home": "Roma",
+      "away": "Monza",
+      "state": "scheduled",
+      "score": "0:0",
+      "source": "espn-public-unofficial",
+      "event_id": "401874769",
+      "league": "ita.1",
+      "minute": null
+    },
+    {
+      "ticket": "A",
+      "index": 1,
+      "home": "Sassuolo",
+      "away": "Napoli",
+      "state": "scheduled",
+      "score": "0:0",
+      "source": "espn-public-unofficial",
+      "event_id": "401874992",
+      "league": "ita.1",
+      "minute": null
+    }
+  ],
   "bank_unchanged": true
 }

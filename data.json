@@ -6,7 +6,7 @@
   "daily_stake": 26.79,
   "bank_after": 288.5,
   "bank_after_stakes": 288.5,
-  "provisional": false,
+  "provisional": true,
   "settled": false,
   "odds_verified": false,
   "tickets": [
@@ -119,8 +119,8 @@
       "payout": 0
     }
   ],
-  "total_payout": 0,
-  "net_change": 0,
+  "total_payout": 0.0,
+  "net_change": null,
   "analysis_status": "Prethodni tiket je u arhivi. Današnji tiketi još nisu objavljeni.",
   "selection_method": "Manual ChatGPT analysis from collector; no Python selection filter",
   "published_at_utc": "2026-11-29T09:52:28.757752+00:00",
