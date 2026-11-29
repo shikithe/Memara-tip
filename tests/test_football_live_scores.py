@@ -6,10 +6,46 @@ from pathlib import Path
 from unittest.mock import patch
 
 from football_identity import identity
-from sync_live_scores import run, extract
+from sync_live_scores import run
 
 
 class FootballLiveScoreTests(unittest.TestCase):
+    def test_fairxg_leg_matches_ordered_espn_short_names_and_preserves_its_identity(self):
+        now = datetime.now(timezone.utc)
+        kickoff = now.isoformat()
+        fixture_id = "fairxg:feyenoord-vs-ajax:" + now.date().isoformat()
+        ticket = {"date": now.date().isoformat(), "tickets": [{"id": "B", "matches": [{
+            "fixture_id": fixture_id, "home": "Feyenoord", "away": "Ajax",
+            "league": "ned.1", "start_utc": kickoff, "pick": "3+",
+        }]}]}
+        event = {
+            "id": "401875535",
+            "date": kickoff,
+            "status": {"type": {"state": "in", "shortDetail": "45'+2'"}},
+            "competitions": [{"competitors": [
+                {"homeAway": "home", "score": "1", "team": {
+                    "displayName": "Feyenoord Rotterdam", "shortDisplayName": "Feyenoord",
+                }},
+                {"homeAway": "away", "score": "1", "team": {
+                    "displayName": "Ajax Amsterdam", "shortDisplayName": "Ajax",
+                }},
+            ]}],
+        }
+        with tempfile.TemporaryDirectory() as tmp:
+            published = Path(tmp) / "data.json"
+            output = Path(tmp) / "live.json"
+            published.write_text(json.dumps(ticket), encoding="utf-8")
+            with patch("sync_live_scores.fetch", return_value=[event]):
+                run(published, output)
+            row = json.loads(output.read_text())["matches"][0]
+            self.assertEqual(row["fixture_id"], fixture_id)
+            self.assertEqual(row["event_id"], "401875535")
+            self.assertEqual((row["state"], row["score"], row["minute"]), ("live", "1:1", "45+2"))
+
+            with patch("sync_live_scores.fetch", return_value=[event, {**event, "id": "999"}]):
+                run(published, output)
+            self.assertEqual(json.loads(output.read_text())["matches"][0]["state"], "unverified")
+
     def test_fixture_identity_from_published_ai_ticket(self):
         match={"fixture_id":"espn:football:tur.1:401888248",
                "match":"Kasimpasa - Alanyaspor","datetime":"2026-11-22T13:00:00Z","pick":"1"}

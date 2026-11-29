@@ -1,4 +1,5 @@
 """Protect score/minute tracking after ticket publication (no network)."""
+import subprocess
 import unittest
 from pathlib import Path
 
@@ -15,10 +16,72 @@ class LiveMonitoringContract(unittest.TestCase):
         self.assertIn("async function checkEspnDirectly()",ui)
         self.assertIn("currentData.tickets",ui)
         self.assertIn("leg.fixture_id",ui)
-        self.assertIn("event_id:job.eventId",ui)
-        self.assertIn("scoreDate(leg.start_sarajevo",ui)
+        self.assertIn("event_id:String(event.id)",ui)
+        self.assertIn("scoreDate(leg.start_utc",ui)
         self.assertIn("espn-browser-direct",ui)
         self.assertIn("minute:final?null",ui)
+
+    def test_fairxg_browser_fallback_refreshes_verified_score_and_minute(self):
+        ui = read("index.html")
+        tracking = ui[ui.index("let liveScores=null;"):ui.index("function effectiveResult(")]
+        tracking += ui[ui.index("let currentData=null"):ui.index("// Independent browser-side NBA")]
+        scenario = r"""
+const assert = require('node:assert/strict');
+const document = {hidden:false};
+const render = () => {};
+const showRefreshStatus = () => {};
+const refreshClock = () => '';
+Date.now = () => Date.parse('2026-11-29T14:10:00Z');
+const leg = {
+  fixture_id:'fairxg:feyenoord-vs-ajax:2026-11-29', league:'ned.1',
+  start_utc:'2026-11-29T13:30:00Z', home:'Feyenoord', away:'Ajax', pick:'3+'
+};
+const ticket = {id:'B', matches:[leg]};
+currentData = {date:'2026-11-29', tickets:[ticket]};
+const home = {homeAway:'home', score:'1', team:{displayName:'Feyenoord Rotterdam',shortDisplayName:'Feyenoord'}};
+const away = {homeAway:'away', score:'2', team:{displayName:'Ajax Amsterdam',shortDisplayName:'Ajax'}};
+const event = {
+  id:'401875535', date:leg.start_utc,
+  competitions:[{competitors:[home,away]}],
+  status:{type:{state:'in',shortDetail:"45'+2'"}}
+};
+let events = [event];
+const placeholder = {ticket:'B',index:0,home:'Feyenoord',away:'Ajax',state:'unverified'};
+const fetch = async url => {
+  if(url.startsWith('./live-scores.json'))return {
+    ok:true,json:async()=>({date:currentData.date,updated_at_utc:'2026-11-29T13:00:00Z',matches:[placeholder]})
+  };
+  assert.match(url, /ned\.1\/scoreboard\?dates=20261129&/);
+  return {ok:true,json:async()=>({events})};
+};
+(async()=>{
+  await checkEspnDirectly();
+  let score = scoreFor(ticket,leg,0,currentData);
+  assert.equal(score.score,'1:2');
+  assert.equal(score.minute,'45+2');
+  assert.equal(score.fixture_id,leg.fixture_id);
+  assert.equal(score.event_id,event.id);
+  assert.equal(score.result_status,'pogođen');
+  await loadScores();
+  assert.equal(liveScores.matches.length,1);
+  assert.equal(scoreFor(ticket,leg,0,currentData).minute,'45+2');
+  events = [
+    {...event,date:'2026-11-29T14:00:00Z'},
+    {...event,competitions:[{competitors:[{...home,team:away.team},{...away,team:home.team}]}]}
+  ];
+  liveScores = null;
+  await checkEspnDirectly();
+  assert.equal(liveScores.matches.length,0);
+  events = [event,{...event,id:'401875536'}];
+  await checkEspnDirectly();
+  assert.equal(liveScores.matches.length,0);
+  leg.fixture_id = 'espn:football:ned.1:401875535';
+  await checkEspnDirectly();
+  assert.equal(scoreFor(ticket,leg,0,currentData).score,'1:2');
+})().catch(error=>{console.error(error);process.exitCode=1});
+"""
+        result = subprocess.run(["node"], input=tracking + scenario, text=True, capture_output=True)
+        self.assertEqual(result.returncode, 0, result.stderr)
 
     def test_clocks_are_visible_and_stale_is_explicit(self):
         ui=read("index.html")

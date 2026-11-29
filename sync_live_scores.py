@@ -27,6 +27,10 @@ def norm(value):
     txt=" ".join(re.findall(r"[a-z0-9]+",txt))
     return ALIASES.get(txt,txt)
 
+def team_names(team):
+    return {norm(team[key]) for key in ("displayName", "shortDisplayName", "name")
+            if team.get(key)}
+
 def dt(value):
     return datetime.fromisoformat(str(value).replace("Z","+00:00")).astimezone(timezone.utc)
 
@@ -72,9 +76,11 @@ def extract(events, league):
             minute=None
             if status=="in":
                 for candidate in (short_detail,display_clock,str(state.get("detail") or "")):
-                    match=re.search(r"(?<!\d)(\d{1,3}(?:\+\d{1,2})?)\s*['′’]?(?!\d)",candidate)
-                    if match and (candidate==match.group(0) or any(x in candidate.lower() for x in ("minute","min","'","′","’"))):
+                    match=re.fullmatch(r"(\d{1,3})(?:\s*['′’]?\s*\+\s*(\d{1,2}))?\s*(?:['′’]|min(?:ute)?s?)?",candidate.strip(),re.I)
+                    if match:
                         minute=match.group(1)
+                        if match.group(2):
+                            minute+="+"+match.group(2)
                         break
                 if minute is None:
                     clock_match=re.fullmatch(r"(\d{1,3}):[0-5]\d",display_clock)
@@ -86,11 +92,13 @@ def extract(events, league):
                         minute=str(int(clock_value//60))
             if finished and re.search(r"penalt|extra time|aet",detail,re.I):
                 finished=False
-            parsed.append({"event_id":str(e["id"]),"league":league,"home":h["team"].get("displayName") or h["team"].get("name"),
-                  "away":a["team"].get("displayName") or a["team"].get("name"),
+            paused=status=="in" and bool(re.search(r"half.?time|interval|break",detail+" "+short_detail,re.I))
+            parsed.append({"event_id":str(e["id"]),"league":league,
+                  "home_names":team_names(h["team"]),"away_names":team_names(a["team"]),
                   "start":ts,"home_score":sh,"away_score":sa,
                   "state":"final" if finished else "live" if status=="in" else "scheduled" if status=="pre" else "unverified",
-                  "detail":detail,"minute":minute if status=="in" else None})
+                  "detail":detail,"minute":minute,
+                  "match_phase":"half_time" if paused else None})
         except (KeyError,TypeError,ValueError,IndexError,StopIteration):
             continue
     return parsed
@@ -140,23 +148,29 @@ def run(source="data.json",output="live-scores.json"):
         home, away, derived_league, derived_event_id = identity(m)
         record={"ticket":ticket,"index":index,"home":home,
                 "away":away,"state":"unverified"}
-        if derived_event_id:
+        if m.get("fixture_id"):
             record["fixture_id"] = m.get("fixture_id")
         try:
             kickoff=dt(m.get("start_sarajevo") or m.get("start_utc") or m["datetime"])
-            candidates=[e for e in all_events if abs((e["start"]-kickoff).total_seconds())<=5400]
+            league=m.get("league") or derived_league
+            is_fairxg=str(m.get("fixture_id") or "").startswith("fairxg:")
+            tolerance=900 if is_fairxg else 5400
+            candidates=[e for e in all_events
+                        if abs((e["start"]-kickoff).total_seconds())<=tolerance
+                        and (e["league"]==league or (not league and not is_fairxg))]
             event_id=str(m.get("event_id") or derived_event_id or "")
             if event_id.isdigit():
-                candidates=[e for e in candidates if e["event_id"]==event_id
-                            and (not (m.get("league") or derived_league) or e["league"]==(m.get("league") or derived_league))]
+                candidates=[e for e in candidates if e["event_id"]==event_id]
             else:
-                candidates=[e for e in candidates if norm(e["home"])==norm(home)
-                            and norm(e["away"])==norm(away)]
+                candidates=[e for e in candidates if norm(home) in e["home_names"]
+                            and norm(away) in e["away_names"]]
             unique={e["event_id"]:e for e in candidates}
             if len(unique)==1:
                 e=next(iter(unique.values()))
                 record.update({"state":e["state"],"score":str(e["home_score"])+":"+str(e["away_score"]),
                     "source":"espn-public-unofficial","event_id":e["event_id"],"league":e["league"],"minute":e.get("minute")})
+                if e["match_phase"]:
+                    record["match_phase"]=e["match_phase"]
                 if e["state"]=="final":
                     outcome=check_pick(m.get("pick"),e["home_score"],e["away_score"])
                     record["result_status"]="pogođen" if outcome is True else "promašen" if outcome is False else "nepoznat"
@@ -169,8 +183,10 @@ def run(source="data.json",output="live-scores.json"):
         except (KeyError,ValueError,TypeError):
             pass
         key = (ticket,index,home,away)
-        if key in previous and record["state"] != "final":
-            record = dict(previous[key])
+        prior = previous.get(key)
+        if (prior and record["state"] != "final"
+                and (not prior.get("fixture_id") or prior["fixture_id"] == record.get("fixture_id"))):
+            record = dict(prior)
         results.append(record)
     results=enrich_nba_points(published,results,previous,now)
     payload={"date":published.get("date"),"updated_at_utc":now.isoformat(),
