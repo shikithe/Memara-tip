@@ -1,17 +1,139 @@
 {
   "date": "2026-11-29",
-  "published": "Čeka validnu objavu: 12:00 Europe/Sarajevo",
-  "publication_type": "awaiting_daily_publication",
+  "published": "29.11.2026. u 10:52 (Europe/Sarajevo)",
+  "publication_type": "independent_ai_fairxg_direct_github_publisher",
   "bank_before": 315.29,
-  "daily_stake": 0,
-  "bank_after": 315.29,
-  "bank_after_stakes": 315.29,
+  "daily_stake": 26.79,
+  "bank_after": 288.5,
+  "bank_after_stakes": 288.5,
   "provisional": false,
-  "settled": true,
+  "settled": false,
   "odds_verified": false,
-  "tickets": [],
+  "tickets": [
+    {
+      "id": "B",
+      "combined_odds": 2.0148,
+      "joint_probability_pct_if_independent": 44.2,
+      "analysis": "Dva tipa 3+ iz različitih mečeva. Od pregledanih kombinacija s potvrđenim kvotama ova daje najveći proizvod FairXG procenata u traženom rasponu. Procjena pod nezavisnošću je 44,20%, ispod praga pokrića od 49,63%. Virtuelni tiket s negativnom procjenom vrijednosti.",
+      "matches": [
+        {
+          "fixture_id": "fairxg:feyenoord-vs-ajax:2026-11-29",
+          "match": "Feyenoord - Ajax",
+          "home": "Feyenoord",
+          "away": "Ajax",
+          "league": "ned.1",
+          "datetime": "2026-11-29T13:30:00Z",
+          "start_utc": "2026-11-29T13:30:00Z",
+          "pick": "3+",
+          "odd": 1.38,
+          "bookmaker": "1xBet (javna ponuda na TipsterArea)",
+          "source": "https://tipsterarea.com/match/feyenoord-ajax-amsterdam-eredivisie-netherlands-957611",
+          "quote_checked_at_utc": "2026-11-29T09:52:13Z",
+          "fairxg_source": "https://fairxg.com/sport/football/match/feyenoord-vs-ajax",
+          "fairxg_probability_pct": 68,
+          "final_probability_pct": 68,
+          "analysis": "Ajax je dao 13 golova u zadnjih pet utakmica, Feyenoord pet. FotMob navodi probleme Feyenoorda u odbrani i prijavljene povrede kod Ajaxa. Slabiji skorašnji napad Feyenoorda i neizvjestan sastav povećavaju rizik.",
+          "research_sources": [
+            "https://www.fotmob.com/matches/ajax-vs-feyenoord/2xjee7"
+          ]
+        },
+        {
+          "fixture_id": "fairxg:zwolle-vs-az-alkmaar:2026-11-29",
+          "match": "PEC Zwolle - AZ Alkmaar",
+          "home": "PEC Zwolle",
+          "away": "AZ Alkmaar",
+          "league": "ned.1",
+          "datetime": "2026-11-29T15:45:00Z",
+          "start_utc": "2026-11-29T15:45:00Z",
+          "pick": "3+",
+          "odd": 1.46,
+          "bookmaker": "1xBet (javna ponuda na TipsterArea)",
+          "source": "https://tipsterarea.com/match/fc-zwolle-az-alkmaar-eredivisie-netherlands-957613",
+          "quote_checked_at_utc": "2026-11-29T09:52:13Z",
+          "fairxg_source": "https://fairxg.com/sport/football/match/zwolle-vs-az-alkmaar",
+          "fairxg_probability_pct": 65,
+          "final_probability_pct": 65,
+          "analysis": "Zwolle je dao osam, a AZ devet golova u zadnjih pet utakmica. Prijavljeni problemi s Floranusom kod Zwollea i Hornkampom kod AZ-a djeluju u različitim smjerovima za ukupne golove. Sastavi su očekivani.",
+          "research_sources": [
+            "https://www.fotmob.com/matches/pec-zwolle-vs-az-alkmaar/2agdqo"
+          ]
+        }
+      ],
+      "stake": 7.44,
+      "status": "objavljen",
+      "payout": 0
+    },
+    {
+      "id": "A",
+      "combined_odds": 2.0691,
+      "joint_probability_pct_if_independent": 49.8,
+      "analysis": "Pobjede Rome i Napolija. Roma je snažniji dio tiketa. Napoli nosi rizik gostovanja, rasporeda i izostanaka. Procjena pod nezavisnošću je 49,80% uz prag pokrića 48,33%.",
+      "matches": [
+        {
+          "fixture_id": "fairxg:roma-vs-monza:2026-11-29",
+          "match": "Roma - Monza",
+          "home": "Roma",
+          "away": "Monza",
+          "league": "ita.1",
+          "datetime": "2026-11-29T17:00:00Z",
+          "start_utc": "2026-11-29T17:00:00Z",
+          "pick": "1",
+          "odd": 1.21,
+          "bookmaker": "1xBet (javna ponuda na TipsterArea)",
+          "source": "https://tipsterarea.com/match/roma-monza-serie-a-italy-957605",
+          "quote_checked_at_utc": "2026-11-29T09:52:13Z",
+          "fairxg_source": "https://fairxg.com/sport/football/match/roma-vs-monza",
+          "fairxg_probability_pct": 83,
+          "final_probability_pct": 83,
+          "analysis": "Roma je dobila četiri uzastopna ligaška meča. Monza je nakon niza poraza dobila Fiorentinu 3:0, što ostavlja rizik i kod niske kvote. Sastav nije potvrđen.",
+          "research_sources": [
+            "https://www.fotmob.com/matches/monza-vs-roma/1wp34b",
+            "https://footballwhispers.com/blog/roma-vs-monza-prediction-29-11-2026"
+          ]
+        },
+        {
+          "fixture_id": "fairxg:sassuolo-vs-napoli:2026-11-29",
+          "match": "Sassuolo - Napoli",
+          "home": "Sassuolo",
+          "away": "Napoli",
+          "league": "ita.1",
+          "datetime": "2026-11-29T14:00:00Z",
+          "start_utc": "2026-11-29T14:00:00Z",
+          "pick": "2",
+          "odd": 1.71,
+          "bookmaker": "1xBet (javna ponuda na TipsterArea)",
+          "source": "https://tipsterarea.com/match/sassuolo-napoli-serie-a-italy-957604",
+          "quote_checked_at_utc": "2026-11-29T09:52:13Z",
+          "fairxg_source": "https://fairxg.com/sport/football/match/sassuolo-vs-napoli",
+          "fairxg_probability_pct": 60,
+          "final_probability_pct": 60,
+          "analysis": "Sassuolo je u zadnjih pet ligaških utakmica primio 17 golova. Napoli je dobio Torino i igrao 2:2 kod Manchester Cityja pet dana prije ovog meča. Prijavljeni izostanci De Bruynea i Lobotke te slabiji gostujući bilans smanjuju sigurnost tipa.",
+          "research_sources": [
+            "https://www.fotmob.com/matches/sassuolo-vs-napoli/2mirhu",
+            "https://www.goal.com/en/news/watch-sassuolo-vs-napoli-live-today-tv-channel-and-live-stream-details/bltff4e6e9fb348a852"
+          ]
+        }
+      ],
+      "stake": 19.35,
+      "status": "objavljen",
+      "payout": 0
+    }
+  ],
   "total_payout": 0,
   "net_change": 0,
   "analysis_status": "Prethodni tiket je u arhivi. Današnji tiketi još nisu objavljeni.",
-  "selection_method": "Manual ChatGPT analysis from collector; no Python selection filter"
+  "selection_method": "Manual ChatGPT analysis from collector; no Python selection filter",
+  "published_at_utc": "2026-11-29T09:52:28.757752+00:00",
+  "daily_budget": 31.52,
+  "football_ab_budget": 26.79,
+  "reserved_nba_c_budget": 4.73,
+  "pending_ticket_statuses": {
+    "B": "objavljen",
+    "A": "objavljen"
+  },
+  "pending_ticket_reasons": {
+    "B": "",
+    "A": ""
+  },
+  "odds_verification_note": "AI-provided selections are reproduced verbatim; GitHub does not independently verify kickoff, FairXG probabilities or bookmaker prices."
 }
