@@ -1,17 +1,96 @@
 {
   "date": "2026-11-30",
-  "published": "Čeka validnu objavu: 12:00 Europe/Sarajevo",
-  "publication_type": "awaiting_daily_publication",
+  "published": "30.11.2026. — ručna objava",
+  "publication_type": "manual",
   "bank_before": 288.5,
-  "daily_stake": 0,
-  "bank_after": 288.5,
-  "bank_after_stakes": 288.5,
+  "daily_stake": 24.53,
+  "bank_after": 263.97,
+  "bank_after_stakes": 263.97,
   "provisional": false,
-  "settled": true,
+  "settled": false,
   "odds_verified": false,
-  "tickets": [],
+  "tickets": [
+    {
+      "id": "A",
+      "label": "GLAVNI TIKET",
+      "stake": 17.66,
+      "status": "objavljen",
+      "odds": 2.49,
+      "matches": [
+        {
+          "fixture_id": "manual:2026-11-30:Cagliari:Milan",
+          "match": "Cagliari - Milan",
+          "home": "Cagliari",
+          "away": "Milan",
+          "league": "ita.1",
+          "datetime": "2026-11-30T19:45:00.000Z",
+          "start_utc": "2026-11-30T19:45:00.000Z",
+          "pick": "2",
+          "odd": 1.74,
+          "bookmaker": "Betero",
+          "source": "https://betero.bet/esportes/odds?liga=soccer_ls_12657",
+          "odds_verified": false,
+          "analysis": "Preliminarna procjena prema ranijem pregledu forme; sastavi nisu konačno provjereni."
+        },
+        {
+          "fixture_id": "manual:2026-11-30:Casa Pia:Braga",
+          "match": "Casa Pia - Braga",
+          "home": "Casa Pia",
+          "away": "Braga",
+          "league": "por.1",
+          "datetime": "2026-11-30T20:15:00.000Z",
+          "start_utc": "2026-11-30T20:15:00.000Z",
+          "pick": "2",
+          "odd": 1.43,
+          "bookmaker": "Betero",
+          "source": "https://betero.bet/esportes/odds?liga=soccer_ls_12657",
+          "odds_verified": false,
+          "analysis": "Preliminarni izbor favorita; sastavi nisu konačno provjereni."
+        }
+      ]
+    },
+    {
+      "id": "B",
+      "label": "GOLOVI — VIŠE OD 2,5",
+      "stake": 6.87,
+      "status": "objavljen",
+      "odds": 2.12,
+      "matches": [
+        {
+          "fixture_id": "manual:2026-11-30:Lecce:Atalanta",
+          "match": "Lecce - Atalanta",
+          "home": "Lecce",
+          "away": "Atalanta",
+          "league": "ita.1",
+          "datetime": "2026-11-30T17:30:00.000Z",
+          "start_utc": "2026-11-30T17:30:00.000Z",
+          "pick": "3+",
+          "odd": 1.5,
+          "bookmaker": "Betero",
+          "source": "https://betero.bet/esportes/odds?liga=soccer_ls_12657",
+          "odds_verified": false,
+          "analysis": "Preliminarni izbor tržišta golova; sastavi nisu konačno provjereni."
+        },
+        {
+          "fixture_id": "manual:2026-11-30:Benfica:Famalicão",
+          "match": "Benfica - Famalicão",
+          "home": "Benfica",
+          "away": "Famalicão",
+          "league": "por.1",
+          "datetime": "2026-11-30T20:15:00.000Z",
+          "start_utc": "2026-11-30T20:15:00.000Z",
+          "pick": "3+",
+          "odd": 1.41,
+          "bookmaker": "Betero",
+          "source": "https://betero.bet/esportes/odds?liga=soccer_ls_12657",
+          "odds_verified": false,
+          "analysis": "Preliminarni izbor tržišta golova; sastavi nisu konačno provjereni."
+        }
+      ]
+    }
+  ],
   "total_payout": 0,
-  "net_change": 0,
-  "analysis_status": "Prethodni tiket je u arhivi. Današnji tiketi još nisu objavljeni.",
-  "selection_method": "Manual ChatGPT analysis from collector; no Python selection filter"
+  "net_change": -24.53,
+  "analysis_status": "Prenos virtuelnih Ghost kandidata na izričit zahtjev; kvote i sastavi nisu nezavisno potvrđeni, ESPN mapiranje nije potvrđeno.",
+  "selection_method": "Manual Ghost ticket transfer"
 }
