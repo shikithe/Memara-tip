@@ -16,16 +16,20 @@ from football_identity import identity
 
 ROOT = "https://site.api.espn.com/apis/site/v2/sports/soccer/"
 LEAGUES = ("eng.1","esp.1","ger.1","ita.1","fra.1","ned.1","por.1","sco.1","bel.1","tur.1",
-           "uefa.champions","uefa.europa","uefa.europa.conf","eng.2","ger.2","ita.2")
+           "uefa.champions","uefa.europa","uefa.europa.conf","eng.2","ger.2","ita.2","ger.dfb_pokal")
 SAR = ZoneInfo("Europe/Sarajevo")
 ALIASES = {"as roma":"roma","tottenham hotspur":"tottenham","sv elversberg":"elversberg",
            "fc utrecht":"utrecht","pec zwolle":"zwolle","rb leipzig":"leipzig",
-           "werder bremen":"werder bremen","st johnstone":"st johnstone"}
+           "werder bremen":"werder bremen","st johnstone":"st johnstone", "bayern munich":"bayern munchen", "bayern":"bayern munchen", "m gladbach":"borussia monchengladbach", "monchengladbach":"borussia monchengladbach", "stuttgart":"stuttgart", "vfb stuttgart":"stuttgart", "dresden":"dynamo dresden", "hertha":"hertha berlin", "koln":"koln", "cologne":"koln"}
 def norm(value):
     txt=unicodedata.normalize("NFKD",str(value)).encode("ascii","ignore").decode().lower()
     txt=re.sub(r"\b(fc|cf|sc|afc|sv|fk|ac|as|calcio|football club)\b"," ",txt)
     txt=" ".join(re.findall(r"[a-z0-9]+",txt))
     return ALIASES.get(txt,txt)
+
+def provider_league(value):
+    aliases = {"dfb-pokal": "ger.dfb_pokal", "dfb pokal": "ger.dfb_pokal", "german cup": "ger.dfb_pokal"}
+    return aliases.get(str(value).strip().lower(), value)
 
 def team_names(team):
     return {norm(team[key]) for key in ("displayName", "shortDisplayName", "name")
@@ -115,9 +119,9 @@ def run(source="data.json",output="live-scores.json"):
             if abs((now-start).total_seconds())<=36*3600:
                 day=start.astimezone(SAR).strftime("%Y%m%d")
                 _, _, derived_league, _ = identity(m)
-                league=m.get("league") or derived_league
+                league=provider_league(m.get("league") or derived_league)
                 leagues=leagues_by_day.setdefault(day,set())
-                if isinstance(league,str) and re.fullmatch(r"[a-z0-9.]+",league):
+                if isinstance(league,str) and re.fullmatch(r"[a-z0-9._]+",league):
                     leagues.add(league)
                     if league == "usa.1":
                         # ESPN lists overnight MLS matches under the US Eastern date.
@@ -152,7 +156,7 @@ def run(source="data.json",output="live-scores.json"):
             record["fixture_id"] = m.get("fixture_id")
         try:
             kickoff=dt(m.get("start_sarajevo") or m.get("start_utc") or m["datetime"])
-            league=m.get("league") or derived_league
+            league=provider_league(m.get("league") or derived_league)
             is_fairxg=str(m.get("fixture_id") or "").startswith("fairxg:")
             tolerance=900 if is_fairxg else 5400
             candidates=[e for e in all_events
