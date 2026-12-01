@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "updated_at_utc": "2026-12-01T14:33:46.475121+00:00",
+  "updated_at_utc": "2026-12-01T18:18:54.738907+00:00",
   "source": "espn-public-unofficial",
   "errors_count": 0,
   "matches": [
@@ -9,32 +9,54 @@
       "index": 0,
       "home": "Bayern Munich",
       "away": "Hertha",
-      "state": "unverified",
-      "fixture_id": "fairxg:bayern-munich-vs-hertha:2026-12-01"
+      "state": "scheduled",
+      "fixture_id": "fairxg:bayern-munich-vs-hertha:2026-12-01",
+      "score": "0:0",
+      "source": "espn-public-unofficial",
+      "event_id": "401932935",
+      "league": "ger.dfb_pokal",
+      "minute": null
     },
     {
       "ticket": "B",
       "index": 1,
       "home": "Stuttgart",
       "away": "Dresden",
-      "state": "unverified",
-      "fixture_id": "fairxg:stuttgart-vs-dresden:2026-12-01"
+      "state": "live",
+      "fixture_id": "fairxg:stuttgart-vs-dresden:2026-12-01",
+      "score": "2:1",
+      "source": "espn-public-unofficial",
+      "event_id": "401932937",
+      "league": "ger.dfb_pokal",
+      "minute": "57",
+      "result_status": "pogođen"
     },
     {
       "ticket": "A",
       "index": 0,
       "home": "M'gladbach",
       "away": "Darmstadt",
-      "state": "unverified",
-      "fixture_id": "fairxg:m'gladbach-vs-darmstadt:2026-12-01"
+      "state": "scheduled",
+      "fixture_id": "fairxg:m'gladbach-vs-darmstadt:2026-12-01",
+      "score": "0:0",
+      "source": "espn-public-unofficial",
+      "event_id": "401932915",
+      "league": "ger.dfb_pokal",
+      "minute": null
     },
     {
       "ticket": "A",
       "index": 1,
       "home": "Holstein Kiel",
       "away": "FC Koln",
-      "state": "unverified",
-      "fixture_id": "fairxg:holstein-kiel-vs-fc-koln:2026-12-01"
+      "state": "live",
+      "fixture_id": "fairxg:holstein-kiel-vs-fc-koln:2026-12-01",
+      "score": "2:2",
+      "source": "espn-public-unofficial",
+      "event_id": "401932919",
+      "league": "ger.dfb_pokal",
+      "minute": "57",
+      "result_status": "pogođen"
     }
   ],
   "bank_unchanged": true
