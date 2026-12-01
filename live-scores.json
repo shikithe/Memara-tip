@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "updated_at_utc": "2026-12-01T18:38:58.782652+00:00",
+  "updated_at_utc": "2026-12-01T19:50:58.843386+00:00",
   "source": "espn-public-unofficial",
   "errors_count": 0,
   "matches": [
@@ -9,26 +9,26 @@
       "index": 0,
       "home": "Bayern Munich",
       "away": "Hertha",
-      "state": "scheduled",
+      "state": "live",
       "fixture_id": "fairxg:bayern-munich-vs-hertha:2026-12-01",
-      "score": "0:0",
+      "score": "1:0",
       "source": "espn-public-unofficial",
       "event_id": "401932935",
       "league": "ger.dfb_pokal",
-      "minute": null
+      "minute": "6"
     },
     {
       "ticket": "B",
       "index": 1,
       "home": "Stuttgart",
       "away": "Dresden",
-      "state": "live",
+      "state": "final",
       "fixture_id": "fairxg:stuttgart-vs-dresden:2026-12-01",
       "score": "2:1",
       "source": "espn-public-unofficial",
       "event_id": "401932937",
       "league": "ger.dfb_pokal",
-      "minute": "77",
+      "minute": null,
       "result_status": "pogođen"
     },
     {
@@ -36,26 +36,26 @@
       "index": 0,
       "home": "M'gladbach",
       "away": "Darmstadt",
-      "state": "scheduled",
+      "state": "live",
       "fixture_id": "fairxg:m'gladbach-vs-darmstadt:2026-12-01",
       "score": "0:0",
       "source": "espn-public-unofficial",
       "event_id": "401932915",
       "league": "ger.dfb_pokal",
-      "minute": null
+      "minute": "5"
     },
     {
       "ticket": "A",
       "index": 1,
       "home": "Holstein Kiel",
       "away": "FC Koln",
-      "state": "live",
+      "state": "final",
       "fixture_id": "fairxg:holstein-kiel-vs-fc-koln:2026-12-01",
-      "score": "4:2",
+      "score": "5:2",
       "source": "espn-public-unofficial",
       "event_id": "401932919",
       "league": "ger.dfb_pokal",
-      "minute": "76",
+      "minute": null,
       "result_status": "pogođen"
     }
   ],
