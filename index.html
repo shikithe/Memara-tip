@@ -275,12 +275,13 @@ async function checkEspnDirectly(){
  for(const t of currentData.tickets)for(const [i,leg] of (t.matches||[]).entries()){
   if(leg.sport==='basketball'||leg.final_score)continue;
   const match=String(leg.fixture_id||'').match(/^espn:football:([a-z0-9.]+):(\d+)$/);
-  const league=match?.[1]||(/^(fairxg|manual):/.test(String(leg.fixture_id||''))?leg.league:null);
-  if(typeof league!=='string'||!/^[a-z0-9.]+$/.test(league))continue;
+  const rawLeague=match?.[1]||(/^(fairxg|manual):/.test(String(leg.fixture_id||''))?leg.league:null);
+  const league=({'dfb-pokal':'ger.dfb_pokal','dfb pokal':'ger.dfb_pokal','german cup':'ger.dfb_pokal'})[String(rawLeague).toLowerCase()]||rawLeague;
+  if(typeof league!=='string'||!/^[a-z0-9._]+$/.test(league))continue;
   const startMs=new Date(leg.start_utc||leg.datetime||leg.start_sarajevo||'').getTime();
   if(!Number.isFinite(startMs)||now<startMs-20*60000||now>startMs+36*3600000)continue;
   const [home,away]=String(leg.match||'').split(' - ');
-  jobs.push({ticket:t.id,index:i,leg,league,eventId:match?.[2],startMs,
+  jobs.push({ticket:t.id,index:i,leg,league,eventId:match?.[2]||scoreFor(t,leg,i,currentData)?.event_id,startMs,
              home:normalizedFootballTeam(leg.home||home),away:normalizedFootballTeam(leg.away||away),
              day:scoreDate(leg.start_utc||leg.datetime||leg.start_sarajevo)});
  }
