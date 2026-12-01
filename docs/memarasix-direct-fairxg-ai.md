@@ -23,3 +23,7 @@ Read `shikithe/Memara-tip/data.json` and `memarasix-football-ai-approved.json`. 
 
 ## Failure behavior
 No match in a particular selected league is normal. If neither A/B can be formed with validated future fixtures and actual prices, report that rather than inventing selections. Retry transient source failures during the same execution and continue checking other eligible leagues and fixtures. Persist and publish each ready ticket independently. After approval, poll the publisher run and main data.json. If the push did not start a run, dispatch the existing publisher once for the already approved ticket and check the result. If publication is blocked, inspect the audit and report the exact reason for each missing ticket. On a manual restart, resume only the missing tickets. The publisher retries against the latest ledger if another job updates main.
+
+
+## Mandatory publication invariant
+Never publish a ticket with matches and a zero or missing virtual stake. Use the standard publisher, reconcile the opening bank, stakes and NBA reserve before publication, and verify live score and minute display. Direct manual writes must obey the same rules. Retroactive corrections must be explicitly audited.
