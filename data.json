@@ -3,9 +3,9 @@
   "published": "01.12.2026 — ručna objava",
   "publication_type": "manual_virtual_fairxg",
   "bank_before": 278.53,
-  "daily_stake": 0,
-  "bank_after": 278.53,
-  "bank_after_stakes": 278.53,
+  "daily_stake": 23.68,
+  "bank_after": 254.85,
+  "bank_after_stakes": 254.85,
   "provisional": true,
   "settled": false,
   "odds_verified": false,
@@ -50,11 +50,13 @@
           "status": "pending"
         }
       ],
-      "stake": 0,
+      "stake": 6.58,
       "combined_odds": 2.1291,
-      "status": "pending",
+      "status": "objavljen",
       "analysis": "Virtuelni modelski tiket, FairXG fer kvote. Procjena nezavisnih ishoda; bez potvrđenih sastava.",
-      "joint_probability_pct_if_independent": 46.86
+      "joint_probability_pct_if_independent": 46.86,
+      "payout": 0,
+      "stake_correction": "Retroactive virtual bookkeeping correction, 2026-12-01; not a pre-kickoff wager."
     },
     {
       "id": "A",
@@ -96,15 +98,20 @@
           "status": "pending"
         }
       ],
-      "stake": 0,
+      "stake": 17.1,
       "combined_odds": 3.0212,
-      "status": "pending",
+      "status": "objavljen",
       "analysis": "Virtuelni modelski tiket, FairXG fer kvote. Procjena nezavisnih ishoda; bez potvrđenih sastava.",
-      "joint_probability_pct_if_independent": 33
+      "joint_probability_pct_if_independent": 33,
+      "payout": 0,
+      "stake_correction": "Retroactive virtual bookkeeping correction, 2026-12-01; not a pre-kickoff wager."
     }
   ],
-  "total_payout": 0.0,
+  "total_payout": 0,
   "net_change": null,
-  "analysis_status": "Objavljeno ručno; modelske fer kvote; virtuelni tiketi bez knjiženja uloga.",
-  "selection_method": "Direct FairXG manual"
+  "analysis_status": "Retroaktivna korekcija virtuelnih uloga 01.12.2026; modelske fer kvote; parovi nepromijenjeni.",
+  "selection_method": "Direct FairXG manual",
+  "daily_budget": 27.85,
+  "football_ab_budget": 23.67,
+  "reserved_nba_c_budget": 4.18
 }
