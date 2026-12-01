@@ -4,7 +4,7 @@
   "publication_type": "manual_virtual_fairxg",
   "bank_before": 278.53,
   "daily_stake": 23.67,
-  "bank_after": 254.86,
+  "bank_after": 320.5,
   "bank_after_stakes": 254.86,
   "provisional": true,
   "settled": false,
@@ -47,16 +47,19 @@
           "final_probability_pct": 66,
           "odds_verified": false,
           "analysis": "FairXG model 66%; modelska fer kvota, ne kladioničarska. Kup nosi rizik rotacije; sastavi nisu potvrđeni.",
-          "status": "pending"
+          "status": "pending",
+          "result_status": "pogođen",
+          "final_score": "2:1"
         }
       ],
       "stake": 6.58,
       "combined_odds": 2.1291,
-      "status": "objavljen",
+      "status": "dobitan",
       "analysis": "Virtuelni modelski tiket, FairXG fer kvote. Procjena nezavisnih ishoda; bez potvrđenih sastava.",
       "joint_probability_pct_if_independent": 46.86,
-      "payout": 0,
-      "stake_correction": "Retroactive virtual bookkeeping correction, 2026-12-01; not a pre-kickoff wager."
+      "payout": 14.01,
+      "stake_correction": "Retroactive virtual bookkeeping correction, 2026-12-01; not a pre-kickoff wager.",
+      "settled_at_utc": "2026-12-01T21:07:31.720114+00:00"
     },
     {
       "id": "A",
@@ -95,19 +98,22 @@
           "final_probability_pct": 55,
           "odds_verified": false,
           "analysis": "FairXG model 55%; modelska fer kvota, ne kladioničarska. Kup nosi rizik rotacije; sastavi nisu potvrđeni.",
-          "status": "pending"
+          "status": "pending",
+          "result_status": "pogođen",
+          "final_score": "5:2"
         }
       ],
       "stake": 17.09,
       "combined_odds": 3.0212,
-      "status": "objavljen",
+      "status": "dobitan",
       "analysis": "Virtuelni modelski tiket, FairXG fer kvote. Procjena nezavisnih ishoda; bez potvrđenih sastava.",
       "joint_probability_pct_if_independent": 33,
-      "payout": 0,
-      "stake_correction": "Retroactive virtual bookkeeping correction, 2026-12-01; not a pre-kickoff wager."
+      "payout": 51.63,
+      "stake_correction": "Retroactive virtual bookkeeping correction, 2026-12-01; not a pre-kickoff wager.",
+      "settled_at_utc": "2026-12-01T21:07:31.720114+00:00"
     }
   ],
-  "total_payout": 0,
+  "total_payout": 65.64,
   "net_change": null,
   "analysis_status": "Retroaktivna korekcija virtuelnih uloga 01.12.2026; modelske fer kvote; parovi nepromijenjeni.",
   "selection_method": "Direct FairXG manual",
