@@ -1,110 +1,241 @@
 {
-  "date": "2026-11-29",
+  "date": "2026-12-02",
   "approval_source": "chatgpt_ai_analyst",
+  "approved_at_utc": "2026-12-02T17:53:27+00:00",
   "publication_allowed": true,
-  "approved_at_utc": "2026-11-29T09:52:13Z",
-  "model": "FairXG",
-  "source_fingerprint": "e1af7a417753ba37365959445c75bda5c9efbd3e85991193cb77dbdd990b9b6f",
+  "publication_override": "user_requested_2026-12-02",
+  "source_fingerprint": "054a3b219383cd690ef8e906f50e68dcdcc4554298eaba9c06833ff0c66ca6e4",
+  "model": "FairXG + ESPN form (Poisson)",
   "tickets": [
     {
       "id": "B",
-      "combined_odds": 2.0148,
-      "joint_probability_pct_if_independent": 44.2,
-      "analysis": "Dva tipa 3+ iz različitih mečeva. Od pregledanih kombinacija s potvrđenim kvotama ova daje najveći proizvod FairXG procenata u traženom rasponu. Procjena pod nezavisnošću je 44,20%, ispod praga pokrića od 49,63%. Virtuelni tiket s negativnom procjenom vrijednosti.",
+      "combined_odds": 2.25,
+      "analysis": "Dva izbalansirana tipa 3+ po 1,50. Skorašnji golovi i problemi odbrana podržavaju oba izbora. Barcelona 3+ + Liverpool 3+ imao je nešto višu procjenu prolaza B, ali slabiji odnos vjerovatnoće i kvote i ostavlja slabiji A. Ova kombinacija ima procjenu prolaza oko 39% uz približnu nezavisnost, ispod praga pokrića od 44,4%.",
+      "joint_probability_pct_if_independent": 39.06,
       "matches": [
         {
-          "fixture_id": "fairxg:feyenoord-vs-ajax:2026-11-29",
-          "match": "Feyenoord - Ajax",
-          "home": "Feyenoord",
-          "away": "Ajax",
-          "league": "ned.1",
-          "datetime": "2026-11-29T13:30:00Z",
-          "start_utc": "2026-11-29T13:30:00Z",
+          "fixture_id": "espn:football:eng.1:401879222",
+          "home": "Chelsea",
+          "away": "Crystal Palace",
+          "league": "eng.1",
+          "match": "Chelsea - Crystal Palace",
+          "start_utc": "2026-12-02T19:30Z",
           "pick": "3+",
-          "odd": 1.38,
-          "bookmaker": "1xBet (javna ponuda na TipsterArea)",
-          "source": "https://tipsterarea.com/match/feyenoord-ajax-amsterdam-eredivisie-netherlands-957611",
-          "quote_checked_at_utc": "2026-11-29T09:52:13Z",
-          "fairxg_source": "https://fairxg.com/sport/football/match/feyenoord-vs-ajax",
-          "fairxg_probability_pct": 68,
-          "final_probability_pct": 68,
-          "analysis": "Ajax je dao 13 golova u zadnjih pet utakmica, Feyenoord pet. FotMob navodi probleme Feyenoorda u odbrani i prijavljene povrede kod Ajaxa. Slabiji skorašnji napad Feyenoorda i neizvjestan sastav povećavaju rizik.",
+          "odd": 1.5,
+          "odds_type": "bookmaker",
+          "bookmaker": "1xbet",
+          "source": "https://tipsterarea.com/match/chelsea-crystal-palace-premier-league-england-958100",
+          "quote_checked_at_utc": "2026-12-02T17:53:27+00:00",
+          "quote_provider_update": "02.12.2026 16:01 (vrijeme prikazano na TipsterArea)",
+          "fairxg_source": "https://fairxg.com/sport/football/match/chelsea-vs-crystal-palace",
+          "fairxg_probability_pct": 61,
+          "final_probability_pct": 62.5,
+          "analysis": "Chelsea je izgubio tri od posljednjih pet i primio devet golova. Palace ima 3+ u četiri od pet, postigao je gol u svakom, a na zadnjih pet ligaških gostovanja primio je 12. Mateta je opet dostupan prema najavi. Rizik: Palace je bio bez gola u tri od pet ligaških gostovanja, a samo dva od pet međusobnih mečeva imala su tri gola. Izostanci Joãoa Pedra i Reecea Jamesa slabe napad i kreaciju Chelseaja.",
           "research_sources": [
-            "https://www.fotmob.com/matches/ajax-vs-feyenoord/2xjee7"
-          ]
+            "https://tipsterarea.com/match/chelsea-crystal-palace-premier-league-england-958100",
+            "https://www.betvictor.com/news/chelsea-vs-crystal-palace-odds-preview-prediction-h2h-best-bets/",
+            "https://fairxg.com/sport/football/match/chelsea-vs-crystal-palace",
+            "https://www.premierleague.com/en/news/4770067/premier-league-referee-appointments-matchweek-13-officials",
+            "https://site.api.espn.com/apis/site/v2/sports/soccer/all/teams/363/schedule?season=2026",
+            "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/teams/363/schedule?season=2026",
+            "https://site.api.espn.com/apis/site/v2/sports/soccer/all/teams/384/schedule?season=2026",
+            "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/teams/384/schedule?season=2026"
+          ],
+          "research": {
+            "summary": "Procjena golova  1.92 – 1.35; model upoređuje skorašnju formu, ligaški domaći/gostujući učinak i FairXG.",
+            "pros": "Chelsea je izgubio tri od posljednjih pet i primio devet golova. Palace ima 3+ u četiri od pet, postigao je gol u svakom, a na zadnjih pet ligaških gostovanja primio je 12. Mateta je opet dostupan prema najavi.",
+            "risks": "Palace je bio bez gola u tri od pet ligaških gostovanja, a samo dva od pet međusobnih mečeva imala su tri gola. Izostanci Joãoa Pedra i Reecea Jamesa slabe napad i kreaciju Chelseaja.",
+            "injuries": "Najave izostanaka i povrataka su uzete u obzir. Početne postave još nijesu potvrđene.",
+            "conclusion": "Procjena ishoda je 62.5%. Tip 3+, kvota 1.50 prema javnoj ponudi na TipsterArea.",
+            "sources": [
+              [
+                "TipsterArea · kvote i H2H",
+                "https://tipsterarea.com/match/chelsea-crystal-palace-premier-league-england-958100"
+              ],
+              [
+                "Najava utakmice",
+                "https://www.betvictor.com/news/chelsea-vs-crystal-palace-odds-preview-prediction-h2h-best-bets/"
+              ],
+              [
+                "FairXG",
+                "https://fairxg.com/sport/football/match/chelsea-vs-crystal-palace"
+              ],
+              [
+                "Delegiranje sudije",
+                "https://www.premierleague.com/en/news/4770067/premier-league-referee-appointments-matchweek-13-officials"
+              ]
+            ]
+          }
         },
         {
-          "fixture_id": "fairxg:zwolle-vs-az-alkmaar:2026-11-29",
-          "match": "PEC Zwolle - AZ Alkmaar",
-          "home": "PEC Zwolle",
-          "away": "AZ Alkmaar",
-          "league": "ned.1",
-          "datetime": "2026-11-29T15:45:00Z",
-          "start_utc": "2026-11-29T15:45:00Z",
+          "fixture_id": "espn:football:eng.1:401879217",
+          "home": "Newcastle United",
+          "away": "Manchester United",
+          "league": "eng.1",
+          "match": "Newcastle United - Manchester United",
+          "start_utc": "2026-12-02T20:15Z",
           "pick": "3+",
-          "odd": 1.46,
-          "bookmaker": "1xBet (javna ponuda na TipsterArea)",
-          "source": "https://tipsterarea.com/match/fc-zwolle-az-alkmaar-eredivisie-netherlands-957613",
-          "quote_checked_at_utc": "2026-11-29T09:52:13Z",
-          "fairxg_source": "https://fairxg.com/sport/football/match/zwolle-vs-az-alkmaar",
-          "fairxg_probability_pct": 65,
-          "final_probability_pct": 65,
-          "analysis": "Zwolle je dao osam, a AZ devet golova u zadnjih pet utakmica. Prijavljeni problemi s Floranusom kod Zwollea i Hornkampom kod AZ-a djeluju u različitim smjerovima za ukupne golove. Sastavi su očekivani.",
+          "odd": 1.5,
+          "odds_type": "bookmaker",
+          "bookmaker": "unibet",
+          "source": "https://tipsterarea.com/match/newcastle-manchester-united-premier-league-england-958107",
+          "quote_checked_at_utc": "2026-12-02T17:53:27+00:00",
+          "quote_provider_update": "02.12.2026 16:01 (vrijeme prikazano na TipsterArea)",
+          "fairxg_source": "https://fairxg.com/sport/football/match/newcastle-vs-man-united",
+          "fairxg_probability_pct": 63,
+          "final_probability_pct": 62.5,
+          "analysis": "Man United je primio 16 golova u pet utakmica, uključujući po četiri od Brentforda i Liverpoola. Svih pet imalo je 3+, kao i tri od pet H2H. Newcastle je u zadnjem domaćem ligaškom meču odigrao 2:2 s Arsenalom. Maguire je suspendovan prema TNT-u. Rizik: Newcastle je dao samo pet golova u pet mečeva i ima 3+ u dva od tih pet. United nije dao gol ni Brentfordu ni Liverpoolu. Nastup Joelintona bio je upitan.",
           "research_sources": [
-            "https://www.fotmob.com/matches/pec-zwolle-vs-az-alkmaar/2agdqo"
-          ]
+            "https://tipsterarea.com/match/newcastle-manchester-united-premier-league-england-958107",
+            "https://www.tntsports.co.uk/betting/tips/newcastle-vs-manchester-united-prediction-tips-and-odds-premier-league-02-12-26/",
+            "https://fairxg.com/sport/football/match/newcastle-vs-man-united",
+            "https://www.premierleague.com/en/news/4770067/premier-league-referee-appointments-matchweek-13-officials",
+            "https://site.api.espn.com/apis/site/v2/sports/soccer/all/teams/361/schedule?season=2026",
+            "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/teams/361/schedule?season=2026",
+            "https://site.api.espn.com/apis/site/v2/sports/soccer/all/teams/360/schedule?season=2026",
+            "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/teams/360/schedule?season=2026"
+          ],
+          "research": {
+            "summary": "Procjena golova  1.78 – 1.43; model upoređuje skorašnju formu, ligaški domaći/gostujući učinak i FairXG.",
+            "pros": "Man United je primio 16 golova u pet utakmica, uključujući po četiri od Brentforda i Liverpoola. Svih pet imalo je 3+, kao i tri od pet H2H. Newcastle je u zadnjem domaćem ligaškom meču odigrao 2:2 s Arsenalom. Maguire je suspendovan prema TNT-u.",
+            "risks": "Newcastle je dao samo pet golova u pet mečeva i ima 3+ u dva od tih pet. United nije dao gol ni Brentfordu ni Liverpoolu. Nastup Joelintona bio je upitan.",
+            "injuries": "Najave izostanaka i povrataka su uzete u obzir. Početne postave još nijesu potvrđene.",
+            "conclusion": "Procjena ishoda je 62.5%. Tip 3+, kvota 1.50 prema javnoj ponudi na TipsterArea.",
+            "sources": [
+              [
+                "TipsterArea · kvote i H2H",
+                "https://tipsterarea.com/match/newcastle-manchester-united-premier-league-england-958107"
+              ],
+              [
+                "Najava utakmice",
+                "https://www.tntsports.co.uk/betting/tips/newcastle-vs-manchester-united-prediction-tips-and-odds-premier-league-02-12-26/"
+              ],
+              [
+                "FairXG",
+                "https://fairxg.com/sport/football/match/newcastle-vs-man-united"
+              ],
+              [
+                "Delegiranje sudije",
+                "https://www.premierleague.com/en/news/4770067/premier-league-referee-appointments-matchweek-13-officials"
+              ]
+            ]
+          }
         }
       ]
     },
     {
       "id": "A",
-      "combined_odds": 2.0691,
-      "joint_probability_pct_if_independent": 49.8,
-      "analysis": "Pobjede Rome i Napolija. Roma je snažniji dio tiketa. Napoli nosi rizik gostovanja, rasporeda i izostanaka. Procjena pod nezavisnošću je 49,80% uz prag pokrića 48,33%.",
+      "combined_odds": 2.0083,
+      "analysis": "Liverpool ima jasniju prednost u stvaranju šansi od ostalih favorita iz preostalih mečeva. GG u Barceloni oslanja se na napadački učinak oba tima. Kombinacija s kvotom 2,0083 ima procjenu prolaza oko 47% uz približnu nezavisnost, ispod praga pokrića od 49,8%.",
+      "joint_probability_pct_if_independent": 47.11,
       "matches": [
         {
-          "fixture_id": "fairxg:roma-vs-monza:2026-11-29",
-          "match": "Roma - Monza",
-          "home": "Roma",
-          "away": "Monza",
-          "league": "ita.1",
-          "datetime": "2026-11-29T17:00:00Z",
-          "start_utc": "2026-11-29T17:00:00Z",
+          "fixture_id": "espn:football:eng.1:401879219",
+          "home": "Liverpool",
+          "away": "Sunderland",
+          "league": "eng.1",
+          "match": "Liverpool - Sunderland",
+          "start_utc": "2026-12-02T19:30Z",
           "pick": "1",
-          "odd": 1.21,
-          "bookmaker": "1xBet (javna ponuda na TipsterArea)",
-          "source": "https://tipsterarea.com/match/roma-monza-serie-a-italy-957605",
-          "quote_checked_at_utc": "2026-11-29T09:52:13Z",
-          "fairxg_source": "https://fairxg.com/sport/football/match/roma-vs-monza",
-          "fairxg_probability_pct": 83,
-          "final_probability_pct": 83,
-          "analysis": "Roma je dobila četiri uzastopna ligaška meča. Monza je nakon niza poraza dobila Fiorentinu 3:0, što ostavlja rizik i kod niske kvote. Sastav nije potvrđen.",
+          "odd": 1.33,
+          "odds_type": "bookmaker",
+          "bookmaker": "1xbet",
+          "source": "https://tipsterarea.com/match/liverpool-sunderland-premier-league-england-958102",
+          "quote_checked_at_utc": "2026-12-02T17:53:27+00:00",
+          "quote_provider_update": "02.12.2026 16:01 (vrijeme prikazano na TipsterArea)",
+          "fairxg_source": "https://fairxg.com/sport/football/match/liverpool-vs-sunderland",
+          "fairxg_probability_pct": 76,
+          "final_probability_pct": 72.7,
+          "analysis": "Liverpool je dao 13 golova u pet utakmica, uključujući 4:0 protiv Uniteda i 3:0 protiv Bruggea. Sunderland ima dva gola u pet i bez gostujuće ligaške pobjede je u analiziranom uzorku. Le Fée je naveden kao odsutan. Rizik: Liverpool nije dao gol u tri od pet zadnjih ligaških nastupa kod kuće, uključujući Arsenal i City. Sunderland je nedavno dobio Chelsea 1:0 i prošli ligaški meč na Anfieldu završio 1:1.",
           "research_sources": [
-            "https://www.fotmob.com/matches/monza-vs-roma/1wp34b",
-            "https://footballwhispers.com/blog/roma-vs-monza-prediction-29-11-2026"
-          ]
+            "https://tipsterarea.com/match/liverpool-sunderland-premier-league-england-958102",
+            "https://www.sportsmole.co.uk/football/liverpool/preview/liverpool-vs-sunderland-prediction-team-news-lineups_610236.html",
+            "https://fairxg.com/sport/football/match/liverpool-vs-sunderland",
+            "https://www.premierleague.com/en/news/4770067/premier-league-referee-appointments-matchweek-13-officials",
+            "https://site.api.espn.com/apis/site/v2/sports/soccer/all/teams/364/schedule?season=2026",
+            "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/teams/364/schedule?season=2026",
+            "https://site.api.espn.com/apis/site/v2/sports/soccer/all/teams/366/schedule?season=2026",
+            "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/teams/366/schedule?season=2026"
+          ],
+          "research": {
+            "summary": "Procjena golova  2.20 – 0.73; model upoređuje skorašnju formu, ligaški domaći/gostujući učinak i FairXG.",
+            "pros": "Liverpool je dao 13 golova u pet utakmica, uključujući 4:0 protiv Uniteda i 3:0 protiv Bruggea. Sunderland ima dva gola u pet i bez gostujuće ligaške pobjede je u analiziranom uzorku. Le Fée je naveden kao odsutan.",
+            "risks": "Liverpool nije dao gol u tri od pet zadnjih ligaških nastupa kod kuće, uključujući Arsenal i City. Sunderland je nedavno dobio Chelsea 1:0 i prošli ligaški meč na Anfieldu završio 1:1.",
+            "injuries": "Najave izostanaka i povrataka su uzete u obzir. Početne postave još nijesu potvrđene.",
+            "conclusion": "Procjena ishoda je 72.7%. Tip 1, kvota 1.33 prema javnoj ponudi na TipsterArea.",
+            "sources": [
+              [
+                "TipsterArea · kvote i H2H",
+                "https://tipsterarea.com/match/liverpool-sunderland-premier-league-england-958102"
+              ],
+              [
+                "Najava utakmice",
+                "https://www.sportsmole.co.uk/football/liverpool/preview/liverpool-vs-sunderland-prediction-team-news-lineups_610236.html"
+              ],
+              [
+                "FairXG",
+                "https://fairxg.com/sport/football/match/liverpool-vs-sunderland"
+              ],
+              [
+                "Delegiranje sudije",
+                "https://www.premierleague.com/en/news/4770067/premier-league-referee-appointments-matchweek-13-officials"
+              ]
+            ]
+          }
         },
         {
-          "fixture_id": "fairxg:sassuolo-vs-napoli:2026-11-29",
-          "match": "Sassuolo - Napoli",
-          "home": "Sassuolo",
-          "away": "Napoli",
-          "league": "ita.1",
-          "datetime": "2026-11-29T14:00:00Z",
-          "start_utc": "2026-11-29T14:00:00Z",
-          "pick": "2",
-          "odd": 1.71,
-          "bookmaker": "1xBet (javna ponuda na TipsterArea)",
-          "source": "https://tipsterarea.com/match/sassuolo-napoli-serie-a-italy-957604",
-          "quote_checked_at_utc": "2026-11-29T09:52:13Z",
-          "fairxg_source": "https://fairxg.com/sport/football/match/sassuolo-vs-napoli",
-          "fairxg_probability_pct": 60,
-          "final_probability_pct": 60,
-          "analysis": "Sassuolo je u zadnjih pet ligaških utakmica primio 17 golova. Napoli je dobio Torino i igrao 2:2 kod Manchester Cityja pet dana prije ovog meča. Prijavljeni izostanci De Bruynea i Lobotke te slabiji gostujući bilans smanjuju sigurnost tipa.",
+          "fixture_id": "espn:football:esp.1:401882700",
+          "home": "Barcelona",
+          "away": "Atlético Madrid",
+          "league": "esp.1",
+          "match": "Barcelona - Atlético Madrid",
+          "start_utc": "2026-12-02T20:30Z",
+          "pick": "GG",
+          "odd": 1.51,
+          "odds_type": "bookmaker",
+          "bookmaker": "bwin",
+          "source": "https://tipsterarea.com/match/barcelona-atletico-madrid-primera-division-spain-958109",
+          "quote_checked_at_utc": "2026-12-02T17:53:27+00:00",
+          "quote_provider_update": "02.12.2026 16:01 (vrijeme prikazano na TipsterArea)",
+          "fairxg_source": "https://fairxg.com/sport/football/match/barcelona-vs-ath-madrid",
+          "fairxg_probability_pct": 62,
+          "final_probability_pct": 64.8,
+          "analysis": "Barça je pogodila u svih zadnjih pet, a primila u četiri. Atlético je pogodio na svih pet posljednjih ligaških gostovanja, uključujući po tri kod Elchea i Getafea. Oba su dala gol u tri od pet H2H, uključujući novembarskih 1:2. Izostanci Romera i Pubilla slabe odbranu Atlética. Rizik: Atlético je sačuvao mrežu u tri od pet gostovanja. Izostanci Sørlotha i Lookmana slabe mu napad, a Barceloni nedostaju Fermín i De Jong. Sastavi su projekcije do službene potvrde.",
           "research_sources": [
-            "https://www.fotmob.com/matches/sassuolo-vs-napoli/2mirhu",
-            "https://www.goal.com/en/news/watch-sassuolo-vs-napoli-live-today-tv-channel-and-live-stream-details/bltff4e6e9fb348a852"
-          ]
+            "https://tipsterarea.com/match/barcelona-atletico-madrid-primera-division-spain-958109",
+            "https://www.fotmob.com/matches/barcelona-vs-atletico-madrid/2uc3ao",
+            "https://fairxg.com/sport/football/match/barcelona-vs-ath-madrid",
+            "https://rfef.es/sites/default/files/designaciones_1a_division_masculina_-_temp_2026-27_-_jornada_23_adelantados.pdf",
+            "https://site.api.espn.com/apis/site/v2/sports/soccer/all/teams/83/schedule?season=2026",
+            "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/teams/83/schedule?season=2026",
+            "https://site.api.espn.com/apis/site/v2/sports/soccer/all/teams/1068/schedule?season=2026",
+            "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/teams/1068/schedule?season=2026"
+          ],
+          "research": {
+            "summary": "Procjena golova  2.42 – 1.30; model upoređuje skorašnju formu, ligaški domaći/gostujući učinak i FairXG.",
+            "pros": "Barça je pogodila u svih zadnjih pet, a primila u četiri. Atlético je pogodio na svih pet posljednjih ligaških gostovanja, uključujući po tri kod Elchea i Getafea. Oba su dala gol u tri od pet H2H, uključujući novembarskih 1:2. Izostanci Romera i Pubilla slabe odbranu Atlética.",
+            "risks": "Atlético je sačuvao mrežu u tri od pet gostovanja. Izostanci Sørlotha i Lookmana slabe mu napad, a Barceloni nedostaju Fermín i De Jong. Sastavi su projekcije do službene potvrde.",
+            "injuries": "Najave izostanaka i povrataka su uzete u obzir. Početne postave još nijesu potvrđene.",
+            "conclusion": "Procjena ishoda je 64.8%. Tip GG, kvota 1.51 prema javnoj ponudi na TipsterArea.",
+            "sources": [
+              [
+                "TipsterArea · kvote i H2H",
+                "https://tipsterarea.com/match/barcelona-atletico-madrid-primera-division-spain-958109"
+              ],
+              [
+                "Najava utakmice",
+                "https://www.fotmob.com/matches/barcelona-vs-atletico-madrid/2uc3ao"
+              ],
+              [
+                "FairXG",
+                "https://fairxg.com/sport/football/match/barcelona-vs-ath-madrid"
+              ],
+              [
+                "Delegiranje sudije",
+                "https://rfef.es/sites/default/files/designaciones_1a_division_masculina_-_temp_2026-27_-_jornada_23_adelantados.pdf"
+              ]
+            ]
+          }
         }
       ]
     }

@@ -103,6 +103,24 @@ class ESPNABTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "today"):
             verify(altered, None, CURRENT, NOW)
 
+    def test_explicit_december_2_exception_keeps_kickoff_and_does_not_repeat(self):
+        approval = copy.deepcopy(APPROVAL)
+        approval["publication_override"] = "user_requested_2026-12-02"
+        for day in ("2026-12-02", "2026-12-03"):
+            now = datetime.fromisoformat(day + "T18:00:00+00:00")
+            approval.update(date=day, approved_at_utc=day + "T17:59:00Z")
+            for ticket in approval["tickets"]:
+                for match in ticket["matches"]:
+                    match.update(start_utc=day + "T20:30:00Z",
+                                 quote_checked_at_utc=day + "T17:55:00Z")
+            if day == "2026-12-02":
+                self.assertEqual(len(verify(approval, None, CURRENT, now)), 2)
+                with self.assertRaisesRegex(ValueError, "more than 20"):
+                    verify(approval, None, CURRENT, now.replace(hour=20, minute=10))
+            else:
+                with self.assertRaisesRegex(ValueError, "invalid approval timestamp"):
+                    verify(approval, None, CURRENT, now)
+
     def test_preserve_nba_c_and_idempotence(self):
         with tempfile.TemporaryDirectory() as td:
             root=Path(td)
