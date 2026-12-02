@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "updated_at_utc": "2026-12-02T18:05:34.487474+00:00",
+  "updated_at_utc": "2026-12-02T19:42:30.149803+00:00",
   "source": "espn-public-unofficial",
   "errors_count": 0,
   "matches": [
@@ -9,13 +9,14 @@
       "index": 0,
       "home": "Chelsea",
       "away": "Crystal Palace",
-      "state": "scheduled",
+      "state": "live",
       "fixture_id": "espn:football:eng.1:401879222",
       "source": "espn-public-unofficial",
       "event_id": "401879222",
       "league": "eng.1",
-      "minute": null,
-      "observed_at_utc": "2026-12-02T18:05:34.487474+00:00"
+      "minute": "12",
+      "observed_at_utc": "2026-12-02T19:42:30.149803+00:00",
+      "score": "0:0"
     },
     {
       "ticket": "B",
@@ -28,20 +29,21 @@
       "event_id": "401879217",
       "league": "eng.1",
       "minute": null,
-      "observed_at_utc": "2026-12-02T18:05:34.487474+00:00"
+      "observed_at_utc": "2026-12-02T19:42:30.149803+00:00"
     },
     {
       "ticket": "A",
       "index": 0,
       "home": "Liverpool",
       "away": "Sunderland",
-      "state": "scheduled",
+      "state": "live",
       "fixture_id": "espn:football:eng.1:401879219",
       "source": "espn-public-unofficial",
       "event_id": "401879219",
       "league": "eng.1",
-      "minute": null,
-      "observed_at_utc": "2026-12-02T18:05:34.487474+00:00"
+      "minute": "12",
+      "observed_at_utc": "2026-12-02T19:42:30.149803+00:00",
+      "score": "1:0"
     },
     {
       "ticket": "A",
@@ -54,7 +56,7 @@
       "event_id": "401882700",
       "league": "esp.1",
       "minute": null,
-      "observed_at_utc": "2026-12-02T18:05:34.487474+00:00"
+      "observed_at_utc": "2026-12-02T19:42:30.149803+00:00"
     }
   ],
   "bank_unchanged": true
