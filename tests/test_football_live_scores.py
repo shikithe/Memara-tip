@@ -6,10 +6,26 @@ from pathlib import Path
 from unittest.mock import patch
 
 from football_identity import identity
-from sync_live_scores import run
+from sync_live_scores import extract, run
 
 
 class FootballLiveScoreTests(unittest.TestCase):
+    def test_scheduled_match_without_scores_is_identified_without_a_result(self):
+        event = {
+            "id": "1", "date": "2026-12-02T19:30:00Z",
+            "status": {"type": {"state": "pre"}},
+            "competitions": [{"competitors": [
+                {"homeAway": "home", "team": {"displayName": "Man City"}},
+                {"homeAway": "away", "team": {"displayName": "Leeds United FC"}},
+            ]}],
+        }
+        row, = extract([event], "eng.1")
+        self.assertEqual(row["home_names"], {"manchester city"})
+        self.assertEqual(row["away_names"], {"leeds united"})
+        self.assertEqual(row["state"], "scheduled")
+        self.assertIsNone(row["home_score"])
+        self.assertIsNone(row["minute"])
+
     def test_fairxg_leg_matches_ordered_espn_short_names_and_preserves_its_identity(self):
         now = datetime.now(timezone.utc)
         kickoff = now.isoformat()

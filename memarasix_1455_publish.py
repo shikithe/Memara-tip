@@ -87,7 +87,7 @@ def publish_nba_c(checked, now, local):
           "publication_type":"independent_ai_approved_github_nba_c",
           "bank_before":bank,"daily_budget":budget,
           "daily_stake":round(spent_before+stake,2),
-          "bank_after_stakes":balance,"bank_after":balance,
+          "bank_after_stakes":round(bank-spent_before-stake,2),"bank_after":balance,
           "tickets":existing+[item],"settled":False,"provisional":False,
           "pending_ticket_statuses":statuses,"odds_verified":False,
           "odds_verification_note":"AI selected publicly displayed bookmaker comparison quotes; not independently refreshed by GitHub or confirmed in individual bookmaker accounts.",

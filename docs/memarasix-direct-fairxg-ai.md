@@ -1,29 +1,56 @@
-# MemaraSix A/B — direct FairXG AI workflow (2026-11-28)
+# MemaraSix A/B — dnevni rad analitičara i objava
 
-## Single daily owner
-The scheduled ChatGPT A/B analyst is the ONLY selector. It opens FairXG itself. No dependency on ESPN collector, TipsterArea batch matching, GitHub TOP10_READY webhook, legacy mathematical scout, or alias feedback. Legacy feeds remain untouched for audit/backward compatibility, but are NOT prerequisites for this flow.
+MemaraSix A/B vodi zakazani ChatGPT analitičar. GitHub čuva evidenciju i objavljuje odobrene virtuelne tikete. Raspored je 09:00, 10:00, 11:00 i 12:00 po Europe/Sarajevo. Nastavi odmah dok možeš da radiš. Termin od 12:00 služi za posljednju dopunu, izlaz iz nepotpune analize, izbor i provjeru do 13:00. Poslije roka radi samo inspekciju. Tiket C koristi svoj postojeći tok. ESPN je servis za praćenje rezultata. ListaSix, TOP10 i stari matematički skaut nijesu preduslov za izbor A/B.
 
-Schedule: One daily start at 09:00 Europe/Sarajevo. Complete source checks, approval, publication and confirmation in the same execution. Window is [09:00, next day 09:00) in Sarajevo time. The selection run starts by checking data.json; never create a second ticket with the same letter on the same calendar day.
+## Ponuda i evidencija
 
-## Leagues, strictly
-Premier League (England), La Liga (Spain), Bundesliga (Germany), Serie A (Italy), Ligue 1 (France), Serbian SuperLiga, Primeira Liga (Portugal), Eredivisie (Netherlands), Slovak Super Liga, Belgian Pro League, Ekstraklasa (Poland). No international fixtures, cups, second divisions or other countries. Query FairXG's football league filters and match pages. Serbia and Slovakia may be missing from FairXG: record explicit unavailable coverage, not invented probabilities.
+Koristi lokalni prozor [danas 09:00, sutra 09:00). Pregledaj Premier League (`eng.1`), La Liga (`esp.1`), Bundesligu (`ger.1`), Serie A (`ita.1`), Ligue 1 (`fra.1`), Primeira Ligu (`por.1`), Eredivisie (`ned.1`), Belgian Pro League (`bel.1`), Ekstraklasu (`pol.1`), slovačku Super Ligu (`svk.1`) i SuperLigu Srbije (`srb.1`). Isključi kupove, međunarodna takmičenja i niže rangove. Za svaku ligu evidentiraj broj, potvrđeno prazan raspored ili nedostupan izvor, uz tačne URL-ove.
 
-## Intake, source and time validation
-Read current FairXG pages directly at execution time. For each fixture in the selected leagues collect league, exact source URL, home/away, FairXG 1/X/2, over 2.5 = 3+, BTTS yes = GG, NG = 100-GG, and FairXG's *fair* odds when present. The fair odds shown by FairXG are NOT verified bookmaker prices. Verify kickoff date/time, ordered teams and competition from a reliable match schedule or the match detail; if unavailable or kickoff is <= 20 minutes away, exclude. Ensure matches are within 24 hours of 09:00 local (including tomorrow morning), not just calendar today. Never fabricate times or prices.
+Otvori [FairXG](https://fairxg.com/sport/football) i ciljane stranice liga/mečeva. Preuzmi utakmice, termine, vjerovatnoće, kvote, xG i druge dostupne ulaze. Potvrdi datum, tačan identitet i termin svakog meča. Prazan ili neažuran prikaz FairXG provjeri protiv rasporeda lige ili više nezavisnih izvora. Nastavi preko službenih liga/klubova, Flashscorea, Sofascorea, FotMoba, Soccerwaya, Forebeta, TipsterArea, OddsPortala ili Transfermarkta. Zastarjeli podaci za drugi datum imaju status nepotvrđenih podataka. FairXG je primarni izvor i opcionalni ulaz u sopstvenu procjenu.
 
-## AI analysis and odds
-Independently review candidates: current verified squads/news/absences, rest, opponent strength, last 5–10 games (not as a rigid minimum), motivation, form and possible lineup rotation; distinguish verified from uncertain. Find contemporaneous quoted bookmaker prices from a publicly accessible offer for selected markets, with direct source URL and checked_at_utc. This lookup is direct per chosen fixture/market, not the old bulk ESPN–TipsterArea matcher. If actual odds cannot be verified, do NOT present FairXG's fair odds as betting odds or publish a priced ticket. Record clear reason.
+Na `main` koristi putanju `memarasix-ab-progress/YYYY-MM-DD.json`, gdje je datum ponude iz Sarajeva. Sačuvaj samo javne sportske podatke. Prvo učitaj postojeću datoteku i SHA. Upotrijebi GitHub create_file kad ne postoji, inače update_file sa aktuelnim SHA. Evidencija sadrži:
 
-## Ticket algorithm
-B first: exactly two distinct future fixtures, market 3+ only; valid real combined quoted odds 2.00–3.00. Enumerate all eligible pairs and rank by product of FairXG 3+ probabilities, subject to independent review of risks and negative value. Tie-break by higher weaker-leg probability and stable source URL.
-A second: two different fixtures (neither on B), markets 1/X/2/3+/GG/NG; real combined odds 2.00–3.00. Enumerate eligible combinations, maximize product of percentages, then weaker leg and stable source URL. Never force a wager when sources, price, match time, or risk requirements fail. A and B publish independently when complete. Do not reuse the same fixture in both tickets. Report joint probability as an approximation conditional on independence, never a calibrated guarantee.
+- `date`, `updated_at_utc`, `phase`, `next_step`, `league_coverage`, `groups`.
+- `fixtures` kao objekt po stabilnom ID-u meča. Svaki unos ima ligu, oba kluba, stvarni termin, izvore, status `pending`, `complete` ili `partial`, nalaze, analizu tržišta, kandidate i konkretne otvorene stavke. Identitet zadrži isti i kad dodaš izvor. Evidentiraj kad je pokušano i šta još treba potvrditi.
+- `publication` sa statusom i provjerenim ishodom za A i B, te `lease` sa `id` i `expires_at_utc` dok je izvršavanje aktivno.
 
-## Minimal GitHub publisher contract
-Read `shikithe/Memara-tip/data.json` and `memarasix-football-ai-approved.json`. Submit only new, researched A/B approvals (each ticket two matches) to `memarasix-football-ai-approved.json` through GitHub update_file with the latest blob SHA. Required top-level fields: date, approval_source=chatgpt_ai_analyst, publication_allowed=true, approved_at_utc, source_fingerprint, model=FairXG, tickets. Each match includes fixture_id (stable `fairxg:<urlslug>:<YYYY-MM-DD>`), home, away, league, match, datetime/start_utc ISO with timezone, pick, odd (real quoted bookmaker odds), source, quote_checked_at_utc, fairxg_source, fairxg_probability_pct, final_probability_pct, analysis. Each ticket has id, combined_odds, analysis, matches. Existing publisher decides virtual stakes and protects NBA C budget. After writing approval, read data.json again to CONFIRM publication; on no output/failure name exact blocker. No direct edits to data.json, bank, C, or archives. No duplicate publishing. Legacy TOP10 signals have no authority over this process.
+Preuzmi rad samo kad zapis nema aktivnu rezervaciju izvršavanja. Generiši jedinstveni ID i upiši rezervaciju na 30 minuta pomoću provjerenog SHA. Pri svakom checkpointu produži rok od trenutka upisa. Ako se dvije sesije pokrenu zajedno, samo ona kojoj je GitHub potvrdio rezervaciju analizira i predaje odobrenje. Na konflikt ponovo pročitaj zapis, poštuj tuđi aktivni ID, a dok držiš svoj ID spoji samo nove nalaze. Prije predaje odobrenja ponovo potvrdi svoj ID i važenje rezervacije. Starija sesija koja je izgubila rezervaciju završava bez upisa. Ako se prekine, sljedeći termin nastavlja poslije isteka. Na urednom izlazu sačuvaj fazu i ukloni rezervaciju.
 
-## Failure behavior
-No match in a particular selected league is normal. If neither A/B can be formed with validated future fixtures and actual prices, report that rather than inventing selections. Retry transient source failures during the same execution and continue checking other eligible leagues and fixtures. Persist and publish each ready ticket independently. After approval, poll the publisher run and main data.json. If the push did not start a run, dispatch the existing publisher once for the already approved ticket and check the result. If publication is blocked, inspect the audit and report the exact reason for each missing ticket. On a manual restart, resume only the missing tickets. The publisher retries against the latest ledger if another job updates main.
+Prvo utvrdi veličinu ponude. Za 1–10 mečeva radi jednu grupu, za 11–24 dvije približno jednake, od 25 naviše najmanje tri približno jednake, po pravilu sa osam ili više mečeva. Sačuvaj ponudu prije dubinskog rada, zatim napredak tokom grupe i na kraju svake grupe. Odmah pokreni narednu. Pri nastavku preuzmi nedovršenu grupu i pokušaj dopuniti djelimične nalaze. Do 12:00 istraži sve pronađene mečeve. U posljednjem terminu zaključi preostale pokušaje i nastavi prema objavi s obrađenim utakmicama, uz konkretne razloge za svakog preostalog kandidata.
 
+## Analiza svakog meča
 
-## Mandatory publication invariant
-Never publish a ticket with matches and a zero or missing virtual stake. Use the standard publisher, reconcile the opening bank, stakes and NBA reserve before publication, and verify live score and minute display. Direct manual writes must obey the same rules. Retroactive corrections must be explicitly audited.
+Dokumentuj izvore uz nalaze:
+
+1. Posljednjih pet završenih mečeva svakog kluba. Navedi rezultate i snagu protivnika, pobjede/remije/poraze, golove za i protiv, prosjek golova, učestalost 3+ i GG, čiste mreže, utakmice bez gola i trend.
+2. Do pet relevantnih domaćih nastupa domaćina i gostovanja gosta. Uporedi napadačku i odbrambenu efikasnost, golove i stabilnost.
+3. Do pet H2H susreta. Uključi prosječan zbir golova, GG i 3+, dominaciju i način na koji se stilovi susreću. Smanji težinu ranijih mečeva nakon promjena trenera, sastava ili stila.
+4. Kad je dostupno, pregledaj xG/xGA, šuteve, šuteve u okvir, velike prilike, realizaciju, posjed i stil. Uporedi napad oba kluba s protivničkom odbranom.
+5. Provjeri očekivane i potvrđene sastave, povrede, suspenzije, rotacije, golmana i druge značajne izostanke. Opiši uticaj na konkretno tržište.
+6. Kad su dostupni, identifikuj sudiju i njegove kartone, penale, prekide i njihov mogući uticaj na ritam. Koristi ih kao dopunski faktor.
+7. Uzmi u obzir tabelu, motivaciju, odmor, putovanja, prethodno opterećenje, vrijeme i teren gdje su relevantni.
+8. Ocijeni 1, X, 2, 3+ i GG. Za svaki tip zapiši izvornu vjerovatnoću ako je dostupna, nezavisnu procjenu, argumente za i protiv, rizik, kvalitet dokaza, cijenu i vrstu kvote. Opravdaj izmjene vjerovatnoće i izbor kandidata s nižim FairXG procentom. Nepotvrđene dopunske podatke jasno označi i nastavi istraživanje.
+
+## Izbor i kvote
+
+Prvo složi B od dvije različite utakmice 3+. Odmah pošalji spreman B dok nastavljaš rad na A. Za A uzmi dvije druge utakmice, uz jedno tržište 1, X, 2, 3+ ili GG po meču. Ako za B nema valjane kombinacije nakon posljednjeg pokušaja, A može biti objavljen samostalno. Objavljene i važeće odobrene utakmice druge kartice već su zauzete. Oba proizvoda pojedinačnih kvota moraju biti 2,00–3,00 prije zaokruživanja. Isključi počete utakmice, one koje počinju za 20 minuta ili manje, te neprovjerene identitete, termine ili izvore kvota.
+
+Uporedi sve valjane parove. Procijeni zajedničku šansu proizvodom nezavisno procijenjenih vjerovatnoća uz obrazloženje moguće zavisnosti. Uzmi u obzir kvalitet podataka, pouzdanost analize, stabilnost pojedinačnih tipova, vrijednost i rizik. Preferiraj balansirane kvote bez stroge minimalne pojedinačne kvote. Procijeni tradeoff između najboljeg B i mogućnosti da se složi dobar A bez istih mečeva.
+
+Koristi stvarnu kladioničarsku cijenu kada je provjerljiva, uz ime kladionice i izvor koji prikazuje tržište i cijenu. Kad stvarna cijena fali, dozvoljena je objavljena FairXG fer kvota. Kada FairXG nema upotrebljiv podatak, možeš koristiti fer kvotu iz dokumentovane vjerovatnoće alternativnog modela (`100 / procenat`). Sačuvaj način izračuna i potvrđene ulaze. Kvote i statistiku ne dopunjavaj pretpostavljenim vrijednostima.
+
+## Odobrenje i objava
+
+Prije objave ponovo učitaj `data.json`, `memarasix-football-ai-approved.json` i njihove SHA. GitHub izdavač `memarasix_espn_ab_publish.py` se pokreće pri upisu odobrenja ili ručnim pokretanjem `memarasix-espn-ab-publish.yml`. I ručna objava prolazi kroz isti izdavač. Za svaki spreman tiket napravi isti dan odobrenje sa sljedećim poljima:
+
+- Vrh: `date`, `approval_source: chatgpt_ai_analyst`, `publication_allowed: true`, `approved_at_utc`, `source_fingerprint`, `model`, `tickets`. Kod dopune zadrži druga važeća odobrenja od tog dana. Pri konfliktu učitaj najnoviji SHA i spoji izmjenu.
+- Tiket: `id`, `combined_odds` (proizvod), `joint_probability_pct_if_independent`, `analysis`, `matches`.
+- Par: `fixture_id`, `home`, `away`, `league` prema gornjoj listi, `start_utc` s vremenskom zonom, `pick`, `odd`, `odds_type` (`bookmaker`, `fairxg_fair` ili `model_fair`), `source`, `quote_checked_at_utc`, `final_probability_pct`, `analysis` i relevantni `research_sources`. Dodaj `fairxg_source` i `fairxg_probability_pct` kad su potvrđeni. Za `bookmaker` upiši ime kladionice. Za `fairxg_fair` izvor mora biti FairXG. Za `model_fair` dodaj `fair_probability_pct` i `probability_model`, bez kladionice u oba fer slučaja.
+
+Sačuvaj odobrenje novog A/B uz najnoviji blob SHA. Knjiženje uloga i upis `data.json` rade kroz izdavača. Dnevni plafon je 10% početne banke uz rezervu 1,5% za tiket C. Fudbalski budžet je najviše 8,5%, raspoređen prema postojećem odnosu A:B 65:25. Ulozi moraju biti pozitivni i zaokruženi na cente. Ako banku prethodnog dana treba zaključiti ili arhivirati, sačekaj ispravan završetak tog procesa i ponovi provjeru.
+
+Provjeri stvarni GitHub `data.json`, pa [stranicu](https://shikithe.github.io/Memara-tip/) i njen `data.json`. Potvrdi datum, obje kartice, pozitivne uloge, tačne kvote i različite mečeve, zbir uloga, početnu banku minus uloge u `bank_after_stakes` i sačuvanu rezervu C. Ako akcija kasni, pogledaj status commita i `memarasix-1455-audit.json`. Kada pravovremeno odobrenje još nije pokrenulo izdavača, pokušaj postojeći `workflow_dispatch` ako je dostupan, ili napravi sačuvanu idempotentnu ponovnu predaju iz dopuštenog termina nakon provjere da nema aktivnog posla. Zabilježi tačan ishod. Završena automatizacija i upis odobrenja sami ne potvrđuju objavu.
+
+Provjeri mapiranje `live-scores.json` prema svakom meču, uključujući stvarni rezultat i minutu za utakmicu u toku. Prije početka provjeri termin i jedinstven identitet u izvoru. Stranica provjerava rezultate i minutu svakih 60 sekundi dok je aktivna, a GitHub periodično potvrđuje rezultat, zaključuje i knjiži. Tip 3+ ili GG se boji zeleno čim je potvrđen uslov, a 1/X/2 se zaključuju po završetku regularnog vremena. Dostupnost svježeg očitanja zavisi od izvora. Ponovljena objava i automatizovano zaključivanje ne smiju duplicirati ulog, isplatu ili arhivu.
+
+Kad je objava u potpunosti potvrđena, pošalji samo: „MemaraSix: tiketi A i B uspješno objavljeni. Ulozi, banka i praćenje utakmica provjereni.“ Inače sažmi konkretne prepreke i stvarni rezultat. Analiza i izvori ostaju u dnevnoj evidenciji.

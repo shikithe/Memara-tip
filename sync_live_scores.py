@@ -5,28 +5,19 @@ Never edits data.json, archive.json, selections, odds, or bank. Match only
 unambiguous same home/away teams and near-identical kickoff. Unmatched games
 remain unverified rather than guessed. ESPN scoreboards are unofficial.
 """
-import json, re, unicodedata
+import json, re
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from urllib.parse import urlencode
 from urllib.request import Request, urlopen
 from zoneinfo import ZoneInfo
 from nba_live_points import enrich as enrich_nba_points
-from football_identity import identity
+from football_identity import identity, norm
 
 ROOT = "https://site.api.espn.com/apis/site/v2/sports/soccer/"
-LEAGUES = ("eng.1","esp.1","ger.1","ita.1","fra.1","ned.1","por.1","sco.1","bel.1","tur.1",
+LEAGUES = ("eng.1","esp.1","ger.1","ita.1","fra.1","ned.1","por.1","sco.1","bel.1","tur.1","pol.1","svk.1","srb.1",
            "uefa.champions","uefa.europa","uefa.europa.conf","eng.2","ger.2","ita.2","ger.dfb_pokal")
 SAR = ZoneInfo("Europe/Sarajevo")
-ALIASES = {"as roma":"roma","tottenham hotspur":"tottenham","sv elversberg":"elversberg",
-           "fc utrecht":"utrecht","pec zwolle":"zwolle","rb leipzig":"leipzig",
-           "werder bremen":"werder bremen","st johnstone":"st johnstone", "bayern munich":"bayern munchen", "bayern":"bayern munchen", "m gladbach":"borussia monchengladbach", "monchengladbach":"borussia monchengladbach", "stuttgart":"stuttgart", "vfb stuttgart":"stuttgart", "dresden":"dynamo dresden", "hertha":"hertha berlin", "koln":"koln", "cologne":"koln"}
-def norm(value):
-    txt=unicodedata.normalize("NFKD",str(value)).encode("ascii","ignore").decode().lower()
-    txt=re.sub(r"\b(fc|cf|sc|afc|sv|fk|ac|as|calcio|football club)\b"," ",txt)
-    txt=" ".join(re.findall(r"[a-z0-9]+",txt))
-    return ALIASES.get(txt,txt)
-
 def provider_league(value):
     aliases = {"dfb-pokal": "ger.dfb_pokal", "dfb pokal": "ger.dfb_pokal", "german cup": "ger.dfb_pokal"}
     return aliases.get(str(value).strip().lower(), value)
@@ -69,9 +60,11 @@ def extract(events, league):
             h=next(x for x in competitors if x["homeAway"]=="home")
             a=next(x for x in competitors if x["homeAway"]=="away")
             ts=dt(e.get("date") or c["date"])
-            sh=int(h["score"]);sa=int(a["score"])
             state=(e.get("status") or {}).get("type") or {}
             status=state.get("state")
+            sh, sa = None, None
+            if status in ("in", "post"):
+                sh, sa = int(h["score"]), int(a["score"])
             finished=status=="post" and bool(state.get("completed"))
             # Only verified full-time result; penalities/extra time need review.
             detail=str(state.get("description") or "")
@@ -171,8 +164,10 @@ def run(source="data.json",output="live-scores.json"):
             unique={e["event_id"]:e for e in candidates}
             if len(unique)==1:
                 e=next(iter(unique.values()))
-                record.update({"state":e["state"],"score":str(e["home_score"])+":"+str(e["away_score"]),
+                record.update({"state":e["state"],
                     "source":"espn-public-unofficial","event_id":e["event_id"],"league":e["league"],"minute":e.get("minute")})
+                if e["home_score"] is not None and e["away_score"] is not None:
+                    record["score"] = f'{e["home_score"]}:{e["away_score"]}'
                 if e["match_phase"]:
                     record["match_phase"]=e["match_phase"]
                 if e["state"]=="final":

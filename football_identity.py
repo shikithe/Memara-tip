@@ -2,6 +2,24 @@
 No bookmaker lookup, guessing or rewriting of ticket selections.
 """
 import re
+import unicodedata
+
+ALIASES = {
+    "tottenham hotspur": "tottenham", "pec zwolle": "zwolle",
+    "rb leipzig": "leipzig", "bayern munich": "bayern munchen", "bayern": "bayern munchen",
+    "m gladbach": "borussia monchengladbach", "monchengladbach": "borussia monchengladbach",
+    "dresden": "dynamo dresden", "hertha": "hertha berlin", "cologne": "koln",
+    "man city": "manchester city", "man united": "manchester united",
+    "man utd": "manchester united", "manchester utd": "manchester united",
+    "nott m forest": "nottingham forest", "nottm forest": "nottingham forest",
+    "real sociedad san sebastian": "real sociedad",
+}
+
+def norm(value):
+    text = unicodedata.normalize("NFKD", str(value)).encode("ascii", "ignore").decode().lower()
+    text = re.sub(r"\b(football club|fc|cf|sc|afc|sv|fk|ac|as|calcio|vfb|vfl)\b", " ", text)
+    name = " ".join(re.findall(r"[a-z0-9]+", text))
+    return ALIASES.get(name, name)
 
 def identity(match):
     if match.get("sport") == "basketball":

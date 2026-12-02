@@ -21,14 +21,21 @@ FEED = {
          "league":"eng.1","start_utc":"2026-11-21T16:00:00Z"},
     ],
 }
-A = {"id":"A","analysis":"Full independent AI scouting of this fixture, its risk and recent form.",
-     "matches":[{"fixture_id":"espn:football:ger.1:1","pick":"1","odd":2.1,
-                 "bookmaker":"Public price reference","source":"https://example.org/quote",
-                 "quote_checked_at_utc":"2026-11-21T09:55:00Z"}]}
-B = {"id":"B","analysis":"Detailed independent AI scouting of total goals and match context.",
-     "matches":[{"fixture_id":"espn:football:eng.1:2","pick":"3+","odd":2.3,
-                 "bookmaker":"Public price reference","source":"https://example.org/quote2",
-                 "quote_checked_at_utc":"2026-11-21T09:55:00Z"}]}
+def leg(ident, home, away, pick, odd):
+    return {
+        "fixture_id": f"alternate:{ident}", "home": home, "away": away,
+        "league": "eng.1", "start_utc": "2026-11-21T15:00:00Z",
+        "pick": pick, "odd": odd, "odds_type": "bookmaker",
+        "bookmaker": "Public price reference", "source": "https://example.org/quote",
+        "quote_checked_at_utc": "2026-11-21T09:55:00Z",
+        "final_probability_pct": 67, "analysis": "Confirmed form and risks.",
+    }
+
+
+A = {"id": "A", "analysis": "Independent scouting", "combined_odds": 2.4,
+     "matches": [leg(1, "Alpha", "Beta", "1", 1.5), leg(2, "Gamma", "Delta", "GG", 1.6)]}
+B = {"id": "B", "analysis": "Independent goals analysis", "combined_odds": 2.475,
+     "matches": [leg(3, "Dynamo", "City", "3+", 1.5), leg(4, "Town", "Forest", "3+", 1.65)]}
 APPROVAL = {"date":DAY,"feed_generated_at_utc":STAMP,
             "approval_source":"chatgpt_ai_analyst",
             "publication_allowed":True,
@@ -40,15 +47,55 @@ class ESPNABTests(unittest.TestCase):
     def test_two_tickets_without_kvoter(self):
         self.assertEqual([t["id"] for t in verify(APPROVAL, FEED, CURRENT, NOW)],["A","B"])
 
-    def test_no_espn_identification_or_odds_validation(self):
+    def test_fairxg_and_alternative_model_odds_without_bookmaker(self):
         altered = copy.deepcopy(APPROVAL)
-        altered["feed_generated_at_utc"] = "OLD"
-        altered["tickets"][0]["matches"][0]["fixture_id"] = "AI-OWN-IDENTIFIER"
-        altered["tickets"][0]["matches"][0]["odd"] = 2.34
+        first, second = altered["tickets"][1]["matches"]
+        first.update(odds_type="fairxg_fair", source="https://fairxg.com/match/example")
+        second.update(odds_type="model_fair", fair_probability_pct=60.6,
+                      probability_model="Documented alternative model")
+        for match in (first, second):
+            del match["bookmaker"]
+        result = verify(altered, None, CURRENT, NOW)
+        self.assertEqual([m["odds_type"] for m in result[1]["matches"]], ["fairxg_fair", "model_fair"])
+        second["fair_probability_pct"] = 70
+        with self.assertRaisesRegex(ValueError, "match its probability"):
+            verify(altered, None, CURRENT, NOW)
+
+    def test_rejects_bad_market_and_exact_odds_outside_range(self):
+        altered = copy.deepcopy(APPROVAL)
         altered["tickets"][1]["matches"][0]["pick"] = "1"
-        altered["tickets"][1]["matches"][0]["source"] = ""
-        result = verify(altered, {}, CURRENT, NOW)
-        self.assertEqual(result, altered["tickets"])
+        with self.assertRaisesRegex(ValueError, "invalid market"):
+            verify(altered, None, CURRENT, NOW)
+        altered["tickets"][1]["matches"][0].update(pick="3+", odd=1.21)
+        with self.assertRaisesRegex(ValueError, "combined odds must"):
+            verify(altered, None, CURRENT, NOW)
+        altered["tickets"][1]["matches"].pop()
+        with self.assertRaisesRegex(ValueError, "exactly two"):
+            verify(altered, None, CURRENT, NOW)
+
+    def test_rejects_repeated_fixture_under_another_source_id(self):
+        altered = copy.deepcopy(APPROVAL)
+        altered["tickets"][1]["matches"][0].update(home="FC Alpha", away="Beta CF")
+        with self.assertRaisesRegex(ValueError, "cannot appear twice"):
+            verify(altered, None, CURRENT, NOW)
+        altered["tickets"].pop(0)
+        with self.assertRaisesRegex(ValueError, "cannot appear twice"):
+            verify(altered, None, {"date": DAY, "tickets": [A]}, NOW)
+
+    def test_daily_window_and_twenty_minute_lead(self):
+        altered = copy.deepcopy(APPROVAL)
+        first = altered["tickets"][0]["matches"][0]
+        first["start_utc"] = "2026-11-22T07:59:00Z"
+        self.assertEqual(len(verify(altered, None, CURRENT, NOW)), 2)
+        first["start_utc"] = "2026-11-22T08:00:00Z"
+        with self.assertRaisesRegex(ValueError, "outside the daily"):
+            verify(altered, None, CURRENT, NOW)
+        first["start_utc"] = "2026-11-21T10:20:00Z"
+        with self.assertRaisesRegex(ValueError, "more than 20"):
+            verify(altered, None, CURRENT, NOW)
+        first["start_utc"] = "2026-11-21T15:00:00Z"
+        with self.assertRaisesRegex(ValueError, "publication window"):
+            verify(altered, None, CURRENT, NOW + timedelta(hours=2, seconds=1))
 
     def test_old_approval_date_is_rejected(self):
         altered = copy.deepcopy(APPROVAL)
@@ -115,9 +162,6 @@ class ESPNABTests(unittest.TestCase):
             write(root/"data.json",data)
             first=copy.deepcopy(APPROVAL)
             first["tickets"]=[copy.deepcopy(A)]
-            first["tickets"][0]["matches"].append(
-                dict(first["tickets"][0]["matches"][0],
-                     fixture_id="espn:football:ger.1:99"))
             write(root/"memarasix-football-ai-approved.json",first)
             out_a=publish(root,NOW,FEED)
             self.assertEqual(out_a["status"],"published")
@@ -132,9 +176,6 @@ class ESPNABTests(unittest.TestCase):
             second=copy.deepcopy(APPROVAL)
             second["approved_at_utc"]="2026-11-21T09:57:00+00:00"
             second["tickets"]=[copy.deepcopy(B)]
-            second["tickets"][0]["matches"].append(
-                dict(second["tickets"][0]["matches"][0],
-                     fixture_id="espn:football:eng.1:99"))
             write(root/"memarasix-football-ai-approved.json",second)
             out_b=publish(root,NOW,FEED)
             self.assertEqual(out_b["status"],"published")
@@ -148,6 +189,29 @@ class ESPNABTests(unittest.TestCase):
             self.assertAlmostEqual(after_b["daily_stake"],17.0)
             self.assertAlmostEqual(after_b["reserved_nba_c_budget"],3.0)
             self.assertEqual(publish(root,NOW,FEED)["status"],"no_update")
+
+    def test_later_ticket_preserves_an_early_payout_and_reconciles_base(self):
+        with tempfile.TemporaryDirectory() as td:
+            root = Path(td)
+            existing_b = dict(B, stake=4.72, payout=11.68, status="dobitan")
+            data = {"date": DAY, "bank_before": 200.0, "bank_after": 206.96,
+                    "bank_after_stakes": 195.28, "tickets": [existing_b]}
+            write(root/"data.json", data)
+            write(root/"memarasix-football-ai-approved.json", APPROVAL)
+            self.assertEqual(publish(root, NOW)["tickets"], ["A"])
+            result = read(root/"data.json")
+            self.assertEqual(result["bank_after_stakes"], 183.0)
+            self.assertEqual(result["bank_after"], 194.68)
+            self.assertEqual(result["tickets"][0], existing_b)
+
+    def test_unarchived_prior_tickets_are_not_overwritten(self):
+        with tempfile.TemporaryDirectory() as td:
+            root = Path(td)
+            write(root/"data.json", CURRENT)
+            write(root/"memarasix-football-ai-approved.json", APPROVAL)
+            with self.assertRaisesRegex(ValueError, "must be archived"):
+                publish(root, NOW)
+            self.assertEqual(read(root/"data.json"), CURRENT)
 
     def test_stale_approval_does_not_publish_or_rewrite_today_data(self):
         with tempfile.TemporaryDirectory() as td:

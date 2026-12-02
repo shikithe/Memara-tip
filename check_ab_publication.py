@@ -5,6 +5,7 @@ Prepared approvals and audit logs are NOT publication evidence.
 """
 import json
 import argparse
+import math
 from datetime import datetime
 from pathlib import Path
 from zoneinfo import ZoneInfo
@@ -27,10 +28,12 @@ def check(data, day):
         # A ticket counts as published only when the live website's data contains
         # the ticket with selections, and an explicit publication status.
         valid = [t for t in records if isinstance(t.get("matches"), list)
-                 and len(t["matches"]) > 0
-                 and t.get("status") in ("objavljen", "live", "won", "lost", "dobitan", "gubitan", "zavrsen", "završen")]
+                 and len(t["matches"]) == 2
+                 and type(t.get("stake")) in (int, float)
+                 and math.isfinite(t["stake"]) and t["stake"] > 0
+                 and t.get("status") in ("objavljen", "live", "won", "lost", "dobitan", "izgubljen", "gubitan", "zavrsen", "završen")]
         statuses[tid] = {
-            "published": bool(valid),
+            "published": len(valid) == len(records) == 1,
             "matches": len(valid[0]["matches"]) if valid else 0,
             "status": valid[0]["status"] if valid else "not_published",
             "duplicate_entries": len(records) > 1

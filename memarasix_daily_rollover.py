@@ -40,7 +40,7 @@ def rollover(live, archive, today):
         raise ValueError("Invalid settled bank")
     empty={
       "date":today,
-      "published":"Čeka validnu objavu: 12:00 Europe/Sarajevo",
+      "published":"Čeka se današnja ponuda",
       "publication_type":"awaiting_daily_publication",
       "bank_before":bank,
       "daily_stake":0,
@@ -53,7 +53,7 @@ def rollover(live, archive, today):
       "total_payout":0,
       "net_change":0,
       "analysis_status":"Prethodni tiket je u arhivi. Današnji tiketi još nisu objavljeni.",
-      "selection_method":"Manual ChatGPT analysis from collector; no Python selection filter"
+      "selection_method":"MemaraSix · nezavisna analiza"
     }
     return empty,records,True
 

@@ -1,19 +1,20 @@
 #!/usr/bin/env python3
-"""AI approval transcription publisher for football A/B.
-Source agnostic: directly researched FairXG AI approvals, no fixture collection or odds verification.
-"""
+"""Validate and publish independently researched, virtual football A/B tickets."""
 import json
-import math
-import os
-import urllib.request
-from datetime import datetime, timedelta, timezone
-from decimal import Decimal, ROUND_CEILING, ROUND_FLOOR
+from datetime import datetime, time, timedelta, timezone
+from decimal import Decimal, InvalidOperation, ROUND_CEILING, ROUND_FLOOR
 from pathlib import Path
 from urllib.parse import urlparse
 from zoneinfo import ZoneInfo
 
+from football_identity import identity, norm
+
 SAR = ZoneInfo("Europe/Sarajevo")
 APPROVAL = "memarasix-football-ai-approved.json"
+CENT = Decimal("0.01")
+LEAGUES = frozenset(("eng.1", "esp.1", "ger.1", "ita.1", "fra.1", "por.1",
+                     "ned.1", "bel.1", "pol.1", "svk.1", "srb.1"))
+MARKETS = {"A": {"1", "X", "2", "3+", "GG"}, "B": {"3+"}}
 
 def utc(value):
     v = datetime.fromisoformat(str(value).replace("Z", "+00:00"))
@@ -30,22 +31,97 @@ def write(path, obj):
     temp.write_text(json.dumps(obj, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     temp.replace(dest)
 
+def number(value):
+    try:
+        result = Decimal(str(value))
+    except InvalidOperation as exc:
+        raise ValueError("invalid numeric value") from exc
+    if not result.is_finite() or result < 0:
+        raise ValueError("invalid numeric value")
+    return result
+
+def fixture_keys(match):
+    home, away, _, _ = identity(match)
+    keys = set()
+    if match.get("fixture_id"):
+        keys.add(("id", match["fixture_id"]))
+    if home and away:
+        keys.add(("teams", norm(home), norm(away)))
+    return keys
+
+def valid_text(value):
+    return isinstance(value, str) and bool(value.strip())
+
+def validate_leg(match, tid, now, approved_at, start, end):
+    if not isinstance(match, dict):
+        raise ValueError("invalid football leg")
+    home, away, provider_league, _ = identity(match)
+    if (match.get("sport") == "basketball"
+            or not all(valid_text(value) for value in (home, away, match.get("fixture_id")))
+            or not norm(home) or not norm(away) or norm(home) == norm(away)
+            or match.get("league") not in LEAGUES
+            or (provider_league and provider_league != match["league"])):
+        raise ValueError("missing fixture identity or unsupported league")
+    if match.get("pick") not in MARKETS[tid]:
+        raise ValueError(f"invalid market for ticket {tid}")
+    kickoff = utc(match.get("start_utc") or match.get("datetime"))
+    if not start <= kickoff < end:
+        raise ValueError("kickoff outside the daily 09:00-to-09:00 offer")
+    if kickoff <= max(now, approved_at) + timedelta(minutes=20):
+        raise ValueError("kickoff must be more than 20 minutes away")
+
+    price = number(match.get("odd"))
+    if not Decimal(1) < price <= Decimal(3):
+        raise ValueError("invalid decimal odds for a 2.00–3.00 double")
+    source = urlparse(match.get("source") or "")
+    if source.scheme not in ("http", "https") or not source.hostname:
+        raise ValueError("missing quote source URL")
+    checked_at = utc(match.get("quote_checked_at_utc"))
+    if not start <= checked_at <= approved_at or checked_at >= kickoff:
+        raise ValueError("invalid quote check timestamp")
+    probability = number(match.get("final_probability_pct"))
+    if not 0 < probability <= 100 or not valid_text(match.get("analysis")):
+        raise ValueError("missing independent probability or leg analysis")
+    odds_type = match.get("odds_type", "bookmaker")
+    bookmaker = match.get("bookmaker")
+    if odds_type == "bookmaker":
+        if not valid_text(bookmaker):
+            raise ValueError("bookmaker name is required for a bookmaker quote")
+    elif odds_type == "fairxg_fair":
+        if bookmaker or not (source.hostname == "fairxg.com" or source.hostname.endswith(".fairxg.com")):
+            raise ValueError("FairXG fair odds must link to FairXG and omit bookmaker")
+    elif odds_type == "model_fair":
+        quoted_probability = number(match.get("fair_probability_pct"))
+        if (bookmaker or not valid_text(match.get("probability_model"))
+                or not 0 < quoted_probability <= 100
+                or abs(price - Decimal(100) / quoted_probability) > CENT / 2):
+            raise ValueError("model fair odds must document their model and match its probability")
+    else:
+        raise ValueError("unknown odds type")
+    return dict(match, odds_type=odds_type), price
+
 def verify(approval, feed, current, now):
-    """Pass through AI-selected tickets unchanged. No ESPN or bookmaker lookup."""
-    today = now.astimezone(SAR).date().isoformat()
+    """Validate the approval contract without depending on the legacy feed."""
+    local_date = now.astimezone(SAR).date()
+    today = local_date.isoformat()
     if approval.get("date") != today:
         raise ValueError("approval is not for today")
     if approval.get("approval_source") != "chatgpt_ai_analyst" or approval.get("publication_allowed") is not True:
         raise ValueError("AI approval is missing")
     approved_at = utc(approval["approved_at_utc"])
-    if approved_at.astimezone(SAR).date().isoformat() != today or approved_at > now + timedelta(minutes=5):
+    start = datetime.combine(local_date, time(9), SAR)
+    end = datetime.combine(local_date + timedelta(days=1), time(9), SAR)
+    deadline = datetime.combine(local_date, time(13), SAR)
+    if not start <= approved_at <= now or approved_at > deadline:
         raise ValueError("invalid approval timestamp")
     tickets = approval.get("tickets")
     if not isinstance(tickets, list) or not tickets:
         raise ValueError("no approved A/B tickets")
     same_day = current.get("date") == today
     existing = current.get("tickets", []) if same_day else []
-    ids = {t.get("id") for t in existing}
+    existing_ab = [t for t in existing if t.get("id") in MARKETS and t.get("matches")]
+    ids = {t["id"] for t in existing_ab}
+    used = {key for t in existing_ab for match in t["matches"] for key in fixture_keys(match)}
     seen = set()
     selections = []
     for ticket in tickets:
@@ -57,13 +133,30 @@ def verify(approval, feed, current, now):
         seen.add(tid)
         if tid in ids:
             continue
-        if not isinstance(ticket.get("matches"), list) or not ticket["matches"]:
-            raise ValueError("approved ticket has no matches")
-        if not isinstance(ticket.get("analysis"), str):
+        if not start <= now <= deadline:
+            raise ValueError("publication window is 09:00–13:00 Europe/Sarajevo")
+        if not isinstance(ticket.get("matches"), list) or len(ticket["matches"]) != 2:
+            raise ValueError("approved ticket must have exactly two matches")
+        if not valid_text(ticket.get("analysis")):
             raise ValueError("missing AI analysis")
-        # Preserve every AI-supplied selection, team, market, price, time, and description.
-        # Only append publisher-owned metadata later.
-        selections.append(dict(ticket))
+        combined = Decimal(1)
+        matches = []
+        for leg in ticket["matches"]:
+            match, price = validate_leg(leg, tid, now, approved_at, start, end)
+            keys = fixture_keys(match)
+            if keys & used:
+                raise ValueError("a fixture cannot appear twice across A/B")
+            used.update(keys)
+            matches.append(match)
+            combined *= price
+        if not Decimal(2) <= combined <= Decimal(3):
+            raise ValueError("combined odds must be between 2.00 and 3.00")
+        if abs(number(ticket.get("combined_odds")) - combined) > CENT / 2:
+            raise ValueError("submitted combined odds do not match the two legs")
+        item = dict(ticket, matches=matches, combined_odds=float(combined))
+        item.pop("odds", None)
+        item.setdefault("label", {"A": "FIXEVI", "B": "GOLOVI 3+"}[tid])
+        selections.append(item)
     return selections
 
 def publish(root=Path("."), now=None, feed=None):
@@ -71,41 +164,45 @@ def publish(root=Path("."), now=None, feed=None):
     today = now.astimezone(SAR).date().isoformat()
     current = read(root/"data.json")
     approval = read(root/APPROVAL)
-    if current.get("date") != today and (current.get("date", "") > today or not current.get("settled", False)):
-        raise ValueError("prior bank not settled or future-dated")
+    same_day = current.get("date") == today
+    if not same_day:
+        if current.get("date", "") > today or not current.get("settled", False):
+            raise ValueError("prior bank not settled or future-dated")
+        if current.get("tickets"):
+            raise ValueError("prior tickets must be archived by daily rollover first")
     selections = verify(approval, None, current, now)
     if not selections:
         return {"status":"no_update", "reason":"A/B already published"}
-    same_day = current.get("date") == today
     existing = list(current.get("tickets", [])) if same_day else []
-    bank = float(current.get("bank_before", current.get("bank_after", 0)) if same_day else current.get("bank_after", 0))
-    balance = float(current.get("bank_after", 0))
-    if bank <= 0 or balance <= 0:
+    selected_ids = {t["id"] for t in selections}
+    existing = [t for t in existing if t.get("id") not in selected_ids]
+    opening_bank = number(current.get("bank_before", current["bank_after"]) if same_day else current["bank_after"])
+    balance = number(current["bank_after"])
+    if opening_bank <= 0 or balance <= 0:
         raise ValueError("invalid bank")
     # The user's bank rule reserves 1.5% of STARTING daily bank for NBA C.
     # A/B may spend at most 8.5% together; never absorb C's reserve.
-    opening_bank = Decimal(str(bank))
-    cent = Decimal("0.01")
-    daily_cap = (opening_bank * Decimal("0.10")).quantize(cent, rounding=ROUND_FLOOR)
-    nba_reserve = (opening_bank * Decimal("0.015")).quantize(cent, rounding=ROUND_CEILING)
-    budget = float(daily_cap)
-    c_reserved = float(nba_reserve)
-    football_budget = float(max(Decimal(0), daily_cap - nba_reserve))
-    spent = round(sum(float(t.get("stake", 0)) for t in existing), 2)
-    spent_ab = round(sum(float(t.get("stake", 0)) for t in existing
-                         if t.get("id") in ("A", "B")), 2)
+    daily_cap = (opening_bank * Decimal("0.10")).quantize(CENT, rounding=ROUND_FLOOR)
+    nba_reserve = (opening_bank * Decimal("0.015")).quantize(CENT, rounding=ROUND_CEILING)
+    football_budget = max(Decimal(0), daily_cap - nba_reserve)
+    spent = sum((number(t.get("stake", 0)) for t in existing), Decimal(0))
+    spent_ab = sum((number(t.get("stake", 0)) for t in existing if t.get("id") in MARKETS), Decimal(0))
+    base = (opening_bank - spent).quantize(CENT)
+    if same_day and "bank_after_stakes" in current and number(current["bank_after_stakes"]) != base:
+        raise ValueError("existing bank after stakes does not reconcile")
     # Preserve historic A:B 65:25 ratio, scaled proportionally into 8.5%.
-    shares = {"A": 65.0 / 90.0, "B": 25.0 / 90.0}
-    added = 0.
+    stake_a = (football_budget * 65 / 90).quantize(CENT)
+    stakes = {"A": stake_a, "B": football_budget - stake_a}
+    added = Decimal(0)
     for t in selections:
-        stake = round(football_budget * shares[t["id"]], 2)
+        stake = stakes[t["id"]]
         if (stake <= 0
-                or round(spent_ab + added + stake, 2) > football_budget + .001
-                or round(spent + added + stake, 2) > budget + .001
+                or spent_ab + added + stake > football_budget
+                or spent + added + stake > daily_cap
                 or balance < added + stake):
             raise ValueError("insufficient A/B stake budget; NBA C reserve protected")
-        t.update({"stake": stake, "status": "objavljen", "payout": 0})
-        added = round(added + stake, 2)
+        t.update({"stake": float(stake), "status": "objavljen", "payout": 0})
+        added += stake
     statuses = dict(current.get("pending_ticket_statuses", {})) if same_day else {}
     reasons = dict(current.get("pending_ticket_reasons", {})) if same_day else {}
     for t in selections:
@@ -116,19 +213,21 @@ def publish(root=Path("."), now=None, feed=None):
         "published": current.get("published") if existing else now.astimezone(SAR).strftime("%d.%m.%Y. u %H:%M (Europe/Sarajevo)"),
         "published_at_utc": current.get("published_at_utc") if existing else now.isoformat(),
         "publication_type": "independent_ai_fairxg_direct_github_publisher",
-        "bank_before": bank, "daily_budget": budget,
-        "football_ab_budget": football_budget, "reserved_nba_c_budget": c_reserved,
-        "daily_stake": round(spent+added, 2),
-        "bank_after": round(balance-added, 2),
-        "bank_after_stakes": round(balance-added, 2),
+        "bank_before": float(opening_bank), "daily_budget": float(daily_cap),
+        "football_ab_budget": float(football_budget), "reserved_nba_c_budget": float(nba_reserve),
+        "daily_stake": float((spent + added).quantize(CENT)),
+        "bank_after": float((balance - added).quantize(CENT)),
+        "bank_after_stakes": float(base - added),
         "tickets": existing + selections, "settled": False, "provisional": False,
+        "analysis_status": "MemaraSix A/B · nezavisna analiza fudbalske ponude",
+        "selection_method": "MemaraSix A/B · FairXG i alternativni izvori",
         "pending_ticket_statuses": statuses, "pending_ticket_reasons": reasons,
         "odds_verified": False,
-        "odds_verification_note": "AI-provided selections are reproduced verbatim; GitHub does not independently verify kickoff, FairXG probabilities or bookmaker prices."
+        "odds_verification_note": "Vrsta i izvor kvote navedeni su uz svaki virtuelni tip."
     })
     write(root/"data.json", current)
     return {"status":"published", "tickets":[t["id"] for t in selections],
-            "daily_stake_added": added, "bank_after_stakes": current["bank_after_stakes"]}
+            "daily_stake_added": float(added), "bank_after_stakes": current["bank_after_stakes"]}
 
 def main():
     try:

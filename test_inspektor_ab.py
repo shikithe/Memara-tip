@@ -58,7 +58,7 @@ class InspectorTests(unittest.TestCase):
 
     def test_both_tickets_stop(self):
         s, f, a, c, h = state()
-        s["tickets"] = [{"id": x, "status": "objavljen", "matches": [{"pick": "GG"}]}
+        s["tickets"] = [{"id": x, "status": "objavljen", "stake": 5, "matches": [{"pick": "3+"}, {"pick": "3+"}]}
                         for x in ("A", "B")]
         self.assertEqual(inspect(s, f, a, c, TODAY, h)["next_stage"], "complete")
 
@@ -81,7 +81,7 @@ class InspectorTests(unittest.TestCase):
 
     def test_missing_one_ticket_not_complete(self):
         s, f, a, c, h = state()
-        s["tickets"] = [{"id": "A", "status": "objavljen", "matches": [{"pick": "GG"}]}]
+        s["tickets"] = [{"id": "A", "status": "objavljen", "stake": 5, "matches": [{"pick": "GG"}, {"pick": "1"}]}]
         self.assertEqual(inspect(s, f, a, c, TODAY, h)["next_stage"], "ai_analysis")
 
 if __name__ == "__main__":
