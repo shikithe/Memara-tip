@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "updated_at_utc": "2026-12-02T19:42:30.149803+00:00",
+  "updated_at_utc": "2026-12-02T21:31:42.763647+00:00",
   "source": "espn-public-unofficial",
   "errors_count": 0,
   "matches": [
@@ -9,54 +9,59 @@
       "index": 0,
       "home": "Chelsea",
       "away": "Crystal Palace",
-      "state": "live",
+      "state": "final",
       "fixture_id": "espn:football:eng.1:401879222",
       "source": "espn-public-unofficial",
       "event_id": "401879222",
       "league": "eng.1",
-      "minute": "12",
-      "observed_at_utc": "2026-12-02T19:42:30.149803+00:00",
-      "score": "0:0"
+      "minute": null,
+      "observed_at_utc": "2026-12-02T21:31:42.763647+00:00",
+      "score": "2:1",
+      "result_status": "pogođen"
     },
     {
       "ticket": "B",
       "index": 1,
       "home": "Newcastle United",
       "away": "Manchester United",
-      "state": "scheduled",
+      "state": "live",
       "fixture_id": "espn:football:eng.1:401879217",
       "source": "espn-public-unofficial",
       "event_id": "401879217",
       "league": "eng.1",
-      "minute": null,
-      "observed_at_utc": "2026-12-02T19:42:30.149803+00:00"
+      "minute": "59",
+      "observed_at_utc": "2026-12-02T21:31:42.763647+00:00",
+      "score": "1:0"
     },
     {
       "ticket": "A",
       "index": 0,
       "home": "Liverpool",
       "away": "Sunderland",
-      "state": "live",
+      "state": "final",
       "fixture_id": "espn:football:eng.1:401879219",
       "source": "espn-public-unofficial",
       "event_id": "401879219",
       "league": "eng.1",
-      "minute": "12",
-      "observed_at_utc": "2026-12-02T19:42:30.149803+00:00",
-      "score": "1:0"
+      "minute": null,
+      "observed_at_utc": "2026-12-02T21:31:42.763647+00:00",
+      "score": "2:1",
+      "result_status": "pogođen"
     },
     {
       "ticket": "A",
       "index": 1,
       "home": "Barcelona",
       "away": "Atlético Madrid",
-      "state": "scheduled",
+      "state": "live",
       "fixture_id": "espn:football:esp.1:401882700",
       "source": "espn-public-unofficial",
       "event_id": "401882700",
       "league": "esp.1",
-      "minute": null,
-      "observed_at_utc": "2026-12-02T19:42:30.149803+00:00"
+      "minute": "45+1",
+      "observed_at_utc": "2026-12-02T21:31:42.763647+00:00",
+      "score": "1:0",
+      "match_phase": "half_time"
     }
   ],
   "bank_unchanged": true
