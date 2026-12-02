@@ -1,8 +1,8 @@
 {
   "date": "2026-12-02",
   "updated_at_utc": "2026-12-02T17:54:36.173337+00:00",
-  "phase": "published_in_repository",
-  "next_step": "Potvrditi da je GitHub Pages preuzeo današnji data.json i live-scores.json.",
+  "phase": "verified_publication",
+  "next_step": "Pratiti mečeve i redovno zaključivanje. Sljedeći dnevni Scout počinje u 09:00.",
   "league_coverage": {
     "eng.1": {
       "status": "fixtures_found",
@@ -3595,5 +3595,13 @@
     "matched_fixtures": 4,
     "state": "scheduled",
     "source": "espn"
+  },
+  "public_verification": {
+    "site": "https://shikithe.github.io/Memara-tip/",
+    "date": "2026-12-02",
+    "published": "18:53 Europe/Sarajevo",
+    "all_four_fixtures_mapped": true,
+    "matches_started_at_check": false,
+    "bank_after_stakes": 293.26
   }
 }
