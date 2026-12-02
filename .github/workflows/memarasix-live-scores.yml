@@ -8,6 +8,7 @@ on:
       - '.github/workflows/memarasix-live-scores.yml'
       - 'sync_live_scores.py'
       - 'football_identity.py'
+      - 'football_scores_livescore.py'
       - 'nba_live_points.py'
       - 'tests/test_nba_live_points.py'
       - 'index.html'

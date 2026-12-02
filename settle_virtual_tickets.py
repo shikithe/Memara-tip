@@ -13,8 +13,18 @@ from datetime import datetime, timezone
 from decimal import Decimal, InvalidOperation, ROUND_HALF_UP
 from pathlib import Path
 from football_identity import identity
+from football_scores_livescore import SOURCE as LIVESCORE_SOURCE
 
 CENT = Decimal("0.01")
+def trusted_football_score(match, record):
+    source = record.get("source")
+    if source == "espn-public-unofficial":
+        return True
+    return (source == LIVESCORE_SOURCE and match.get("sport") != "basketball"
+            and bool(match.get("fixture_id"))
+            and record.get("fixture_id") == match["fixture_id"]
+            and bool(match.get("league")) and record.get("league") == match["league"]
+            and str(record.get("event_id", "")).isdigit())
 
 def amount(value):
     if isinstance(value, bool):
@@ -55,7 +65,7 @@ def settle(published, snapshot):
     def early_goals_hit(match, rec):
         if not rec or rec.get("state") not in ("live", "final"):
             return False
-        if rec.get("source") != "espn-public-unofficial" or not str(rec.get("event_id", "")).isdigit():
+        if not trusted_football_score(match, rec) or not str(rec.get("event_id", "")).isdigit():
             return False
         if rec.get("home") != home or rec.get("away") != away:
             return False
@@ -85,7 +95,7 @@ def settle(published, snapshot):
             if event_id and (str(rec.get("event_id")) != event_id or rec.get("league") != league):
                 legs.append(None)
                 continue
-            if rec.get("source") not in ("espn-public-unofficial","nba-official-scorers-report"):
+            if not trusted_football_score(match, rec) and rec.get("source") != "nba-official-scorers-report":
                 legs.append(None)
                 continue
             if rec.get("source")=="nba-official-scorers-report" and not (match.get("sport")=="basketball" and rec.get("void") is True and rec.get("verification_source_url")):
@@ -201,7 +211,7 @@ def settle(published, snapshot):
                           rec.get("player_points") is None and
                           (rec.get("source")!="nba-official-scorers-report" or bool(rec.get("verification_source_url"))))
                          or isinstance(rec.get("player_points"),int)))
-        return rec.get("source")=="espn-public-unofficial" and rec.get("result_status") in ("pogođen","promašen")
+        return trusted_football_score(m, rec) and rec.get("result_status") in ("pogođen","promašen")
     # Closing a whole ticket may be irreversible before all legs have finished.
     # Do not archive a card until EVERY individual result is final, including VOID.
     complete=all(t.get("status") in ("dobitan","izgubljen","preskočen")

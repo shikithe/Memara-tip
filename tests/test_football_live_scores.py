@@ -6,10 +6,45 @@ from pathlib import Path
 from unittest.mock import patch
 
 from football_identity import identity
+from football_scores_livescore import extract as extract_livescore
+from settle_virtual_tickets import settle
 from sync_live_scores import extract, run
 
 
 class FootballLiveScoreTests(unittest.TestCase):
+    def test_livescore_fallback_maps_minute_and_settles_only_the_matched_fixture(self):
+        now = datetime.now(timezone.utc).replace(microsecond=0)
+        match = {"fixture_id": "alternate:ekstraklasa:alpha-beta", "start_utc": now.isoformat(),
+                 "league": "pol.1", "home": "Alpha", "away": "Beta", "pick": "3+", "odd": 1.5}
+        data = {"date": now.date().isoformat(), "bank_before": 100, "bank_after_stakes": 95,
+                "bank_after": 95, "tickets": [
+                    {"id": "B", "status": "objavljen", "stake": 5, "odds": 1.5, "matches": [match]}]}
+        event = {"Eid": "18123", "Esd": int(now.strftime("%Y%m%d%H%M%S")),
+                 "T1": [{"Nm": "Alpha FC"}], "T2": [{"Nm": "Beta"}],
+                 "Eps": "67'", "Tr1": "1", "Tr2": "1"}
+        stage = {"Ccd": "poland", "CompId": "92", "Events": [event]}
+        with tempfile.TemporaryDirectory() as tmp:
+            published, output = Path(tmp)/"data.json", Path(tmp)/"live.json"
+            published.write_text(json.dumps(data), encoding="utf-8")
+            with patch("sync_live_scores.fetch", side_effect=OSError("ESPN unavailable")), \
+                    patch("sync_live_scores.fetch_livescore", side_effect=lambda _: extract_livescore([stage])):
+                run(published, output)
+                live = json.loads(output.read_text())
+                row, = live["matches"]
+                self.assertEqual((row["source"], row["score"], row["minute"]), ("livescore-public", "1:1", "67"))
+                event.update(Eps="FT", Tr1="3")
+                run(published, output)
+                final = json.loads(output.read_text())
+                booked, settled = settle(data, final)
+                self.assertEqual(settled, ["B"])
+                self.assertEqual(booked["bank_after"], 102.5)
+                self.assertTrue(booked["settled"])
+                self.assertEqual(settle(booked, final), (booked, []))
+                final["matches"][0]["fixture_id"] = "another-fixture"
+                unchanged, settled = settle(data, final)
+                self.assertEqual(settled, [])
+                self.assertFalse(unchanged["settled"])
+
     def test_scheduled_match_without_scores_is_identified_without_a_result(self):
         event = {
             "id": "1", "date": "2026-12-02T19:30:00Z",
