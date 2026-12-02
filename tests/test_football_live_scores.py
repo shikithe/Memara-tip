@@ -14,7 +14,7 @@ from sync_live_scores import extract, run
 class FootballLiveScoreTests(unittest.TestCase):
     def test_livescore_fallback_maps_minute_and_settles_only_the_matched_fixture(self):
         now = datetime.now(timezone.utc).replace(microsecond=0)
-        match = {"fixture_id": "alternate:ekstraklasa:alpha-beta", "start_utc": now.isoformat(),
+        match = {"fixture_id": "espn:football:pol.1:1234", "start_utc": now.isoformat(),
                  "league": "pol.1", "home": "Alpha", "away": "Beta", "pick": "3+", "odd": 1.5}
         data = {"date": now.date().isoformat(), "bank_before": 100, "bank_after_stakes": 95,
                 "bank_after": 95, "tickets": [
@@ -95,7 +95,17 @@ class FootballLiveScoreTests(unittest.TestCase):
 
             with patch("sync_live_scores.fetch", return_value=[event, {**event, "id": "999"}]):
                 run(published, output)
-            self.assertEqual(json.loads(output.read_text())["matches"][0]["state"], "unverified")
+            stale = json.loads(output.read_text())["matches"][0]
+            self.assertEqual((stale["state"], stale["score"], stale["minute"]), ("stale", "1:1", "45+2"))
+            self.assertEqual(stale["observed_at_utc"], row["observed_at_utc"])
+
+            event["status"] = {"type": {"state": "in", "shortDetail": "HT"}}
+            with patch("sync_live_scores.fetch", return_value=[event]):
+                run(published, output)
+            half_time = json.loads(output.read_text())["matches"][0]
+            self.assertEqual((half_time["state"], half_time["match_phase"]), ("live", "half_time"))
+            self.assertIsNone(half_time["minute"])
+            self.assertEqual(half_time["last_minute"], "45+2")
 
     def test_fixture_identity_from_published_ai_ticket(self):
         match={"fixture_id":"espn:football:tur.1:401888248",

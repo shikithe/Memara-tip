@@ -95,7 +95,10 @@ def extract(events, league):
                         minute=str(int(clock_value//60))
             if finished and re.search(r"penalt|extra time|aet",detail,re.I):
                 finished=False
-            paused=status=="in" and bool(re.search(r"half.?time|interval|break",detail+" "+short_detail,re.I))
+            paused=status=="in" and (short_detail.upper()=="HT"
+                    or bool(re.search(r"half.?time|interval|break",detail+" "+short_detail,re.I)))
+            if paused and minute == "0":
+                minute = None
             parsed.append({"event_id":str(e["id"]),"league":league,
                   "home_names":team_names(h["team"]),"away_names":team_names(a["team"]),
                   "start":ts,"home_score":sh,"away_score":sa,
@@ -135,15 +138,23 @@ def run(source="data.json",output="live-scores.json"):
         for league in sorted(leagues):
             try:all_events.extend(extract(fetch(league,day),league))
             except Exception:errors.append(league+":"+day)
-    # Never lose a previously verified final on transient ESPN failures.
+    # Keep the last observation through provider outages without refreshing its timestamp.
     previous = {}
     try:
         old = json.loads(Path(output).read_text(encoding="utf-8"))
         if old.get("date") == published.get("date"):
             for item in old.get("matches", []):
-                if item.get("state") == "final" and item.get("source") in (*FOOTBALL_SCORE_SOURCES, "nba-official-scorers-report"):
+                football_score = (item.get("sport") != "basketball"
+                                  and item.get("source") in FOOTBALL_SCORE_SOURCES
+                                  and item.get("score")
+                                  and item.get("state") in ("live", "stale"))
+                final = (item.get("state") == "final"
+                         and item.get("source") in (*FOOTBALL_SCORE_SOURCES, "nba-official-scorers-report"))
+                if football_score or final:
                     key = (item.get("ticket"),item.get("index"),item.get("home"),item.get("away"))
-                    previous[key] = item
+                    previous[key] = item if final else {
+                        **item, "observed_at_utc": item.get("observed_at_utc") or old.get("updated_at_utc"),
+                    }
     except (OSError,ValueError,TypeError):
         pass
     livescore_days = {}
@@ -170,7 +181,9 @@ def run(source="data.json",output="live-scores.json"):
                             and norm(away) in e["away_names"]]
             unique={e["event_id"]:e for e in candidates}
             source_name = ESPN_SOURCE
-            if not unique and not event_id and league in LIVESCORE_LEAGUES:
+            espn_day = kickoff.astimezone(SAR).strftime("%Y%m%d")
+            espn_failed = f"{league}:{espn_day}" in errors
+            if not unique and (not event_id or espn_failed) and league in LIVESCORE_LEAGUES:
                 day = kickoff.strftime("%Y%m%d")
                 if day not in livescore_days:
                     try:
@@ -188,7 +201,8 @@ def run(source="data.json",output="live-scores.json"):
             if len(unique)==1:
                 e=next(iter(unique.values()))
                 record.update({"state":e["state"],
-                    "source":source_name,"event_id":e["event_id"],"league":e["league"],"minute":e.get("minute")})
+                    "source":source_name,"event_id":e["event_id"],"league":e["league"],"minute":e.get("minute"),
+                    "observed_at_utc":now.isoformat()})
                 if e["home_score"] is not None and e["away_score"] is not None:
                     record["score"] = f'{e["home_score"]}:{e["away_score"]}'
                 if e["match_phase"]:
@@ -206,9 +220,14 @@ def run(source="data.json",output="live-scores.json"):
             pass
         key = (ticket,index,home,away)
         prior = previous.get(key)
-        if (prior and record["state"] != "final"
-                and (not prior.get("fixture_id") or prior["fixture_id"] == record.get("fixture_id"))):
-            record = dict(prior)
+        if prior and (not prior.get("fixture_id") or prior["fixture_id"] == record.get("fixture_id")):
+            if prior["state"] == "final" and record["state"] != "final":
+                record = dict(prior)
+            elif prior["state"] in ("live", "stale"):
+                if record["state"] in ("unverified", "scheduled"):
+                    record = {**prior, "state": "stale"}
+                elif record["state"] == "live" and not record.get("minute"):
+                    record["last_minute"] = prior.get("minute") or prior.get("last_minute")
         results.append(record)
     results=enrich_nba_points(published,results,previous,now)
     payload={"date":published.get("date"),"updated_at_utc":now.isoformat(),

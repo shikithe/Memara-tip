@@ -20,10 +20,11 @@ def trusted_football_score(match, record):
     source = record.get("source")
     if source == "espn-public-unofficial":
         return True
+    league = match.get("league") or identity(match)[2]
     return (source == LIVESCORE_SOURCE and match.get("sport") != "basketball"
             and bool(match.get("fixture_id"))
             and record.get("fixture_id") == match["fixture_id"]
-            and bool(match.get("league")) and record.get("league") == match["league"]
+            and bool(league) and record.get("league") == league
             and str(record.get("event_id", "")).isdigit())
 
 def amount(value):
@@ -92,7 +93,8 @@ def settle(published, snapshot):
             if not rec or rec.get("home")!=home or rec.get("away")!=away:
                 legs.append(None)
                 continue
-            if event_id and (str(rec.get("event_id")) != event_id or rec.get("league") != league):
+            if (event_id and rec.get("source") != LIVESCORE_SOURCE
+                    and (str(rec.get("event_id")) != event_id or rec.get("league") != league)):
                 legs.append(None)
                 continue
             if not trusted_football_score(match, rec) and rec.get("source") != "nba-official-scorers-report":
@@ -200,7 +202,8 @@ def settle(published, snapshot):
         home, away, league, event_id = identity(m)
         if not rec or rec.get("state")!="final" or rec.get("home")!=home or rec.get("away")!=away:
             return False
-        if event_id and (str(rec.get("event_id"))!=event_id or rec.get("league")!=league):
+        if (event_id and rec.get("source") != LIVESCORE_SOURCE
+                and (str(rec.get("event_id")) != event_id or rec.get("league") != league)):
             return False
         if m.get("sport")=="basketball" and m.get("market")=="player_points":
             return (rec.get("source") in ("espn-public-unofficial","nba-official-scorers-report")

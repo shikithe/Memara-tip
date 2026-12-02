@@ -23,7 +23,7 @@ class LiveMonitoringContract(unittest.TestCase):
 
     def test_fairxg_browser_fallback_refreshes_verified_score_and_minute(self):
         ui = read("index.html")
-        tracking = ui[ui.index("let liveScores=null;"):ui.index("function effectiveResult(")]
+        tracking = ui[ui.index("let liveScores=null;"):ui.index("function localOfferDate()")]
         tracking += ui[ui.index("let currentData=null"):ui.index("// Independent browser-side NBA")]
         scenario = r"""
 const assert = require('node:assert/strict');
@@ -31,7 +31,9 @@ const document = {hidden:false};
 const render = () => {};
 const showRefreshStatus = () => {};
 const refreshClock = () => '';
-Date.now = () => Date.parse('2026-11-29T14:10:00Z');
+const esc = String;
+let now = Date.parse('2026-11-29T14:10:00Z');
+Date.now = () => now;
 const leg = {
   fixture_id:'fairxg:feyenoord-vs-ajax:2026-11-29', league:'ned.1',
   start_utc:'2026-11-29T13:30:00Z', home:'Feyenoord', away:'Ajax', pick:'3+'
@@ -46,10 +48,11 @@ const event = {
   status:{type:{state:'in',shortDetail:"45'+2'"}}
 };
 let events = [event];
+let snapshotMinute = '2026-11-29T13:00:00Z';
 const placeholder = {ticket:'B',index:0,home:'Feyenoord',away:'Ajax',state:'unverified'};
 const fetch = async url => {
   if(url.startsWith('./live-scores.json'))return {
-    ok:true,json:async()=>({date:currentData.date,updated_at_utc:'2026-11-29T13:00:00Z',matches:[placeholder]})
+    ok:true,json:async()=>({date:currentData.date,updated_at_utc:snapshotMinute,matches:[placeholder]})
   };
   assert.match(url, /ned\.1\/scoreboard\?dates=20261129&/);
   return {ok:true,json:async()=>({events})};
@@ -62,9 +65,32 @@ const fetch = async url => {
   assert.equal(score.fixture_id,leg.fixture_id);
   assert.equal(score.event_id,event.id);
   assert.equal(score.result_status,'pogođen');
+  assert.match(scoreLine(leg,score),/45\+2′.*1:2/);
+  snapshotMinute='2026-11-29T14:10:15Z';
   await loadScores();
   assert.equal(liveScores.matches.length,1);
   assert.equal(scoreFor(ticket,leg,0,currentData).minute,'45+2');
+
+  now+=95*1000;
+  assert.equal(scoreFor(ticket,leg,0,currentData).state,'stale');
+  assert.match(scoreLine(leg,scoreFor(ticket,leg,0,currentData)),/45\+2′.*1:2.*čeka se novo očitavanje/);
+  events=[{...event,status:{type:{state:'in',shortDetail:'HT',description:'Halftime'}}}];
+  await checkEspnDirectly();
+  assert.match(scoreLine(leg,scoreFor(ticket,leg,0,currentData)),/PAUZA.*1:2/);
+
+  now+=16*60000;
+  events=[{...event,status:{type:{state:'in',shortDetail:"57'"}},
+   competitions:[{competitors:[{...home,score:'2'},away]}]}];
+  await checkEspnDirectly();
+  assert.match(scoreLine(leg,scoreFor(ticket,leg,0,currentData)),/57′.*2:2/);
+
+  now+=45*60000;
+  events=[{...event,status:{type:{state:'post',completed:true,description:'Full Time'}},
+   competitions:[{competitors:[{...home,score:'3'},away]}]}];
+  await checkEspnDirectly();
+  await loadScores();
+  assert.match(scoreLine(leg,scoreFor(ticket,leg,0,currentData)),/Konačno: 3:2/);
+
   events = [
     {...event,date:'2026-11-29T14:00:00Z'},
     {...event,competitions:[{competitors:[{...home,team:away.team},{...away,team:home.team}]}]}
@@ -81,6 +107,45 @@ const fetch = async url => {
 })().catch(error=>{console.error(error);process.exitCode=1});
 """
         result = subprocess.run(["node"], input=tracking + scenario, text=True, capture_output=True)
+        self.assertEqual(result.returncode, 0, result.stderr)
+
+    def test_slow_scores_are_aborted_and_live_polling_restarts(self):
+        ui = read("index.html")
+        code = ui[ui.index("async function fetchLiveJson("):ui.index("function mergeFootballScore(")]
+        code += ui[ui.index("const LIVE_REFRESH_MS="):ui.index("// Re-render at local calendar rollover")]
+        setup = r"""
+const assert = require('node:assert/strict');
+const document = {hidden:false};
+let timeout, interval, visits=0;
+const setTimeout = action => { timeout=action; };
+const clearTimeout = () => {};
+const setInterval = action => { interval=action; };
+const fetch = (_, {signal}) => new Promise((resolve,reject) => {
+  signal.addEventListener('abort',()=>reject(Error('aborted')));
+});
+const refreshPublishedData = () => { visits++; };
+const loadScores = () => {};
+const checkEspnDirectly = () => {};
+const checkNbaEspnDirectly = () => {};
+let now = Date.parse('2026-12-02T18:00:00Z');
+Date.now = () => now;
+"""
+        scenario = r"""
+(async()=>{
+  const pending = fetchLiveJson('https://example.test/scoreboard');
+  timeout();
+  await assert.rejects(pending,/aborted/);
+  await pollPublishedScores(true);
+  assert.equal(visits,1);
+  now+=29999;
+  await interval();
+  assert.equal(visits,1);
+  now++;
+  await interval();
+  assert.equal(visits,2);
+})().catch(error=>{console.error(error);process.exitCode=1});
+"""
+        result = subprocess.run(["node"], input=setup + code + scenario, text=True, capture_output=True)
         self.assertEqual(result.returncode, 0, result.stderr)
 
     def test_clocks_are_visible_and_stale_is_explicit(self):
