@@ -48,7 +48,7 @@
             "summary": "Procjena golova  1.92 – 1.35; model upoređuje skorašnju formu, ligaški domaći/gostujući učinak i FairXG.",
             "pros": "Chelsea je izgubio tri od posljednjih pet i primio devet golova. Palace ima 3+ u četiri od pet, postigao je gol u svakom, a na zadnjih pet ligaških gostovanja primio je 12. Mateta je opet dostupan prema najavi.",
             "risks": "Palace je bio bez gola u tri od pet ligaških gostovanja, a samo dva od pet međusobnih mečeva imala su tri gola. Izostanci Joãoa Pedra i Reecea Jamesa slabe napad i kreaciju Chelseaja.",
-            "injuries": "Najave izostanaka i povrataka su uzete u obzir. Početne postave još nijesu potvrđene.",
+            "injuries": "Izostanak Joãoa Pedra slabi završnicu Chelseaja, a James i Lacroix su važni za odbranu. Bez Sarra Palace ima manje brzine u napadu, dok odsustvo Disasija menja njegovu poslednju liniju. Mateta je u početnoj postavi.",
             "conclusion": "Procjena ishoda je 62.5%. Tip 3+, kvota 1.50 prema javnoj ponudi na TipsterArea.",
             "sources": [
               [
@@ -66,8 +66,161 @@
               [
                 "Delegiranje sudije",
                 "https://www.premierleague.com/en/news/4770067/premier-league-referee-appointments-matchweek-13-officials"
+              ],
+              [
+                "ESPN · Chelsea · sva takmičenja",
+                "https://site.api.espn.com/apis/site/v2/sports/soccer/all/teams/363/schedule?season=2026"
+              ],
+              [
+                "ESPN · Crystal Palace · sva takmičenja",
+                "https://site.api.espn.com/apis/site/v2/sports/soccer/all/teams/384/schedule?season=2026"
+              ],
+              [
+                "Chelsea FC · izostanci",
+                "https://www.chelseafc.com/en/news/article/xabi-alonso-confirms-chelsea-team-news-for-crystal-palace"
+              ],
+              [
+                "Premier Injuries · Crystal Palace",
+                "https://www.premierinjuries.com/teams/crystal-palace"
+              ],
+              [
+                "Potvrđeni sastavi",
+                "https://www.theguardian.com/football/live/2026/dec/02/brentford-arsenal-manchester-city-leeds-liverpool-sunderland-premier-league-live"
+              ],
+              [
+                "Liverpool FC · rezultat kupa i penali",
+                "https://www.liverpoolfc.com/matches/mens-team/liverpool-v-chelsea-english-league-cup-20261028"
               ]
-            ]
+            ],
+            "form": {
+              "home": [
+                {
+                  "date": "2026-11-27",
+                  "opponent": "Nottingham Forest",
+                  "gf": 2,
+                  "ga": 3,
+                  "venue": "away",
+                  "competition": "Premier League"
+                },
+                {
+                  "date": "2026-11-21",
+                  "opponent": "Leeds United",
+                  "gf": 1,
+                  "ga": 4,
+                  "venue": "home",
+                  "competition": "Premier League"
+                },
+                {
+                  "date": "2026-11-08",
+                  "opponent": "Sunderland",
+                  "gf": 0,
+                  "ga": 1,
+                  "venue": "away",
+                  "competition": "Premier League"
+                },
+                {
+                  "date": "2026-10-31",
+                  "opponent": "Manchester United",
+                  "gf": 2,
+                  "ga": 0,
+                  "venue": "home",
+                  "competition": "Premier League"
+                },
+                {
+                  "date": "2026-10-28",
+                  "opponent": "Liverpool",
+                  "gf": 1,
+                  "ga": 1,
+                  "venue": "away",
+                  "competition": "Carabao Cup",
+                  "note": "Liverpool je prošao na penale, 6:5."
+                }
+              ],
+              "away": [
+                {
+                  "date": "2026-11-29",
+                  "opponent": "Hull City",
+                  "gf": 2,
+                  "ga": 3,
+                  "venue": "home",
+                  "competition": "Premier League"
+                },
+                {
+                  "date": "2026-11-26",
+                  "opponent": "Real Sociedad",
+                  "gf": 2,
+                  "ga": 1,
+                  "venue": "home",
+                  "competition": "UEFA Europa League"
+                },
+                {
+                  "date": "2026-11-21",
+                  "opponent": "Coventry City",
+                  "gf": 2,
+                  "ga": 3,
+                  "venue": "away",
+                  "competition": "Premier League"
+                },
+                {
+                  "date": "2026-11-08",
+                  "opponent": "Liverpool",
+                  "gf": 1,
+                  "ga": 3,
+                  "venue": "home",
+                  "competition": "Premier League"
+                },
+                {
+                  "date": "2026-11-05",
+                  "opponent": "TSG Hoffenheim",
+                  "gf": 1,
+                  "ga": 1,
+                  "venue": "home",
+                  "competition": "UEFA Europa League"
+                }
+              ]
+            },
+            "absences": {
+              "home": [
+                {
+                  "player": "João Pedro",
+                  "status": "povreda"
+                },
+                {
+                  "player": "Reece James",
+                  "status": "povreda"
+                },
+                {
+                  "player": "Maxence Lacroix",
+                  "status": "povreda"
+                },
+                {
+                  "player": "Jorrel Hato",
+                  "status": "povreda"
+                },
+                {
+                  "player": "Jamie Gittens",
+                  "status": "povreda"
+                }
+              ],
+              "away": [
+                {
+                  "player": "Ismaïla Sarr",
+                  "status": "povreda"
+                },
+                {
+                  "player": "Chadi Riad",
+                  "status": "povreda"
+                },
+                {
+                  "player": "Takehiro Tomiyasu",
+                  "status": "povreda"
+                },
+                {
+                  "player": "Axel Disasi",
+                  "status": "nema pravo nastupa protiv matičnog kluba"
+                }
+              ]
+            }
           }
         },
         {
@@ -87,7 +240,7 @@
           "fairxg_source": "https://fairxg.com/sport/football/match/newcastle-vs-man-united",
           "fairxg_probability_pct": 63,
           "final_probability_pct": 62.5,
-          "analysis": "Man United je primio 16 golova u pet utakmica, uključujući po četiri od Brentforda i Liverpoola. Svih pet imalo je 3+, kao i tri od pet H2H. Newcastle je u zadnjem domaćem ligaškom meču odigrao 2:2 s Arsenalom. Maguire je suspendovan prema TNT-u. Rizik: Newcastle je dao samo pet golova u pet mečeva i ima 3+ u dva od tih pet. United nije dao gol ni Brentfordu ni Liverpoolu. Nastup Joelintona bio je upitan.",
+          "analysis": "Man United je primio 16 golova u pet utakmica, uključujući po četiri od Brentforda i Liverpoola. Svih pet imalo je 3+, kao i tri od pet H2H. Newcastle je u zadnjem domaćem ligaškom meču odigrao 2:2 s Arsenalom. Maguire je suspendovan prema TNT-u. Rizik: Newcastle je dao samo pet golova u pet mečeva i ima 3+ u dva od tih pet. United nije dao gol ni Brentfordu ni Liverpoolu. Newcastle je kasnije potvrdio izostanak Joelintona.",
           "research_sources": [
             "https://tipsterarea.com/match/newcastle-manchester-united-premier-league-england-958107",
             "https://www.tntsports.co.uk/betting/tips/newcastle-vs-manchester-united-prediction-tips-and-odds-premier-league-02-12-26/",
@@ -101,8 +254,8 @@
           "research": {
             "summary": "Procjena golova  1.78 – 1.43; model upoređuje skorašnju formu, ligaški domaći/gostujući učinak i FairXG.",
             "pros": "Man United je primio 16 golova u pet utakmica, uključujući po četiri od Brentforda i Liverpoola. Svih pet imalo je 3+, kao i tri od pet H2H. Newcastle je u zadnjem domaćem ligaškom meču odigrao 2:2 s Arsenalom. Maguire je suspendovan prema TNT-u.",
-            "risks": "Newcastle je dao samo pet golova u pet mečeva i ima 3+ u dva od tih pet. United nije dao gol ni Brentfordu ni Liverpoolu. Nastup Joelintona bio je upitan.",
-            "injuries": "Najave izostanaka i povrataka su uzete u obzir. Početne postave još nijesu potvrđene.",
+            "risks": "Newcastle je dao samo pet golova u pet mečeva i ima 3+ u dva od tih pet. United nije dao gol ni Brentfordu ni Liverpoolu. Newcastle je kasnije potvrdio izostanak Joelintona.",
+            "injuries": "Bez Joelintona Newcastle gubi iskustvo u sredini. Maguireova suspenzija menja štoperski par Uniteda, dok izostanci Rashforda i Šeška sužavaju izbor u napadu.",
             "conclusion": "Procjena ishoda je 62.5%. Tip 3+, kvota 1.50 prema javnoj ponudi na TipsterArea.",
             "sources": [
               [
@@ -120,8 +273,152 @@
               [
                 "Delegiranje sudije",
                 "https://www.premierleague.com/en/news/4770067/premier-league-referee-appointments-matchweek-13-officials"
+              ],
+              [
+                "ESPN · Newcastle United · sva takmičenja",
+                "https://site.api.espn.com/apis/site/v2/sports/soccer/all/teams/361/schedule?season=2026"
+              ],
+              [
+                "ESPN · Manchester United · sva takmičenja",
+                "https://site.api.espn.com/apis/site/v2/sports/soccer/all/teams/360/schedule?season=2026"
+              ],
+              [
+                "Newcastle United · izostanci oba kluba",
+                "https://www.newcastleunited.com/en/news/how-to-watch-newcastle-united-vs-manchester-united-tv-channel-kick-off-time-and-team-news"
+              ],
+              [
+                "Manchester United · najava sastava",
+                "https://www.manutd.com/en/news/team-news-newcastle-v-manchester-united-2-dec"
+              ],
+              [
+                "Sports Mole · širi spisak izostanaka",
+                "https://www.sportsmole.co.uk/football/newcastle-united/injury-news/team-news/newcastle-vs-man-utd-injury-suspension-list-predicted-xis_610178.html"
               ]
-            ]
+            ],
+            "form": {
+              "home": [
+                {
+                  "date": "2026-11-29",
+                  "opponent": "Brighton & Hove Albion",
+                  "gf": 1,
+                  "ga": 0,
+                  "venue": "away",
+                  "competition": "Premier League"
+                },
+                {
+                  "date": "2026-11-21",
+                  "opponent": "Arsenal",
+                  "gf": 2,
+                  "ga": 2,
+                  "venue": "home",
+                  "competition": "Premier League"
+                },
+                {
+                  "date": "2026-11-07",
+                  "opponent": "Fulham",
+                  "gf": 1,
+                  "ga": 1,
+                  "venue": "away",
+                  "competition": "Premier League"
+                },
+                {
+                  "date": "2026-11-02",
+                  "opponent": "Everton",
+                  "gf": 0,
+                  "ga": 1,
+                  "venue": "home",
+                  "competition": "Premier League"
+                },
+                {
+                  "date": "2026-10-29",
+                  "opponent": "Everton",
+                  "gf": 1,
+                  "ga": 3,
+                  "venue": "away",
+                  "competition": "Carabao Cup"
+                }
+              ],
+              "away": [
+                {
+                  "date": "2026-11-28",
+                  "opponent": "Brentford",
+                  "gf": 0,
+                  "ga": 4,
+                  "venue": "home",
+                  "competition": "Premier League"
+                },
+                {
+                  "date": "2026-11-25",
+                  "opponent": "Sporting CP",
+                  "gf": 2,
+                  "ga": 2,
+                  "venue": "away",
+                  "competition": "UEFA Champions League"
+                },
+                {
+                  "date": "2026-11-22",
+                  "opponent": "Liverpool",
+                  "gf": 0,
+                  "ga": 4,
+                  "venue": "away",
+                  "competition": "Premier League"
+                },
+                {
+                  "date": "2026-11-08",
+                  "opponent": "Aston Villa",
+                  "gf": 4,
+                  "ga": 4,
+                  "venue": "home",
+                  "competition": "Premier League"
+                },
+                {
+                  "date": "2026-11-03",
+                  "opponent": "AS Roma",
+                  "gf": 3,
+                  "ga": 2,
+                  "venue": "home",
+                  "competition": "UEFA Champions League"
+                }
+              ]
+            },
+            "absences": {
+              "home": [
+                {
+                  "player": "Joelinton",
+                  "status": "povreda"
+                },
+                {
+                  "player": "Matías Fernández-Pardo",
+                  "status": "povreda"
+                },
+                {
+                  "player": "Ewen Jaouen",
+                  "status": "povreda"
+                }
+              ],
+              "away": [
+                {
+                  "player": "Harry Maguire",
+                  "status": "suspenzija"
+                },
+                {
+                  "player": "Carlos Baleba",
+                  "status": "povreda"
+                },
+                {
+                  "player": "Manuel Ugarte",
+                  "status": "povreda"
+                },
+                {
+                  "player": "Marcus Rashford",
+                  "status": "povreda"
+                },
+                {
+                  "player": "Benjamin Šeško",
+                  "status": "povreda"
+                }
+              ]
+            }
           }
         }
       ],
@@ -168,7 +465,7 @@
             "summary": "Procjena golova  2.20 – 0.73; model upoređuje skorašnju formu, ligaški domaći/gostujući učinak i FairXG.",
             "pros": "Liverpool je dao 13 golova u pet utakmica, uključujući 4:0 protiv Uniteda i 3:0 protiv Bruggea. Sunderland ima dva gola u pet i bez gostujuće ligaške pobjede je u analiziranom uzorku. Le Fée je naveden kao odsutan.",
             "risks": "Liverpool nije dao gol u tri od pet zadnjih ligaških nastupa kod kuće, uključujući Arsenal i City. Sunderland je nedavno dobio Chelsea 1:0 i prošli ligaški meč na Anfieldu završio 1:1.",
-            "injuries": "Najave izostanaka i povrataka su uzete u obzir. Početne postave još nijesu potvrđene.",
+            "injuries": "Gravenberchovo odsustvo slabi sredinu Liverpoola, dok izostanci Gakpa i Ekitikéa smanjuju izbor u napadu. Sunderlandu nedostaju Xhaka i Le Fée u kreaciji igre i Brobbey u napadu. Meunier je van sastava.",
             "conclusion": "Procjena ishoda je 72.7%. Tip 1, kvota 1.33 prema javnoj ponudi na TipsterArea.",
             "sources": [
               [
@@ -186,8 +483,168 @@
               [
                 "Delegiranje sudije",
                 "https://www.premierleague.com/en/news/4770067/premier-league-referee-appointments-matchweek-13-officials"
+              ],
+              [
+                "ESPN · Liverpool · sva takmičenja",
+                "https://site.api.espn.com/apis/site/v2/sports/soccer/all/teams/364/schedule?season=2026"
+              ],
+              [
+                "ESPN · Sunderland · sva takmičenja",
+                "https://site.api.espn.com/apis/site/v2/sports/soccer/all/teams/366/schedule?season=2026"
+              ],
+              [
+                "Liverpool FC · izostanci",
+                "https://lfcbeta.liverpoolfc.com/news/liverpool-sunderland-team-news-premier-league"
+              ],
+              [
+                "Sunderland AFC · izostanci",
+                "https://www.safc.com/news/2026/december/01/team-news--liverpool-vs-sunderland/"
+              ],
+              [
+                "Potvrđeni sastavi",
+                "https://www.theguardian.com/football/live/2026/dec/02/brentford-arsenal-manchester-city-leeds-liverpool-sunderland-premier-league-live"
               ]
-            ]
+            ],
+            "form": {
+              "home": [
+                {
+                  "date": "2026-11-29",
+                  "opponent": "Everton",
+                  "gf": 1,
+                  "ga": 1,
+                  "venue": "away",
+                  "competition": "Premier League"
+                },
+                {
+                  "date": "2026-11-25",
+                  "opponent": "Club Brugge",
+                  "gf": 3,
+                  "ga": 0,
+                  "venue": "away",
+                  "competition": "UEFA Champions League"
+                },
+                {
+                  "date": "2026-11-22",
+                  "opponent": "Manchester United",
+                  "gf": 4,
+                  "ga": 0,
+                  "venue": "home",
+                  "competition": "Premier League"
+                },
+                {
+                  "date": "2026-11-08",
+                  "opponent": "Crystal Palace",
+                  "gf": 3,
+                  "ga": 1,
+                  "venue": "away",
+                  "competition": "Premier League"
+                },
+                {
+                  "date": "2026-11-04",
+                  "opponent": "Fenerbahce",
+                  "gf": 2,
+                  "ga": 3,
+                  "venue": "away",
+                  "competition": "UEFA Champions League"
+                }
+              ],
+              "away": [
+                {
+                  "date": "2026-11-29",
+                  "opponent": "Tottenham Hotspur",
+                  "gf": 0,
+                  "ga": 2,
+                  "venue": "home",
+                  "competition": "Premier League"
+                },
+                {
+                  "date": "2026-11-26",
+                  "opponent": "Jagiellonia Bialystok",
+                  "gf": 1,
+                  "ga": 1,
+                  "venue": "home",
+                  "competition": "UEFA Europa League"
+                },
+                {
+                  "date": "2026-11-21",
+                  "opponent": "Aston Villa",
+                  "gf": 0,
+                  "ga": 0,
+                  "venue": "away",
+                  "competition": "Premier League"
+                },
+                {
+                  "date": "2026-11-08",
+                  "opponent": "Chelsea",
+                  "gf": 1,
+                  "ga": 0,
+                  "venue": "home",
+                  "competition": "Premier League"
+                },
+                {
+                  "date": "2026-11-05",
+                  "opponent": "Dinamo Zagreb",
+                  "gf": 0,
+                  "ga": 2,
+                  "venue": "home",
+                  "competition": "UEFA Europa League"
+                }
+              ]
+            },
+            "absences": {
+              "home": [
+                {
+                  "player": "Cody Gakpo",
+                  "status": "povreda"
+                },
+                {
+                  "player": "Ryan Gravenberch",
+                  "status": "povreda"
+                },
+                {
+                  "player": "Hugo Ekitiké",
+                  "status": "povreda"
+                },
+                {
+                  "player": "Conor Bradley",
+                  "status": "povreda"
+                },
+                {
+                  "player": "Giovanni Leoni",
+                  "status": "povreda"
+                }
+              ],
+              "away": [
+                {
+                  "player": "Granit Xhaka",
+                  "status": "povreda"
+                },
+                {
+                  "player": "Brian Brobbey",
+                  "status": "povreda"
+                },
+                {
+                  "player": "Enzo Le Fée",
+                  "status": "povreda"
+                },
+                {
+                  "player": "Habib Diarra",
+                  "status": "povreda"
+                },
+                {
+                  "player": "Dan Ballard",
+                  "status": "povreda"
+                },
+                {
+                  "player": "Romaine Mundle",
+                  "status": "povreda"
+                },
+                {
+                  "player": "Thomas Meunier",
+                  "status": "suspenzija"
+                }
+              ]
+            }
           }
         },
         {
@@ -207,7 +664,7 @@
           "fairxg_source": "https://fairxg.com/sport/football/match/barcelona-vs-ath-madrid",
           "fairxg_probability_pct": 62,
           "final_probability_pct": 64.8,
-          "analysis": "Barça je pogodila u svih zadnjih pet, a primila u četiri. Atlético je pogodio na svih pet posljednjih ligaških gostovanja, uključujući po tri kod Elchea i Getafea. Oba su dala gol u tri od pet H2H, uključujući novembarskih 1:2. Izostanci Romera i Pubilla slabe odbranu Atlética. Rizik: Atlético je sačuvao mrežu u tri od pet gostovanja. Izostanci Sørlotha i Lookmana slabe mu napad, a Barceloni nedostaju Fermín i De Jong. Sastavi su projekcije do službene potvrde.",
+          "analysis": "Barça je pogodila u svih zadnjih pet, a primila u četiri. Atlético je pogodio na svih pet posljednjih ligaških gostovanja, uključujući po tri kod Elchea i Getafea. Oba su dala gol u tri od pet H2H, uključujući novembarskih 1:2. Izostanci Romera i Pubilla slabe odbranu Atlética. Rizik: Atlético je sačuvao mrežu u tri od pet gostovanja. Izostanci Sørlotha i Lookmana slabe mu napad, a Barceloni nedostaju Fermín i De Jong.",
           "research_sources": [
             "https://tipsterarea.com/match/barcelona-atletico-madrid-primera-division-spain-958109",
             "https://www.fotmob.com/matches/barcelona-vs-atletico-madrid/2uc3ao",
@@ -221,8 +678,8 @@
           "research": {
             "summary": "Procjena golova  2.42 – 1.30; model upoređuje skorašnju formu, ligaški domaći/gostujući učinak i FairXG.",
             "pros": "Barça je pogodila u svih zadnjih pet, a primila u četiri. Atlético je pogodio na svih pet posljednjih ligaških gostovanja, uključujući po tri kod Elchea i Getafea. Oba su dala gol u tri od pet H2H, uključujući novembarskih 1:2. Izostanci Romera i Pubilla slabe odbranu Atlética.",
-            "risks": "Atlético je sačuvao mrežu u tri od pet gostovanja. Izostanci Sørlotha i Lookmana slabe mu napad, a Barceloni nedostaju Fermín i De Jong. Sastavi su projekcije do službene potvrde.",
-            "injuries": "Najave izostanaka i povrataka su uzete u obzir. Početne postave još nijesu potvrđene.",
+            "risks": "Atlético je sačuvao mrežu u tri od pet gostovanja. Izostanci Sørlotha i Lookmana slabe mu napad, a Barceloni nedostaju Fermín i De Jong.",
+            "injuries": "Bez De Jonga i Fermína Barcelona ima manje opcija u sredini. Atlético gubi Lookmana i Sørlotha u napadu, a bez Romera i Pubilla mora da prilagodi odbranu.",
             "conclusion": "Procjena ishoda je 64.8%. Tip GG, kvota 1.51 prema javnoj ponudi na TipsterArea.",
             "sources": [
               [
@@ -240,8 +697,152 @@
               [
                 "Delegiranje sudije",
                 "https://rfef.es/sites/default/files/designaciones_1a_division_masculina_-_temp_2026-27_-_jornada_23_adelantados.pdf"
+              ],
+              [
+                "ESPN · Barcelona · sva takmičenja",
+                "https://site.api.espn.com/apis/site/v2/sports/soccer/all/teams/83/schedule?season=2026"
+              ],
+              [
+                "ESPN · Atlético Madrid · sva takmičenja",
+                "https://site.api.espn.com/apis/site/v2/sports/soccer/all/teams/1068/schedule?season=2026"
+              ],
+              [
+                "FC Barcelona · zvaničan spisak",
+                "https://www.fcbarcelona.com/en/football/first-team/news/4617336/the-squad-for-the-atletico-madrid-match"
+              ],
+              [
+                "EFE · spisak Atlética",
+                "https://www.abc.com.py/deportes/futbol/internacional/2026/12/02/el-atletico-viaja-a-barcelona-con-las-bajas-de-romero-sorloth-lookman-y-pubill/?outputType=amp"
               ]
-            ]
+            ],
+            "form": {
+              "home": [
+                {
+                  "date": "2026-11-29",
+                  "opponent": "Deportivo",
+                  "gf": 5,
+                  "ga": 1,
+                  "venue": "away",
+                  "competition": "La Liga"
+                },
+                {
+                  "date": "2026-11-25",
+                  "opponent": "Sabah FK",
+                  "gf": 4,
+                  "ga": 1,
+                  "venue": "away",
+                  "competition": "UEFA Champions League"
+                },
+                {
+                  "date": "2026-11-22",
+                  "opponent": "Villarreal",
+                  "gf": 3,
+                  "ga": 2,
+                  "venue": "home",
+                  "competition": "La Liga"
+                },
+                {
+                  "date": "2026-11-08",
+                  "opponent": "Atlético Madrid",
+                  "gf": 2,
+                  "ga": 1,
+                  "venue": "away",
+                  "competition": "La Liga"
+                },
+                {
+                  "date": "2026-11-03",
+                  "opponent": "Aston Villa",
+                  "gf": 3,
+                  "ga": 0,
+                  "venue": "home",
+                  "competition": "UEFA Champions League"
+                }
+              ],
+              "away": [
+                {
+                  "date": "2026-11-28",
+                  "opponent": "Elche",
+                  "gf": 3,
+                  "ga": 2,
+                  "venue": "away",
+                  "competition": "La Liga"
+                },
+                {
+                  "date": "2026-11-25",
+                  "opponent": "Viking FK",
+                  "gf": 2,
+                  "ga": 0,
+                  "venue": "home",
+                  "competition": "UEFA Champions League"
+                },
+                {
+                  "date": "2026-11-22",
+                  "opponent": "Getafe",
+                  "gf": 3,
+                  "ga": 0,
+                  "venue": "away",
+                  "competition": "La Liga"
+                },
+                {
+                  "date": "2026-11-08",
+                  "opponent": "Barcelona",
+                  "gf": 1,
+                  "ga": 2,
+                  "venue": "home",
+                  "competition": "La Liga"
+                },
+                {
+                  "date": "2026-11-03",
+                  "opponent": "Bayern Munich",
+                  "gf": 0,
+                  "ga": 2,
+                  "venue": "home",
+                  "competition": "UEFA Champions League"
+                }
+              ]
+            },
+            "absences": {
+              "home": [
+                {
+                  "player": "Fermín López",
+                  "status": "suspenzija"
+                },
+                {
+                  "player": "Frenkie de Jong",
+                  "status": "povreda"
+                },
+                {
+                  "player": "Marc Bernal",
+                  "status": "povreda"
+                },
+                {
+                  "player": "Roony Bardghji",
+                  "status": "povreda"
+                },
+                {
+                  "player": "Xavi Espart",
+                  "status": "povreda"
+                }
+              ],
+              "away": [
+                {
+                  "player": "Ademola Lookman",
+                  "status": "povreda"
+                },
+                {
+                  "player": "Alexander Sørloth",
+                  "status": "povreda"
+                },
+                {
+                  "player": "Cristian Romero",
+                  "status": "povreda"
+                },
+                {
+                  "player": "Marc Pubill",
+                  "status": "suspenzija"
+                }
+              ]
+            }
           }
         }
       ],
