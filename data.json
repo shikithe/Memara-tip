@@ -1,17 +1,865 @@
 {
   "date": "2026-12-04",
-  "published": "Čeka se današnja ponuda",
-  "publication_type": "awaiting_daily_publication",
+  "published": "04.12.2026. u 15:00 (Europe/Sarajevo)",
+  "publication_type": "independent_ai_fairxg_direct_github_publisher",
   "bank_before": 349.79,
-  "daily_stake": 0,
-  "bank_after": 349.79,
-  "bank_after_stakes": 349.79,
+  "daily_stake": 29.72,
+  "bank_after": 320.07,
+  "bank_after_stakes": 320.07,
   "provisional": false,
-  "settled": true,
+  "settled": false,
   "odds_verified": false,
-  "tickets": [],
+  "tickets": [
+    {
+      "id": "B",
+      "matches": [
+        {
+          "fixture_id": "2026-12-04-telstar-groningen",
+          "home": "Telstar",
+          "away": "FC Groningen",
+          "match": "Telstar - FC Groningen",
+          "league": "ned.1",
+          "start_utc": "2026-12-04T19:00:00.000Z",
+          "pick": "3+",
+          "odd": 1.55,
+          "odds_type": "bookmaker",
+          "bookmaker": "Betano",
+          "source": "https://www.singlebet.net/odds/telstar-vs-groningen-2026-12-04-3861804/",
+          "quote_checked_at_utc": "2026-12-04T13:59:56.191Z",
+          "fairxg_source": "https://fairxg.com/sport/football/match/telstar-vs-groningen",
+          "fairxg_probability_pct": 63,
+          "final_probability_pct": 66,
+          "analysis": "Oba kluba primaju mnogo golova: Telstar 7:10 i Groningen 7:13 u posljednjih pet svih takmičenja. Oba imaju tri meča preko 2,5. Domaći/gostujući uzorci iz prethodne analize daju 12/13 preko granice. FotMob potvrđuje devet utakmica Telstara bez čiste mreže, a Groningen ima najboljeg strijelca lige. Sudija Marc Nagtegaal; puni statistički uzorak nije potvrđen. Odmor 6/7 dana. Rizik: Četiri od posljednjih pet H2H ispod 2,5; stariji uzorak manje relevantan. Obje ekipe u lošoj formi; sastavi nisu potvrđeni.",
+          "research_sources": [
+            "https://www.singlebet.net/odds/telstar-vs-groningen-2026-12-04-3861804/",
+            "https://fairxg.com/sport/football/match/telstar-vs-groningen",
+            "https://www.fotmob.com/matches/telstar-vs-fc-groningen/1vrzkq",
+            "https://forepitch.com/football/match/telstar-fc-groningen-2026-12-04/",
+            "https://www.livescore.mobi/football/2026-12-04/?tz=1",
+            "https://fairxg.com/sport/football",
+            "https://oddsbook.com/football/netherlands/eredivisie/telstar-vs-groningen/1552250/?tab=odds",
+            "https://tactix.football/eredivisie/telstar-vs-groningen-2026-12-04",
+            "https://statedge.pl/en/mecze/21115?tab=kursy",
+            "https://soccerstats.ie/match/telstar-groningen-2026-12-04/",
+            "https://match.bookieverdict.com/eredivisie/telstar-vs-groningen-prediction-04-12-2026-1552250",
+            "https://www.oddalerts.com/livescores/fc-groningen-vs-telstar/6590-3994"
+          ],
+          "research": {
+            "summary": "Oba kluba primaju mnogo golova: Telstar 7:10 i Groningen 7:13 u posljednjih pet svih takmičenja. Oba imaju tri meča preko 2,5. Domaći/gostujući uzorci iz prethodne analize daju 12/13 preko granice. FotMob potvrđuje devet utakmica Telstara bez čiste mreže, a Groningen ima najboljeg strijelca lige. Sudija Marc Nagtegaal; puni statistički uzorak nije potvrđen. Odmor 6/7 dana.",
+            "pros": [
+              "Slabe odbrane, FairXG očekuje 3,3 gola.",
+              "Izostanci golmana i štopera gosta; napadačka produkcija oba kluba."
+            ],
+            "risks": [
+              "Četiri od posljednjih pet H2H ispod 2,5; stariji uzorak manje relevantan.",
+              "Obje ekipe u lošoj formi; sastavi nisu potvrđeni."
+            ],
+            "conclusion": "Radna subjektivna procjena 66%; cijena 1.55 prema javnom agregatoru, ne direktnom feedu.",
+            "injuries": "Rijk Janse, Malcolm Jeng i Travis Hernes nedostupni prema FotMobu; mogu oslabiti dubinu odbrane gosta. Nema potvrđenog izostanka domaćina.",
+            "form": {
+              "home": [
+                {
+                  "date": "2026-11-28",
+                  "opponent": "Excelsior",
+                  "competition": "Eredivisie",
+                  "venue": "away",
+                  "gf": 0,
+                  "ga": 1
+                },
+                {
+                  "date": "2026-11-21",
+                  "opponent": "PEC Zwolle",
+                  "competition": "Eredivisie",
+                  "venue": "home",
+                  "gf": 1,
+                  "ga": 3
+                },
+                {
+                  "date": "2026-11-07",
+                  "opponent": "Fortuna Sittard",
+                  "competition": "Eredivisie",
+                  "venue": "away",
+                  "gf": 2,
+                  "ga": 2
+                },
+                {
+                  "date": "2026-11-01",
+                  "opponent": "FC Utrecht",
+                  "competition": "Eredivisie",
+                  "venue": "home",
+                  "gf": 4,
+                  "ga": 2
+                },
+                {
+                  "date": "2026-10-27",
+                  "opponent": "Almere City",
+                  "competition": "KNVB Cup",
+                  "venue": "home",
+                  "gf": 0,
+                  "ga": 2
+                }
+              ],
+              "away": [
+                {
+                  "date": "2026-11-27",
+                  "opponent": "Willem II",
+                  "competition": "Eredivisie",
+                  "venue": "home",
+                  "gf": 1,
+                  "ga": 1
+                },
+                {
+                  "date": "2026-11-21",
+                  "opponent": "Heerenveen",
+                  "competition": "Eredivisie",
+                  "venue": "home",
+                  "gf": 1,
+                  "ga": 3
+                },
+                {
+                  "date": "2026-11-08",
+                  "opponent": "AZ Alkmaar",
+                  "competition": "Eredivisie",
+                  "venue": "away",
+                  "gf": 3,
+                  "ga": 4
+                },
+                {
+                  "date": "2026-11-01",
+                  "opponent": "Sparta Rotterdam",
+                  "competition": "Eredivisie",
+                  "venue": "home",
+                  "gf": 2,
+                  "ga": 3
+                },
+                {
+                  "date": "2026-10-29",
+                  "opponent": "FC Emmen",
+                  "competition": "KNVB Cup",
+                  "venue": "home",
+                  "gf": 0,
+                  "ga": 2
+                }
+              ]
+            },
+            "absences": {
+              "home": [],
+              "away": [
+                {
+                  "player": "Rijk Janse",
+                  "status": "povreda"
+                },
+                {
+                  "player": "Malcolm Jeng",
+                  "status": "povreda"
+                },
+                {
+                  "player": "Travis Hernes",
+                  "status": "povreda"
+                }
+              ]
+            },
+            "sources": [
+              [
+                "Kladioničarske kvote",
+                "https://www.singlebet.net/odds/telstar-vs-groningen-2026-12-04-3861804/"
+              ],
+              [
+                "FairXG",
+                "https://fairxg.com/sport/football/match/telstar-vs-groningen"
+              ],
+              [
+                "Istraživački izvor 1",
+                "https://www.fotmob.com/matches/telstar-vs-fc-groningen/1vrzkq"
+              ],
+              [
+                "Istraživački izvor 2",
+                "https://forepitch.com/football/match/telstar-fc-groningen-2026-12-04/"
+              ],
+              [
+                "Istraživački izvor 3",
+                "https://www.livescore.mobi/football/2026-12-04/?tz=1"
+              ],
+              [
+                "Istraživački izvor 4",
+                "https://fairxg.com/sport/football"
+              ],
+              [
+                "Istraživački izvor 5",
+                "https://oddsbook.com/football/netherlands/eredivisie/telstar-vs-groningen/1552250/?tab=odds"
+              ],
+              [
+                "Istraživački izvor 6",
+                "https://tactix.football/eredivisie/telstar-vs-groningen-2026-12-04"
+              ],
+              [
+                "Istraživački izvor 7",
+                "https://statedge.pl/en/mecze/21115?tab=kursy"
+              ],
+              [
+                "Istraživački izvor 8",
+                "https://soccerstats.ie/match/telstar-groningen-2026-12-04/"
+              ],
+              [
+                "Istraživački izvor 9",
+                "https://match.bookieverdict.com/eredivisie/telstar-vs-groningen-prediction-04-12-2026-1552250"
+              ],
+              [
+                "Istraživački izvor 10",
+                "https://www.oddalerts.com/livescores/fc-groningen-vs-telstar/6590-3994"
+              ]
+            ]
+          }
+        },
+        {
+          "fixture_id": "2026-12-04-sporting-cp-maritimo",
+          "home": "Sporting CP",
+          "away": "Maritimo",
+          "match": "Sporting CP - Maritimo",
+          "league": "por.1",
+          "start_utc": "2026-12-04T20:15:00.000Z",
+          "pick": "3+",
+          "odd": 1.55,
+          "odds_type": "bookmaker",
+          "bookmaker": "Betano",
+          "source": "https://oddsfilter.com/event/1001575562-sporting-cp-maritimo",
+          "quote_checked_at_utc": "2026-12-04T13:59:56.191Z",
+          "fairxg_source": "https://fairxg.com/sport/football/match/sp-lisbon-vs-maritimo",
+          "fairxg_probability_pct": 64,
+          "final_probability_pct": 65,
+          "analysis": "Maritimo 2:11 i bez pobjede u pet svih takmičenja; Sporting 8:4, tri pobjede. Gostujući uzorak Maritima: četiri poraza u pet, približno 2,4 primljena po meču. Sporting mora popraviti zaostatak za Portom; novi trener Fonseca. Posljednji H2H 2:1, tri od pet H2H preko 2,5. Sudija Luis Godinho prema ranijem istraživanju, nije nezavisno potvrđena statistika. Odmor 5/7 dana. Rizik: Sporting samo dva od pet preko granice; promjena trenera i izostanak napadača. Gost može igrati dubok blok; nema potvrđenih početnih sastava.",
+          "research_sources": [
+            "https://oddsfilter.com/event/1001575562-sporting-cp-maritimo",
+            "https://fairxg.com/sport/football/match/sp-lisbon-vs-maritimo",
+            "https://www.sportsmole.co.uk/football/sporting-lisbon/preview/sporting-lisbon-vs-maritimo-prediction-team-news-lineups_610338.html",
+            "https://sporting.pt/noticias/paulo-fonseca-a-ambicao-de-vencer-cada-jogo-nao-diminui",
+            "https://www.livescore.mobi/football/2026-12-04/?tz=1",
+            "https://matchhints.com/match/sporting-cp-vs-maritimo-prediction-2026-12-04.html",
+            "https://compactstats.com/match/2026-12-04/sporting-cp-v-maritimo/",
+            "https://mygoal90.com/en/analysis/2026-12-04",
+            "https://tipsterarea.com/match/sporting-cp-maritimo-primeira-liga-portugal-958316"
+          ],
+          "research": {
+            "summary": "Maritimo 2:11 i bez pobjede u pet svih takmičenja; Sporting 8:4, tri pobjede. Gostujući uzorak Maritima: četiri poraza u pet, približno 2,4 primljena po meču. Sporting mora popraviti zaostatak za Portom; novi trener Fonseca. Posljednji H2H 2:1, tri od pet H2H preko 2,5. Sudija Luis Godinho prema ranijem istraživanju, nije nezavisno potvrđena statistika. Odmor 5/7 dana.",
+            "pros": [
+              "Gost prima mnogo golova i ima dva suspendovana igrača.",
+              "FairXG 64% i xG 3,3; domaćin ima kvalitet za više golova."
+            ],
+            "risks": [
+              "Sporting samo dva od pet preko granice; promjena trenera i izostanak napadača.",
+              "Gost može igrati dubok blok; nema potvrđenih početnih sastava."
+            ],
+            "conclusion": "Radna subjektivna procjena 65%; cijena 1.55 prema javnom agregatoru, ne direktnom feedu.",
+            "injuries": "Fotis Ioannidis vjerovatno nedostupan; Nuno Santos se vratio treningu. Romain Correia i Raphael Guzzo suspendovani, Yellu Santiago upitan; izostanci gosta mogu oslabiti odbranu i sredinu.",
+            "form": {
+              "home": [
+                {
+                  "date": "2026-11-29",
+                  "opponent": "Porto",
+                  "competition": "Primeira Liga",
+                  "venue": "away",
+                  "gf": 0,
+                  "ga": 2
+                },
+                {
+                  "date": "2026-11-25",
+                  "opponent": "Manchester United",
+                  "competition": "Champions League",
+                  "venue": "home",
+                  "gf": 2,
+                  "ga": 2
+                },
+                {
+                  "date": "2026-11-21",
+                  "opponent": "União da Serra",
+                  "competition": "Taça de Portugal",
+                  "venue": "home",
+                  "gf": 4,
+                  "ga": 0
+                },
+                {
+                  "date": "2026-11-07",
+                  "opponent": "Moreirense",
+                  "competition": "Primeira Liga",
+                  "venue": "home",
+                  "gf": 1,
+                  "ga": 0
+                },
+                {
+                  "date": "2026-11-03",
+                  "opponent": "Shakhtar",
+                  "competition": "Champions League",
+                  "venue": "away",
+                  "gf": 1,
+                  "ga": 0
+                }
+              ],
+              "away": [
+                {
+                  "date": "2026-11-27",
+                  "opponent": "Nacional",
+                  "competition": "Primeira Liga",
+                  "venue": "home",
+                  "gf": 1,
+                  "ga": 2
+                },
+                {
+                  "date": "2026-11-21",
+                  "opponent": "Chaves",
+                  "competition": "Taça de Portugal",
+                  "venue": "home",
+                  "gf": 0,
+                  "ga": 0,
+                  "note": "Rezultat nakon 90 minuta; ishod penala nije potvrđen."
+                },
+                {
+                  "date": "2026-11-01",
+                  "opponent": "Santa Clara",
+                  "competition": "Primeira Liga",
+                  "venue": "home",
+                  "gf": 0,
+                  "ga": 2
+                },
+                {
+                  "date": "2026-10-27",
+                  "opponent": "Sporting CP",
+                  "competition": "Taça da Liga",
+                  "venue": "away",
+                  "gf": 1,
+                  "ga": 2
+                },
+                {
+                  "date": "2026-10-23",
+                  "opponent": "Vitória SC",
+                  "competition": "Primeira Liga",
+                  "venue": "away",
+                  "gf": 0,
+                  "ga": 5
+                }
+              ]
+            },
+            "absences": {
+              "home": [
+                {
+                  "player": "Fotis Ioannidis",
+                  "status": "vjerovatno odsutan"
+                }
+              ],
+              "away": [
+                {
+                  "player": "Romain Correia",
+                  "status": "suspenzija"
+                },
+                {
+                  "player": "Raphael Guzzo",
+                  "status": "suspenzija"
+                },
+                {
+                  "player": "Yellu Santiago",
+                  "status": "upitan"
+                }
+              ]
+            },
+            "sources": [
+              [
+                "Kladioničarske kvote",
+                "https://oddsfilter.com/event/1001575562-sporting-cp-maritimo"
+              ],
+              [
+                "FairXG",
+                "https://fairxg.com/sport/football/match/sp-lisbon-vs-maritimo"
+              ],
+              [
+                "Istraživački izvor 1",
+                "https://www.sportsmole.co.uk/football/sporting-lisbon/preview/sporting-lisbon-vs-maritimo-prediction-team-news-lineups_610338.html"
+              ],
+              [
+                "Istraživački izvor 2",
+                "https://sporting.pt/noticias/paulo-fonseca-a-ambicao-de-vencer-cada-jogo-nao-diminui"
+              ],
+              [
+                "Istraživački izvor 3",
+                "https://www.livescore.mobi/football/2026-12-04/?tz=1"
+              ],
+              [
+                "Istraživački izvor 4",
+                "https://matchhints.com/match/sporting-cp-vs-maritimo-prediction-2026-12-04.html"
+              ],
+              [
+                "Istraživački izvor 5",
+                "https://compactstats.com/match/2026-12-04/sporting-cp-v-maritimo/"
+              ],
+              [
+                "Istraživački izvor 6",
+                "https://mygoal90.com/en/analysis/2026-12-04"
+              ],
+              [
+                "Istraživački izvor 7",
+                "https://tipsterarea.com/match/sporting-cp-maritimo-primeira-liga-portugal-958316"
+              ]
+            ]
+          }
+        }
+      ],
+      "combined_odds": 2.4025,
+      "joint_probability_pct_if_independent": 42.9,
+      "analysis": "Dva izbalansirana tipa 3+ po 1,55. Procjene 66% i 65% daju 42,9% uz pretpostavku nezavisnosti. Bayern nije korišten zbog povreda, nepotpunog istraživanja i preniske tržišne cijene. Dodatne analize četiri meča nisu potpuno potvrđene.",
+      "label": "GOLOVI 3+",
+      "stake": 8.26,
+      "status": "objavljen",
+      "payout": 0
+    },
+    {
+      "id": "A",
+      "matches": [
+        {
+          "fixture_id": "2026-12-04-bologna-roma",
+          "home": "Bologna",
+          "away": "AS Roma",
+          "match": "Bologna - AS Roma",
+          "league": "ita.1",
+          "start_utc": "2026-12-04T19:45:00.000Z",
+          "pick": "2",
+          "odd": 1.81,
+          "odds_type": "bookmaker",
+          "bookmaker": "SportyBet",
+          "source": "https://www.oddsderby.com/odds/match/bologna-vs-roma-2026-12-04",
+          "quote_checked_at_utc": "2026-12-04T13:59:56.191Z",
+          "fairxg_source": "https://fairxg.com/sport/football/match/bologna-vs-roma",
+          "fairxg_probability_pct": 58,
+          "final_probability_pct": 59,
+          "analysis": "Roma 33 boda, Bologna 19; Roma bez ligaškog poraza i pet uzastopnih ligaških pobjeda. Posljednjih pet svih takmičenja Roma 16:6, Bologna 9:5. Roma prosječno 2,53 xG i 1,28 xGA, Bologna 1,56 i 1,39; šutevi 19,3 prema 13,9. Roma gostujući uzorak 3W2D, Bologna domaći 1W3D1L prema ranijoj analizi. Posljednji ligaški H2H 0:2; stariji rezultati kontradiktorni. Sudija Marcenaro, oko četiri žuta po meču u uzorku 10; nema korekcije. Odmor 7/5 dana. Rizik: Bologna neporažena šest ligaških mečeva. Malen imao problem s petom, u kadru ali start nije potvrđen; Roma kraći odmor.",
+          "research_sources": [
+            "https://www.oddsderby.com/odds/match/bologna-vs-roma-2026-12-04",
+            "https://fairxg.com/sport/football/match/bologna-vs-roma",
+            "https://football-fixtures.co.uk/match/bologna-vs-as-roma-2026-12-04",
+            "https://www.sportsmole.co.uk/football/bologna/preview/bologna-vs-roma-prediction-team-news-lineups_610339.html",
+            "https://www.asroma.com/en/news/76326/the-giallorossi-squad-for-bologna-v-roma",
+            "https://pitchlabstats.com/match/2026-12-04-bologna-roma",
+            "https://www.livescore.mobi/football/2026-12-04/?tz=1",
+            "https://fairxg.com/sport/football",
+            "https://en.legaseriea.it/serie-a/news/roma-head-to-bologna-aiming-to-go-top",
+            "https://www.statstobucks.com/match/bologna-vs-roma-2026-12-04",
+            "https://www.repubblica.it/en/sport/football/2026/12/04/news/bologna_v_roma_where_to_watch_it_live_on_tv_and_via_streaming_probable_line-ups-425770543/"
+          ],
+          "research": {
+            "summary": "Roma 33 boda, Bologna 19; Roma bez ligaškog poraza i pet uzastopnih ligaških pobjeda. Posljednjih pet svih takmičenja Roma 16:6, Bologna 9:5. Roma prosječno 2,53 xG i 1,28 xGA, Bologna 1,56 i 1,39; šutevi 19,3 prema 13,9. Roma gostujući uzorak 3W2D, Bologna domaći 1W3D1L prema ranijoj analizi. Posljednji ligaški H2H 0:2; stariji rezultati kontradiktorni. Sudija Marcenaro, oko četiri žuta po meču u uzorku 10; nema korekcije. Odmor 7/5 dana.",
+            "pros": [
+              "Roma napadački znatno jača i ima motiv da preuzme vrh.",
+              "FairXG 58%, radna procjena 59%, tržišna cijena 1,81."
+            ],
+            "risks": [
+              "Bologna neporažena šest ligaških mečeva.",
+              "Malen imao problem s petom, u kadru ali start nije potvrđen; Roma kraći odmor."
+            ],
+            "conclusion": "Radna subjektivna procjena 59%; cijena 1.81 prema javnom agregatoru, ne direktnom feedu.",
+            "injuries": "Lorenzo Pellegrini i Devyne Rensch nedostupni prema najavi. Donyell Malen upitan za start, iako je u kadru. Jay Enem, Oussama El Azzouzi i Emil Holm odsutni kod Bologne.",
+            "form": {
+              "home": [
+                {
+                  "date": "2026-11-27",
+                  "opponent": "Venezia",
+                  "competition": "Serie A",
+                  "venue": "away",
+                  "gf": 0,
+                  "ga": 0
+                },
+                {
+                  "date": "2026-11-22",
+                  "opponent": "Udinese",
+                  "competition": "Serie A",
+                  "venue": "home",
+                  "gf": 1,
+                  "ga": 1
+                },
+                {
+                  "date": "2026-11-07",
+                  "opponent": "Parma",
+                  "competition": "Serie A",
+                  "venue": "away",
+                  "gf": 2,
+                  "ga": 1
+                },
+                {
+                  "date": "2026-10-31",
+                  "opponent": "Monza",
+                  "competition": "Serie A",
+                  "venue": "home",
+                  "gf": 2,
+                  "ga": 1
+                },
+                {
+                  "date": "2026-10-28",
+                  "opponent": "Milan",
+                  "competition": "Serie A",
+                  "venue": "away",
+                  "gf": 4,
+                  "ga": 2
+                }
+              ],
+              "away": [
+                {
+                  "date": "2026-11-29",
+                  "opponent": "Monza",
+                  "competition": "Serie A",
+                  "venue": "home",
+                  "gf": 4,
+                  "ga": 0
+                },
+                {
+                  "date": "2026-11-25",
+                  "opponent": "PSG",
+                  "competition": "Champions League",
+                  "venue": "away",
+                  "gf": 2,
+                  "ga": 2
+                },
+                {
+                  "date": "2026-11-21",
+                  "opponent": "Parma",
+                  "competition": "Serie A",
+                  "venue": "away",
+                  "gf": 5,
+                  "ga": 1
+                },
+                {
+                  "date": "2026-11-07",
+                  "opponent": "Sassuolo",
+                  "competition": "Serie A",
+                  "venue": "home",
+                  "gf": 3,
+                  "ga": 0
+                },
+                {
+                  "date": "2026-11-03",
+                  "opponent": "Manchester United",
+                  "competition": "Champions League",
+                  "venue": "away",
+                  "gf": 2,
+                  "ga": 3
+                }
+              ]
+            },
+            "absences": {
+              "home": [
+                {
+                  "player": "Jay Enem",
+                  "status": "odsutan"
+                },
+                {
+                  "player": "Oussama El Azzouzi",
+                  "status": "odsutan"
+                },
+                {
+                  "player": "Emil Holm",
+                  "status": "povreda"
+                }
+              ],
+              "away": [
+                {
+                  "player": "Lorenzo Pellegrini",
+                  "status": "odsutan"
+                },
+                {
+                  "player": "Devyne Rensch",
+                  "status": "odsutan"
+                },
+                {
+                  "player": "Donyell Malen",
+                  "status": "upitan za start"
+                }
+              ]
+            },
+            "sources": [
+              [
+                "Kladioničarske kvote",
+                "https://www.oddsderby.com/odds/match/bologna-vs-roma-2026-12-04"
+              ],
+              [
+                "FairXG",
+                "https://fairxg.com/sport/football/match/bologna-vs-roma"
+              ],
+              [
+                "Istraživački izvor 1",
+                "https://football-fixtures.co.uk/match/bologna-vs-as-roma-2026-12-04"
+              ],
+              [
+                "Istraživački izvor 2",
+                "https://www.sportsmole.co.uk/football/bologna/preview/bologna-vs-roma-prediction-team-news-lineups_610339.html"
+              ],
+              [
+                "Istraživački izvor 3",
+                "https://www.asroma.com/en/news/76326/the-giallorossi-squad-for-bologna-v-roma"
+              ],
+              [
+                "Istraživački izvor 4",
+                "https://pitchlabstats.com/match/2026-12-04-bologna-roma"
+              ],
+              [
+                "Istraživački izvor 5",
+                "https://www.livescore.mobi/football/2026-12-04/?tz=1"
+              ],
+              [
+                "Istraživački izvor 6",
+                "https://fairxg.com/sport/football"
+              ],
+              [
+                "Istraživački izvor 7",
+                "https://en.legaseriea.it/serie-a/news/roma-head-to-bologna-aiming-to-go-top"
+              ],
+              [
+                "Istraživački izvor 8",
+                "https://www.statstobucks.com/match/bologna-vs-roma-2026-12-04"
+              ],
+              [
+                "Istraživački izvor 9",
+                "https://www.repubblica.it/en/sport/football/2026/12/04/news/bologna_v_roma_where_to_watch_it_live_on_tv_and_via_streaming_probable_line-ups-425770543/"
+              ]
+            ]
+          }
+        },
+        {
+          "fixture_id": "2026-12-04-toulouse-psg",
+          "home": "Toulouse",
+          "away": "Paris Saint-Germain",
+          "match": "Toulouse - Paris Saint-Germain",
+          "league": "fra.1",
+          "start_utc": "2026-12-04T19:45:00.000Z",
+          "pick": "2",
+          "odd": 1.45,
+          "odds_type": "bookmaker",
+          "bookmaker": "bet365",
+          "source": "https://www.singlebet.net/odds/toulouse-vs-psg-2026-12-04-3862083/",
+          "quote_checked_at_utc": "2026-12-04T13:59:56.191Z",
+          "fairxg_source": "https://fairxg.com/sport/football/match/toulouse-vs-paris-sg",
+          "fairxg_probability_pct": 70,
+          "final_probability_pct": 64,
+          "analysis": "PSG 14:4 u pet svih takmičenja, Toulouse 7:6. PSG četiri pobjede i remi; Toulouse dvije pobjede, dva remija i poraz. PSG pet gostujućih pobjeda prema ranijem istraživanju i posljednja četiri H2H. FairXG očekuje 1,2:1,8 golova, PSG prva odbrana lige po modelu. Sudija Mathieu Vernice potvrđen na FotMobu; puni uzorak kartona/penala nije potvrđen. Odmor 5/6 dana. Rizik: Toulouse dobra domaća forma, PSG bez važnih krila. Konzervativna procjena 64% niža od praga kvote 69%; nema jasnog value.",
+          "research_sources": [
+            "https://www.singlebet.net/odds/toulouse-vs-psg-2026-12-04-3862083/",
+            "https://fairxg.com/sport/football/match/toulouse-vs-paris-sg",
+            "https://www.fotmob.com/en/matches/paris-saint-germain-vs-toulouse/38kq0z",
+            "https://www.psg.fr/content/point-medical-avant-toulouse-psg-ligue-1-2026-2027",
+            "https://www.livescore.mobi/football/2026-12-04/?tz=1",
+            "https://fairxg.com/sport/football",
+            "https://matchhints.com/match/toulouse-vs-paris-saint-germain-prediction-2026-12-04.html",
+            "https://www.culturepsg.com/fr/news/match/les-compositions-de-toulouse-psg-selon-la-presse/61765",
+            "https://ligue1.com/fr/articles/l1_article_6159-",
+            "https://www.referee.observer/match/78191",
+            "https://footballedgeuk.co.uk/board/2026-12-04/toulouse-v-paris-saint-germain/",
+            "https://match.bookieverdict.com/ligue-1/toulouse-vs-paris-saint-germain-prediction-04-12-2026-1552844",
+            "https://www.psg.fr/en/content/paris-squad-for-toulouse-clash-psg-ligue-1-2026-2027",
+            "https://www.toulousefc.com/play/blog/2026/12/le-groupe-toulousain-pour-tefece-psg-13eme-journee-de-ligue-1-mcdonald-s"
+          ],
+          "research": {
+            "summary": "PSG 14:4 u pet svih takmičenja, Toulouse 7:6. PSG četiri pobjede i remi; Toulouse dvije pobjede, dva remija i poraz. PSG pet gostujućih pobjeda prema ranijem istraživanju i posljednja četiri H2H. FairXG očekuje 1,2:1,8 golova, PSG prva odbrana lige po modelu. Sudija Mathieu Vernice potvrđen na FotMobu; puni uzorak kartona/penala nije potvrđen. Odmor 5/6 dana.",
+            "pros": [
+              "Razlika u kvalitetu i gostujućem učinku.",
+              "FairXG 70% za pobjedu PSG; domaćinu nedostaje važan štoper."
+            ],
+            "risks": [
+              "Toulouse dobra domaća forma, PSG bez važnih krila.",
+              "Konzervativna procjena 64% niža od praga kvote 69%; nema jasnog value."
+            ],
+            "conclusion": "Radna subjektivna procjena 64%; cijena 1.45 prema javnom agregatoru, ne direktnom feedu.",
+            "injuries": "Rasmus Nicolaisen i Rafik Messali povrijeđeni. Désiré Doué i Khvicha Kvaratskhelia prijavljeni odsutni; status Nuno Mendesa kontradiktoran između izvora, provjeriti sastav.",
+            "form": {
+              "home": [
+                {
+                  "date": "2026-11-29",
+                  "opponent": "Rennes",
+                  "competition": "Ligue 1",
+                  "venue": "home",
+                  "gf": 3,
+                  "ga": 2
+                },
+                {
+                  "date": "2026-11-21",
+                  "opponent": "Lens",
+                  "competition": "Ligue 1",
+                  "venue": "away",
+                  "gf": 1,
+                  "ga": 1
+                },
+                {
+                  "date": "2026-11-06",
+                  "opponent": "Strasbourg",
+                  "competition": "Ligue 1",
+                  "venue": "home",
+                  "gf": 3,
+                  "ga": 1
+                },
+                {
+                  "date": "2026-11-01",
+                  "opponent": "Marseille",
+                  "competition": "Ligue 1",
+                  "venue": "away",
+                  "gf": 0,
+                  "ga": 2
+                },
+                {
+                  "date": "2026-10-25",
+                  "opponent": "Troyes",
+                  "competition": "Ligue 1",
+                  "venue": "home",
+                  "gf": 0,
+                  "ga": 0
+                }
+              ],
+              "away": [
+                {
+                  "date": "2026-11-28",
+                  "opponent": "Lorient",
+                  "competition": "Ligue 1",
+                  "venue": "home",
+                  "gf": 2,
+                  "ga": 0
+                },
+                {
+                  "date": "2026-11-25",
+                  "opponent": "Roma",
+                  "competition": "Champions League",
+                  "venue": "home",
+                  "gf": 2,
+                  "ga": 2
+                },
+                {
+                  "date": "2026-11-21",
+                  "opponent": "Nice",
+                  "competition": "Ligue 1",
+                  "venue": "away",
+                  "gf": 3,
+                  "ga": 2
+                },
+                {
+                  "date": "2026-11-07",
+                  "opponent": "Troyes",
+                  "competition": "Ligue 1",
+                  "venue": "home",
+                  "gf": 1,
+                  "ga": 0
+                },
+                {
+                  "date": "2026-11-03",
+                  "opponent": "Villarreal",
+                  "competition": "Champions League",
+                  "venue": "away",
+                  "gf": 6,
+                  "ga": 0
+                }
+              ]
+            },
+            "absences": {
+              "home": [
+                {
+                  "player": "Rasmus Nicolaisen",
+                  "status": "povreda"
+                },
+                {
+                  "player": "Rafik Messali",
+                  "status": "povreda"
+                }
+              ],
+              "away": [
+                {
+                  "player": "Désiré Doué",
+                  "status": "povreda"
+                },
+                {
+                  "player": "Khvicha Kvaratskhelia",
+                  "status": "povreda"
+                },
+                {
+                  "player": "Nuno Mendes",
+                  "status": "status nepotvrđen / upitan"
+                }
+              ]
+            },
+            "sources": [
+              [
+                "Kladioničarske kvote",
+                "https://www.singlebet.net/odds/toulouse-vs-psg-2026-12-04-3862083/"
+              ],
+              [
+                "FairXG",
+                "https://fairxg.com/sport/football/match/toulouse-vs-paris-sg"
+              ],
+              [
+                "Istraživački izvor 1",
+                "https://www.fotmob.com/en/matches/paris-saint-germain-vs-toulouse/38kq0z"
+              ],
+              [
+                "Istraživački izvor 2",
+                "https://www.psg.fr/content/point-medical-avant-toulouse-psg-ligue-1-2026-2027"
+              ],
+              [
+                "Istraživački izvor 3",
+                "https://www.livescore.mobi/football/2026-12-04/?tz=1"
+              ],
+              [
+                "Istraživački izvor 4",
+                "https://fairxg.com/sport/football"
+              ],
+              [
+                "Istraživački izvor 5",
+                "https://matchhints.com/match/toulouse-vs-paris-saint-germain-prediction-2026-12-04.html"
+              ],
+              [
+                "Istraživački izvor 6",
+                "https://www.culturepsg.com/fr/news/match/les-compositions-de-toulouse-psg-selon-la-presse/61765"
+              ],
+              [
+                "Istraživački izvor 7",
+                "https://ligue1.com/fr/articles/l1_article_6159-"
+              ],
+              [
+                "Istraživački izvor 8",
+                "https://www.referee.observer/match/78191"
+              ],
+              [
+                "Istraživački izvor 9",
+                "https://footballedgeuk.co.uk/board/2026-12-04/toulouse-v-paris-saint-germain/"
+              ],
+              [
+                "Istraživački izvor 10",
+                "https://match.bookieverdict.com/ligue-1/toulouse-vs-paris-saint-germain-prediction-04-12-2026-1552844"
+              ],
+              [
+                "Istraživački izvor 11",
+                "https://www.psg.fr/en/content/paris-squad-for-toulouse-clash-psg-ligue-1-2026-2027"
+              ],
+              [
+                "Istraživački izvor 12",
+                "https://www.toulousefc.com/play/blog/2026/12/le-groupe-toulousain-pour-tefece-psg-13eme-journee-de-ligue-1-mcdonald-s"
+              ]
+            ]
+          }
+        }
+      ],
+      "combined_odds": 2.6245,
+      "joint_probability_pct_if_independent": 37.76,
+      "analysis": "Roma i PSG kao gosti, bez ponavljanja B. Roma ima pozitivan odnos subjektivne procjene i cijene, PSG nema jasan value po konzervativnoj procjeni; zajednička procjena 37,76% nije garancija i blago je ispod praga pokrića. Izbor iz četiri dovoljno obrađena meča, ne dokaz globalnog optimuma.",
+      "label": "FIXEVI",
+      "stake": 21.46,
+      "status": "objavljen",
+      "payout": 0
+    }
+  ],
   "total_payout": 0,
   "net_change": 0,
-  "analysis_status": "Prethodni tiket je u arhivi. Današnji tiketi još nisu objavljeni.",
-  "selection_method": "MemaraSix · nezavisna analiza"
+  "analysis_status": "MemaraSix A/B · nezavisna analiza fudbalske ponude",
+  "selection_method": "MemaraSix A/B · FairXG i alternativni izvori",
+  "published_at_utc": "2026-12-04T14:00:12.100680+00:00",
+  "daily_budget": 34.97,
+  "football_ab_budget": 29.72,
+  "reserved_nba_c_budget": 5.25,
+  "pending_ticket_statuses": {
+    "B": "objavljen",
+    "A": "objavljen"
+  },
+  "pending_ticket_reasons": {
+    "B": "",
+    "A": ""
+  },
+  "odds_verification_note": "Vrsta i izvor kvote navedeni su uz svaki virtuelni tip."
 }
