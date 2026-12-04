@@ -1,8 +1,61 @@
 {
   "date": "2026-12-04",
-  "updated_at_utc": "2026-12-04T10:38:59.592993+00:00",
+  "updated_at_utc": "2026-12-04T14:00:30.390267+00:00",
   "source": "espn-public-unofficial",
   "errors_count": 0,
-  "matches": [],
+  "matches": [
+    {
+      "ticket": "B",
+      "index": 0,
+      "home": "Telstar",
+      "away": "FC Groningen",
+      "state": "scheduled",
+      "fixture_id": "2026-12-04-telstar-groningen",
+      "source": "espn-public-unofficial",
+      "event_id": "401875522",
+      "league": "ned.1",
+      "minute": null,
+      "observed_at_utc": "2026-12-04T14:00:30.390267+00:00"
+    },
+    {
+      "ticket": "B",
+      "index": 1,
+      "home": "Sporting CP",
+      "away": "Maritimo",
+      "state": "scheduled",
+      "fixture_id": "2026-12-04-sporting-cp-maritimo",
+      "source": "espn-public-unofficial",
+      "event_id": "401885376",
+      "league": "por.1",
+      "minute": null,
+      "observed_at_utc": "2026-12-04T14:00:30.390267+00:00"
+    },
+    {
+      "ticket": "A",
+      "index": 0,
+      "home": "Bologna",
+      "away": "AS Roma",
+      "state": "scheduled",
+      "fixture_id": "2026-12-04-bologna-roma",
+      "source": "espn-public-unofficial",
+      "event_id": "401874984",
+      "league": "ita.1",
+      "minute": null,
+      "observed_at_utc": "2026-12-04T14:00:30.390267+00:00"
+    },
+    {
+      "ticket": "A",
+      "index": 1,
+      "home": "Toulouse",
+      "away": "Paris Saint-Germain",
+      "state": "scheduled",
+      "fixture_id": "2026-12-04-toulouse-psg",
+      "source": "espn-public-unofficial",
+      "event_id": "401876378",
+      "league": "fra.1",
+      "minute": null,
+      "observed_at_utc": "2026-12-04T14:00:30.390267+00:00"
+    }
+  ],
   "bank_unchanged": true
 }
