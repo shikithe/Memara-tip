@@ -1,8 +1,8 @@
 {
   "date": "2026-12-04",
-  "updated_at_utc": "2026-12-04T13:59:56.191Z",
-  "phase": "approval",
-  "next_step": "Confirm publisher, public site and live mapping",
+  "updated_at_utc": "2026-12-04T14:00:53.117Z",
+  "phase": "published_public_verification_unavailable",
+  "next_step": "Inspect public deployment and actual live minutes when matches start; no duplicate publication",
   "publication_override": "user_requested_2026-12-04",
   "league_coverage": [
     {
@@ -1353,18 +1353,33 @@
     }
   },
   "publication": {
+    "A": {
+      "status": "published_github",
+      "stake": 21.46,
+      "combined_odds": 2.6245
+    },
     "B": {
-      "status": "candidate",
+      "status": "published_github",
+      "stake": 8.26,
       "combined_odds": 2.4025
     },
-    "A": {
-      "status": "candidate",
-      "combined_odds": 2.6245
-    }
-  },
-  "lease": {
-    "id": "memarasix-manual-20261204-1796392674144",
-    "expires_at_utc": "2026-12-04T14:29:56.191Z"
+    "publisher_run": 47349313031,
+    "approval_commit": "dfb5c32205d963fdbbf22aef204d800ac599f468",
+    "bank_before": 349.79,
+    "bank_after_stakes": 320.07,
+    "daily_stake": 29.72,
+    "nba_reserve": 5.25,
+    "live_mapping": {
+      "matched": 4,
+      "scheduled": 4,
+      "errors": 0,
+      "checked_at_utc": "2026-12-04T14:00:30.390267+00:00"
+    },
+    "public_site": {
+      "status": "unverified",
+      "reason": "Web access returned Internal Error on index, data.json and live-scores.json"
+    },
+    "settlement": "not tested on today's unstarted matches"
   },
   "coverage_note": "8 confirmed matches, 4 sufficiently researched with refreshed selected quotes. Four partial (Bayern, Alaves, Wieczysta, Zaglebie); Belgium/Slovakia not conclusively confirmed empty. Existing Ghost Football research reused, not independently reverified in every detail."
 }
