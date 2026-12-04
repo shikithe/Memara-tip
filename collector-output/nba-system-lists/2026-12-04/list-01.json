@@ -1,0 +1,161 @@
+{
+  "date": "2026-12-04",
+  "list_number": 1,
+  "total_lists": 10,
+  "source": "BetSharp",
+  "source_url": "https://betsharp.com/nba/props?m=points",
+  "source_snapshot": "collector-output/betsharp-nba-daily.json",
+  "captured_at_utc": "2026-12-04T16:26:05.080787+00:00",
+  "total_offers": 28,
+  "group_size": 3,
+  "original_positions": [
+    1,
+    3
+  ],
+  "status": "awaiting_scout",
+  "analysis_complete": false,
+  "publication_allowed": false,
+  "offers": [
+    {
+      "player": "Aaron Wiggins",
+      "team": "ATL",
+      "game": "PHI @ ATL",
+      "game_date_et": "2026-12-04",
+      "game_time_et": "Fri 7:00PM",
+      "player_url": "https://betsharp.com/nba/player/aaron-wiggins",
+      "game_url": "https://betsharp.com/nba/game/2026-12-04-tbd-at-tbd#props",
+      "points_market": {
+        "DK": {
+          "line": 10.5,
+          "over_american": -124,
+          "under_american": -103,
+          "over_decimal": 1.8065,
+          "under_decimal": 1.9709
+        },
+        "FD": {
+          "line": 10.5,
+          "over_american": -118,
+          "under_american": -112,
+          "over_decimal": 1.8475,
+          "under_decimal": 1.8929
+        },
+        "MGM": {
+          "line": 10.5,
+          "over_american": -125,
+          "under_american": -105,
+          "over_decimal": 1.8,
+          "under_decimal": 1.9524
+        },
+        "BR": {
+          "line": 10.5,
+          "over_american": -121,
+          "under_american": -112,
+          "over_decimal": 1.8264,
+          "under_decimal": 1.8929
+        },
+        "KAL": {
+          "line": 9.5,
+          "over_american": -178,
+          "under_american": 144,
+          "over_decimal": 1.5618,
+          "under_decimal": 2.44
+        }
+      },
+      "original_offer_position": 1
+    },
+    {
+      "player": "Anfernee Simons",
+      "team": "PHI",
+      "game": "PHI @ ATL",
+      "game_date_et": "2026-12-04",
+      "game_time_et": "Fri 7:00PM",
+      "player_url": "https://betsharp.com/nba/player/anfernee-simons",
+      "game_url": "https://betsharp.com/nba/game/2026-12-04-tbd-at-tbd#props",
+      "points_market": {
+        "DK": {
+          "line": 8.5,
+          "over_american": -117,
+          "under_american": -109,
+          "over_decimal": 1.8547,
+          "under_decimal": 1.9174
+        },
+        "FD": {
+          "line": 8.5,
+          "over_american": -112,
+          "under_american": -118,
+          "over_decimal": 1.8929,
+          "under_decimal": 1.8475
+        },
+        "MGM": {
+          "line": 9.5,
+          "over_american": 100,
+          "under_american": -135,
+          "over_decimal": 2.0,
+          "under_decimal": 1.7407
+        },
+        "BR": {
+          "line": 8.5,
+          "over_american": -121,
+          "under_american": -112,
+          "over_decimal": 1.8264,
+          "under_decimal": 1.8929
+        },
+        "KAL": {
+          "line": 9.5,
+          "over_american": 117,
+          "under_american": -144,
+          "over_decimal": 2.17,
+          "under_decimal": 1.6944
+        }
+      },
+      "original_offer_position": 2
+    },
+    {
+      "player": "Dominick Barlow",
+      "team": "PHI",
+      "game": "PHI @ ATL",
+      "game_date_et": "2026-12-04",
+      "game_time_et": "Fri 7:00PM",
+      "player_url": "https://betsharp.com/nba/player/dominick-barlow",
+      "game_url": "https://betsharp.com/nba/game/2026-12-04-tbd-at-tbd#props",
+      "points_market": {
+        "DK": {
+          "line": 8.5,
+          "over_american": -127,
+          "under_american": -101,
+          "over_decimal": 1.7874,
+          "under_decimal": 1.9901
+        },
+        "FD": {
+          "line": 9.5,
+          "over_american": -102,
+          "under_american": -130,
+          "over_decimal": 1.9804,
+          "under_decimal": 1.7692
+        },
+        "MGM": {
+          "line": 8.5,
+          "over_american": -120,
+          "under_american": -110,
+          "over_decimal": 1.8333,
+          "under_decimal": 1.9091
+        },
+        "BR": {
+          "line": 9.5,
+          "over_american": -122,
+          "under_american": -110,
+          "over_decimal": 1.8197,
+          "under_decimal": 1.9091
+        },
+        "KAL": {
+          "line": 9.5,
+          "over_american": 104,
+          "under_american": -127,
+          "over_decimal": 2.04,
+          "under_decimal": 1.7874
+        }
+      },
+      "original_offer_position": 3
+    }
+  ]
+}
