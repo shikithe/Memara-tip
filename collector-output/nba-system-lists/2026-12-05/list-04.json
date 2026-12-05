@@ -1,0 +1,133 @@
+{
+  "date": "2026-12-05",
+  "list_number": 4,
+  "total_lists": 10,
+  "source": "BetSharp",
+  "source_url": "https://betsharp.com/nba/props?m=points",
+  "source_snapshot": "collector-output/betsharp-nba-daily.json",
+  "captured_at_utc": "2026-12-05T16:37:17.692316+00:00",
+  "total_offers": 29,
+  "group_size": 3,
+  "original_positions": [
+    10,
+    12
+  ],
+  "status": "awaiting_scout",
+  "analysis_complete": false,
+  "publication_allowed": false,
+  "offers": [
+    {
+      "player": "Mitchell Robinson",
+      "team": "BOS",
+      "game": "BOS @ DET",
+      "game_date_et": "2026-12-05",
+      "game_time_et": "Sat 7:30PM",
+      "player_url": "https://betsharp.com/nba/player/mitchell-robinson",
+      "game_url": "https://betsharp.com/nba/game/2026-12-05-tbd-at-tbd#props",
+      "points_market": {
+        "KAL": {
+          "line": 4.5,
+          "over_american": -108,
+          "under_american": -113,
+          "over_decimal": 1.9259,
+          "under_decimal": 1.885
+        }
+      },
+      "original_offer_position": 10
+    },
+    {
+      "player": "Neemias Queta",
+      "team": "BOS",
+      "game": "BOS @ DET",
+      "game_date_et": "2026-12-05",
+      "game_time_et": "Sat 7:30PM",
+      "player_url": "https://betsharp.com/nba/player/neemias-queta",
+      "game_url": "https://betsharp.com/nba/game/2026-12-05-tbd-at-tbd#props",
+      "points_market": {
+        "DK": {
+          "line": 8.5,
+          "over_american": -125,
+          "under_american": -102,
+          "over_decimal": 1.8,
+          "under_decimal": 1.9804
+        },
+        "FD": {
+          "line": 9.5,
+          "over_american": 102,
+          "under_american": -136,
+          "over_decimal": 2.02,
+          "under_decimal": 1.7353
+        },
+        "MGM": {
+          "line": 9.5,
+          "over_american": 100,
+          "under_american": -135,
+          "over_decimal": 2.0,
+          "under_decimal": 1.7407
+        },
+        "BR": {
+          "line": 8.5,
+          "over_american": -127,
+          "under_american": -108,
+          "over_decimal": 1.7874,
+          "under_decimal": 1.9259
+        },
+        "KAL": {
+          "line": 9.5,
+          "over_american": 100,
+          "under_american": -122,
+          "over_decimal": 2.0,
+          "under_decimal": 1.8197
+        }
+      },
+      "original_offer_position": 11
+    },
+    {
+      "player": "Paul George",
+      "team": "BOS",
+      "game": "BOS @ DET",
+      "game_date_et": "2026-12-05",
+      "game_time_et": "Sat 7:30PM",
+      "player_url": "https://betsharp.com/nba/player/paul-george",
+      "game_url": "https://betsharp.com/nba/game/2026-12-05-tbd-at-tbd#props",
+      "points_market": {
+        "DK": {
+          "line": 17.5,
+          "over_american": -114,
+          "under_american": -111,
+          "over_decimal": 1.8772,
+          "under_decimal": 1.9009
+        },
+        "FD": {
+          "line": 17.5,
+          "over_american": -112,
+          "under_american": -118,
+          "over_decimal": 1.8929,
+          "under_decimal": 1.8475
+        },
+        "MGM": {
+          "line": 17.5,
+          "over_american": -115,
+          "under_american": -115,
+          "over_decimal": 1.8696,
+          "under_decimal": 1.8696
+        },
+        "BR": {
+          "line": 18.5,
+          "over_american": -108,
+          "under_american": -125,
+          "over_decimal": 1.9259,
+          "under_decimal": 1.8
+        },
+        "KAL": {
+          "line": 19.5,
+          "over_american": 138,
+          "under_american": -170,
+          "over_decimal": 2.38,
+          "under_decimal": 1.5882
+        }
+      },
+      "original_offer_position": 12
+    }
+  ]
+}

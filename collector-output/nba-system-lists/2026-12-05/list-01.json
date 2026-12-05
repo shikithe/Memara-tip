@@ -1,0 +1,133 @@
+{
+  "date": "2026-12-05",
+  "list_number": 1,
+  "total_lists": 10,
+  "source": "BetSharp",
+  "source_url": "https://betsharp.com/nba/props?m=points",
+  "source_snapshot": "collector-output/betsharp-nba-daily.json",
+  "captured_at_utc": "2026-12-05T16:37:17.692316+00:00",
+  "total_offers": 29,
+  "group_size": 3,
+  "original_positions": [
+    1,
+    3
+  ],
+  "status": "awaiting_scout",
+  "analysis_complete": false,
+  "publication_allowed": false,
+  "offers": [
+    {
+      "player": "Ausar Thompson",
+      "team": "DET",
+      "game": "BOS @ DET",
+      "game_date_et": "2026-12-05",
+      "game_time_et": "Sat 7:30PM",
+      "player_url": "https://betsharp.com/nba/player/ausar-thompson",
+      "game_url": "https://betsharp.com/nba/game/2026-12-05-tbd-at-tbd#props",
+      "points_market": {
+        "DK": {
+          "line": 10.5,
+          "over_american": -117,
+          "under_american": -109,
+          "over_decimal": 1.8547,
+          "under_decimal": 1.9174
+        },
+        "FD": {
+          "line": 10.5,
+          "over_american": -114,
+          "under_american": -114,
+          "over_decimal": 1.8772,
+          "under_decimal": 1.8772
+        },
+        "MGM": {
+          "line": 10.5,
+          "over_american": -115,
+          "under_american": -115,
+          "over_decimal": 1.8696,
+          "under_decimal": 1.8696
+        },
+        "BR": {
+          "line": 10.5,
+          "over_american": -118,
+          "under_american": -114,
+          "over_decimal": 1.8475,
+          "under_decimal": 1.8772
+        },
+        "KAL": {
+          "line": 9.5,
+          "over_american": -150,
+          "under_american": 122,
+          "over_decimal": 1.6667,
+          "under_decimal": 2.22
+        }
+      },
+      "original_offer_position": 1
+    },
+    {
+      "player": "Baylor Scheierman",
+      "team": "BOS",
+      "game": "BOS @ DET",
+      "game_date_et": "2026-12-05",
+      "game_time_et": "Sat 7:30PM",
+      "player_url": "https://betsharp.com/nba/player/baylor-scheierman",
+      "game_url": "https://betsharp.com/nba/game/2026-12-05-tbd-at-tbd#props",
+      "points_market": {
+        "KAL": {
+          "line": 4.5,
+          "over_american": -133,
+          "under_american": -104,
+          "over_decimal": 1.7519,
+          "under_decimal": 1.9615
+        }
+      },
+      "original_offer_position": 2
+    },
+    {
+      "player": "Daniss Jenkins",
+      "team": "DET",
+      "game": "BOS @ DET",
+      "game_date_et": "2026-12-05",
+      "game_time_et": "Sat 7:30PM",
+      "player_url": "https://betsharp.com/nba/player/daniss-jenkins",
+      "game_url": "https://betsharp.com/nba/game/2026-12-05-tbd-at-tbd#props",
+      "points_market": {
+        "DK": {
+          "line": 13.5,
+          "over_american": -126,
+          "under_american": -101,
+          "over_decimal": 1.7937,
+          "under_decimal": 1.9901
+        },
+        "FD": {
+          "line": 14.5,
+          "over_american": -106,
+          "under_american": -125,
+          "over_decimal": 1.9434,
+          "under_decimal": 1.8
+        },
+        "MGM": {
+          "line": 14.5,
+          "over_american": -115,
+          "under_american": -115,
+          "over_decimal": 1.8696,
+          "under_decimal": 1.8696
+        },
+        "BR": {
+          "line": 14.5,
+          "over_american": -112,
+          "under_american": -121,
+          "over_decimal": 1.8929,
+          "under_decimal": 1.8264
+        },
+        "KAL": {
+          "line": 14.5,
+          "over_american": -104,
+          "under_american": -117,
+          "over_decimal": 1.9615,
+          "under_decimal": 1.8547
+        }
+      },
+      "original_offer_position": 3
+    }
+  ]
+}
