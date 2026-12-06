@@ -1,8 +1,8 @@
 {
   "date": "2026-12-06",
-  "updated_at_utc": "2026-12-06T08:55:57.608Z",
+  "updated_at_utc": "2026-12-06T08:57:16.966Z",
   "phase": "research",
-  "next_step": "Group 3 preliminary research, then resolve open items across all groups; no selection approved",
+  "next_step": "Resume detailed validation of all 32 partial fixtures, prioritizing first group and short kickoff cutoff; do not treat preliminary stats as complete. No tickets approved. Recheck Serbia Radnicki-Partizan postponement conflict and morning window before final selection.",
   "league_coverage": {
     "eng.1": {
       "count": 3,
@@ -129,7 +129,7 @@
         "2026-12-06-heerenveen-cambuur",
         "2026-12-06-ajax-fc-utrecht"
       ],
-      "status": "pending"
+      "status": "partial"
     },
     {
       "id": 3,
@@ -145,7 +145,7 @@
         "2026-12-06-mladost-lucani-zemun",
         "2026-12-06-vojvodina-novi-pazar"
       ],
-      "status": "pending"
+      "status": "partial"
     }
   ],
   "fixtures": {
@@ -1604,7 +1604,8 @@
       "start_utc": "2026-12-06T13:30:00.000Z",
       "sources": [
         "https://www.livescore.mobi/football/2026-12-06/?tz=1",
-        "https://fairxg.com/sport/football"
+        "https://fairxg.com/sport/football",
+        "https://peakybet.com/soccer/prediction/go-ahead-eagles-vs-twente-1552246"
       ],
       "status": "partial",
       "findings": {
@@ -1620,12 +1621,46 @@
           "source": "https://fairxg.com/sport/football",
           "data_up_to": "2026-12-04",
           "note": "Model only; not independently calibrated or bookmaker prices."
+        },
+        "preliminary": {
+          "form_unreconciled": {
+            "home": [
+              "28 Nov A PSV 0:4",
+              "22 Nov H Fortuna 0:1",
+              "31 Oct A Cambuur 0:4",
+              "27 Oct A Koninklijke HFC 5:0",
+              "23 Oct H Telstar 3:2"
+            ],
+            "away": [
+              "29 Nov A NEC 1:0",
+              "26 Nov A Freiburg 1:2",
+              "22 Nov H Willem II 2:1",
+              "8 Nov H Ajax 2:2",
+              "1 Nov A Excelsior 9:0"
+            ]
+          },
+          "h2h": [
+            "8 Mar 2026 GAE 1:4 Twente",
+            "14 Dec 2025 Twente 2:0 GAE",
+            "2 Feb 2025 GAE 2:2 Twente",
+            "15 Jan 2025 GAE 3:1 Twente",
+            "1 Dec 2024 Twente 3:2 GAE"
+          ],
+          "external_model": {
+            "home": 23,
+            "draw": 22,
+            "away": 55
+          },
+          "context": "Twente advantage in form; last five H2H four over 2.5. Provider quotes 1.57 away but bookmaker not named, not verified bookmaker quote."
         }
       },
       "market_analysis": {},
       "candidates": [],
       "open_items": [
-        "Verify last five all competitions for both teams, venue splits, H2H, xG/xGA, absences, odds, independent assessment"
+        "Confirm five dated results from all competitions including cup and European fixtures",
+        "Confirm venue samples and H2H",
+        "Verify official absences, referee and rest",
+        "Complete independent assessments 1/X/2/3+/GG and verify prices"
       ]
     },
     "2026-12-06-ado-den-haag-excelsior": {
@@ -1636,7 +1671,8 @@
       "start_utc": "2026-12-06T15:45:00.000Z",
       "sources": [
         "https://www.livescore.mobi/football/2026-12-06/?tz=1",
-        "https://fairxg.com/sport/football"
+        "https://fairxg.com/sport/football",
+        "https://previaxi.com/en/ado-den-haag-vs-excelsior-preview-2026-12-06/"
       ],
       "status": "partial",
       "findings": {
@@ -1652,12 +1688,44 @@
           "source": "https://fairxg.com/sport/football",
           "data_up_to": "2026-12-04",
           "note": "Model only; not independently calibrated or bookmaker prices."
+        },
+        "preliminary": {
+          "form_unreconciled": {
+            "home": [
+              "29 Nov H Utrecht 3:4",
+              "22 Nov A Ajax 0:3",
+              "7 Nov H Sparta 3:1",
+              "1 Nov A PEC Zwolle 0:1",
+              "24 Oct H Heerenveen 2:3"
+            ],
+            "away": [
+              "28 Nov H Telstar 1:0",
+              "21 Nov A Feyenoord 3:2",
+              "7 Nov H Go Ahead 0:1",
+              "1 Nov H Twente 0:9",
+              "25 Oct A Fortuna 0:1"
+            ]
+          },
+          "external_model": {
+            "home": 39,
+            "draw": 26,
+            "away": 35,
+            "over25": 72,
+            "btts": 62,
+            "xg_home": 1.53,
+            "xg_away": 1.43,
+            "confidence": "low"
+          },
+          "context": "Over 2.5 in seven of eight ADO home and Excelsior away games according to provider. ADO conceded 17 consecutive matches; Excelsior unbeaten last six H2H. L. Reischl injured, P. Mulder and R. Meissen doubtful, not club-confirmed. Verify competitions and cup inclusion."
         }
       },
       "market_analysis": {},
       "candidates": [],
       "open_items": [
-        "Verify last five all competitions for both teams, venue splits, H2H, xG/xGA, absences, odds, independent assessment"
+        "Confirm five dated results from all competitions including cup and European fixtures",
+        "Confirm venue samples and H2H",
+        "Verify official absences, referee and rest",
+        "Complete independent assessments 1/X/2/3+/GG and verify prices"
       ]
     },
     "2026-12-06-radomiak-radom-rakow-czestochowa": {
@@ -1668,7 +1736,10 @@
       "start_utc": "2026-12-06T11:15:00.000Z",
       "sources": [
         "https://www.livescore.mobi/football/2026-12-06/?tz=1",
-        "https://fairxg.com/sport/football"
+        "https://fairxg.com/sport/football",
+        "https://statsfera.com.tr/en/matches/2026-12-06/polonya",
+        "https://ekstraklasa.org/kalendarz/?day=2026-12-06&entry=match-c596503a-ca6c-4488-ad4b-43e5cf9c0280&month=12&year=2026",
+        "https://mail.worldsoccerdata.com/stats/poland/ekstraklasa/season-predictor/2026"
       ],
       "status": "partial",
       "findings": {
@@ -1684,12 +1755,40 @@
           "source": "https://fairxg.com/sport/football",
           "data_up_to": "2026-12-04",
           "note": "Model only; not independently calibrated or bookmaker prices."
+        },
+        "preliminary": {
+          "recent5_outcomes": {
+            "home": "LDWWL",
+            "away": "LLWWW"
+          },
+          "last10": {
+            "home": {
+              "gf": 1.3,
+              "ga": 2
+            },
+            "away": {
+              "gf": 2,
+              "ga": 2
+            }
+          },
+          "external_model": {
+            "source": "World Soccer Data",
+            "home": 38.1,
+            "draw": 23.3,
+            "away": 38.6,
+            "xg_home": 1.61,
+            "xg_away": 1.62
+          },
+          "context": "Both defenses conceding two per game in reported sample; evenly matched external model; verify results across competitions."
         }
       },
       "market_analysis": {},
       "candidates": [],
       "open_items": [
-        "Verify last five all competitions for both teams, venue splits, H2H, xG/xGA, absences, odds, independent assessment"
+        "Confirm five dated results from all competitions including cup and European fixtures",
+        "Confirm venue samples and H2H",
+        "Verify official absences, referee and rest",
+        "Complete independent assessments 1/X/2/3+/GG and verify prices"
       ]
     },
     "2026-12-06-pogon-szczecin-gornik-zabrze": {
@@ -1700,7 +1799,10 @@
       "start_utc": "2026-12-06T13:45:00.000Z",
       "sources": [
         "https://www.livescore.mobi/football/2026-12-06/?tz=1",
-        "https://fairxg.com/sport/football"
+        "https://fairxg.com/sport/football",
+        "https://statsfera.com.tr/en/matches/2026-12-06/polonya",
+        "https://ekstraklasa.org/kalendarz/?day=2026-12-06&entry=match-c596503a-ca6c-4488-ad4b-43e5cf9c0280&month=12&year=2026",
+        "https://mail.worldsoccerdata.com/stats/poland/ekstraklasa/season-predictor/2026"
       ],
       "status": "partial",
       "findings": {
@@ -1716,12 +1818,40 @@
           "source": "https://fairxg.com/sport/football",
           "data_up_to": "2026-12-04",
           "note": "Model only; not independently calibrated or bookmaker prices."
+        },
+        "preliminary": {
+          "recent5_outcomes": {
+            "home": "WLWLL",
+            "away": "WLWDD"
+          },
+          "last10": {
+            "home": {
+              "gf": 1.8,
+              "ga": 1.5
+            },
+            "away": {
+              "gf": 1,
+              "ga": 1
+            }
+          },
+          "external_model": {
+            "source": "World Soccer Data",
+            "home": 34.3,
+            "draw": 26.7,
+            "away": 39,
+            "xg_home": 1.22,
+            "xg_away": 1.32
+          },
+          "context": "Gornik stronger defensive record; verify inconsistent recent form between providers."
         }
       },
       "market_analysis": {},
       "candidates": [],
       "open_items": [
-        "Verify last five all competitions for both teams, venue splits, H2H, xG/xGA, absences, odds, independent assessment"
+        "Confirm five dated results from all competitions including cup and European fixtures",
+        "Confirm venue samples and H2H",
+        "Verify official absences, referee and rest",
+        "Complete independent assessments 1/X/2/3+/GG and verify prices"
       ]
     },
     "2026-12-06-piast-gliwice-jagiellonia-bialystok": {
@@ -1732,7 +1862,10 @@
       "start_utc": "2026-12-06T16:30:00.000Z",
       "sources": [
         "https://www.livescore.mobi/football/2026-12-06/?tz=1",
-        "https://fairxg.com/sport/football"
+        "https://fairxg.com/sport/football",
+        "https://statsfera.com.tr/en/matches/2026-12-06/polonya",
+        "https://ekstraklasa.org/kalendarz/?day=2026-12-06&entry=match-c596503a-ca6c-4488-ad4b-43e5cf9c0280&month=12&year=2026",
+        "https://mail.worldsoccerdata.com/stats/poland/ekstraklasa/season-predictor/2026"
       ],
       "status": "partial",
       "findings": {
@@ -1748,12 +1881,40 @@
           "source": "https://fairxg.com/sport/football",
           "data_up_to": "2026-12-04",
           "note": "Model only; not independently calibrated or bookmaker prices."
+        },
+        "preliminary": {
+          "recent5_outcomes": {
+            "home": "WWDDD",
+            "away": "WWDLW"
+          },
+          "last10": {
+            "home": {
+              "gf": 1.5,
+              "ga": 0.8
+            },
+            "away": {
+              "gf": 1.8,
+              "ga": 1
+            }
+          },
+          "external_model": {
+            "source": "World Soccer Data",
+            "home": 50.7,
+            "draw": 21.1,
+            "away": 28.1,
+            "xg_home": 2.08,
+            "xg_away": 1.52
+          },
+          "context": "Both recent defenses relatively strong; model favors home but cross-provider estimates differ."
         }
       },
       "market_analysis": {},
       "candidates": [],
       "open_items": [
-        "Verify last five all competitions for both teams, venue splits, H2H, xG/xGA, absences, odds, independent assessment"
+        "Confirm five dated results from all competitions including cup and European fixtures",
+        "Confirm venue samples and H2H",
+        "Verify official absences, referee and rest",
+        "Complete independent assessments 1/X/2/3+/GG and verify prices"
       ]
     },
     "2026-12-06-dac-dunajska-streda-skalica": {
@@ -1763,14 +1924,53 @@
       "away": "Skalica",
       "start_utc": "2026-12-06T14:30:00.000Z",
       "sources": [
-        "https://www.livescore.mobi/football/2026-12-06/?tz=1"
+        "https://www.livescore.mobi/football/2026-12-06/?tz=1",
+        "https://www.eurofotbal.cz/nike-liga/2026-2027/preview/dac-dunajska-streda-mfk-skalica-1080251/",
+        "https://goalsignal.com/int/matches/dac-1904-dunajska-streda-vs-skalica?game=49493aaf-eca6-4fc9-99d6-49eddcaa6e8d"
       ],
-      "status": "pending",
-      "findings": {},
+      "status": "partial",
+      "findings": {
+        "preliminary": {
+          "form_unreconciled": {
+            "home": [
+              "28 Nov A Podbrezova 1:1 league",
+              "22 Nov H Komarno 3:0 league",
+              "7 Nov H Kosice 3:2 league",
+              "1 Nov A Banska Bystrica 2:0 league",
+              "28 Oct A Kosice 1:0 league"
+            ],
+            "away": [
+              "29 Nov H Michalovce 0:0 league",
+              "22 Nov A Kosice 1:1 league",
+              "7 Nov H Zilina 2:4 league",
+              "4 Nov A Boleraz 3:1 cup",
+              "1 Nov A Ruzomberok 0:1 league"
+            ]
+          },
+          "h2h": [
+            "30 Aug 2026 Skalica 1:6 DAC",
+            "21 Feb 2026 DAC 3:2 Skalica",
+            "5 Oct 2025 Skalica 1:1 DAC",
+            "8 Feb 2025 DAC 3:1 Skalica",
+            "21 Sep 2024 Skalica 1:3 DAC"
+          ],
+          "observed_bookmaker_quote": {
+            "bookmaker": "Tipsport",
+            "market": "1X2",
+            "home": 1.3,
+            "draw": 5.29,
+            "away": 7.7
+          },
+          "context": "DAC top 42 points, 46:10 after 16, undefeated. Skalica 10th. DAC league sample potentially excludes Rapid Wien match, must reconcile all competitions; home win price from Eurofotbal Tipsport feed."
+        }
+      },
       "market_analysis": {},
       "candidates": [],
       "open_items": [
-        "Verify last five all competitions for both teams, venue splits, H2H, xG/xGA, absences, odds, independent assessment"
+        "Confirm five dated results from all competitions including cup and European fixtures",
+        "Confirm venue samples and H2H",
+        "Verify official absences, referee and rest",
+        "Complete independent assessments 1/X/2/3+/GG and verify prices"
       ]
     },
     "2026-12-06-fc-kosice-zeleziarne-podbrezova": {
@@ -1780,14 +1980,40 @@
       "away": "Zeleziarne Podbrezova",
       "start_utc": "2026-12-06T17:00:00.000Z",
       "sources": [
-        "https://www.livescore.mobi/football/2026-12-06/?tz=1"
+        "https://www.livescore.mobi/football/2026-12-06/?tz=1",
+        "https://pitchsidelab.com/football/slovakia-super-liga/fk-kosice-vs-podbrezova-2026-12-06/",
+        "https://propsytypera.pl/en/match/1551613-fk-kosice-podbrezova",
+        "https://www.fkzp.sk/article/637-PREVIEW-V-Kosiciach-odohrame-velmi-dolezity-zapas-v-boji-o-prvu-sestku"
       ],
-      "status": "pending",
-      "findings": {},
+      "status": "partial",
+      "findings": {
+        "preliminary": {
+          "external_model": {
+            "source": "Pitchside Lab",
+            "home": 42,
+            "draw": 22,
+            "away": 36
+          },
+          "last10": {
+            "home": {
+              "gf": 1.6,
+              "ga": 1.7
+            },
+            "away": {
+              "gf": 1.6,
+              "ga": 1.5
+            }
+          },
+          "context": "6th 19 pts versus 5th 22 pts; direct fight for top six per away club. Last H2H 2:2 Aug29, Podbrezova unbeaten last five meetings. Form, venue splits, absences and prices pending."
+        }
+      },
       "market_analysis": {},
       "candidates": [],
       "open_items": [
-        "Verify last five all competitions for both teams, venue splits, H2H, xG/xGA, absences, odds, independent assessment"
+        "Confirm five dated results from all competitions including cup and European fixtures",
+        "Confirm venue samples and H2H",
+        "Verify official absences, referee and rest",
+        "Complete independent assessments 1/X/2/3+/GG and verify prices"
       ]
     },
     "2026-12-06-macva-sabac-radnik-surdulica": {
@@ -1797,14 +2023,37 @@
       "away": "Radnik Surdulica",
       "start_utc": "2026-12-06T14:00:00.000Z",
       "sources": [
-        "https://www.livescore.mobi/football/2026-12-06/?tz=1"
+        "https://www.livescore.mobi/football/2026-12-06/?tz=1",
+        "https://statsfera.com.tr/en/matches/2026-12-06/sirbistan",
+        "https://www.superliga.rs/sezona/raspored-i-rezultati/"
       ],
-      "status": "pending",
-      "findings": {},
+      "status": "partial",
+      "findings": {
+        "preliminary": {
+          "recent5_outcomes": {
+            "home": "LLLWL",
+            "away": "WLLWW"
+          },
+          "last10": {
+            "home": {
+              "gf": 1.2,
+              "ga": 2.1
+            },
+            "away": {
+              "gf": 1.5,
+              "ga": 1.3
+            }
+          },
+          "context": "Official league latest league fixtures: Macva lost 1:2 IMT 27 Nov, Radnik lost 1:2 Vojvodina 28 Nov. Aggregate form may include cup; reconcile."
+        }
+      },
       "market_analysis": {},
       "candidates": [],
       "open_items": [
-        "Verify last five all competitions for both teams, venue splits, H2H, xG/xGA, absences, odds, independent assessment"
+        "Confirm five dated results from all competitions including cup and European fixtures",
+        "Confirm venue samples and H2H",
+        "Verify official absences, referee and rest",
+        "Complete independent assessments 1/X/2/3+/GG and verify prices"
       ]
     },
     "2026-12-06-mladost-lucani-zemun": {
@@ -1814,14 +2063,37 @@
       "away": "Zemun",
       "start_utc": "2026-12-06T14:00:00.000Z",
       "sources": [
-        "https://www.livescore.mobi/football/2026-12-06/?tz=1"
+        "https://www.livescore.mobi/football/2026-12-06/?tz=1",
+        "https://statsfera.com.tr/en/matches/2026-12-06/sirbistan",
+        "https://www.superliga.rs/sezona/raspored-i-rezultati/"
       ],
-      "status": "pending",
-      "findings": {},
+      "status": "partial",
+      "findings": {
+        "preliminary": {
+          "recent5_outcomes": {
+            "home": "LLLLD",
+            "away": "LLWDL"
+          },
+          "last10": {
+            "home": {
+              "gf": 0.6,
+              "ga": 2.3
+            },
+            "away": {
+              "gf": 0.7,
+              "ga": 1.8
+            }
+          },
+          "context": "Official last league fixtures Mladost lost 1:3 Cukaricki 28 Nov, Zemun lost 1:4 Radnicki 1923 30 Nov. Both poor scoring; verify venue and cup form."
+        }
+      },
       "market_analysis": {},
       "candidates": [],
       "open_items": [
-        "Verify last five all competitions for both teams, venue splits, H2H, xG/xGA, absences, odds, independent assessment"
+        "Confirm five dated results from all competitions including cup and European fixtures",
+        "Confirm venue samples and H2H",
+        "Verify official absences, referee and rest",
+        "Complete independent assessments 1/X/2/3+/GG and verify prices"
       ]
     },
     "2026-12-06-vojvodina-novi-pazar": {
@@ -1831,14 +2103,37 @@
       "away": "Novi Pazar",
       "start_utc": "2026-12-06T16:00:00.000Z",
       "sources": [
-        "https://www.livescore.mobi/football/2026-12-06/?tz=1"
+        "https://www.livescore.mobi/football/2026-12-06/?tz=1",
+        "https://statsfera.com.tr/en/matches/2026-12-06/sirbistan",
+        "https://www.superliga.rs/sezona/raspored-i-rezultati/"
       ],
-      "status": "pending",
-      "findings": {},
+      "status": "partial",
+      "findings": {
+        "preliminary": {
+          "recent5_outcomes": {
+            "home": "WWLWL",
+            "away": "WLWDW"
+          },
+          "last10": {
+            "home": {
+              "gf": 2,
+              "ga": 0.9
+            },
+            "away": {
+              "gf": 1.3,
+              "ga": 0.9
+            }
+          },
+          "context": "Official last league fixtures Vojvodina beat Radnik 2:1 Nov28, Novi Pazar lost 0:3 Crvena zvezda Nov29. Verify cup games and outcome order."
+        }
+      },
       "market_analysis": {},
       "candidates": [],
       "open_items": [
-        "Verify last five all competitions for both teams, venue splits, H2H, xG/xGA, absences, odds, independent assessment"
+        "Confirm five dated results from all competitions including cup and European fixtures",
+        "Confirm venue samples and H2H",
+        "Verify official absences, referee and rest",
+        "Complete independent assessments 1/X/2/3+/GG and verify prices"
       ]
     }
   },
@@ -1849,9 +2144,5 @@
     "B": {
       "status": "not_published"
     }
-  },
-  "lease": {
-    "id": "manual-chat-20261206-0947-1796546912697",
-    "expires_at_utc": "2026-12-06T09:25:57.608Z"
   }
 }
