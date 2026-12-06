@@ -1,8 +1,8 @@
 {
   "date": "2026-12-06",
-  "updated_at_utc": "2026-12-06T11:28:11.254Z",
-  "phase": "research",
-  "next_step": "Confirm top four candidate team news, exact forms, H2H and source quotes; approve only validated combination",
+  "updated_at_utc": "2026-12-06T11:34:17.291Z",
+  "phase": "published_main_verified",
+  "next_step": "Inspection only: verify public propagation and live state after kickoff, settlement/archive after matches. No repeat selection.",
   "league_coverage": {
     "eng.1": {
       "count": 3,
@@ -5523,7 +5523,8 @@
       "candidates": [],
       "open_items": [
         "Complete or reconcile latest five all-competition results and venues; relevant H2H/venue splits; official absences; named odds and independent market assessment"
-      ]
+      ],
+      "publication_status": "selected_published"
     },
     "2026-12-06-getafe-valencia": {
       "fixture_id": "2026-12-06-getafe-valencia",
@@ -11867,7 +11868,8 @@
         "Verify last five relevant home/away and H2H",
         "Check official availability, rest and referee",
         "Independent assessment of all five markets and exact verified price"
-      ]
+      ],
+      "publication_status": "selected_published"
     },
     "2026-12-06-ac-milan-parma": {
       "fixture_id": "2026-12-06-ac-milan-parma",
@@ -12528,7 +12530,8 @@
         "Verify last five relevant home/away and H2H",
         "Check official availability, rest and referee",
         "Independent assessment of all five markets and exact verified price"
-      ]
+      ],
+      "publication_status": "selected_published"
     },
     "2026-12-06-troyes-lyon": {
       "fixture_id": "2026-12-06-troyes-lyon",
@@ -20634,7 +20637,8 @@
         "Verify last five relevant home/away and H2H",
         "Check official availability, rest and referee",
         "Independent assessment of all five markets and exact verified price"
-      ]
+      ],
+      "publication_status": "selected_published"
     },
     "2026-12-06-go-ahead-eagles-fc-twente": {
       "fixture_id": "2026-12-06-go-ahead-eagles-fc-twente",
@@ -31159,15 +31163,56 @@
   },
   "publication": {
     "A": {
-      "status": "not_published"
+      "status": "published_main_verified",
+      "stake": 19.64,
+      "combined_odds": 2.2192,
+      "approval_commit": "002aa61df4be128007f9185d7ca857b8866201d8"
     },
     "B": {
-      "status": "not_published"
-    }
-  },
-  "lease": {
-    "id": "manual-resume-20261206-1223-1796556256206",
-    "expires_at_utc": "2026-12-06T11:58:11.254Z"
+      "status": "published_main_verified",
+      "stake": 7.55,
+      "combined_odds": 2.0898,
+      "approval_commit": "bec62a497288d6010cd9fae8e5e09b7318a9473e"
+    },
+    "verified_at_utc": "2026-12-06T11:34:17.291Z",
+    "main_data_sha": "10064e4a4869a69629c627344c5319a35fb2c8a8",
+    "bank_before": 320.07,
+    "daily_stake": 27.19,
+    "bank_after_stakes": 292.88,
+    "reserved_nba_c_budget": 4.81,
+    "main_live_mapping_verified": 4,
+    "public_data_both_verified": true,
+    "public_live_mapping_verified": true,
+    "public_checks": {
+      "https://shikithe.github.io/Memara-tip/?check=20261206T1134": {
+        "hasAjax": false,
+        "hasJuventus": false,
+        "hasDate": false
+      },
+      "https://shikithe.github.io/Memara-tip/data.json?check=20261206T1134": {
+        "date": "2026-12-06",
+        "tickets": [
+          "B",
+          "A"
+        ],
+        "bank": 292.88,
+        "form": true
+      },
+      "https://shikithe.github.io/Memara-tip/live-scores.json?check=20261206T1134": {
+        "date": "2026-12-06",
+        "matches": [
+          "2026-12-06-ajax-fc-utrecht",
+          "2026-12-06-ac-milan-parma",
+          "2026-12-06-juventus-udinese",
+          "2026-12-06-athletic-club-real-madrid"
+        ]
+      }
+    },
+    "limitations": [
+      "Main live state scheduled; actual minute, final settlement and archive for today's tickets cannot yet be tested.",
+      "All 32 fixture pages rechecked; 29 fixtures with full five-result parse for both sides; selected four have full form and absence lists; remaining fixtures not fully independently researched. Candidate comparison limited to available named quotes and estimated probability >=50%; not all valid combinations assessed.",
+      "Publicly displayed bookmaker prices not direct bookmaker feed; estimated combined probabilities below break-even."
+    ]
   },
   "final_comparison": {
     "method": "All candidate combinations with named public odds re-read, probability >=50%, different matches, odds product 2–3. Score joint p + 2 points per imported complete-evidence match, small imbalance penalty; candidates require final team news and form verification.",
