@@ -1,8 +1,8 @@
 {
   "date": "2026-12-06",
-  "updated_at_utc": "2026-12-06T11:26:55.272Z",
+  "updated_at_utc": "2026-12-06T11:28:11.254Z",
   "phase": "research",
-  "next_step": "Compare verified candidate markets; supplement remaining gaps with direct source checks and explicit independent estimates.",
+  "next_step": "Confirm top four candidate team news, exact forms, H2H and source quotes; approve only validated combination",
   "league_coverage": {
     "eng.1": {
       "count": 3,
@@ -1351,9 +1351,102 @@
               "no_goal": 0
             }
           }
+        },
+        "independent_model": {
+          "lambda_home": 1.313,
+          "lambda_away": 1.273,
+          "method": "Independent Poisson from last-five all-competition and available up-to-five venue samples with 3-match priors 1.5 home/1.2 away. 55% general form, 45% venue; 30% observed advanced xG when available. Final 55% earlier documented subjective analysis, 45% independent model; else independent only. No calibration guarantee.",
+          "checked_at_utc": "2026-12-06T11:28:11.254Z"
         }
       },
-      "market_analysis": {},
+      "market_analysis": {
+        "1": {
+          "independent_poisson_pct": 37.7,
+          "earlier_analyst_pct": 38,
+          "final_probability_pct": 37.9,
+          "fairxg_probability_pct": 42,
+          "argument_for": [
+            "Everton kod kuće: 8 datih i 5 primljenih u 5; gost bez pobjede u 5/5."
+          ],
+          "argument_against": [
+            "Fulham na strani: 5 datih i 5 primljenih u 5; domaćin bez pobjede u 3/5."
+          ],
+          "risk": "Model malog uzorka, raniji subjektivni pregled nije nova nezavisna potvrda; provjeriti izostanke i cijenu.",
+          "quote": {
+            "bookmaker": "bet-at-home",
+            "odd": 2.45,
+            "source": "https://tipsterarea.com/match/everton-fulham-premier-league-england-958785"
+          }
+        },
+        "2": {
+          "independent_poisson_pct": 35.8,
+          "earlier_analyst_pct": 28.999999999999996,
+          "final_probability_pct": 32.1,
+          "fairxg_probability_pct": 31,
+          "argument_for": [
+            "Fulham na strani: 5 datih i 5 primljenih u 5; domaćin bez pobjede u 3/5."
+          ],
+          "argument_against": [
+            "Everton kod kuće: 8 datih i 5 primljenih u 5; gost bez pobjede u 5/5."
+          ],
+          "risk": "Model malog uzorka, raniji subjektivni pregled nije nova nezavisna potvrda; provjeriti izostanke i cijenu.",
+          "quote": {
+            "bookmaker": "1xbet",
+            "odd": 3.23,
+            "source": "https://tipsterarea.com/match/everton-fulham-premier-league-england-958785"
+          }
+        },
+        "X": {
+          "independent_poisson_pct": 26.5,
+          "earlier_analyst_pct": 33,
+          "final_probability_pct": 30.1,
+          "fairxg_probability_pct": 28.000000000000004,
+          "argument_for": [
+            "Remiji u posljednjih pet: Everton 1, Fulham 4. Zadržavanje egal rezultata traži da favorizovana strana ne realizuje prednost."
+          ],
+          "argument_against": [
+            "Utakmice sa pobjednikom u posljednjih pet: Everton 4, Fulham 1; prvi gol otvara prostor za različite planove igre."
+          ],
+          "risk": "Model malog uzorka, raniji subjektivni pregled nije nova nezavisna potvrda; provjeriti izostanke i cijenu.",
+          "quote": {
+            "bookmaker": "1xbet",
+            "odd": 3.39,
+            "source": "https://tipsterarea.com/match/everton-fulham-premier-league-england-958785"
+          }
+        },
+        "3+": {
+          "independent_poisson_pct": 47.8,
+          "earlier_analyst_pct": 44,
+          "final_probability_pct": 45.7,
+          "fairxg_probability_pct": 44,
+          "argument_for": [
+            "Najmanje tri gola u zadnjih pet: Everton 3/5, Fulham 1/5."
+          ],
+          "argument_against": [
+            "Do dva gola, domaći/gostujući uzorak: 3/5 i 4/5. Za 3+ poslije ranog vođstva još trebaju dva gola."
+          ],
+          "risk": "Model malog uzorka, raniji subjektivni pregled nije nova nezavisna potvrda; provjeriti izostanke i cijenu.",
+          "quote": {
+            "bookmaker": "1xbet",
+            "odd": 2.05,
+            "source": "https://tipsterarea.com/match/everton-fulham-premier-league-england-958785"
+          }
+        },
+        "GG": {
+          "independent_poisson_pct": 52.6,
+          "earlier_analyst_pct": 48,
+          "final_probability_pct": 50.1,
+          "fairxg_probability_pct": 50,
+          "argument_for": [
+            "Oba su postigla gol u 3/5 posljednjih utakmica domaćina i 5/5 gosta."
+          ],
+          "argument_against": [
+            "Bar jedna ekipa nije dala gol u 2/5 na domaćem terenu i 1/5 na gostujućem."
+          ],
+          "risk": "Model malog uzorka, raniji subjektivni pregled nije nova nezavisna potvrda; provjeriti izostanke i cijenu.",
+          "quote": null
+        }
+      },
       "candidates": [],
       "open_items": [
         "Complete all-competition form dates and venues (league-only if marked), last five venue splits and H2H, referee, market prices and independent estimates; confirm lineup when available"
@@ -2280,9 +2373,86 @@
               "no_goal": 1
             }
           }
+        },
+        "independent_model": {
+          "lambda_home": 1.376,
+          "lambda_away": 1.17,
+          "method": "Independent Poisson from last-five all-competition and available up-to-five venue samples with 3-match priors 1.5 home/1.2 away. 55% general form, 45% venue; 30% observed advanced xG when available. Final 55% earlier documented subjective analysis, 45% independent model; else independent only. No calibration guarantee.",
+          "checked_at_utc": "2026-12-06T11:28:11.254Z"
         }
       },
-      "market_analysis": {},
+      "market_analysis": {
+        "1": {
+          "independent_poisson_pct": 41.6,
+          "earlier_analyst_pct": 56.00000000000001,
+          "final_probability_pct": 49.5,
+          "fairxg_probability_pct": 56.00000000000001,
+          "argument_for": [
+            "Newcastle kod kuće: 6 datih i 6 primljenih u 5; gost bez pobjede u 4/5."
+          ],
+          "argument_against": [
+            "Sunderland na strani: 3 datih i 6 primljenih u 4; domaćin bez pobjede u 3/5."
+          ],
+          "risk": "Model malog uzorka, raniji subjektivni pregled nije nova nezavisna potvrda; provjeriti izostanke i cijenu.",
+          "quote": null
+        },
+        "2": {
+          "independent_poisson_pct": 31.9,
+          "earlier_analyst_pct": 18,
+          "final_probability_pct": 24.2,
+          "fairxg_probability_pct": 20,
+          "argument_for": [
+            "Sunderland na strani: 3 datih i 6 primljenih u 4; domaćin bez pobjede u 3/5."
+          ],
+          "argument_against": [
+            "Newcastle kod kuće: 6 datih i 6 primljenih u 5; gost bez pobjede u 4/5."
+          ],
+          "risk": "Model malog uzorka, raniji subjektivni pregled nije nova nezavisna potvrda; provjeriti izostanke i cijenu.",
+          "quote": null
+        },
+        "X": {
+          "independent_poisson_pct": 26.5,
+          "earlier_analyst_pct": 26,
+          "final_probability_pct": 26.2,
+          "fairxg_probability_pct": 24,
+          "argument_for": [
+            "Remiji u posljednjih pet: Newcastle 2, Sunderland 2. Zadržavanje egal rezultata traži da favorizovana strana ne realizuje prednost."
+          ],
+          "argument_against": [
+            "Utakmice sa pobjednikom u posljednjih pet: Newcastle 3, Sunderland 3; prvi gol otvara prostor za različite planove igre."
+          ],
+          "risk": "Model malog uzorka, raniji subjektivni pregled nije nova nezavisna potvrda; provjeriti izostanke i cijenu.",
+          "quote": null
+        },
+        "3+": {
+          "independent_poisson_pct": 46.8,
+          "earlier_analyst_pct": 50,
+          "final_probability_pct": 48.6,
+          "fairxg_probability_pct": 49,
+          "argument_for": [
+            "Najmanje tri gola u zadnjih pet: Newcastle 2/5, Sunderland 1/5."
+          ],
+          "argument_against": [
+            "Do dva gola, domaći/gostujući uzorak: 2/5 i 2/4. Za 3+ poslije ranog vođstva još trebaju dva gola."
+          ],
+          "risk": "Model malog uzorka, raniji subjektivni pregled nije nova nezavisna potvrda; provjeriti izostanke i cijenu.",
+          "quote": null
+        },
+        "GG": {
+          "independent_poisson_pct": 51.5,
+          "earlier_analyst_pct": 51,
+          "final_probability_pct": 51.2,
+          "fairxg_probability_pct": 52,
+          "argument_for": [
+            "Oba su postigla gol u 3/5 posljednjih utakmica domaćina i 2/5 gosta."
+          ],
+          "argument_against": [
+            "Bar jedna ekipa nije dala gol u 2/5 na domaćem terenu i 1/4 na gostujućem."
+          ],
+          "risk": "Model malog uzorka, raniji subjektivni pregled nije nova nezavisna potvrda; provjeriti izostanke i cijenu.",
+          "quote": null
+        }
+      },
       "candidates": [],
       "open_items": [
         "Complete all-competition form dates and venues (league-only if marked), last five venue splits and H2H, referee, market prices and independent estimates; confirm lineup when available"
@@ -3214,9 +3384,86 @@
               "no_goal": 0
             }
           }
+        },
+        "independent_model": {
+          "lambda_home": 1.411,
+          "lambda_away": 1.17,
+          "method": "Independent Poisson from last-five all-competition and available up-to-five venue samples with 3-match priors 1.5 home/1.2 away. 55% general form, 45% venue; 30% observed advanced xG when available. Final 55% earlier documented subjective analysis, 45% independent model; else independent only. No calibration guarantee.",
+          "checked_at_utc": "2026-12-06T11:28:11.254Z"
         }
       },
-      "market_analysis": {},
+      "market_analysis": {
+        "1": {
+          "independent_poisson_pct": 42.5,
+          "earlier_analyst_pct": 25,
+          "final_probability_pct": 32.9,
+          "fairxg_probability_pct": 23,
+          "argument_for": [
+            "Tottenham kod kuće: 10 datih i 5 primljenih u 5; gost bez pobjede u 4/5."
+          ],
+          "argument_against": [
+            "Arsenal na strani: 9 datih i 7 primljenih u 6; domaćin bez pobjede u 2/5."
+          ],
+          "risk": "Model malog uzorka, raniji subjektivni pregled nije nova nezavisna potvrda; provjeriti izostanke i cijenu.",
+          "quote": null
+        },
+        "2": {
+          "independent_poisson_pct": 31.2,
+          "earlier_analyst_pct": 46,
+          "final_probability_pct": 39.3,
+          "fairxg_probability_pct": 50,
+          "argument_for": [
+            "Arsenal na strani: 9 datih i 7 primljenih u 6; domaćin bez pobjede u 2/5."
+          ],
+          "argument_against": [
+            "Tottenham kod kuće: 10 datih i 5 primljenih u 5; gost bez pobjede u 4/5."
+          ],
+          "risk": "Model malog uzorka, raniji subjektivni pregled nije nova nezavisna potvrda; provjeriti izostanke i cijenu.",
+          "quote": null
+        },
+        "X": {
+          "independent_poisson_pct": 26.3,
+          "earlier_analyst_pct": 28.999999999999996,
+          "final_probability_pct": 27.8,
+          "fairxg_probability_pct": 26,
+          "argument_for": [
+            "Remiji u posljednjih pet: Tottenham 1, Arsenal 4. Zadržavanje egal rezultata traži da favorizovana strana ne realizuje prednost."
+          ],
+          "argument_against": [
+            "Utakmice sa pobjednikom u posljednjih pet: Tottenham 4, Arsenal 1; prvi gol otvara prostor za različite planove igre."
+          ],
+          "risk": "Model malog uzorka, raniji subjektivni pregled nije nova nezavisna potvrda; provjeriti izostanke i cijenu.",
+          "quote": null
+        },
+        "3+": {
+          "independent_poisson_pct": 47.7,
+          "earlier_analyst_pct": 46,
+          "final_probability_pct": 46.8,
+          "fairxg_probability_pct": 41,
+          "argument_for": [
+            "Najmanje tri gola u zadnjih pet: Tottenham 0/5, Arsenal 2/5."
+          ],
+          "argument_against": [
+            "Do dva gola, domaći/gostujući uzorak: 3/5 i 3/6. Za 3+ poslije ranog vođstva još trebaju dva gola."
+          ],
+          "risk": "Model malog uzorka, raniji subjektivni pregled nije nova nezavisna potvrda; provjeriti izostanke i cijenu.",
+          "quote": null
+        },
+        "GG": {
+          "independent_poisson_pct": 52.1,
+          "earlier_analyst_pct": 48,
+          "final_probability_pct": 49.9,
+          "fairxg_probability_pct": 47,
+          "argument_for": [
+            "Oba su postigla gol u 1/5 posljednjih utakmica domaćina i 4/5 gosta."
+          ],
+          "argument_against": [
+            "Bar jedna ekipa nije dala gol u 2/5 na domaćem terenu i 1/6 na gostujućem."
+          ],
+          "risk": "Model malog uzorka, raniji subjektivni pregled nije nova nezavisna potvrda; provjeriti izostanke i cijenu.",
+          "quote": null
+        }
+      },
       "candidates": [],
       "open_items": [
         "Complete all-competition form dates and venues (league-only if marked), last five venue splits and H2H, referee, market prices and independent estimates; confirm lineup when available"
@@ -4057,9 +4304,86 @@
               "no_goal": 1
             }
           }
+        },
+        "independent_model": {
+          "lambda_home": 1.491,
+          "lambda_away": 1.216,
+          "method": "Independent Poisson from last-five all-competition and available up-to-five venue samples with 3-match priors 1.5 home/1.2 away. 55% general form, 45% venue; 30% observed advanced xG when available. Final 55% earlier documented subjective analysis, 45% independent model; else independent only. No calibration guarantee.",
+          "checked_at_utc": "2026-12-06T11:28:11.254Z"
         }
       },
-      "market_analysis": {},
+      "market_analysis": {
+        "1": {
+          "independent_poisson_pct": 43.6,
+          "earlier_analyst_pct": 50,
+          "final_probability_pct": 47.1,
+          "fairxg_probability_pct": 48,
+          "argument_for": [
+            "Osasuna kod kuće: 5 datih i 2 primljenih u 4; gost bez pobjede u 5/5."
+          ],
+          "argument_against": [
+            "Elche na strani: 10 datih i 5 primljenih u 5; domaćin bez pobjede u 3/5."
+          ],
+          "risk": "Model malog uzorka, raniji subjektivni pregled nije nova nezavisna potvrda; provjeriti izostanke i cijenu.",
+          "quote": null
+        },
+        "2": {
+          "independent_poisson_pct": 30.9,
+          "earlier_analyst_pct": 23,
+          "final_probability_pct": 26.6,
+          "fairxg_probability_pct": 25,
+          "argument_for": [
+            "Elche na strani: 10 datih i 5 primljenih u 5; domaćin bez pobjede u 3/5."
+          ],
+          "argument_against": [
+            "Osasuna kod kuće: 5 datih i 2 primljenih u 4; gost bez pobjede u 5/5."
+          ],
+          "risk": "Model malog uzorka, raniji subjektivni pregled nije nova nezavisna potvrda; provjeriti izostanke i cijenu.",
+          "quote": null
+        },
+        "X": {
+          "independent_poisson_pct": 25.5,
+          "earlier_analyst_pct": 27,
+          "final_probability_pct": 26.3,
+          "fairxg_probability_pct": 27,
+          "argument_for": [
+            "Remiji u posljednjih pet: Osasuna 2, Elche 2. Zadržavanje egal rezultata traži da favorizovana strana ne realizuje prednost."
+          ],
+          "argument_against": [
+            "Utakmice sa pobjednikom u posljednjih pet: Osasuna 3, Elche 3; prvi gol otvara prostor za različite planove igre."
+          ],
+          "risk": "Model malog uzorka, raniji subjektivni pregled nije nova nezavisna potvrda; provjeriti izostanke i cijenu.",
+          "quote": null
+        },
+        "3+": {
+          "independent_poisson_pct": 50.8,
+          "earlier_analyst_pct": 48,
+          "final_probability_pct": 49.3,
+          "fairxg_probability_pct": 49,
+          "argument_for": [
+            "Najmanje tri gola u zadnjih pet: Osasuna 2/5, Elche 2/5."
+          ],
+          "argument_against": [
+            "Do dva gola, domaći/gostujući uzorak: 4/4 i 2/5. Za 3+ poslije ranog vođstva još trebaju dva gola."
+          ],
+          "risk": "Model malog uzorka, raniji subjektivni pregled nije nova nezavisna potvrda; provjeriti izostanke i cijenu.",
+          "quote": null
+        },
+        "GG": {
+          "independent_poisson_pct": 54.5,
+          "earlier_analyst_pct": 51,
+          "final_probability_pct": 52.6,
+          "fairxg_probability_pct": 54,
+          "argument_for": [
+            "Oba su postigla gol u 3/5 posljednjih utakmica domaćina i 3/5 gosta."
+          ],
+          "argument_against": [
+            "Bar jedna ekipa nije dala gol u 2/4 na domaćem terenu i 2/5 na gostujućem."
+          ],
+          "risk": "Model malog uzorka, raniji subjektivni pregled nije nova nezavisna potvrda; provjeriti izostanke i cijenu.",
+          "quote": null
+        }
+      },
       "candidates": [],
       "open_items": [
         "Complete or reconcile latest five all-competition results and venues; relevant H2H/venue splits; official absences; named odds and independent market assessment"
@@ -5100,9 +5424,102 @@
               "no_goal": 0
             }
           }
+        },
+        "independent_model": {
+          "lambda_home": 1.431,
+          "lambda_away": 1.756,
+          "method": "Independent Poisson from last-five all-competition and available up-to-five venue samples with 3-match priors 1.5 home/1.2 away. 55% general form, 45% venue; 30% observed advanced xG when available. Final 55% earlier documented subjective analysis, 45% independent model; else independent only. No calibration guarantee.",
+          "checked_at_utc": "2026-12-06T11:28:11.254Z"
         }
       },
-      "market_analysis": {},
+      "market_analysis": {
+        "1": {
+          "independent_poisson_pct": 31.5,
+          "earlier_analyst_pct": 22,
+          "final_probability_pct": 26.3,
+          "fairxg_probability_pct": 17,
+          "argument_for": [
+            "Athletic Bilbao kod kuće: 6 datih i 2 primljenih u 3; gost bez pobjede u 1/5."
+          ],
+          "argument_against": [
+            "Real Madrid na strani: 15 datih i 3 primljenih u 5; domaćin bez pobjede u 2/5."
+          ],
+          "risk": "Model malog uzorka, raniji subjektivni pregled nije nova nezavisna potvrda; provjeriti izostanke i cijenu.",
+          "quote": {
+            "bookmaker": "unibet",
+            "odd": 5.75,
+            "source": "https://tipsterarea.com/match/athletic-bilbao-real-madrid-primera-division-spain-958789"
+          }
+        },
+        "2": {
+          "independent_poisson_pct": 45.3,
+          "earlier_analyst_pct": 57.99999999999999,
+          "final_probability_pct": 52.3,
+          "fairxg_probability_pct": 64,
+          "argument_for": [
+            "Real Madrid na strani: 15 datih i 3 primljenih u 5; domaćin bez pobjede u 2/5."
+          ],
+          "argument_against": [
+            "Athletic Bilbao kod kuće: 6 datih i 2 primljenih u 3; gost bez pobjede u 1/5."
+          ],
+          "risk": "Model malog uzorka, raniji subjektivni pregled nije nova nezavisna potvrda; provjeriti izostanke i cijenu.",
+          "quote": {
+            "bookmaker": "bwin",
+            "odd": 1.6,
+            "source": "https://tipsterarea.com/match/athletic-bilbao-real-madrid-primera-division-spain-958789"
+          }
+        },
+        "X": {
+          "independent_poisson_pct": 23.2,
+          "earlier_analyst_pct": 20,
+          "final_probability_pct": 21.4,
+          "fairxg_probability_pct": 19,
+          "argument_for": [
+            "Remiji u posljednjih pet: Athletic Bilbao 1, Real Madrid 0. Zadržavanje egal rezultata traži da favorizovana strana ne realizuje prednost."
+          ],
+          "argument_against": [
+            "Utakmice sa pobjednikom u posljednjih pet: Athletic Bilbao 4, Real Madrid 5; prvi gol otvara prostor za različite planove igre."
+          ],
+          "risk": "Model malog uzorka, raniji subjektivni pregled nije nova nezavisna potvrda; provjeriti izostanke i cijenu.",
+          "quote": {
+            "bookmaker": "1xbet",
+            "odd": 4.78,
+            "source": "https://tipsterarea.com/match/athletic-bilbao-real-madrid-primera-division-spain-958789"
+          }
+        },
+        "3+": {
+          "independent_poisson_pct": 61.7,
+          "earlier_analyst_pct": 61,
+          "final_probability_pct": 61.3,
+          "fairxg_probability_pct": 56.00000000000001,
+          "argument_for": [
+            "Najmanje tri gola u zadnjih pet: Athletic Bilbao 2/5, Real Madrid 5/5."
+          ],
+          "argument_against": [
+            "Do dva gola, domaći/gostujući uzorak: 1/3 i 0/5. Za 3+ poslije ranog vođstva još trebaju dva gola."
+          ],
+          "risk": "Model malog uzorka, raniji subjektivni pregled nije nova nezavisna potvrda; provjeriti izostanke i cijenu.",
+          "quote": {
+            "bookmaker": "bwin",
+            "odd": 1.46,
+            "source": "https://tipsterarea.com/match/athletic-bilbao-real-madrid-primera-division-spain-958789"
+          }
+        },
+        "GG": {
+          "independent_poisson_pct": 62.9,
+          "earlier_analyst_pct": 60,
+          "final_probability_pct": 61.3,
+          "fairxg_probability_pct": 56.00000000000001,
+          "argument_for": [
+            "Oba su postigla gol u 3/5 posljednjih utakmica domaćina i 3/5 gosta."
+          ],
+          "argument_against": [
+            "Bar jedna ekipa nije dala gol u 2/3 na domaćem terenu i 3/5 na gostujućem."
+          ],
+          "risk": "Model malog uzorka, raniji subjektivni pregled nije nova nezavisna potvrda; provjeriti izostanke i cijenu.",
+          "quote": null
+        }
+      },
       "candidates": [],
       "open_items": [
         "Complete or reconcile latest five all-competition results and venues; relevant H2H/venue splits; official absences; named odds and independent market assessment"
@@ -5701,9 +6118,102 @@
               "no_goal": 0
             }
           }
+        },
+        "independent_model": {
+          "lambda_home": 0.925,
+          "lambda_away": 1.369,
+          "method": "Independent Poisson from last-five all-competition and available up-to-five venue samples with 3-match priors 1.5 home/1.2 away. 55% general form, 45% venue; 30% observed advanced xG when available. Final 55% earlier documented subjective analysis, 45% independent model; else independent only. No calibration guarantee.",
+          "checked_at_utc": "2026-12-06T11:28:11.254Z"
         }
       },
-      "market_analysis": {},
+      "market_analysis": {
+        "1": {
+          "independent_poisson_pct": 25.4,
+          "earlier_analyst_pct": null,
+          "final_probability_pct": 25.4,
+          "fairxg_probability_pct": 39,
+          "argument_for": [
+            "Forma W/D/L: 0/1/4 prema 3/1/1; model očekuje 0.93:1.37."
+          ],
+          "argument_against": [
+            "Mali uzorak, različita snaga protivnika, nepotvrđena postava i kadrovski status."
+          ],
+          "risk": "Model malog uzorka, raniji subjektivni pregled nije nova nezavisna potvrda; provjeriti izostanke i cijenu.",
+          "quote": {
+            "bookmaker": "bet-at-home",
+            "odd": 2.75,
+            "source": "https://tipsterarea.com/match/getafe-valencia-primera-division-spain-958790"
+          }
+        },
+        "2": {
+          "independent_poisson_pct": 47.1,
+          "earlier_analyst_pct": null,
+          "final_probability_pct": 47.1,
+          "fairxg_probability_pct": 28.999999999999996,
+          "argument_for": [
+            "Forma W/D/L: 0/1/4 prema 3/1/1; model očekuje 0.93:1.37."
+          ],
+          "argument_against": [
+            "Mali uzorak, različita snaga protivnika, nepotvrđena postava i kadrovski status."
+          ],
+          "risk": "Model malog uzorka, raniji subjektivni pregled nije nova nezavisna potvrda; provjeriti izostanke i cijenu.",
+          "quote": {
+            "bookmaker": "1xbet",
+            "odd": 3.16,
+            "source": "https://tipsterarea.com/match/getafe-valencia-primera-division-spain-958790"
+          }
+        },
+        "X": {
+          "independent_poisson_pct": 27.5,
+          "earlier_analyst_pct": null,
+          "final_probability_pct": 27.5,
+          "fairxg_probability_pct": 32,
+          "argument_for": [
+            "Forma W/D/L: 0/1/4 prema 3/1/1; model očekuje 0.93:1.37."
+          ],
+          "argument_against": [
+            "Mali uzorak, različita snaga protivnika, nepotvrđena postava i kadrovski status."
+          ],
+          "risk": "Model malog uzorka, raniji subjektivni pregled nije nova nezavisna potvrda; provjeriti izostanke i cijenu.",
+          "quote": {
+            "bookmaker": "1xbet",
+            "odd": 3.05,
+            "source": "https://tipsterarea.com/match/getafe-valencia-primera-division-spain-958790"
+          }
+        },
+        "3+": {
+          "independent_poisson_pct": 40.2,
+          "earlier_analyst_pct": null,
+          "final_probability_pct": 40.2,
+          "fairxg_probability_pct": 35,
+          "argument_for": [
+            "3+ posljednjih pet: 1/5 i 1/5"
+          ],
+          "argument_against": [
+            "Mali uzorak, različita snaga protivnika, nepotvrđena postava i kadrovski status."
+          ],
+          "risk": "Model malog uzorka, raniji subjektivni pregled nije nova nezavisna potvrda; provjeriti izostanke i cijenu.",
+          "quote": {
+            "bookmaker": "betfair",
+            "odd": 2.88,
+            "source": "https://tipsterarea.com/match/getafe-valencia-primera-division-spain-958790"
+          }
+        },
+        "GG": {
+          "independent_poisson_pct": 45,
+          "earlier_analyst_pct": null,
+          "final_probability_pct": 45,
+          "fairxg_probability_pct": 43,
+          "argument_for": [
+            "GG posljednjih pet: 0/5 i 1/5"
+          ],
+          "argument_against": [
+            "Mali uzorak, različita snaga protivnika, nepotvrđena postava i kadrovski status."
+          ],
+          "risk": "Model malog uzorka, raniji subjektivni pregled nije nova nezavisna potvrda; provjeriti izostanke i cijenu.",
+          "quote": null
+        }
+      },
       "candidates": [],
       "open_items": [
         "Complete or reconcile latest five all-competition results and venues; relevant H2H/venue splits; official absences; named odds and independent market assessment"
@@ -6291,9 +6801,102 @@
               "no_goal": 0
             }
           }
+        },
+        "independent_model": {
+          "lambda_home": 1.337,
+          "lambda_away": 1.356,
+          "method": "Independent Poisson from last-five all-competition and available up-to-five venue samples with 3-match priors 1.5 home/1.2 away. 55% general form, 45% venue; 30% observed advanced xG when available. Final 55% earlier documented subjective analysis, 45% independent model; else independent only. No calibration guarantee.",
+          "checked_at_utc": "2026-12-06T11:28:11.254Z"
         }
       },
-      "market_analysis": {},
+      "market_analysis": {
+        "1": {
+          "independent_poisson_pct": 36.7,
+          "earlier_analyst_pct": null,
+          "final_probability_pct": 36.7,
+          "fairxg_probability_pct": 62,
+          "argument_for": [
+            "Forma W/D/L: 3/0/2 prema 2/2/1; model očekuje 1.34:1.36."
+          ],
+          "argument_against": [
+            "Mali uzorak, različita snaga protivnika, nepotvrđena postava i kadrovski status."
+          ],
+          "risk": "Model malog uzorka, raniji subjektivni pregled nije nova nezavisna potvrda; provjeriti izostanke i cijenu.",
+          "quote": {
+            "bookmaker": "1xbet",
+            "odd": 1.6,
+            "source": "https://tipsterarea.com/match/atletico-madrid-real-betis-primera-division-spain-958791"
+          }
+        },
+        "2": {
+          "independent_poisson_pct": 37.5,
+          "earlier_analyst_pct": null,
+          "final_probability_pct": 37.5,
+          "fairxg_probability_pct": 18,
+          "argument_for": [
+            "Forma W/D/L: 3/0/2 prema 2/2/1; model očekuje 1.34:1.36."
+          ],
+          "argument_against": [
+            "Mali uzorak, različita snaga protivnika, nepotvrđena postava i kadrovski status."
+          ],
+          "risk": "Model malog uzorka, raniji subjektivni pregled nije nova nezavisna potvrda; provjeriti izostanke i cijenu.",
+          "quote": {
+            "bookmaker": "betfair",
+            "odd": 6.5,
+            "source": "https://tipsterarea.com/match/atletico-madrid-real-betis-primera-division-spain-958791"
+          }
+        },
+        "X": {
+          "independent_poisson_pct": 25.9,
+          "earlier_analyst_pct": null,
+          "final_probability_pct": 25.9,
+          "fairxg_probability_pct": 20,
+          "argument_for": [
+            "Forma W/D/L: 3/0/2 prema 2/2/1; model očekuje 1.34:1.36."
+          ],
+          "argument_against": [
+            "Mali uzorak, različita snaga protivnika, nepotvrđena postava i kadrovski status."
+          ],
+          "risk": "Model malog uzorka, raniji subjektivni pregled nije nova nezavisna potvrda; provjeriti izostanke i cijenu.",
+          "quote": {
+            "bookmaker": "betfair",
+            "odd": 4.6,
+            "source": "https://tipsterarea.com/match/atletico-madrid-real-betis-primera-division-spain-958791"
+          }
+        },
+        "3+": {
+          "independent_poisson_pct": 50.5,
+          "earlier_analyst_pct": null,
+          "final_probability_pct": 50.5,
+          "fairxg_probability_pct": 61,
+          "argument_for": [
+            "3+ posljednjih pet: 4/5 i 2/5"
+          ],
+          "argument_against": [
+            "Mali uzorak, različita snaga protivnika, nepotvrđena postava i kadrovski status."
+          ],
+          "risk": "Model malog uzorka, raniji subjektivni pregled nije nova nezavisna potvrda; provjeriti izostanke i cijenu.",
+          "quote": {
+            "bookmaker": "1xbet",
+            "odd": 1.7,
+            "source": "https://tipsterarea.com/match/atletico-madrid-real-betis-primera-division-spain-958791"
+          }
+        },
+        "GG": {
+          "independent_poisson_pct": 54.7,
+          "earlier_analyst_pct": null,
+          "final_probability_pct": 54.7,
+          "fairxg_probability_pct": 57.99999999999999,
+          "argument_for": [
+            "GG posljednjih pet: 3/5 i 3/5"
+          ],
+          "argument_against": [
+            "Mali uzorak, različita snaga protivnika, nepotvrđena postava i kadrovski status."
+          ],
+          "risk": "Model malog uzorka, raniji subjektivni pregled nije nova nezavisna potvrda; provjeriti izostanke i cijenu.",
+          "quote": null
+        }
+      },
       "candidates": [],
       "open_items": [
         "Complete or reconcile latest five all-competition results and venues; relevant H2H/venue splits; official absences; named odds and independent market assessment"
@@ -7147,9 +7750,86 @@
               "no_goal": 0
             }
           }
+        },
+        "independent_model": {
+          "lambda_home": 1.314,
+          "lambda_away": 1.628,
+          "method": "Independent Poisson from last-five all-competition and available up-to-five venue samples with 3-match priors 1.5 home/1.2 away. 55% general form, 45% venue; 30% observed advanced xG when available. Final 55% earlier documented subjective analysis, 45% independent model; else independent only. No calibration guarantee.",
+          "checked_at_utc": "2026-12-06T11:28:11.254Z"
         }
       },
-      "market_analysis": {},
+      "market_analysis": {
+        "1": {
+          "independent_poisson_pct": 30.9,
+          "earlier_analyst_pct": 17,
+          "final_probability_pct": 23.3,
+          "fairxg_probability_pct": 18,
+          "argument_for": [
+            "Schalke 04 kod kuće: 0 datih i 3 primljenih u 3; gost bez pobjede u 3/5."
+          ],
+          "argument_against": [
+            "Borussia Dortmund na strani: 8 datih i 9 primljenih u 5; domaćin bez pobjede u 5/5."
+          ],
+          "risk": "Model malog uzorka, raniji subjektivni pregled nije nova nezavisna potvrda; provjeriti izostanke i cijenu.",
+          "quote": null
+        },
+        "2": {
+          "independent_poisson_pct": 44.8,
+          "earlier_analyst_pct": 62,
+          "final_probability_pct": 54.3,
+          "fairxg_probability_pct": 61,
+          "argument_for": [
+            "Borussia Dortmund na strani: 8 datih i 9 primljenih u 5; domaćin bez pobjede u 5/5."
+          ],
+          "argument_against": [
+            "Schalke 04 kod kuće: 0 datih i 3 primljenih u 3; gost bez pobjede u 3/5."
+          ],
+          "risk": "Model malog uzorka, raniji subjektivni pregled nije nova nezavisna potvrda; provjeriti izostanke i cijenu.",
+          "quote": null
+        },
+        "X": {
+          "independent_poisson_pct": 24.2,
+          "earlier_analyst_pct": 21,
+          "final_probability_pct": 22.5,
+          "fairxg_probability_pct": 21,
+          "argument_for": [
+            "Remiji u posljednjih pet: Schalke 04 1, Borussia Dortmund 1. Zadržavanje egal rezultata traži da favorizovana strana ne realizuje prednost."
+          ],
+          "argument_against": [
+            "Utakmice sa pobjednikom u posljednjih pet: Schalke 04 4, Borussia Dortmund 4; prvi gol otvara prostor za različite planove igre."
+          ],
+          "risk": "Model malog uzorka, raniji subjektivni pregled nije nova nezavisna potvrda; provjeriti izostanke i cijenu.",
+          "quote": null
+        },
+        "3+": {
+          "independent_poisson_pct": 56.4,
+          "earlier_analyst_pct": 57.99999999999999,
+          "final_probability_pct": 57.3,
+          "fairxg_probability_pct": 55.00000000000001,
+          "argument_for": [
+            "Najmanje tri gola u zadnjih pet: Schalke 04 2/5, Borussia Dortmund 3/5."
+          ],
+          "argument_against": [
+            "Do dva gola, domaći/gostujući uzorak: 3/3 i 2/5. Za 3+ poslije ranog vođstva još trebaju dva gola."
+          ],
+          "risk": "Model malog uzorka, raniji subjektivni pregled nije nova nezavisna potvrda; provjeriti izostanke i cijenu.",
+          "quote": null
+        },
+        "GG": {
+          "independent_poisson_pct": 58.8,
+          "earlier_analyst_pct": 52,
+          "final_probability_pct": 55,
+          "fairxg_probability_pct": 54,
+          "argument_for": [
+            "Oba su postigla gol u 2/5 posljednjih utakmica domaćina i 4/5 gosta."
+          ],
+          "argument_against": [
+            "Bar jedna ekipa nije dala gol u 3/3 na domaćem terenu i 1/5 na gostujućem."
+          ],
+          "risk": "Model malog uzorka, raniji subjektivni pregled nije nova nezavisna potvrda; provjeriti izostanke i cijenu.",
+          "quote": null
+        }
+      },
       "candidates": [],
       "open_items": [
         "Complete or reconcile latest five all-competition results and venues; relevant H2H/venue splits; official absences; named odds and independent market assessment"
@@ -8130,9 +8810,102 @@
               "no_goal": 3
             }
           }
+        },
+        "independent_model": {
+          "lambda_home": 1.389,
+          "lambda_away": 1.53,
+          "method": "Independent Poisson from last-five all-competition and available up-to-five venue samples with 3-match priors 1.5 home/1.2 away. 55% general form, 45% venue; 30% observed advanced xG when available. Final 55% earlier documented subjective analysis, 45% independent model; else independent only. No calibration guarantee.",
+          "checked_at_utc": "2026-12-06T11:28:11.254Z"
         }
       },
-      "market_analysis": {},
+      "market_analysis": {
+        "1": {
+          "independent_poisson_pct": 34.6,
+          "earlier_analyst_pct": 23,
+          "final_probability_pct": 28.2,
+          "fairxg_probability_pct": 26,
+          "argument_for": [
+            "Elversberg kod kuće: 8 datih i 7 primljenih u 4; gost bez pobjede u 3/5."
+          ],
+          "argument_against": [
+            "Stuttgart na strani: 5 datih i 6 primljenih u 5; domaćin bez pobjede u 4/5."
+          ],
+          "risk": "Model malog uzorka, raniji subjektivni pregled nije nova nezavisna potvrda; provjeriti izostanke i cijenu.",
+          "quote": {
+            "bookmaker": "1xbet",
+            "odd": 3.53,
+            "source": "https://tipsterarea.com/match/elversberg-stuttgart-bundesliga-germany-958793"
+          }
+        },
+        "2": {
+          "independent_poisson_pct": 40.8,
+          "earlier_analyst_pct": 54,
+          "final_probability_pct": 48.1,
+          "fairxg_probability_pct": 53,
+          "argument_for": [
+            "Stuttgart na strani: 5 datih i 6 primljenih u 5; domaćin bez pobjede u 4/5."
+          ],
+          "argument_against": [
+            "Elversberg kod kuće: 8 datih i 7 primljenih u 4; gost bez pobjede u 3/5."
+          ],
+          "risk": "Model malog uzorka, raniji subjektivni pregled nije nova nezavisna potvrda; provjeriti izostanke i cijenu.",
+          "quote": {
+            "bookmaker": "bwin",
+            "odd": 2,
+            "source": "https://tipsterarea.com/match/elversberg-stuttgart-bundesliga-germany-958793"
+          }
+        },
+        "X": {
+          "independent_poisson_pct": 24.6,
+          "earlier_analyst_pct": 23,
+          "final_probability_pct": 23.7,
+          "fairxg_probability_pct": 21,
+          "argument_for": [
+            "Remiji u posljednjih pet: Elversberg 0, Stuttgart 2. Zadržavanje egal rezultata traži da favorizovana strana ne realizuje prednost."
+          ],
+          "argument_against": [
+            "Utakmice sa pobjednikom u posljednjih pet: Elversberg 5, Stuttgart 3; prvi gol otvara prostor za različite planove igre."
+          ],
+          "risk": "Model malog uzorka, raniji subjektivni pregled nije nova nezavisna potvrda; provjeriti izostanke i cijenu.",
+          "quote": {
+            "bookmaker": "1xbet",
+            "odd": 4.41,
+            "source": "https://tipsterarea.com/match/elversberg-stuttgart-bundesliga-germany-958793"
+          }
+        },
+        "3+": {
+          "independent_poisson_pct": 55.8,
+          "earlier_analyst_pct": 62,
+          "final_probability_pct": 59.2,
+          "fairxg_probability_pct": 62,
+          "argument_for": [
+            "Najmanje tri gola u zadnjih pet: Elversberg 3/5, Stuttgart 2/5."
+          ],
+          "argument_against": [
+            "Do dva gola, domaći/gostujući uzorak: 2/4 i 4/5. Za 3+ poslije ranog vođstva još trebaju dva gola."
+          ],
+          "risk": "Model malog uzorka, raniji subjektivni pregled nije nova nezavisna potvrda; provjeriti izostanke i cijenu.",
+          "quote": {
+            "bookmaker": "bwin",
+            "odd": 1.36,
+            "source": "https://tipsterarea.com/match/elversberg-stuttgart-bundesliga-germany-958793"
+          }
+        },
+        "GG": {
+          "independent_poisson_pct": 58.8,
+          "earlier_analyst_pct": 62,
+          "final_probability_pct": 60.6,
+          "fairxg_probability_pct": 64,
+          "argument_for": [
+            "Oba su postigla gol u 2/5 posljednjih utakmica domaćina i 2/5 gosta."
+          ],
+          "argument_against": [
+            "Bar jedna ekipa nije dala gol u 2/4 na domaćem terenu i 4/5 na gostujućem."
+          ],
+          "risk": "Model malog uzorka, raniji subjektivni pregled nije nova nezavisna potvrda; provjeriti izostanke i cijenu.",
+          "quote": null
+        }
+      },
       "candidates": [],
       "open_items": [
         "Complete or reconcile latest five all-competition results and venues; relevant H2H/venue splits; official absences; named odds and independent market assessment"
@@ -8924,9 +9697,86 @@
               "no_goal": 2
             }
           }
+        },
+        "independent_model": {
+          "lambda_home": 1.339,
+          "lambda_away": 1.128,
+          "method": "Independent Poisson from last-five all-competition and available up-to-five venue samples with 3-match priors 1.5 home/1.2 away. 55% general form, 45% venue; 30% observed advanced xG when available. Final 55% earlier documented subjective analysis, 45% independent model; else independent only. No calibration guarantee.",
+          "checked_at_utc": "2026-12-06T11:28:11.254Z"
         }
       },
-      "market_analysis": {},
+      "market_analysis": {
+        "1": {
+          "independent_poisson_pct": 41.5,
+          "earlier_analyst_pct": 43,
+          "final_probability_pct": 42.3,
+          "fairxg_probability_pct": 43,
+          "argument_for": [
+            "Genoa kod kuće: 6 datih i 3 primljenih u 4; gost bez pobjede u 5/5."
+          ],
+          "argument_against": [
+            "Torino na strani: 4 datih i 4 primljenih u 4; domaćin bez pobjede u 3/5."
+          ],
+          "risk": "Model malog uzorka, raniji subjektivni pregled nije nova nezavisna potvrda; provjeriti izostanke i cijenu.",
+          "quote": null
+        },
+        "2": {
+          "independent_poisson_pct": 31.4,
+          "earlier_analyst_pct": 25,
+          "final_probability_pct": 27.9,
+          "fairxg_probability_pct": 27,
+          "argument_for": [
+            "Torino na strani: 4 datih i 4 primljenih u 4; domaćin bez pobjede u 3/5."
+          ],
+          "argument_against": [
+            "Genoa kod kuće: 6 datih i 3 primljenih u 4; gost bez pobjede u 5/5."
+          ],
+          "risk": "Model malog uzorka, raniji subjektivni pregled nije nova nezavisna potvrda; provjeriti izostanke i cijenu.",
+          "quote": null
+        },
+        "X": {
+          "independent_poisson_pct": 27,
+          "earlier_analyst_pct": 32,
+          "final_probability_pct": 29.8,
+          "fairxg_probability_pct": 30,
+          "argument_for": [
+            "Remiji u posljednjih pet: Genoa 0, Torino 1. Zadržavanje egal rezultata traži da favorizovana strana ne realizuje prednost."
+          ],
+          "argument_against": [
+            "Utakmice sa pobjednikom u posljednjih pet: Genoa 5, Torino 4; prvi gol otvara prostor za različite planove igre."
+          ],
+          "risk": "Model malog uzorka, raniji subjektivni pregled nije nova nezavisna potvrda; provjeriti izostanke i cijenu.",
+          "quote": null
+        },
+        "3+": {
+          "independent_poisson_pct": 44.8,
+          "earlier_analyst_pct": 38,
+          "final_probability_pct": 41.1,
+          "fairxg_probability_pct": 47,
+          "argument_for": [
+            "Najmanje tri gola u zadnjih pet: Genoa 3/5, Torino 2/5."
+          ],
+          "argument_against": [
+            "Do dva gola, domaći/gostujući uzorak: 2/4 i 3/4. Za 3+ poslije ranog vođstva još trebaju dva gola."
+          ],
+          "risk": "Model malog uzorka, raniji subjektivni pregled nije nova nezavisna potvrda; provjeriti izostanke i cijenu.",
+          "quote": null
+        },
+        "GG": {
+          "independent_poisson_pct": 49.9,
+          "earlier_analyst_pct": 45,
+          "final_probability_pct": 47.2,
+          "fairxg_probability_pct": 52,
+          "argument_for": [
+            "Oba su postigla gol u 2/5 posljednjih utakmica domaćina i 3/5 gosta."
+          ],
+          "argument_against": [
+            "Bar jedna ekipa nije dala gol u 2/4 na domaćem terenu i 3/4 na gostujućem."
+          ],
+          "risk": "Model malog uzorka, raniji subjektivni pregled nije nova nezavisna potvrda; provjeriti izostanke i cijenu.",
+          "quote": null
+        }
+      },
       "candidates": [],
       "open_items": [
         "Complete or reconcile latest five all-competition results and venues; relevant H2H/venue splits; official absences; named odds and independent market assessment",
@@ -9782,9 +10632,86 @@
               "no_goal": 1
             }
           }
+        },
+        "independent_model": {
+          "lambda_home": 1.807,
+          "lambda_away": 1.48,
+          "method": "Independent Poisson from last-five all-competition and available up-to-five venue samples with 3-match priors 1.5 home/1.2 away. 55% general form, 45% venue; 30% observed advanced xG when available. Final 55% earlier documented subjective analysis, 45% independent model; else independent only. No calibration guarantee.",
+          "checked_at_utc": "2026-12-06T11:28:11.254Z"
         }
       },
-      "market_analysis": {},
+      "market_analysis": {
+        "1": {
+          "independent_poisson_pct": 45.5,
+          "earlier_analyst_pct": 43,
+          "final_probability_pct": 44.1,
+          "fairxg_probability_pct": 49,
+          "argument_for": [
+            "Lazio kod kuće: 10 datih i 3 primljenih u 4; gost bez pobjede u 2/5."
+          ],
+          "argument_against": [
+            "Atalanta na strani: 10 datih i 10 primljenih u 6; domaćin bez pobjede u 1/5."
+          ],
+          "risk": "Model malog uzorka, raniji subjektivni pregled nije nova nezavisna potvrda; provjeriti izostanke i cijenu.",
+          "quote": null
+        },
+        "2": {
+          "independent_poisson_pct": 31.7,
+          "earlier_analyst_pct": 32,
+          "final_probability_pct": 31.9,
+          "fairxg_probability_pct": 27,
+          "argument_for": [
+            "Atalanta na strani: 10 datih i 10 primljenih u 6; domaćin bez pobjede u 1/5."
+          ],
+          "argument_against": [
+            "Lazio kod kuće: 10 datih i 3 primljenih u 4; gost bez pobjede u 2/5."
+          ],
+          "risk": "Model malog uzorka, raniji subjektivni pregled nije nova nezavisna potvrda; provjeriti izostanke i cijenu.",
+          "quote": null
+        },
+        "X": {
+          "independent_poisson_pct": 22.8,
+          "earlier_analyst_pct": 25,
+          "final_probability_pct": 24,
+          "fairxg_probability_pct": 23,
+          "argument_for": [
+            "Remiji u posljednjih pet: Lazio 1, Atalanta 2. Zadržavanje egal rezultata traži da favorizovana strana ne realizuje prednost."
+          ],
+          "argument_against": [
+            "Utakmice sa pobjednikom u posljednjih pet: Lazio 4, Atalanta 3; prvi gol otvara prostor za različite planove igre."
+          ],
+          "risk": "Model malog uzorka, raniji subjektivni pregled nije nova nezavisna potvrda; provjeriti izostanke i cijenu.",
+          "quote": null
+        },
+        "3+": {
+          "independent_poisson_pct": 63.8,
+          "earlier_analyst_pct": 60,
+          "final_probability_pct": 61.7,
+          "fairxg_probability_pct": 57.99999999999999,
+          "argument_for": [
+            "Najmanje tri gola u zadnjih pet: Lazio 4/5, Atalanta 3/5."
+          ],
+          "argument_against": [
+            "Do dva gola, domaći/gostujući uzorak: 0/4 i 2/6. Za 3+ poslije ranog vođstva još trebaju dva gola."
+          ],
+          "risk": "Model malog uzorka, raniji subjektivni pregled nije nova nezavisna potvrda; provjeriti izostanke i cijenu.",
+          "quote": null
+        },
+        "GG": {
+          "independent_poisson_pct": 64.6,
+          "earlier_analyst_pct": 61,
+          "final_probability_pct": 62.6,
+          "fairxg_probability_pct": 57.99999999999999,
+          "argument_for": [
+            "Oba su postigla gol u 4/5 posljednjih utakmica domaćina i 4/5 gosta."
+          ],
+          "argument_against": [
+            "Bar jedna ekipa nije dala gol u 1/4 na domaćem terenu i 2/6 na gostujućem."
+          ],
+          "risk": "Model malog uzorka, raniji subjektivni pregled nije nova nezavisna potvrda; provjeriti izostanke i cijenu.",
+          "quote": null
+        }
+      },
       "candidates": [],
       "open_items": [
         "Complete or reconcile latest five all-competition results and venues; relevant H2H/venue splits; official absences; named odds and independent market assessment"
@@ -10838,9 +11765,102 @@
               "no_goal": 1
             }
           }
+        },
+        "independent_model": {
+          "lambda_home": 1.795,
+          "lambda_away": 1.123,
+          "method": "Independent Poisson from last-five all-competition and available up-to-five venue samples with 3-match priors 1.5 home/1.2 away. 55% general form, 45% venue; 30% observed advanced xG when available. Final 55% earlier documented subjective analysis, 45% independent model; else independent only. No calibration guarantee.",
+          "checked_at_utc": "2026-12-06T11:28:11.254Z"
         }
       },
-      "market_analysis": {},
+      "market_analysis": {
+        "1": {
+          "independent_poisson_pct": 53.1,
+          "earlier_analyst_pct": 70,
+          "final_probability_pct": 62.4,
+          "fairxg_probability_pct": 69,
+          "argument_for": [
+            "Juventus kod kuće: 14 datih i 4 primljenih u 5; gost bez pobjede u 4/5."
+          ],
+          "argument_against": [
+            "Udinese na strani: 3 datih i 5 primljenih u 4; domaćin bez pobjede u 2/5."
+          ],
+          "risk": "Model malog uzorka, raniji subjektivni pregled nije nova nezavisna potvrda; provjeriti izostanke i cijenu.",
+          "quote": {
+            "bookmaker": "1xbet",
+            "odd": 1.52,
+            "source": "https://tipsterarea.com/match/juventus-udinese-serie-a-italy-958796"
+          }
+        },
+        "2": {
+          "independent_poisson_pct": 23.7,
+          "earlier_analyst_pct": 11,
+          "final_probability_pct": 16.7,
+          "fairxg_probability_pct": 11,
+          "argument_for": [
+            "Udinese na strani: 3 datih i 5 primljenih u 4; domaćin bez pobjede u 2/5."
+          ],
+          "argument_against": [
+            "Juventus kod kuće: 14 datih i 4 primljenih u 5; gost bez pobjede u 4/5."
+          ],
+          "risk": "Model malog uzorka, raniji subjektivni pregled nije nova nezavisna potvrda; provjeriti izostanke i cijenu.",
+          "quote": {
+            "bookmaker": "betfair",
+            "odd": 7.5,
+            "source": "https://tipsterarea.com/match/juventus-udinese-serie-a-italy-958796"
+          }
+        },
+        "X": {
+          "independent_poisson_pct": 23.2,
+          "earlier_analyst_pct": 19,
+          "final_probability_pct": 20.9,
+          "fairxg_probability_pct": 19,
+          "argument_for": [
+            "Remiji u posljednjih pet: Juventus 1, Udinese 2. Zadržavanje egal rezultata traži da favorizovana strana ne realizuje prednost."
+          ],
+          "argument_against": [
+            "Utakmice sa pobjednikom u posljednjih pet: Juventus 4, Udinese 3; prvi gol otvara prostor za različite planove igre."
+          ],
+          "risk": "Model malog uzorka, raniji subjektivni pregled nije nova nezavisna potvrda; provjeriti izostanke i cijenu.",
+          "quote": {
+            "bookmaker": "1xbet",
+            "odd": 4.54,
+            "source": "https://tipsterarea.com/match/juventus-udinese-serie-a-italy-958796"
+          }
+        },
+        "3+": {
+          "independent_poisson_pct": 55.8,
+          "earlier_analyst_pct": 57.99999999999999,
+          "final_probability_pct": 57,
+          "fairxg_probability_pct": 55.00000000000001,
+          "argument_for": [
+            "Najmanje tri gola u zadnjih pet: Juventus 5/5, Udinese 2/5."
+          ],
+          "argument_against": [
+            "Do dva gola, domaći/gostujući uzorak: 1/5 i 2/4. Za 3+ poslije ranog vođstva još trebaju dva gola."
+          ],
+          "risk": "Model malog uzorka, raniji subjektivni pregled nije nova nezavisna potvrda; provjeriti izostanke i cijenu.",
+          "quote": {
+            "bookmaker": "betfair",
+            "odd": 2.05,
+            "source": "https://tipsterarea.com/match/juventus-udinese-serie-a-italy-958796"
+          }
+        },
+        "GG": {
+          "independent_poisson_pct": 56.3,
+          "earlier_analyst_pct": 48,
+          "final_probability_pct": 51.7,
+          "fairxg_probability_pct": 51,
+          "argument_for": [
+            "Oba su postigla gol u 3/5 posljednjih utakmica domaćina i 3/5 gosta."
+          ],
+          "argument_against": [
+            "Bar jedna ekipa nije dala gol u 2/5 na domaćem terenu i 1/4 na gostujućem."
+          ],
+          "risk": "Model malog uzorka, raniji subjektivni pregled nije nova nezavisna potvrda; provjeriti izostanke i cijenu.",
+          "quote": null
+        }
+      },
       "candidates": [],
       "open_items": [
         "Reconcile five dated results in all competitions for both clubs and verify competition/venue",
@@ -11406,9 +12426,102 @@
               "no_goal": 2
             }
           }
+        },
+        "independent_model": {
+          "lambda_home": 1.966,
+          "lambda_away": 1.25,
+          "method": "Independent Poisson from last-five all-competition and available up-to-five venue samples with 3-match priors 1.5 home/1.2 away. 55% general form, 45% venue; 30% observed advanced xG when available. Final 55% earlier documented subjective analysis, 45% independent model; else independent only. No calibration guarantee.",
+          "checked_at_utc": "2026-12-06T11:28:11.254Z"
         }
       },
-      "market_analysis": {},
+      "market_analysis": {
+        "1": {
+          "independent_poisson_pct": 54,
+          "earlier_analyst_pct": null,
+          "final_probability_pct": 54,
+          "fairxg_probability_pct": 82,
+          "argument_for": [
+            "Forma W/D/L: 4/0/1 prema 1/1/3; model očekuje 1.97:1.25."
+          ],
+          "argument_against": [
+            "Mali uzorak, različita snaga protivnika, nepotvrđena postava i kadrovski status."
+          ],
+          "risk": "Model malog uzorka, raniji subjektivni pregled nije nova nezavisna potvrda; provjeriti izostanke i cijenu.",
+          "quote": {
+            "bookmaker": "1xbet",
+            "odd": 1.26,
+            "source": "https://tipsterarea.com/match/milan-parma-serie-a-italy-958797"
+          }
+        },
+        "2": {
+          "independent_poisson_pct": 24.1,
+          "earlier_analyst_pct": null,
+          "final_probability_pct": 24.1,
+          "fairxg_probability_pct": 6,
+          "argument_for": [
+            "Forma W/D/L: 4/0/1 prema 1/1/3; model očekuje 1.97:1.25."
+          ],
+          "argument_against": [
+            "Mali uzorak, različita snaga protivnika, nepotvrđena postava i kadrovski status."
+          ],
+          "risk": "Model malog uzorka, raniji subjektivni pregled nije nova nezavisna potvrda; provjeriti izostanke i cijenu.",
+          "quote": {
+            "bookmaker": "1xbet",
+            "odd": 13.4,
+            "source": "https://tipsterarea.com/match/milan-parma-serie-a-italy-958797"
+          }
+        },
+        "X": {
+          "independent_poisson_pct": 21.9,
+          "earlier_analyst_pct": null,
+          "final_probability_pct": 21.9,
+          "fairxg_probability_pct": 12,
+          "argument_for": [
+            "Forma W/D/L: 4/0/1 prema 1/1/3; model očekuje 1.97:1.25."
+          ],
+          "argument_against": [
+            "Mali uzorak, različita snaga protivnika, nepotvrđena postava i kadrovski status."
+          ],
+          "risk": "Model malog uzorka, raniji subjektivni pregled nije nova nezavisna potvrda; provjeriti izostanke i cijenu.",
+          "quote": {
+            "bookmaker": "1xbet",
+            "odd": 6.76,
+            "source": "https://tipsterarea.com/match/milan-parma-serie-a-italy-958797"
+          }
+        },
+        "3+": {
+          "independent_poisson_pct": 62.3,
+          "earlier_analyst_pct": null,
+          "final_probability_pct": 62.3,
+          "fairxg_probability_pct": 56.00000000000001,
+          "argument_for": [
+            "3+ posljednjih pet: 3/5 i 4/5"
+          ],
+          "argument_against": [
+            "Mali uzorak, različita snaga protivnika, nepotvrđena postava i kadrovski status."
+          ],
+          "risk": "Model malog uzorka, raniji subjektivni pregled nije nova nezavisna potvrda; provjeriti izostanke i cijenu.",
+          "quote": {
+            "bookmaker": "1xbet",
+            "odd": 1.62,
+            "source": "https://tipsterarea.com/match/milan-parma-serie-a-italy-958797"
+          }
+        },
+        "GG": {
+          "independent_poisson_pct": 61.4,
+          "earlier_analyst_pct": null,
+          "final_probability_pct": 61.4,
+          "fairxg_probability_pct": 48,
+          "argument_for": [
+            "GG posljednjih pet: 3/5 i 2/5"
+          ],
+          "argument_against": [
+            "Mali uzorak, različita snaga protivnika, nepotvrđena postava i kadrovski status."
+          ],
+          "risk": "Model malog uzorka, raniji subjektivni pregled nije nova nezavisna potvrda; provjeriti izostanke i cijenu.",
+          "quote": null
+        }
+      },
       "candidates": [],
       "open_items": [
         "Reconcile five dated results in all competitions for both clubs and verify competition/venue",
@@ -12426,9 +13539,102 @@
               "no_goal": 3
             }
           }
+        },
+        "independent_model": {
+          "lambda_home": 1.379,
+          "lambda_away": 1.12,
+          "method": "Independent Poisson from last-five all-competition and available up-to-five venue samples with 3-match priors 1.5 home/1.2 away. 55% general form, 45% venue; 30% observed advanced xG when available. Final 55% earlier documented subjective analysis, 45% independent model; else independent only. No calibration guarantee.",
+          "checked_at_utc": "2026-12-06T11:28:11.254Z"
         }
       },
-      "market_analysis": {},
+      "market_analysis": {
+        "1": {
+          "independent_poisson_pct": 42.8,
+          "earlier_analyst_pct": 28.999999999999996,
+          "final_probability_pct": 35.2,
+          "fairxg_probability_pct": 25,
+          "argument_for": [
+            "Troyes kod kuće: 6 datih i 6 primljenih u 4; gost bez pobjede u 4/5."
+          ],
+          "argument_against": [
+            "Lyonnais na strani: 2 datih i 8 primljenih u 5; domaćin bez pobjede u 3/5."
+          ],
+          "risk": "Model malog uzorka, raniji subjektivni pregled nije nova nezavisna potvrda; provjeriti izostanke i cijenu.",
+          "quote": {
+            "bookmaker": "1xbet",
+            "odd": 3.95,
+            "source": "https://tipsterarea.com/match/troyes-lyonnais-ligue-1-france-958798"
+          }
+        },
+        "2": {
+          "independent_poisson_pct": 30.5,
+          "earlier_analyst_pct": 44,
+          "final_probability_pct": 37.9,
+          "fairxg_probability_pct": 50,
+          "argument_for": [
+            "Lyonnais na strani: 2 datih i 8 primljenih u 5; domaćin bez pobjede u 3/5."
+          ],
+          "argument_against": [
+            "Troyes kod kuće: 6 datih i 6 primljenih u 4; gost bez pobjede u 4/5."
+          ],
+          "risk": "Model malog uzorka, raniji subjektivni pregled nije nova nezavisna potvrda; provjeriti izostanke i cijenu.",
+          "quote": {
+            "bookmaker": "bwin",
+            "odd": 2,
+            "source": "https://tipsterarea.com/match/troyes-lyonnais-ligue-1-france-958798"
+          }
+        },
+        "X": {
+          "independent_poisson_pct": 26.7,
+          "earlier_analyst_pct": 27,
+          "final_probability_pct": 26.9,
+          "fairxg_probability_pct": 25,
+          "argument_for": [
+            "Remiji u posljednjih pet: Troyes 1, Lyonnais 2. Zadržavanje egal rezultata traži da favorizovana strana ne realizuje prednost."
+          ],
+          "argument_against": [
+            "Utakmice sa pobjednikom u posljednjih pet: Troyes 4, Lyonnais 3; prvi gol otvara prostor za različite planove igre."
+          ],
+          "risk": "Model malog uzorka, raniji subjektivni pregled nije nova nezavisna potvrda; provjeriti izostanke i cijenu.",
+          "quote": {
+            "bookmaker": "1xbet",
+            "odd": 3.8,
+            "source": "https://tipsterarea.com/match/troyes-lyonnais-ligue-1-france-958798"
+          }
+        },
+        "3+": {
+          "independent_poisson_pct": 45.6,
+          "earlier_analyst_pct": 49,
+          "final_probability_pct": 47.5,
+          "fairxg_probability_pct": 51,
+          "argument_for": [
+            "Najmanje tri gola u zadnjih pet: Troyes 2/5, Lyonnais 1/5."
+          ],
+          "argument_against": [
+            "Do dva gola, domaći/gostujući uzorak: 2/4 i 4/5. Za 3+ poslije ranog vođstva još trebaju dva gola."
+          ],
+          "risk": "Model malog uzorka, raniji subjektivni pregled nije nova nezavisna potvrda; provjeriti izostanke i cijenu.",
+          "quote": {
+            "bookmaker": "1xbet",
+            "odd": 1.92,
+            "source": "https://tipsterarea.com/match/troyes-lyonnais-ligue-1-france-958798"
+          }
+        },
+        "GG": {
+          "independent_poisson_pct": 50.4,
+          "earlier_analyst_pct": 53,
+          "final_probability_pct": 51.8,
+          "fairxg_probability_pct": 56.00000000000001,
+          "argument_for": [
+            "Oba su postigla gol u 2/5 posljednjih utakmica domaćina i 2/5 gosta."
+          ],
+          "argument_against": [
+            "Bar jedna ekipa nije dala gol u 2/4 na domaćem terenu i 4/5 na gostujućem."
+          ],
+          "risk": "Model malog uzorka, raniji subjektivni pregled nije nova nezavisna potvrda; provjeriti izostanke i cijenu.",
+          "quote": null
+        }
+      },
       "candidates": [],
       "open_items": [
         "Reconcile five dated results in all competitions for both clubs and verify competition/venue",
@@ -13441,9 +14647,102 @@
               "no_goal": 0
             }
           }
+        },
+        "independent_model": {
+          "lambda_home": 1.264,
+          "lambda_away": 1.434,
+          "method": "Independent Poisson from last-five all-competition and available up-to-five venue samples with 3-match priors 1.5 home/1.2 away. 55% general form, 45% venue; 30% observed advanced xG when available. Final 55% earlier documented subjective analysis, 45% independent model; else independent only. No calibration guarantee.",
+          "checked_at_utc": "2026-12-06T11:28:11.254Z"
         }
       },
-      "market_analysis": {},
+      "market_analysis": {
+        "1": {
+          "independent_poisson_pct": 33.2,
+          "earlier_analyst_pct": 38,
+          "final_probability_pct": 35.8,
+          "fairxg_probability_pct": 48,
+          "argument_for": [
+            "Rennais kod kuće: 6 datih i 3 primljenih u 4; gost bez pobjede u 1/5."
+          ],
+          "argument_against": [
+            "Brest na strani: 5 datih i 3 primljenih u 4; domaćin bez pobjede u 5/5."
+          ],
+          "risk": "Model malog uzorka, raniji subjektivni pregled nije nova nezavisna potvrda; provjeriti izostanke i cijenu.",
+          "quote": {
+            "bookmaker": "1xbet",
+            "odd": 2.07,
+            "source": "https://tipsterarea.com/match/rennais-brest-ligue-1-france-958799"
+          }
+        },
+        "2": {
+          "independent_poisson_pct": 41.1,
+          "earlier_analyst_pct": 34,
+          "final_probability_pct": 37.2,
+          "fairxg_probability_pct": 27,
+          "argument_for": [
+            "Brest na strani: 5 datih i 3 primljenih u 4; domaćin bez pobjede u 5/5."
+          ],
+          "argument_against": [
+            "Rennais kod kuće: 6 datih i 3 primljenih u 4; gost bez pobjede u 1/5."
+          ],
+          "risk": "Model malog uzorka, raniji subjektivni pregled nije nova nezavisna potvrda; provjeriti izostanke i cijenu.",
+          "quote": {
+            "bookmaker": "1xbet",
+            "odd": 3.62,
+            "source": "https://tipsterarea.com/match/rennais-brest-ligue-1-france-958799"
+          }
+        },
+        "X": {
+          "independent_poisson_pct": 25.7,
+          "earlier_analyst_pct": 28.000000000000004,
+          "final_probability_pct": 27,
+          "fairxg_probability_pct": 25,
+          "argument_for": [
+            "Remiji u posljednjih pet: Rennais 2, Brest 0. Zadržavanje egal rezultata traži da favorizovana strana ne realizuje prednost."
+          ],
+          "argument_against": [
+            "Utakmice sa pobjednikom u posljednjih pet: Rennais 3, Brest 5; prvi gol otvara prostor za različite planove igre."
+          ],
+          "risk": "Model malog uzorka, raniji subjektivni pregled nije nova nezavisna potvrda; provjeriti izostanke i cijenu.",
+          "quote": {
+            "bookmaker": "1xbet",
+            "odd": 3.93,
+            "source": "https://tipsterarea.com/match/rennais-brest-ligue-1-france-958799"
+          }
+        },
+        "3+": {
+          "independent_poisson_pct": 50.6,
+          "earlier_analyst_pct": 53,
+          "final_probability_pct": 51.9,
+          "fairxg_probability_pct": 60,
+          "argument_for": [
+            "Najmanje tri gola u zadnjih pet: Rennais 3/5, Brest 1/5."
+          ],
+          "argument_against": [
+            "Do dva gola, domaći/gostujući uzorak: 1/4 i 3/4. Za 3+ poslije ranog vođstva još trebaju dva gola."
+          ],
+          "risk": "Model malog uzorka, raniji subjektivni pregled nije nova nezavisna potvrda; provjeriti izostanke i cijenu.",
+          "quote": {
+            "bookmaker": "1xbet",
+            "odd": 1.64,
+            "source": "https://tipsterarea.com/match/rennais-brest-ligue-1-france-958799"
+          }
+        },
+        "GG": {
+          "independent_poisson_pct": 54.7,
+          "earlier_analyst_pct": 51,
+          "final_probability_pct": 52.6,
+          "fairxg_probability_pct": 62,
+          "argument_for": [
+            "Oba su postigla gol u 4/5 posljednjih utakmica domaćina i 1/5 gosta."
+          ],
+          "argument_against": [
+            "Bar jedna ekipa nije dala gol u 2/4 na domaćem terenu i 2/4 na gostujućem."
+          ],
+          "risk": "Model malog uzorka, raniji subjektivni pregled nije nova nezavisna potvrda; provjeriti izostanke i cijenu.",
+          "quote": null
+        }
+      },
       "candidates": [],
       "open_items": [
         "Reconcile five dated results in all competitions for both clubs and verify competition/venue",
@@ -13800,9 +15099,86 @@
               "no_goal": 1
             }
           }
+        },
+        "independent_model": {
+          "lambda_home": 1.478,
+          "lambda_away": 1.475,
+          "method": "Independent Poisson from last-five all-competition and available up-to-five venue samples with 3-match priors 1.5 home/1.2 away. 55% general form, 45% venue; 30% observed advanced xG when available. Final 55% earlier documented subjective analysis, 45% independent model; else independent only. No calibration guarantee.",
+          "checked_at_utc": "2026-12-06T11:28:11.254Z"
         }
       },
-      "market_analysis": {},
+      "market_analysis": {
+        "1": {
+          "independent_poisson_pct": 37.8,
+          "earlier_analyst_pct": null,
+          "final_probability_pct": 37.8,
+          "fairxg_probability_pct": 49,
+          "argument_for": [
+            "Forma W/D/L: 4/0/1 prema 4/0/1; model očekuje 1.48:1.48."
+          ],
+          "argument_against": [
+            "Mali uzorak, različita snaga protivnika, nepotvrđena postava i kadrovski status."
+          ],
+          "risk": "Model malog uzorka, raniji subjektivni pregled nije nova nezavisna potvrda; provjeriti izostanke i cijenu.",
+          "quote": null
+        },
+        "2": {
+          "independent_poisson_pct": 37.7,
+          "earlier_analyst_pct": null,
+          "final_probability_pct": 37.7,
+          "fairxg_probability_pct": 27,
+          "argument_for": [
+            "Forma W/D/L: 4/0/1 prema 4/0/1; model očekuje 1.48:1.48."
+          ],
+          "argument_against": [
+            "Mali uzorak, različita snaga protivnika, nepotvrđena postava i kadrovski status."
+          ],
+          "risk": "Model malog uzorka, raniji subjektivni pregled nije nova nezavisna potvrda; provjeriti izostanke i cijenu.",
+          "quote": null
+        },
+        "X": {
+          "independent_poisson_pct": 24.5,
+          "earlier_analyst_pct": null,
+          "final_probability_pct": 24.5,
+          "fairxg_probability_pct": 24,
+          "argument_for": [
+            "Forma W/D/L: 4/0/1 prema 4/0/1; model očekuje 1.48:1.48."
+          ],
+          "argument_against": [
+            "Mali uzorak, različita snaga protivnika, nepotvrđena postava i kadrovski status."
+          ],
+          "risk": "Model malog uzorka, raniji subjektivni pregled nije nova nezavisna potvrda; provjeriti izostanke i cijenu.",
+          "quote": null
+        },
+        "3+": {
+          "independent_poisson_pct": 56.6,
+          "earlier_analyst_pct": null,
+          "final_probability_pct": 56.6,
+          "fairxg_probability_pct": 61,
+          "argument_for": [
+            "3+ posljednjih pet: 2/5 i 4/5"
+          ],
+          "argument_against": [
+            "Mali uzorak, različita snaga protivnika, nepotvrđena postava i kadrovski status."
+          ],
+          "risk": "Model malog uzorka, raniji subjektivni pregled nije nova nezavisna potvrda; provjeriti izostanke i cijenu.",
+          "quote": null
+        },
+        "GG": {
+          "independent_poisson_pct": 59.5,
+          "earlier_analyst_pct": null,
+          "final_probability_pct": 59.5,
+          "fairxg_probability_pct": 62,
+          "argument_for": [
+            "GG posljednjih pet: 2/5 i 4/5"
+          ],
+          "argument_against": [
+            "Mali uzorak, različita snaga protivnika, nepotvrđena postava i kadrovski status."
+          ],
+          "risk": "Model malog uzorka, raniji subjektivni pregled nije nova nezavisna potvrda; provjeriti izostanke i cijenu.",
+          "quote": null
+        }
+      },
       "candidates": [],
       "open_items": [
         "Reconcile five dated results in all competitions for both clubs and verify competition/venue",
@@ -14792,7 +16168,8 @@
         "Reconcile five dated results in all competitions for both clubs and verify competition/venue",
         "Verify last five relevant home/away and H2H",
         "Check official availability, rest and referee",
-        "Independent assessment of all five markets and exact verified price"
+        "Independent assessment of all five markets and exact verified price",
+        "Direct source parsing did not validate five results for both teams; imported evidence retained."
       ]
     },
     "2026-12-06-rio-ave-casa-pia": {
@@ -15877,9 +17254,102 @@
               "no_goal": 2
             }
           }
+        },
+        "independent_model": {
+          "lambda_home": 1.14,
+          "lambda_away": 1.39,
+          "method": "Independent Poisson from last-five all-competition and available up-to-five venue samples with 3-match priors 1.5 home/1.2 away. 55% general form, 45% venue; 30% observed advanced xG when available. Final 55% earlier documented subjective analysis, 45% independent model; else independent only. No calibration guarantee.",
+          "checked_at_utc": "2026-12-06T11:28:11.254Z"
         }
       },
-      "market_analysis": {},
+      "market_analysis": {
+        "1": {
+          "independent_poisson_pct": 30.8,
+          "earlier_analyst_pct": 39,
+          "final_probability_pct": 35.3,
+          "fairxg_probability_pct": 43,
+          "argument_for": [
+            "Rio Ave kod kuće: 6 datih i 14 primljenih u 5; gost bez pobjede u 4/5."
+          ],
+          "argument_against": [
+            "Casa Pia na strani: 5 datih i 3 primljenih u 5; domaćin bez pobjede u 4/5."
+          ],
+          "risk": "Model malog uzorka, raniji subjektivni pregled nije nova nezavisna potvrda; provjeriti izostanke i cijenu.",
+          "quote": {
+            "bookmaker": "1xbet",
+            "odd": 2.41,
+            "source": "https://tipsterarea.com/match/rio-ave-casa-pia-primeira-liga-portugal-958813"
+          }
+        },
+        "2": {
+          "independent_poisson_pct": 42.6,
+          "earlier_analyst_pct": 28.000000000000004,
+          "final_probability_pct": 34.6,
+          "fairxg_probability_pct": 28.999999999999996,
+          "argument_for": [
+            "Casa Pia na strani: 5 datih i 3 primljenih u 5; domaćin bez pobjede u 4/5."
+          ],
+          "argument_against": [
+            "Rio Ave kod kuće: 6 datih i 14 primljenih u 5; gost bez pobjede u 4/5."
+          ],
+          "risk": "Model malog uzorka, raniji subjektivni pregled nije nova nezavisna potvrda; provjeriti izostanke i cijenu.",
+          "quote": {
+            "bookmaker": "unibet",
+            "odd": 3.2,
+            "source": "https://tipsterarea.com/match/rio-ave-casa-pia-primeira-liga-portugal-958813"
+          }
+        },
+        "X": {
+          "independent_poisson_pct": 26.6,
+          "earlier_analyst_pct": 33,
+          "final_probability_pct": 30.1,
+          "fairxg_probability_pct": 28.000000000000004,
+          "argument_for": [
+            "Remiji u posljednjih pet: Rio Ave 1, Casa Pia 2. Zadržavanje egal rezultata traži da favorizovana strana ne realizuje prednost."
+          ],
+          "argument_against": [
+            "Utakmice sa pobjednikom u posljednjih pet: Rio Ave 4, Casa Pia 3; prvi gol otvara prostor za različite planove igre."
+          ],
+          "risk": "Model malog uzorka, raniji subjektivni pregled nije nova nezavisna potvrda; provjeriti izostanke i cijenu.",
+          "quote": {
+            "bookmaker": "1xbet",
+            "odd": 3.46,
+            "source": "https://tipsterarea.com/match/rio-ave-casa-pia-primeira-liga-portugal-958813"
+          }
+        },
+        "3+": {
+          "independent_poisson_pct": 46.4,
+          "earlier_analyst_pct": 38,
+          "final_probability_pct": 41.8,
+          "fairxg_probability_pct": 46,
+          "argument_for": [
+            "Najmanje tri gola u zadnjih pet: Rio Ave 3/5, Casa Pia 0/5."
+          ],
+          "argument_against": [
+            "Do dva gola, domaći/gostujući uzorak: 1/5 i 4/5. Za 3+ poslije ranog vođstva još trebaju dva gola."
+          ],
+          "risk": "Model malog uzorka, raniji subjektivni pregled nije nova nezavisna potvrda; provjeriti izostanke i cijenu.",
+          "quote": {
+            "bookmaker": "1xbet",
+            "odd": 2.08,
+            "source": "https://tipsterarea.com/match/rio-ave-casa-pia-primeira-liga-portugal-958813"
+          }
+        },
+        "GG": {
+          "independent_poisson_pct": 51.1,
+          "earlier_analyst_pct": 40,
+          "final_probability_pct": 45,
+          "fairxg_probability_pct": 51,
+          "argument_for": [
+            "Oba su postigla gol u 2/5 posljednjih utakmica domaćina i 2/5 gosta."
+          ],
+          "argument_against": [
+            "Bar jedna ekipa nije dala gol u 3/5 na domaćem terenu i 3/5 na gostujućem."
+          ],
+          "risk": "Model malog uzorka, raniji subjektivni pregled nije nova nezavisna potvrda; provjeriti izostanke i cijenu.",
+          "quote": null
+        }
+      },
       "candidates": [],
       "open_items": [
         "Reconcile five dated results in all competitions for both clubs and verify competition/venue",
@@ -16460,9 +17930,102 @@
               "no_goal": 3
             }
           }
+        },
+        "independent_model": {
+          "lambda_home": 1.198,
+          "lambda_away": 1.568,
+          "method": "Independent Poisson from last-five all-competition and available up-to-five venue samples with 3-match priors 1.5 home/1.2 away. 55% general form, 45% venue; 30% observed advanced xG when available. Final 55% earlier documented subjective analysis, 45% independent model; else independent only. No calibration guarantee.",
+          "checked_at_utc": "2026-12-06T11:28:11.254Z"
         }
       },
-      "market_analysis": {},
+      "market_analysis": {
+        "1": {
+          "independent_poisson_pct": 29.1,
+          "earlier_analyst_pct": null,
+          "final_probability_pct": 29.1,
+          "fairxg_probability_pct": null,
+          "argument_for": [
+            "Forma W/D/L: 0/0/5 prema 1/2/2; model očekuje 1.20:1.57."
+          ],
+          "argument_against": [
+            "Mali uzorak, različita snaga protivnika, nepotvrđena postava i kadrovski status."
+          ],
+          "risk": "Model malog uzorka, raniji subjektivni pregled nije nova nezavisna potvrda; provjeriti izostanke i cijenu.",
+          "quote": {
+            "bookmaker": "unibet",
+            "odd": 3.25,
+            "source": "https://tipsterarea.com/match/estoril-praia-vitoria-guimaraes-primeira-liga-portugal-958814"
+          }
+        },
+        "2": {
+          "independent_poisson_pct": 45.9,
+          "earlier_analyst_pct": null,
+          "final_probability_pct": 45.9,
+          "fairxg_probability_pct": null,
+          "argument_for": [
+            "Forma W/D/L: 0/0/5 prema 1/2/2; model očekuje 1.20:1.57."
+          ],
+          "argument_against": [
+            "Mali uzorak, različita snaga protivnika, nepotvrđena postava i kadrovski status."
+          ],
+          "risk": "Model malog uzorka, raniji subjektivni pregled nije nova nezavisna potvrda; provjeriti izostanke i cijenu.",
+          "quote": {
+            "bookmaker": "1xbet",
+            "odd": 2.26,
+            "source": "https://tipsterarea.com/match/estoril-praia-vitoria-guimaraes-primeira-liga-portugal-958814"
+          }
+        },
+        "X": {
+          "independent_poisson_pct": 25,
+          "earlier_analyst_pct": null,
+          "final_probability_pct": 25,
+          "fairxg_probability_pct": null,
+          "argument_for": [
+            "Forma W/D/L: 0/0/5 prema 1/2/2; model očekuje 1.20:1.57."
+          ],
+          "argument_against": [
+            "Mali uzorak, različita snaga protivnika, nepotvrđena postava i kadrovski status."
+          ],
+          "risk": "Model malog uzorka, raniji subjektivni pregled nije nova nezavisna potvrda; provjeriti izostanke i cijenu.",
+          "quote": {
+            "bookmaker": "1xbet",
+            "odd": 3.69,
+            "source": "https://tipsterarea.com/match/estoril-praia-vitoria-guimaraes-primeira-liga-portugal-958814"
+          }
+        },
+        "3+": {
+          "independent_poisson_pct": 52.2,
+          "earlier_analyst_pct": null,
+          "final_probability_pct": 52.2,
+          "fairxg_probability_pct": null,
+          "argument_for": [
+            "3+ posljednjih pet: 5/5 i 2/5"
+          ],
+          "argument_against": [
+            "Mali uzorak, različita snaga protivnika, nepotvrđena postava i kadrovski status."
+          ],
+          "risk": "Model malog uzorka, raniji subjektivni pregled nije nova nezavisna potvrda; provjeriti izostanke i cijenu.",
+          "quote": {
+            "bookmaker": "1xbet",
+            "odd": 1.81,
+            "source": "https://tipsterarea.com/match/estoril-praia-vitoria-guimaraes-primeira-liga-portugal-958814"
+          }
+        },
+        "GG": {
+          "independent_poisson_pct": 55.3,
+          "earlier_analyst_pct": null,
+          "final_probability_pct": 55.3,
+          "fairxg_probability_pct": null,
+          "argument_for": [
+            "GG posljednjih pet: 4/5 i 2/5"
+          ],
+          "argument_against": [
+            "Mali uzorak, različita snaga protivnika, nepotvrđena postava i kadrovski status."
+          ],
+          "risk": "Model malog uzorka, raniji subjektivni pregled nije nova nezavisna potvrda; provjeriti izostanke i cijenu.",
+          "quote": null
+        }
+      },
       "candidates": [],
       "open_items": [
         "Reconcile five dated results in all competitions for both clubs and verify competition/venue",
@@ -16819,9 +18382,86 @@
               "no_goal": 3
             }
           }
+        },
+        "independent_model": {
+          "lambda_home": 1.236,
+          "lambda_away": 1.219,
+          "method": "Independent Poisson from last-five all-competition and available up-to-five venue samples with 3-match priors 1.5 home/1.2 away. 55% general form, 45% venue; 30% observed advanced xG when available. Final 55% earlier documented subjective analysis, 45% independent model; else independent only. No calibration guarantee.",
+          "checked_at_utc": "2026-12-06T11:28:11.254Z"
         }
       },
-      "market_analysis": {},
+      "market_analysis": {
+        "1": {
+          "independent_poisson_pct": 36.8,
+          "earlier_analyst_pct": null,
+          "final_probability_pct": 36.8,
+          "fairxg_probability_pct": 48,
+          "argument_for": [
+            "Forma W/D/L: 2/1/2 prema 2/0/3; model očekuje 1.24:1.22."
+          ],
+          "argument_against": [
+            "Mali uzorak, različita snaga protivnika, nepotvrđena postava i kadrovski status."
+          ],
+          "risk": "Model malog uzorka, raniji subjektivni pregled nije nova nezavisna potvrda; provjeriti izostanke i cijenu.",
+          "quote": null
+        },
+        "2": {
+          "independent_poisson_pct": 35.9,
+          "earlier_analyst_pct": null,
+          "final_probability_pct": 35.9,
+          "fairxg_probability_pct": 24,
+          "argument_for": [
+            "Forma W/D/L: 2/1/2 prema 2/0/3; model očekuje 1.24:1.22."
+          ],
+          "argument_against": [
+            "Mali uzorak, različita snaga protivnika, nepotvrđena postava i kadrovski status."
+          ],
+          "risk": "Model malog uzorka, raniji subjektivni pregled nije nova nezavisna potvrda; provjeriti izostanke i cijenu.",
+          "quote": null
+        },
+        "X": {
+          "independent_poisson_pct": 27.3,
+          "earlier_analyst_pct": null,
+          "final_probability_pct": 27.3,
+          "fairxg_probability_pct": 28.000000000000004,
+          "argument_for": [
+            "Forma W/D/L: 2/1/2 prema 2/0/3; model očekuje 1.24:1.22."
+          ],
+          "argument_against": [
+            "Mali uzorak, različita snaga protivnika, nepotvrđena postava i kadrovski status."
+          ],
+          "risk": "Model malog uzorka, raniji subjektivni pregled nije nova nezavisna potvrda; provjeriti izostanke i cijenu.",
+          "quote": null
+        },
+        "3+": {
+          "independent_poisson_pct": 44.5,
+          "earlier_analyst_pct": null,
+          "final_probability_pct": 44.5,
+          "fairxg_probability_pct": 46,
+          "argument_for": [
+            "3+ posljednjih pet: 4/5 i 3/5"
+          ],
+          "argument_against": [
+            "Mali uzorak, različita snaga protivnika, nepotvrđena postava i kadrovski status."
+          ],
+          "risk": "Model malog uzorka, raniji subjektivni pregled nije nova nezavisna potvrda; provjeriti izostanke i cijenu.",
+          "quote": null
+        },
+        "GG": {
+          "independent_poisson_pct": 50,
+          "earlier_analyst_pct": null,
+          "final_probability_pct": 50,
+          "fairxg_probability_pct": 50,
+          "argument_for": [
+            "GG posljednjih pet: 1/5 i 3/5"
+          ],
+          "argument_against": [
+            "Mali uzorak, različita snaga protivnika, nepotvrđena postava i kadrovski status."
+          ],
+          "risk": "Model malog uzorka, raniji subjektivni pregled nije nova nezavisna potvrda; provjeriti izostanke i cijenu.",
+          "quote": null
+        }
+      },
       "candidates": [],
       "open_items": [
         "Reconcile five dated results in all competitions for both clubs and verify competition/venue",
@@ -17699,9 +19339,86 @@
               "no_goal": 0
             }
           }
+        },
+        "independent_model": {
+          "lambda_home": 1.805,
+          "lambda_away": 1.587,
+          "method": "Independent Poisson from last-five all-competition and available up-to-five venue samples with 3-match priors 1.5 home/1.2 away. 55% general form, 45% venue; 30% observed advanced xG when available. Final 55% earlier documented subjective analysis, 45% independent model; else independent only. No calibration guarantee.",
+          "checked_at_utc": "2026-12-06T11:28:11.254Z"
         }
       },
-      "market_analysis": {},
+      "market_analysis": {
+        "1": {
+          "independent_poisson_pct": 43.3,
+          "earlier_analyst_pct": 65,
+          "final_probability_pct": 55.2,
+          "fairxg_probability_pct": 63,
+          "argument_for": [
+            "Heerenveen kod kuće: 12 datih i 6 primljenih u 5; gost bez pobjede u 2/5."
+          ],
+          "argument_against": [
+            "SC Cambuur na strani: 13 datih i 5 primljenih u 5; domaćin bez pobjede u 0/5."
+          ],
+          "risk": "Model malog uzorka, raniji subjektivni pregled nije nova nezavisna potvrda; provjeriti izostanke i cijenu.",
+          "quote": null
+        },
+        "2": {
+          "independent_poisson_pct": 34.2,
+          "earlier_analyst_pct": 16,
+          "final_probability_pct": 24.2,
+          "fairxg_probability_pct": 18,
+          "argument_for": [
+            "SC Cambuur na strani: 13 datih i 5 primljenih u 5; domaćin bez pobjede u 0/5."
+          ],
+          "argument_against": [
+            "Heerenveen kod kuće: 12 datih i 6 primljenih u 5; gost bez pobjede u 2/5."
+          ],
+          "risk": "Model malog uzorka, raniji subjektivni pregled nije nova nezavisna potvrda; provjeriti izostanke i cijenu.",
+          "quote": null
+        },
+        "X": {
+          "independent_poisson_pct": 22.5,
+          "earlier_analyst_pct": 19,
+          "final_probability_pct": 20.6,
+          "fairxg_probability_pct": 19,
+          "argument_for": [
+            "Remiji u posljednjih pet: Heerenveen 0, SC Cambuur 1. Zadržavanje egal rezultata traži da favorizovana strana ne realizuje prednost."
+          ],
+          "argument_against": [
+            "Utakmice sa pobjednikom u posljednjih pet: Heerenveen 5, SC Cambuur 4; prvi gol otvara prostor za različite planove igre."
+          ],
+          "risk": "Model malog uzorka, raniji subjektivni pregled nije nova nezavisna potvrda; provjeriti izostanke i cijenu.",
+          "quote": null
+        },
+        "3+": {
+          "independent_poisson_pct": 65.9,
+          "earlier_analyst_pct": 66,
+          "final_probability_pct": 65.9,
+          "fairxg_probability_pct": 67,
+          "argument_for": [
+            "Najmanje tri gola u zadnjih pet: Heerenveen 4/5, SC Cambuur 5/5."
+          ],
+          "argument_against": [
+            "Do dva gola, domaći/gostujući uzorak: 2/5 i 2/5. Za 3+ poslije ranog vođstva još trebaju dva gola."
+          ],
+          "risk": "Model malog uzorka, raniji subjektivni pregled nije nova nezavisna potvrda; provjeriti izostanke i cijenu.",
+          "quote": null
+        },
+        "GG": {
+          "independent_poisson_pct": 66.5,
+          "earlier_analyst_pct": 61,
+          "final_probability_pct": 63.5,
+          "fairxg_probability_pct": 62,
+          "argument_for": [
+            "Oba su postigla gol u 4/5 posljednjih utakmica domaćina i 4/5 gosta."
+          ],
+          "argument_against": [
+            "Bar jedna ekipa nije dala gol u 3/5 na domaćem terenu i 1/5 na gostujućem."
+          ],
+          "risk": "Model malog uzorka, raniji subjektivni pregled nije nova nezavisna potvrda; provjeriti izostanke i cijenu.",
+          "quote": null
+        }
+      },
       "candidates": [],
       "open_items": [
         "Reconcile five dated results in all competitions for both clubs and verify competition/venue",
@@ -18815,9 +20532,102 @@
               "no_goal": 1
             }
           }
+        },
+        "independent_model": {
+          "lambda_home": 2.216,
+          "lambda_away": 1.542,
+          "method": "Independent Poisson from last-five all-competition and available up-to-five venue samples with 3-match priors 1.5 home/1.2 away. 55% general form, 45% venue; 30% observed advanced xG when available. Final 55% earlier documented subjective analysis, 45% independent model; else independent only. No calibration guarantee.",
+          "checked_at_utc": "2026-12-06T11:28:11.254Z"
         }
       },
-      "market_analysis": {},
+      "market_analysis": {
+        "1": {
+          "independent_poisson_pct": 53,
+          "earlier_analyst_pct": 69,
+          "final_probability_pct": 61.8,
+          "fairxg_probability_pct": 75,
+          "argument_for": [
+            "Ajax Amsterdam kod kuće: 15 datih i 2 primljenih u 5; gost bez pobjede u 3/5."
+          ],
+          "argument_against": [
+            "FC Utrecht na strani: 15 datih i 16 primljenih u 6; domaćin bez pobjede u 2/5."
+          ],
+          "risk": "Model malog uzorka, raniji subjektivni pregled nije nova nezavisna potvrda; provjeriti izostanke i cijenu.",
+          "quote": {
+            "bookmaker": "bwin",
+            "odd": 1.32,
+            "source": "https://tipsterarea.com/match/ajax-amsterdam-fc-utrecht-eredivisie-netherlands-958802"
+          }
+        },
+        "2": {
+          "independent_poisson_pct": 26.6,
+          "earlier_analyst_pct": 13,
+          "final_probability_pct": 19.1,
+          "fairxg_probability_pct": 11,
+          "argument_for": [
+            "FC Utrecht na strani: 15 datih i 16 primljenih u 6; domaćin bez pobjede u 2/5."
+          ],
+          "argument_against": [
+            "Ajax Amsterdam kod kuće: 15 datih i 2 primljenih u 5; gost bez pobjede u 3/5."
+          ],
+          "risk": "Model malog uzorka, raniji subjektivni pregled nije nova nezavisna potvrda; provjeriti izostanke i cijenu.",
+          "quote": {
+            "bookmaker": "bet-at-home",
+            "odd": 9,
+            "source": "https://tipsterarea.com/match/ajax-amsterdam-fc-utrecht-eredivisie-netherlands-958802"
+          }
+        },
+        "X": {
+          "independent_poisson_pct": 20.3,
+          "earlier_analyst_pct": 18,
+          "final_probability_pct": 19.1,
+          "fairxg_probability_pct": 14.000000000000002,
+          "argument_for": [
+            "Remiji u posljednjih pet: Ajax Amsterdam 2, FC Utrecht 0. Zadržavanje egal rezultata traži da favorizovana strana ne realizuje prednost."
+          ],
+          "argument_against": [
+            "Utakmice sa pobjednikom u posljednjih pet: Ajax Amsterdam 3, FC Utrecht 5; prvi gol otvara prostor za različite planove igre."
+          ],
+          "risk": "Model malog uzorka, raniji subjektivni pregled nije nova nezavisna potvrda; provjeriti izostanke i cijenu.",
+          "quote": {
+            "bookmaker": "1xbet",
+            "odd": 6.31,
+            "source": "https://tipsterarea.com/match/ajax-amsterdam-fc-utrecht-eredivisie-netherlands-958802"
+          }
+        },
+        "3+": {
+          "independent_poisson_pct": 72.4,
+          "earlier_analyst_pct": 71,
+          "final_probability_pct": 71.6,
+          "fairxg_probability_pct": 73,
+          "argument_for": [
+            "Najmanje tri gola u zadnjih pet: Ajax Amsterdam 4/5, FC Utrecht 5/5."
+          ],
+          "argument_against": [
+            "Do dva gola, domaći/gostujući uzorak: 2/5 i 0/6. Za 3+ poslije ranog vođstva još trebaju dva gola."
+          ],
+          "risk": "Model malog uzorka, raniji subjektivni pregled nije nova nezavisna potvrda; provjeriti izostanke i cijenu.",
+          "quote": {
+            "bookmaker": "bwin",
+            "odd": 1.29,
+            "source": "https://tipsterarea.com/match/ajax-amsterdam-fc-utrecht-eredivisie-netherlands-958802"
+          }
+        },
+        "GG": {
+          "independent_poisson_pct": 70,
+          "earlier_analyst_pct": 63,
+          "final_probability_pct": 66.2,
+          "fairxg_probability_pct": 61,
+          "argument_for": [
+            "Oba su postigla gol u 3/5 posljednjih utakmica domaćina i 5/5 gosta."
+          ],
+          "argument_against": [
+            "Bar jedna ekipa nije dala gol u 4/5 na domaćem terenu i 1/6 na gostujućem."
+          ],
+          "risk": "Model malog uzorka, raniji subjektivni pregled nije nova nezavisna potvrda; provjeriti izostanke i cijenu.",
+          "quote": null
+        }
+      },
       "candidates": [],
       "open_items": [
         "Reconcile five dated results in all competitions for both clubs and verify competition/venue",
@@ -19734,9 +21544,86 @@
               "no_goal": 1
             }
           }
+        },
+        "independent_model": {
+          "lambda_home": 1.289,
+          "lambda_away": 1.715,
+          "method": "Independent Poisson from last-five all-competition and available up-to-five venue samples with 3-match priors 1.5 home/1.2 away. 55% general form, 45% venue; 30% observed advanced xG when available. Final 55% earlier documented subjective analysis, 45% independent model; else independent only. No calibration guarantee.",
+          "checked_at_utc": "2026-12-06T11:28:11.254Z"
         }
       },
-      "market_analysis": {},
+      "market_analysis": {
+        "1": {
+          "independent_poisson_pct": 28.9,
+          "earlier_analyst_pct": 18,
+          "final_probability_pct": 22.9,
+          "fairxg_probability_pct": 18,
+          "argument_for": [
+            "Go Ahead Eagles kod kuće: 10 datih i 7 primljenih u 5; gost bez pobjede u 3/5."
+          ],
+          "argument_against": [
+            "Twente na strani: 17 datih i 4 primljenih u 6; domaćin bez pobjede u 3/5."
+          ],
+          "risk": "Model malog uzorka, raniji subjektivni pregled nije nova nezavisna potvrda; provjeriti izostanke i cijenu.",
+          "quote": null
+        },
+        "2": {
+          "independent_poisson_pct": 47.4,
+          "earlier_analyst_pct": 64,
+          "final_probability_pct": 56.5,
+          "fairxg_probability_pct": 62,
+          "argument_for": [
+            "Twente na strani: 17 datih i 4 primljenih u 6; domaćin bez pobjede u 3/5."
+          ],
+          "argument_against": [
+            "Go Ahead Eagles kod kuće: 10 datih i 7 primljenih u 5; gost bez pobjede u 3/5."
+          ],
+          "risk": "Model malog uzorka, raniji subjektivni pregled nije nova nezavisna potvrda; provjeriti izostanke i cijenu.",
+          "quote": null
+        },
+        "X": {
+          "independent_poisson_pct": 23.7,
+          "earlier_analyst_pct": 18,
+          "final_probability_pct": 20.6,
+          "fairxg_probability_pct": 19,
+          "argument_for": [
+            "Remiji u posljednjih pet: Go Ahead Eagles 0, Twente 1. Zadržavanje egal rezultata traži da favorizovana strana ne realizuje prednost."
+          ],
+          "argument_against": [
+            "Utakmice sa pobjednikom u posljednjih pet: Go Ahead Eagles 5, Twente 4; prvi gol otvara prostor za različite planove igre."
+          ],
+          "risk": "Model malog uzorka, raniji subjektivni pregled nije nova nezavisna potvrda; provjeriti izostanke i cijenu.",
+          "quote": null
+        },
+        "3+": {
+          "independent_poisson_pct": 57.8,
+          "earlier_analyst_pct": 67,
+          "final_probability_pct": 62.8,
+          "fairxg_probability_pct": 65,
+          "argument_for": [
+            "Najmanje tri gola u zadnjih pet: Go Ahead Eagles 3/5, Twente 3/5."
+          ],
+          "argument_against": [
+            "Do dva gola, domaći/gostujući uzorak: 2/5 i 3/6. Za 3+ poslije ranog vođstva još trebaju dva gola."
+          ],
+          "risk": "Model malog uzorka, raniji subjektivni pregled nije nova nezavisna potvrda; provjeriti izostanke i cijenu.",
+          "quote": null
+        },
+        "GG": {
+          "independent_poisson_pct": 59.4,
+          "earlier_analyst_pct": 57.99999999999999,
+          "final_probability_pct": 58.6,
+          "fairxg_probability_pct": 62,
+          "argument_for": [
+            "Oba su postigla gol u 0/5 posljednjih utakmica domaćina i 3/5 gosta."
+          ],
+          "argument_against": [
+            "Bar jedna ekipa nije dala gol u 2/5 na domaćem terenu i 4/6 na gostujućem."
+          ],
+          "risk": "Model malog uzorka, raniji subjektivni pregled nije nova nezavisna potvrda; provjeriti izostanke i cijenu.",
+          "quote": null
+        }
+      },
       "candidates": [],
       "open_items": [
         "Confirm five dated results from all competitions including cup and European fixtures",
@@ -20796,9 +22683,102 @@
               "no_goal": 2
             }
           }
+        },
+        "independent_model": {
+          "lambda_home": 1.776,
+          "lambda_away": 1.476,
+          "method": "Independent Poisson from last-five all-competition and available up-to-five venue samples with 3-match priors 1.5 home/1.2 away. 55% general form, 45% venue; 30% observed advanced xG when available. Final 55% earlier documented subjective analysis, 45% independent model; else independent only. No calibration guarantee.",
+          "checked_at_utc": "2026-12-06T11:28:11.254Z"
         }
       },
-      "market_analysis": {},
+      "market_analysis": {
+        "1": {
+          "independent_poisson_pct": 44.9,
+          "earlier_analyst_pct": 39,
+          "final_probability_pct": 41.6,
+          "fairxg_probability_pct": 41,
+          "argument_for": [
+            "ADO Den Haag kod kuće: 13 datih i 13 primljenih u 6; gost bez pobjede u 3/5."
+          ],
+          "argument_against": [
+            "Excelsior na strani: 9 datih i 10 primljenih u 6; domaćin bez pobjede u 4/5."
+          ],
+          "risk": "Model malog uzorka, raniji subjektivni pregled nije nova nezavisna potvrda; provjeriti izostanke i cijenu.",
+          "quote": {
+            "bookmaker": "bet-at-home",
+            "odd": 2.45,
+            "source": "https://tipsterarea.com/match/ado-den-haag-excelsior-eredivisie-netherlands-958804"
+          }
+        },
+        "2": {
+          "independent_poisson_pct": 32.2,
+          "earlier_analyst_pct": 33,
+          "final_probability_pct": 32.6,
+          "fairxg_probability_pct": 34,
+          "argument_for": [
+            "Excelsior na strani: 9 datih i 10 primljenih u 6; domaćin bez pobjede u 4/5."
+          ],
+          "argument_against": [
+            "ADO Den Haag kod kuće: 13 datih i 13 primljenih u 6; gost bez pobjede u 3/5."
+          ],
+          "risk": "Model malog uzorka, raniji subjektivni pregled nije nova nezavisna potvrda; provjeriti izostanke i cijenu.",
+          "quote": {
+            "bookmaker": "1xbet",
+            "odd": 2.88,
+            "source": "https://tipsterarea.com/match/ado-den-haag-excelsior-eredivisie-netherlands-958804"
+          }
+        },
+        "X": {
+          "independent_poisson_pct": 23,
+          "earlier_analyst_pct": 28.000000000000004,
+          "final_probability_pct": 25.7,
+          "fairxg_probability_pct": 25,
+          "argument_for": [
+            "Remiji u posljednjih pet: ADO Den Haag 0, Excelsior 1. Zadržavanje egal rezultata traži da favorizovana strana ne realizuje prednost."
+          ],
+          "argument_against": [
+            "Utakmice sa pobjednikom u posljednjih pet: ADO Den Haag 5, Excelsior 4; prvi gol otvara prostor za različite planove igre."
+          ],
+          "risk": "Model malog uzorka, raniji subjektivni pregled nije nova nezavisna potvrda; provjeriti izostanke i cijenu.",
+          "quote": {
+            "bookmaker": "bwin",
+            "odd": 3.6,
+            "source": "https://tipsterarea.com/match/ado-den-haag-excelsior-eredivisie-netherlands-958804"
+          }
+        },
+        "3+": {
+          "independent_poisson_pct": 63.1,
+          "earlier_analyst_pct": 55.00000000000001,
+          "final_probability_pct": 58.6,
+          "fairxg_probability_pct": 57.99999999999999,
+          "argument_for": [
+            "Najmanje tri gola u zadnjih pet: ADO Den Haag 4/5, Excelsior 2/5."
+          ],
+          "argument_against": [
+            "Do dva gola, domaći/gostujući uzorak: 1/6 i 2/6. Za 3+ poslije ranog vođstva još trebaju dva gola."
+          ],
+          "risk": "Model malog uzorka, raniji subjektivni pregled nije nova nezavisna potvrda; provjeriti izostanke i cijenu.",
+          "quote": {
+            "bookmaker": "betfair",
+            "odd": 1.67,
+            "source": "https://tipsterarea.com/match/ado-den-haag-excelsior-eredivisie-netherlands-958804"
+          }
+        },
+        "GG": {
+          "independent_poisson_pct": 64.1,
+          "earlier_analyst_pct": 54,
+          "final_probability_pct": 58.5,
+          "fairxg_probability_pct": 60,
+          "argument_for": [
+            "Oba su postigla gol u 3/5 posljednjih utakmica domaćina i 2/5 gosta."
+          ],
+          "argument_against": [
+            "Bar jedna ekipa nije dala gol u 0/6 na domaćem terenu i 3/6 na gostujućem."
+          ],
+          "risk": "Model malog uzorka, raniji subjektivni pregled nije nova nezavisna potvrda; provjeriti izostanke i cijenu.",
+          "quote": null
+        }
+      },
       "candidates": [],
       "open_items": [
         "Confirm five dated results from all competitions including cup and European fixtures",
@@ -21845,9 +23825,102 @@
               "no_goal": 0
             }
           }
+        },
+        "independent_model": {
+          "lambda_home": 1.642,
+          "lambda_away": 1.723,
+          "method": "Independent Poisson from last-five all-competition and available up-to-five venue samples with 3-match priors 1.5 home/1.2 away. 55% general form, 45% venue; 30% observed advanced xG when available. Final 55% earlier documented subjective analysis, 45% independent model; else independent only. No calibration guarantee.",
+          "checked_at_utc": "2026-12-06T11:28:11.254Z"
         }
       },
-      "market_analysis": {},
+      "market_analysis": {
+        "1": {
+          "independent_poisson_pct": 36.9,
+          "earlier_analyst_pct": 25,
+          "final_probability_pct": 30.4,
+          "fairxg_probability_pct": 28.000000000000004,
+          "argument_for": [
+            "Radomiak Radom kod kuće: 5 datih i 6 primljenih u 4; gost bez pobjede u 2/5."
+          ],
+          "argument_against": [
+            "Rakow Czestochowa na strani: 10 datih i 9 primljenih u 5; domaćin bez pobjede u 3/5."
+          ],
+          "risk": "Model malog uzorka, raniji subjektivni pregled nije nova nezavisna potvrda; provjeriti izostanke i cijenu.",
+          "quote": {
+            "bookmaker": "unibet",
+            "odd": 3.3,
+            "source": "https://tipsterarea.com/match/radomiak-radom-rakow-czestochowa-ekstraklasa-poland-958868"
+          }
+        },
+        "2": {
+          "independent_poisson_pct": 40.3,
+          "earlier_analyst_pct": 49,
+          "final_probability_pct": 45.1,
+          "fairxg_probability_pct": 48,
+          "argument_for": [
+            "Rakow Czestochowa na strani: 10 datih i 9 primljenih u 5; domaćin bez pobjede u 3/5."
+          ],
+          "argument_against": [
+            "Radomiak Radom kod kuće: 5 datih i 6 primljenih u 4; gost bez pobjede u 2/5."
+          ],
+          "risk": "Model malog uzorka, raniji subjektivni pregled nije nova nezavisna potvrda; provjeriti izostanke i cijenu.",
+          "quote": {
+            "bookmaker": "bwin",
+            "odd": 2.05,
+            "source": "https://tipsterarea.com/match/radomiak-radom-rakow-czestochowa-ekstraklasa-poland-958868"
+          }
+        },
+        "X": {
+          "independent_poisson_pct": 22.8,
+          "earlier_analyst_pct": 26,
+          "final_probability_pct": 24.5,
+          "fairxg_probability_pct": 24,
+          "argument_for": [
+            "Remiji u posljednjih pet: Radomiak Radom 1, Rakow Czestochowa 0. Zadržavanje egal rezultata traži da favorizovana strana ne realizuje prednost."
+          ],
+          "argument_against": [
+            "Utakmice sa pobjednikom u posljednjih pet: Radomiak Radom 4, Rakow Czestochowa 5; prvi gol otvara prostor za različite planove igre."
+          ],
+          "risk": "Model malog uzorka, raniji subjektivni pregled nije nova nezavisna potvrda; provjeriti izostanke i cijenu.",
+          "quote": {
+            "bookmaker": "1xbet",
+            "odd": 3.84,
+            "source": "https://tipsterarea.com/match/radomiak-radom-rakow-czestochowa-ekstraklasa-poland-958868"
+          }
+        },
+        "3+": {
+          "independent_poisson_pct": 65.4,
+          "earlier_analyst_pct": 66,
+          "final_probability_pct": 65.7,
+          "fairxg_probability_pct": 59,
+          "argument_for": [
+            "Najmanje tri gola u zadnjih pet: Radomiak Radom 3/5, Rakow Czestochowa 5/5."
+          ],
+          "argument_against": [
+            "Do dva gola, domaći/gostujući uzorak: 2/4 i 1/5. Za 3+ poslije ranog vođstva još trebaju dva gola."
+          ],
+          "risk": "Model malog uzorka, raniji subjektivni pregled nije nova nezavisna potvrda; provjeriti izostanke i cijenu.",
+          "quote": {
+            "bookmaker": "unibet",
+            "odd": 1.53,
+            "source": "https://tipsterarea.com/match/radomiak-radom-rakow-czestochowa-ekstraklasa-poland-958868"
+          }
+        },
+        "GG": {
+          "independent_poisson_pct": 66.3,
+          "earlier_analyst_pct": 56.99999999999999,
+          "final_probability_pct": 61.2,
+          "fairxg_probability_pct": 61,
+          "argument_for": [
+            "Oba su postigla gol u 3/5 posljednjih utakmica domaćina i 5/5 gosta."
+          ],
+          "argument_against": [
+            "Bar jedna ekipa nije dala gol u 2/4 na domaćem terenu i 0/5 na gostujućem."
+          ],
+          "risk": "Model malog uzorka, raniji subjektivni pregled nije nova nezavisna potvrda; provjeriti izostanke i cijenu.",
+          "quote": null
+        }
+      },
       "candidates": [],
       "open_items": [
         "Confirm five dated results from all competitions including cup and European fixtures",
@@ -22902,9 +24975,102 @@
               "no_goal": 2
             }
           }
+        },
+        "independent_model": {
+          "lambda_home": 1.374,
+          "lambda_away": 1.594,
+          "method": "Independent Poisson from last-five all-competition and available up-to-five venue samples with 3-match priors 1.5 home/1.2 away. 55% general form, 45% venue; 30% observed advanced xG when available. Final 55% earlier documented subjective analysis, 45% independent model; else independent only. No calibration guarantee.",
+          "checked_at_utc": "2026-12-06T11:28:11.254Z"
         }
       },
-      "market_analysis": {},
+      "market_analysis": {
+        "1": {
+          "independent_poisson_pct": 33,
+          "earlier_analyst_pct": 27,
+          "final_probability_pct": 29.7,
+          "fairxg_probability_pct": 28.000000000000004,
+          "argument_for": [
+            "Pogon Szczecin kod kuće: 7 datih i 5 primljenih u 3; gost bez pobjede u 3/5."
+          ],
+          "argument_against": [
+            "Gornik Zabrze na strani: 4 datih i 4 primljenih u 4; domaćin bez pobjede u 3/5."
+          ],
+          "risk": "Model malog uzorka, raniji subjektivni pregled nije nova nezavisna potvrda; provjeriti izostanke i cijenu.",
+          "quote": {
+            "bookmaker": "unibet",
+            "odd": 3.1,
+            "source": "https://tipsterarea.com/match/pogon-szczecin-gornik-zabrze-ekstraklasa-poland-958869"
+          }
+        },
+        "2": {
+          "independent_poisson_pct": 42.7,
+          "earlier_analyst_pct": 45,
+          "final_probability_pct": 44,
+          "fairxg_probability_pct": 44,
+          "argument_for": [
+            "Gornik Zabrze na strani: 4 datih i 4 primljenih u 4; domaćin bez pobjede u 3/5."
+          ],
+          "argument_against": [
+            "Pogon Szczecin kod kuće: 7 datih i 5 primljenih u 3; gost bez pobjede u 3/5."
+          ],
+          "risk": "Model malog uzorka, raniji subjektivni pregled nije nova nezavisna potvrda; provjeriti izostanke i cijenu.",
+          "quote": {
+            "bookmaker": "betfair",
+            "odd": 2.38,
+            "source": "https://tipsterarea.com/match/pogon-szczecin-gornik-zabrze-ekstraklasa-poland-958869"
+          }
+        },
+        "X": {
+          "independent_poisson_pct": 24.3,
+          "earlier_analyst_pct": 28.000000000000004,
+          "final_probability_pct": 26.3,
+          "fairxg_probability_pct": 28.000000000000004,
+          "argument_for": [
+            "Remiji u posljednjih pet: Pogon Szczecin 0, Gornik Zabrze 2. Zadržavanje egal rezultata traži da favorizovana strana ne realizuje prednost."
+          ],
+          "argument_against": [
+            "Utakmice sa pobjednikom u posljednjih pet: Pogon Szczecin 5, Gornik Zabrze 3; prvi gol otvara prostor za različite planove igre."
+          ],
+          "risk": "Model malog uzorka, raniji subjektivni pregled nije nova nezavisna potvrda; provjeriti izostanke i cijenu.",
+          "quote": {
+            "bookmaker": "unibet",
+            "odd": 3.45,
+            "source": "https://tipsterarea.com/match/pogon-szczecin-gornik-zabrze-ekstraklasa-poland-958869"
+          }
+        },
+        "3+": {
+          "independent_poisson_pct": 57,
+          "earlier_analyst_pct": 47,
+          "final_probability_pct": 51.5,
+          "fairxg_probability_pct": 49,
+          "argument_for": [
+            "Najmanje tri gola u zadnjih pet: Pogon Szczecin 5/5, Gornik Zabrze 2/5."
+          ],
+          "argument_against": [
+            "Do dva gola, domaći/gostujući uzorak: 1/3 i 3/4. Za 3+ poslije ranog vođstva još trebaju dva gola."
+          ],
+          "risk": "Model malog uzorka, raniji subjektivni pregled nije nova nezavisna potvrda; provjeriti izostanke i cijenu.",
+          "quote": {
+            "bookmaker": "1xbet",
+            "odd": 1.91,
+            "source": "https://tipsterarea.com/match/pogon-szczecin-gornik-zabrze-ekstraklasa-poland-958869"
+          }
+        },
+        "GG": {
+          "independent_poisson_pct": 59.5,
+          "earlier_analyst_pct": 46,
+          "final_probability_pct": 52.1,
+          "fairxg_probability_pct": 54,
+          "argument_for": [
+            "Oba su postigla gol u 3/5 posljednjih utakmica domaćina i 2/5 gosta."
+          ],
+          "argument_against": [
+            "Bar jedna ekipa nije dala gol u 1/3 na domaćem terenu i 2/4 na gostujućem."
+          ],
+          "risk": "Model malog uzorka, raniji subjektivni pregled nije nova nezavisna potvrda; provjeriti izostanke i cijenu.",
+          "quote": null
+        }
+      },
       "candidates": [],
       "open_items": [
         "Confirm five dated results from all competitions including cup and European fixtures",
@@ -23984,9 +26150,102 @@
               "no_goal": 1
             }
           }
+        },
+        "independent_model": {
+          "lambda_home": 1.38,
+          "lambda_away": 1.4,
+          "method": "Independent Poisson from last-five all-competition and available up-to-five venue samples with 3-match priors 1.5 home/1.2 away. 55% general form, 45% venue; 30% observed advanced xG when available. Final 55% earlier documented subjective analysis, 45% independent model; else independent only. No calibration guarantee.",
+          "checked_at_utc": "2026-12-06T11:28:11.254Z"
         }
       },
-      "market_analysis": {},
+      "market_analysis": {
+        "1": {
+          "independent_poisson_pct": 36.9,
+          "earlier_analyst_pct": 32,
+          "final_probability_pct": 34.2,
+          "fairxg_probability_pct": 36,
+          "argument_for": [
+            "Piast Gliwice kod kuće: 8 datih i 4 primljenih u 5; gost bez pobjede u 2/5."
+          ],
+          "argument_against": [
+            "Jagiellonia Bialystok na strani: 14 datih i 6 primljenih u 6; domaćin bez pobjede u 3/5."
+          ],
+          "risk": "Model malog uzorka, raniji subjektivni pregled nije nova nezavisna potvrda; provjeriti izostanke i cijenu.",
+          "quote": {
+            "bookmaker": "unibet",
+            "odd": 2.65,
+            "source": "https://tipsterarea.com/match/piast-gliwice-jagiellonia-bialystok-ekstraklasa-poland-958870"
+          }
+        },
+        "2": {
+          "independent_poisson_pct": 37.8,
+          "earlier_analyst_pct": 40,
+          "final_probability_pct": 39,
+          "fairxg_probability_pct": 39,
+          "argument_for": [
+            "Jagiellonia Bialystok na strani: 14 datih i 6 primljenih u 6; domaćin bez pobjede u 3/5."
+          ],
+          "argument_against": [
+            "Piast Gliwice kod kuće: 8 datih i 4 primljenih u 5; gost bez pobjede u 2/5."
+          ],
+          "risk": "Model malog uzorka, raniji subjektivni pregled nije nova nezavisna potvrda; provjeriti izostanke i cijenu.",
+          "quote": {
+            "bookmaker": "unibet",
+            "odd": 2.4,
+            "source": "https://tipsterarea.com/match/piast-gliwice-jagiellonia-bialystok-ekstraklasa-poland-958870"
+          }
+        },
+        "X": {
+          "independent_poisson_pct": 25.4,
+          "earlier_analyst_pct": 28.000000000000004,
+          "final_probability_pct": 26.8,
+          "fairxg_probability_pct": 25,
+          "argument_for": [
+            "Remiji u posljednjih pet: Piast Gliwice 3, Jagiellonia Bialystok 1. Zadržavanje egal rezultata traži da favorizovana strana ne realizuje prednost."
+          ],
+          "argument_against": [
+            "Utakmice sa pobjednikom u posljednjih pet: Piast Gliwice 2, Jagiellonia Bialystok 4; prvi gol otvara prostor za različite planove igre."
+          ],
+          "risk": "Model malog uzorka, raniji subjektivni pregled nije nova nezavisna potvrda; provjeriti izostanke i cijenu.",
+          "quote": {
+            "bookmaker": "1xbet",
+            "odd": 3.68,
+            "source": "https://tipsterarea.com/match/piast-gliwice-jagiellonia-bialystok-ekstraklasa-poland-958870"
+          }
+        },
+        "3+": {
+          "independent_poisson_pct": 52.6,
+          "earlier_analyst_pct": 54,
+          "final_probability_pct": 53.4,
+          "fairxg_probability_pct": 52,
+          "argument_for": [
+            "Najmanje tri gola u zadnjih pet: Piast Gliwice 2/5, Jagiellonia Bialystok 3/5."
+          ],
+          "argument_against": [
+            "Do dva gola, domaći/gostujući uzorak: 2/5 i 2/6. Za 3+ poslije ranog vođstva još trebaju dva gola."
+          ],
+          "risk": "Model malog uzorka, raniji subjektivni pregled nije nova nezavisna potvrda; provjeriti izostanke i cijenu.",
+          "quote": {
+            "bookmaker": "unibet",
+            "odd": 1.52,
+            "source": "https://tipsterarea.com/match/piast-gliwice-jagiellonia-bialystok-ekstraklasa-poland-958870"
+          }
+        },
+        "GG": {
+          "independent_poisson_pct": 56.4,
+          "earlier_analyst_pct": 55.00000000000001,
+          "final_probability_pct": 55.6,
+          "fairxg_probability_pct": 53,
+          "argument_for": [
+            "Oba su postigla gol u 2/5 posljednjih utakmica domaćina i 3/5 gosta."
+          ],
+          "argument_against": [
+            "Bar jedna ekipa nije dala gol u 2/5 na domaćem terenu i 3/6 na gostujućem."
+          ],
+          "risk": "Model malog uzorka, raniji subjektivni pregled nije nova nezavisna potvrda; provjeriti izostanke i cijenu.",
+          "quote": null
+        }
+      },
       "candidates": [],
       "open_items": [
         "Confirm five dated results from all competitions including cup and European fixtures",
@@ -24775,9 +27034,86 @@
               "no_goal": 2
             }
           }
+        },
+        "independent_model": {
+          "lambda_home": 1.792,
+          "lambda_away": 0.983,
+          "method": "Independent Poisson from last-five all-competition and available up-to-five venue samples with 3-match priors 1.5 home/1.2 away. 55% general form, 45% venue; 30% observed advanced xG when available. Final 55% earlier documented subjective analysis, 45% independent model; else independent only. No calibration guarantee.",
+          "checked_at_utc": "2026-12-06T11:28:11.254Z"
         }
       },
-      "market_analysis": {},
+      "market_analysis": {
+        "1": {
+          "independent_poisson_pct": 56.4,
+          "earlier_analyst_pct": 79,
+          "final_probability_pct": 68.8,
+          "fairxg_probability_pct": null,
+          "argument_for": [
+            "DAC Dunajska Streda kod kuće: 22 datih i 4 primljenih u 7; gost bez pobjede u 5/5."
+          ],
+          "argument_against": [
+            "MFK Skalica na strani: 7 datih i 9 primljenih u 7; domaćin bez pobjede u 1/5."
+          ],
+          "risk": "Model malog uzorka, raniji subjektivni pregled nije nova nezavisna potvrda; provjeriti izostanke i cijenu.",
+          "quote": null
+        },
+        "2": {
+          "independent_poisson_pct": 20.5,
+          "earlier_analyst_pct": 6,
+          "final_probability_pct": 12.5,
+          "fairxg_probability_pct": null,
+          "argument_for": [
+            "MFK Skalica na strani: 7 datih i 9 primljenih u 7; domaćin bez pobjede u 1/5."
+          ],
+          "argument_against": [
+            "DAC Dunajska Streda kod kuće: 22 datih i 4 primljenih u 7; gost bez pobjede u 5/5."
+          ],
+          "risk": "Model malog uzorka, raniji subjektivni pregled nije nova nezavisna potvrda; provjeriti izostanke i cijenu.",
+          "quote": null
+        },
+        "X": {
+          "independent_poisson_pct": 23.1,
+          "earlier_analyst_pct": 15,
+          "final_probability_pct": 18.7,
+          "fairxg_probability_pct": null,
+          "argument_for": [
+            "Remiji u posljednjih pet: DAC Dunajska Streda 1, MFK Skalica 3. Zadržavanje egal rezultata traži da favorizovana strana ne realizuje prednost."
+          ],
+          "argument_against": [
+            "Utakmice sa pobjednikom u posljednjih pet: DAC Dunajska Streda 4, MFK Skalica 2; prvi gol otvara prostor za različite planove igre."
+          ],
+          "risk": "Model malog uzorka, raniji subjektivni pregled nije nova nezavisna potvrda; provjeriti izostanke i cijenu.",
+          "quote": null
+        },
+        "3+": {
+          "independent_poisson_pct": 52.5,
+          "earlier_analyst_pct": 62,
+          "final_probability_pct": 57.7,
+          "fairxg_probability_pct": null,
+          "argument_for": [
+            "Najmanje tri gola u zadnjih pet: DAC Dunajska Streda 2/5, MFK Skalica 1/5."
+          ],
+          "argument_against": [
+            "Do dva gola, domaći/gostujući uzorak: 2/7 i 5/7. Za 3+ poslije ranog vođstva još trebaju dva gola."
+          ],
+          "risk": "Model malog uzorka, raniji subjektivni pregled nije nova nezavisna potvrda; provjeriti izostanke i cijenu.",
+          "quote": null
+        },
+        "GG": {
+          "independent_poisson_pct": 52.2,
+          "earlier_analyst_pct": 40,
+          "final_probability_pct": 45.5,
+          "fairxg_probability_pct": null,
+          "argument_for": [
+            "Oba su postigla gol u 2/5 posljednjih utakmica domaćina i 3/5 gosta."
+          ],
+          "argument_against": [
+            "Bar jedna ekipa nije dala gol u 5/7 na domaćem terenu i 3/7 na gostujućem."
+          ],
+          "risk": "Model malog uzorka, raniji subjektivni pregled nije nova nezavisna potvrda; provjeriti izostanke i cijenu.",
+          "quote": null
+        }
+      },
       "candidates": [],
       "open_items": [
         "Confirm five dated results from all competitions including cup and European fixtures",
@@ -25703,7 +28039,8 @@
         "Confirm five dated results from all competitions including cup and European fixtures",
         "Confirm venue samples and H2H",
         "Verify official absences, referee and rest",
-        "Complete independent assessments 1/X/2/3+/GG and verify prices"
+        "Complete independent assessments 1/X/2/3+/GG and verify prices",
+        "Direct source parsing did not validate five results for both teams; imported evidence retained."
       ]
     },
     "2026-12-06-macva-sabac-radnik-surdulica": {
@@ -26728,9 +29065,102 @@
               "no_goal": 3
             }
           }
+        },
+        "independent_model": {
+          "lambda_home": 1.381,
+          "lambda_away": 1.491,
+          "method": "Independent Poisson from last-five all-competition and available up-to-five venue samples with 3-match priors 1.5 home/1.2 away. 55% general form, 45% venue; 30% observed advanced xG when available. Final 55% earlier documented subjective analysis, 45% independent model; else independent only. No calibration guarantee.",
+          "checked_at_utc": "2026-12-06T11:28:11.254Z"
         }
       },
-      "market_analysis": {},
+      "market_analysis": {
+        "1": {
+          "independent_poisson_pct": 35.1,
+          "earlier_analyst_pct": 30,
+          "final_probability_pct": 32.3,
+          "fairxg_probability_pct": null,
+          "argument_for": [
+            "Macva Sabac kod kuće: 7 datih i 12 primljenih u 5; gost bez pobjede u 2/5."
+          ],
+          "argument_against": [
+            "Radnik Surdulica na strani: 4 datih i 6 primljenih u 6; domaćin bez pobjede u 3/5."
+          ],
+          "risk": "Model malog uzorka, raniji subjektivni pregled nije nova nezavisna potvrda; provjeriti izostanke i cijenu.",
+          "quote": {
+            "bookmaker": "betfair",
+            "odd": 3.7,
+            "source": "https://tipsterarea.com/match/macva-sabac-radnik-surdulica-superliga-serbia-959010"
+          }
+        },
+        "2": {
+          "independent_poisson_pct": 40,
+          "earlier_analyst_pct": 40,
+          "final_probability_pct": 40,
+          "fairxg_probability_pct": null,
+          "argument_for": [
+            "Radnik Surdulica na strani: 4 datih i 6 primljenih u 6; domaćin bez pobjede u 3/5."
+          ],
+          "argument_against": [
+            "Macva Sabac kod kuće: 7 datih i 12 primljenih u 5; gost bez pobjede u 2/5."
+          ],
+          "risk": "Model malog uzorka, raniji subjektivni pregled nije nova nezavisna potvrda; provjeriti izostanke i cijenu.",
+          "quote": {
+            "bookmaker": "betfair",
+            "odd": 2.1,
+            "source": "https://tipsterarea.com/match/macva-sabac-radnik-surdulica-superliga-serbia-959010"
+          }
+        },
+        "X": {
+          "independent_poisson_pct": 24.9,
+          "earlier_analyst_pct": 30,
+          "final_probability_pct": 27.7,
+          "fairxg_probability_pct": null,
+          "argument_for": [
+            "Remiji u posljednjih pet: Macva Sabac 0, Radnik Surdulica 0. Zadržavanje egal rezultata traži da favorizovana strana ne realizuje prednost."
+          ],
+          "argument_against": [
+            "Utakmice sa pobjednikom u posljednjih pet: Macva Sabac 5, Radnik Surdulica 5; prvi gol otvara prostor za različite planove igre."
+          ],
+          "risk": "Model malog uzorka, raniji subjektivni pregled nije nova nezavisna potvrda; provjeriti izostanke i cijenu.",
+          "quote": {
+            "bookmaker": "1xbet",
+            "odd": 3.29,
+            "source": "https://tipsterarea.com/match/macva-sabac-radnik-surdulica-superliga-serbia-959010"
+          }
+        },
+        "3+": {
+          "independent_poisson_pct": 54.8,
+          "earlier_analyst_pct": 46,
+          "final_probability_pct": 49.9,
+          "fairxg_probability_pct": null,
+          "argument_for": [
+            "Najmanje tri gola u zadnjih pet: Macva Sabac 4/5, Radnik Surdulica 3/5."
+          ],
+          "argument_against": [
+            "Do dva gola, domaći/gostujući uzorak: 2/5 i 5/6. Za 3+ poslije ranog vođstva još trebaju dva gola."
+          ],
+          "risk": "Model malog uzorka, raniji subjektivni pregled nije nova nezavisna potvrda; provjeriti izostanke i cijenu.",
+          "quote": {
+            "bookmaker": "betfair",
+            "odd": 2.38,
+            "source": "https://tipsterarea.com/match/macva-sabac-radnik-surdulica-superliga-serbia-959010"
+          }
+        },
+        "GG": {
+          "independent_poisson_pct": 58,
+          "earlier_analyst_pct": 50,
+          "final_probability_pct": 53.6,
+          "fairxg_probability_pct": null,
+          "argument_for": [
+            "Oba su postigla gol u 4/5 posljednjih utakmica domaćina i 3/5 gosta."
+          ],
+          "argument_against": [
+            "Bar jedna ekipa nije dala gol u 1/5 na domaćem terenu i 4/6 na gostujućem."
+          ],
+          "risk": "Model malog uzorka, raniji subjektivni pregled nije nova nezavisna potvrda; provjeriti izostanke i cijenu.",
+          "quote": null
+        }
+      },
       "candidates": [],
       "open_items": [
         "Confirm five dated results from all competitions including cup and European fixtures",
@@ -27729,9 +30159,102 @@
               "no_goal": 3
             }
           }
+        },
+        "independent_model": {
+          "lambda_home": 1.304,
+          "lambda_away": 1.179,
+          "method": "Independent Poisson from last-five all-competition and available up-to-five venue samples with 3-match priors 1.5 home/1.2 away. 55% general form, 45% venue; 30% observed advanced xG when available. Final 55% earlier documented subjective analysis, 45% independent model; else independent only. No calibration guarantee.",
+          "checked_at_utc": "2026-12-06T11:28:11.254Z"
         }
       },
-      "market_analysis": {},
+      "market_analysis": {
+        "1": {
+          "independent_poisson_pct": 39.5,
+          "earlier_analyst_pct": 48,
+          "final_probability_pct": 44.2,
+          "fairxg_probability_pct": null,
+          "argument_for": [
+            "Mladost Lucani kod kuće: 2 datih i 6 primljenih u 5; gost bez pobjede u 4/5."
+          ],
+          "argument_against": [
+            "FK Zemun na strani: 2 datih i 9 primljenih u 4; domaćin bez pobjede u 5/5."
+          ],
+          "risk": "Model malog uzorka, raniji subjektivni pregled nije nova nezavisna potvrda; provjeriti izostanke i cijenu.",
+          "quote": {
+            "bookmaker": "1xbet",
+            "odd": 1.97,
+            "source": "https://tipsterarea.com/match/mladost-lucani-fk-zemun-superliga-serbia-959011"
+          }
+        },
+        "2": {
+          "independent_poisson_pct": 33.5,
+          "earlier_analyst_pct": 21,
+          "final_probability_pct": 26.6,
+          "fairxg_probability_pct": null,
+          "argument_for": [
+            "FK Zemun na strani: 2 datih i 9 primljenih u 4; domaćin bez pobjede u 5/5."
+          ],
+          "argument_against": [
+            "Mladost Lucani kod kuće: 2 datih i 6 primljenih u 5; gost bez pobjede u 4/5."
+          ],
+          "risk": "Model malog uzorka, raniji subjektivni pregled nije nova nezavisna potvrda; provjeriti izostanke i cijenu.",
+          "quote": {
+            "bookmaker": "bet-at-home",
+            "odd": 3.95,
+            "source": "https://tipsterarea.com/match/mladost-lucani-fk-zemun-superliga-serbia-959011"
+          }
+        },
+        "X": {
+          "independent_poisson_pct": 27,
+          "earlier_analyst_pct": 31,
+          "final_probability_pct": 29.2,
+          "fairxg_probability_pct": null,
+          "argument_for": [
+            "Remiji u posljednjih pet: Mladost Lucani 1, FK Zemun 1. Zadržavanje egal rezultata traži da favorizovana strana ne realizuje prednost."
+          ],
+          "argument_against": [
+            "Utakmice sa pobjednikom u posljednjih pet: Mladost Lucani 4, FK Zemun 4; prvi gol otvara prostor za različite planove igre."
+          ],
+          "risk": "Model malog uzorka, raniji subjektivni pregled nije nova nezavisna potvrda; provjeriti izostanke i cijenu.",
+          "quote": {
+            "bookmaker": "1xbet",
+            "odd": 3.49,
+            "source": "https://tipsterarea.com/match/mladost-lucani-fk-zemun-superliga-serbia-959011"
+          }
+        },
+        "3+": {
+          "independent_poisson_pct": 45.2,
+          "earlier_analyst_pct": 40,
+          "final_probability_pct": 42.3,
+          "fairxg_probability_pct": null,
+          "argument_for": [
+            "Najmanje tri gola u zadnjih pet: Mladost Lucani 2/5, FK Zemun 2/5."
+          ],
+          "argument_against": [
+            "Do dva gola, domaći/gostujući uzorak: 4/5 i 1/4. Za 3+ poslije ranog vođstva još trebaju dva gola."
+          ],
+          "risk": "Model malog uzorka, raniji subjektivni pregled nije nova nezavisna potvrda; provjeriti izostanke i cijenu.",
+          "quote": {
+            "bookmaker": "unibet",
+            "odd": 2.15,
+            "source": "https://tipsterarea.com/match/mladost-lucani-fk-zemun-superliga-serbia-959011"
+          }
+        },
+        "GG": {
+          "independent_poisson_pct": 50.4,
+          "earlier_analyst_pct": 42,
+          "final_probability_pct": 45.8,
+          "fairxg_probability_pct": null,
+          "argument_for": [
+            "Oba su postigla gol u 2/5 posljednjih utakmica domaćina i 2/5 gosta."
+          ],
+          "argument_against": [
+            "Bar jedna ekipa nije dala gol u 4/5 na domaćem terenu i 3/4 na gostujućem."
+          ],
+          "risk": "Model malog uzorka, raniji subjektivni pregled nije nova nezavisna potvrda; provjeriti izostanke i cijenu.",
+          "quote": null
+        }
+      },
       "candidates": [],
       "open_items": [
         "Confirm five dated results from all competitions including cup and European fixtures",
@@ -28629,7 +31152,8 @@
         "Confirm five dated results from all competitions including cup and European fixtures",
         "Confirm venue samples and H2H",
         "Verify official absences, referee and rest",
-        "Complete independent assessments 1/X/2/3+/GG and verify prices"
+        "Complete independent assessments 1/X/2/3+/GG and verify prices",
+        "Direct source parsing did not validate five results for both teams; imported evidence retained."
       ]
     }
   },
@@ -28643,6 +31167,767 @@
   },
   "lease": {
     "id": "manual-resume-20261206-1223-1796556256206",
-    "expires_at_utc": "2026-12-06T11:56:55.272Z"
+    "expires_at_utc": "2026-12-06T11:58:11.254Z"
+  },
+  "final_comparison": {
+    "method": "All candidate combinations with named public odds re-read, probability >=50%, different matches, odds product 2–3. Score joint p + 2 points per imported complete-evidence match, small imbalance penalty; candidates require final team news and form verification.",
+    "candidates": [
+      {
+        "id": "2026-12-06-athletic-club-real-madrid",
+        "home": "Athletic Club",
+        "pick": "2",
+        "p": 52.3,
+        "odd": 1.6,
+        "bookmaker": "bwin",
+        "source": "https://tipsterarea.com/match/athletic-bilbao-real-madrid-primera-division-spain-958789",
+        "quality": 1
+      },
+      {
+        "id": "2026-12-06-athletic-club-real-madrid",
+        "home": "Athletic Club",
+        "pick": "3+",
+        "p": 61.3,
+        "odd": 1.46,
+        "bookmaker": "bwin",
+        "source": "https://tipsterarea.com/match/athletic-bilbao-real-madrid-primera-division-spain-958789",
+        "quality": 1
+      },
+      {
+        "id": "2026-12-06-atletico-madrid-real-betis",
+        "home": "Atletico Madrid",
+        "pick": "3+",
+        "p": 50.5,
+        "odd": 1.7,
+        "bookmaker": "1xbet",
+        "source": "https://tipsterarea.com/match/atletico-madrid-real-betis-primera-division-spain-958791",
+        "quality": 0
+      },
+      {
+        "id": "2026-12-06-elversberg-vfb-stuttgart",
+        "home": "Elversberg",
+        "pick": "3+",
+        "p": 59.2,
+        "odd": 1.36,
+        "bookmaker": "bwin",
+        "source": "https://tipsterarea.com/match/elversberg-stuttgart-bundesliga-germany-958793",
+        "quality": 1
+      },
+      {
+        "id": "2026-12-06-juventus-udinese",
+        "home": "Juventus",
+        "pick": "1",
+        "p": 62.4,
+        "odd": 1.52,
+        "bookmaker": "1xbet",
+        "source": "https://tipsterarea.com/match/juventus-udinese-serie-a-italy-958796",
+        "quality": 1
+      },
+      {
+        "id": "2026-12-06-juventus-udinese",
+        "home": "Juventus",
+        "pick": "3+",
+        "p": 57,
+        "odd": 2.05,
+        "bookmaker": "betfair",
+        "source": "https://tipsterarea.com/match/juventus-udinese-serie-a-italy-958796",
+        "quality": 1
+      },
+      {
+        "id": "2026-12-06-ac-milan-parma",
+        "home": "AC Milan",
+        "pick": "1",
+        "p": 54,
+        "odd": 1.26,
+        "bookmaker": "1xbet",
+        "source": "https://tipsterarea.com/match/milan-parma-serie-a-italy-958797",
+        "quality": 0
+      },
+      {
+        "id": "2026-12-06-ac-milan-parma",
+        "home": "AC Milan",
+        "pick": "3+",
+        "p": 62.3,
+        "odd": 1.62,
+        "bookmaker": "1xbet",
+        "source": "https://tipsterarea.com/match/milan-parma-serie-a-italy-958797",
+        "quality": 0
+      },
+      {
+        "id": "2026-12-06-rennes-brest",
+        "home": "Rennes",
+        "pick": "3+",
+        "p": 51.9,
+        "odd": 1.64,
+        "bookmaker": "1xbet",
+        "source": "https://tipsterarea.com/match/rennais-brest-ligue-1-france-958799",
+        "quality": 1
+      },
+      {
+        "id": "2026-12-06-estoril-vitoria-guimaraes",
+        "home": "Estoril",
+        "pick": "3+",
+        "p": 52.2,
+        "odd": 1.81,
+        "bookmaker": "1xbet",
+        "source": "https://tipsterarea.com/match/estoril-praia-vitoria-guimaraes-primeira-liga-portugal-958814",
+        "quality": 0
+      },
+      {
+        "id": "2026-12-06-ajax-fc-utrecht",
+        "home": "Ajax",
+        "pick": "1",
+        "p": 61.8,
+        "odd": 1.32,
+        "bookmaker": "bwin",
+        "source": "https://tipsterarea.com/match/ajax-amsterdam-fc-utrecht-eredivisie-netherlands-958802",
+        "quality": 1
+      },
+      {
+        "id": "2026-12-06-ajax-fc-utrecht",
+        "home": "Ajax",
+        "pick": "3+",
+        "p": 71.6,
+        "odd": 1.29,
+        "bookmaker": "bwin",
+        "source": "https://tipsterarea.com/match/ajax-amsterdam-fc-utrecht-eredivisie-netherlands-958802",
+        "quality": 1
+      },
+      {
+        "id": "2026-12-06-ado-den-haag-excelsior",
+        "home": "ADO Den Haag",
+        "pick": "3+",
+        "p": 58.6,
+        "odd": 1.67,
+        "bookmaker": "betfair",
+        "source": "https://tipsterarea.com/match/ado-den-haag-excelsior-eredivisie-netherlands-958804",
+        "quality": 1
+      },
+      {
+        "id": "2026-12-06-pogon-szczecin-gornik-zabrze",
+        "home": "Pogon Szczecin",
+        "pick": "3+",
+        "p": 51.5,
+        "odd": 1.91,
+        "bookmaker": "1xbet",
+        "source": "https://tipsterarea.com/match/pogon-szczecin-gornik-zabrze-ekstraklasa-poland-958869",
+        "quality": 1
+      },
+      {
+        "id": "2026-12-06-piast-gliwice-jagiellonia-bialystok",
+        "home": "Piast Gliwice",
+        "pick": "3+",
+        "p": 53.4,
+        "odd": 1.52,
+        "bookmaker": "unibet",
+        "source": "https://tipsterarea.com/match/piast-gliwice-jagiellonia-bialystok-ekstraklasa-poland-958870",
+        "quality": 1
+      }
+    ],
+    "B_count": 37,
+    "A_count": 72,
+    "top_B": [
+      {
+        "a": {
+          "id": "2026-12-06-ac-milan-parma",
+          "home": "AC Milan",
+          "pick": "3+",
+          "p": 62.3,
+          "odd": 1.62,
+          "bookmaker": "1xbet",
+          "source": "https://tipsterarea.com/match/milan-parma-serie-a-italy-958797",
+          "quality": 0
+        },
+        "b": {
+          "id": "2026-12-06-ajax-fc-utrecht",
+          "home": "Ajax",
+          "pick": "3+",
+          "p": 71.6,
+          "odd": 1.29,
+          "bookmaker": "bwin",
+          "source": "https://tipsterarea.com/match/ajax-amsterdam-fc-utrecht-eredivisie-netherlands-958802",
+          "quality": 1
+        },
+        "odd": 2.0898000000000003,
+        "p": 44.60679999999999,
+        "score": 46.26512410369392
+      },
+      {
+        "a": {
+          "id": "2026-12-06-ajax-fc-utrecht",
+          "home": "Ajax",
+          "pick": "3+",
+          "p": 71.6,
+          "odd": 1.29,
+          "bookmaker": "bwin",
+          "source": "https://tipsterarea.com/match/ajax-amsterdam-fc-utrecht-eredivisie-netherlands-958802",
+          "quality": 1
+        },
+        "b": {
+          "id": "2026-12-06-ado-den-haag-excelsior",
+          "home": "ADO Den Haag",
+          "pick": "3+",
+          "p": 58.6,
+          "odd": 1.67,
+          "bookmaker": "betfair",
+          "source": "https://tipsterarea.com/match/ado-den-haag-excelsior-eredivisie-netherlands-958804",
+          "quality": 1
+        },
+        "odd": 2.1543,
+        "p": 41.9576,
+        "score": 45.57032788791737
+      },
+      {
+        "a": {
+          "id": "2026-12-06-juventus-udinese",
+          "home": "Juventus",
+          "pick": "3+",
+          "p": 57,
+          "odd": 2.05,
+          "bookmaker": "betfair",
+          "source": "https://tipsterarea.com/match/juventus-udinese-serie-a-italy-958796",
+          "quality": 1
+        },
+        "b": {
+          "id": "2026-12-06-ajax-fc-utrecht",
+          "home": "Ajax",
+          "pick": "3+",
+          "p": 71.6,
+          "odd": 1.29,
+          "bookmaker": "bwin",
+          "source": "https://tipsterarea.com/match/ajax-amsterdam-fc-utrecht-eredivisie-netherlands-958802",
+          "quality": 1
+        },
+        "odd": 2.6445,
+        "p": 40.812,
+        "score": 44.11720363783489
+      },
+      {
+        "a": {
+          "id": "2026-12-06-rennes-brest",
+          "home": "Rennes",
+          "pick": "3+",
+          "p": 51.9,
+          "odd": 1.64,
+          "bookmaker": "1xbet",
+          "source": "https://tipsterarea.com/match/rennais-brest-ligue-1-france-958799",
+          "quality": 1
+        },
+        "b": {
+          "id": "2026-12-06-ajax-fc-utrecht",
+          "home": "Ajax",
+          "pick": "3+",
+          "p": 71.6,
+          "odd": 1.29,
+          "bookmaker": "bwin",
+          "source": "https://tipsterarea.com/match/ajax-amsterdam-fc-utrecht-eredivisie-netherlands-958802",
+          "quality": 1
+        },
+        "odd": 2.1156,
+        "p": 37.160399999999996,
+        "score": 40.80031896480621
+      },
+      {
+        "a": {
+          "id": "2026-12-06-ajax-fc-utrecht",
+          "home": "Ajax",
+          "pick": "3+",
+          "p": 71.6,
+          "odd": 1.29,
+          "bookmaker": "bwin",
+          "source": "https://tipsterarea.com/match/ajax-amsterdam-fc-utrecht-eredivisie-netherlands-958802",
+          "quality": 1
+        },
+        "b": {
+          "id": "2026-12-06-pogon-szczecin-gornik-zabrze",
+          "home": "Pogon Szczecin",
+          "pick": "3+",
+          "p": 51.5,
+          "odd": 1.91,
+          "bookmaker": "1xbet",
+          "source": "https://tipsterarea.com/match/pogon-szczecin-gornik-zabrze-ekstraklasa-poland-958869",
+          "quality": 1
+        },
+        "odd": 2.4638999999999998,
+        "p": 36.873999999999995,
+        "score": 40.28530846447256
+      },
+      {
+        "a": {
+          "id": "2026-12-06-athletic-club-real-madrid",
+          "home": "Athletic Club",
+          "pick": "3+",
+          "p": 61.3,
+          "odd": 1.46,
+          "bookmaker": "bwin",
+          "source": "https://tipsterarea.com/match/athletic-bilbao-real-madrid-primera-division-spain-958789",
+          "quality": 1
+        },
+        "b": {
+          "id": "2026-12-06-ac-milan-parma",
+          "home": "AC Milan",
+          "pick": "3+",
+          "p": 62.3,
+          "odd": 1.62,
+          "bookmaker": "1xbet",
+          "source": "https://tipsterarea.com/match/milan-parma-serie-a-italy-958797",
+          "quality": 0
+        },
+        "odd": 2.3652,
+        "p": 38.189899999999994,
+        "score": 40.03391542971392
+      },
+      {
+        "a": {
+          "id": "2026-12-06-athletic-club-real-madrid",
+          "home": "Athletic Club",
+          "pick": "3+",
+          "p": 61.3,
+          "odd": 1.46,
+          "bookmaker": "bwin",
+          "source": "https://tipsterarea.com/match/athletic-bilbao-real-madrid-primera-division-spain-958789",
+          "quality": 1
+        },
+        "b": {
+          "id": "2026-12-06-ado-den-haag-excelsior",
+          "home": "ADO Den Haag",
+          "pick": "3+",
+          "p": 58.6,
+          "odd": 1.67,
+          "bookmaker": "betfair",
+          "source": "https://tipsterarea.com/match/ado-den-haag-excelsior-eredivisie-netherlands-958804",
+          "quality": 1
+        },
+        "odd": 2.4381999999999997,
+        "p": 35.9218,
+        "score": 39.72021921393737
+      },
+      {
+        "a": {
+          "id": "2026-12-06-estoril-vitoria-guimaraes",
+          "home": "Estoril",
+          "pick": "3+",
+          "p": 52.2,
+          "odd": 1.81,
+          "bookmaker": "1xbet",
+          "source": "https://tipsterarea.com/match/estoril-praia-vitoria-guimaraes-primeira-liga-portugal-958814",
+          "quality": 0
+        },
+        "b": {
+          "id": "2026-12-06-ajax-fc-utrecht",
+          "home": "Ajax",
+          "pick": "3+",
+          "p": 71.6,
+          "odd": 1.29,
+          "bookmaker": "bwin",
+          "source": "https://tipsterarea.com/match/ajax-amsterdam-fc-utrecht-eredivisie-netherlands-958802",
+          "quality": 1
+        },
+        "odd": 2.3349,
+        "p": 37.3752,
+        "score": 38.86717305964377
+      },
+      {
+        "a": {
+          "id": "2026-12-06-elversberg-vfb-stuttgart",
+          "home": "Elversberg",
+          "pick": "3+",
+          "p": 59.2,
+          "odd": 1.36,
+          "bookmaker": "bwin",
+          "source": "https://tipsterarea.com/match/elversberg-stuttgart-bundesliga-germany-958793",
+          "quality": 1
+        },
+        "b": {
+          "id": "2026-12-06-ac-milan-parma",
+          "home": "AC Milan",
+          "pick": "3+",
+          "p": 62.3,
+          "odd": 1.62,
+          "bookmaker": "1xbet",
+          "source": "https://tipsterarea.com/match/milan-parma-serie-a-italy-958797",
+          "quality": 0
+        },
+        "odd": 2.2032000000000003,
+        "p": 36.8816,
+        "score": 38.6191878257555
+      },
+      {
+        "a": {
+          "id": "2026-12-06-ac-milan-parma",
+          "home": "AC Milan",
+          "pick": "3+",
+          "p": 62.3,
+          "odd": 1.62,
+          "bookmaker": "1xbet",
+          "source": "https://tipsterarea.com/match/milan-parma-serie-a-italy-958797",
+          "quality": 0
+        },
+        "b": {
+          "id": "2026-12-06-ado-den-haag-excelsior",
+          "home": "ADO Den Haag",
+          "pick": "3+",
+          "p": 58.6,
+          "odd": 1.67,
+          "bookmaker": "betfair",
+          "source": "https://tipsterarea.com/match/ado-den-haag-excelsior-eredivisie-netherlands-958804",
+          "quality": 1
+        },
+        "odd": 2.7054,
+        "p": 36.507799999999996,
+        "score": 38.46220378422344
+      },
+      {
+        "a": {
+          "id": "2026-12-06-athletic-club-real-madrid",
+          "home": "Athletic Club",
+          "pick": "3+",
+          "p": 61.3,
+          "odd": 1.46,
+          "bookmaker": "bwin",
+          "source": "https://tipsterarea.com/match/athletic-bilbao-real-madrid-primera-division-spain-958789",
+          "quality": 1
+        },
+        "b": {
+          "id": "2026-12-06-juventus-udinese",
+          "home": "Juventus",
+          "pick": "3+",
+          "p": 57,
+          "odd": 2.05,
+          "bookmaker": "betfair",
+          "source": "https://tipsterarea.com/match/juventus-udinese-serie-a-italy-958796",
+          "quality": 1
+        },
+        "odd": 2.993,
+        "p": 34.941,
+        "score": 38.431894963854894
+      },
+      {
+        "a": {
+          "id": "2026-12-06-elversberg-vfb-stuttgart",
+          "home": "Elversberg",
+          "pick": "3+",
+          "p": 59.2,
+          "odd": 1.36,
+          "bookmaker": "bwin",
+          "source": "https://tipsterarea.com/match/elversberg-stuttgart-bundesliga-germany-958793",
+          "quality": 1
+        },
+        "b": {
+          "id": "2026-12-06-ado-den-haag-excelsior",
+          "home": "ADO Den Haag",
+          "pick": "3+",
+          "p": 58.6,
+          "odd": 1.67,
+          "bookmaker": "betfair",
+          "source": "https://tipsterarea.com/match/ado-den-haag-excelsior-eredivisie-netherlands-958804",
+          "quality": 1
+        },
+        "odd": 2.2712,
+        "p": 34.6912,
+        "score": 38.38319160997895
+      }
+    ],
+    "top_A": [
+      {
+        "a": {
+          "id": "2026-12-06-ac-milan-parma",
+          "home": "AC Milan",
+          "pick": "3+",
+          "p": 62.3,
+          "odd": 1.62,
+          "bookmaker": "1xbet",
+          "source": "https://tipsterarea.com/match/milan-parma-serie-a-italy-958797",
+          "quality": 0
+        },
+        "b": {
+          "id": "2026-12-06-ajax-fc-utrecht",
+          "home": "Ajax",
+          "pick": "3+",
+          "p": 71.6,
+          "odd": 1.29,
+          "bookmaker": "bwin",
+          "source": "https://tipsterarea.com/match/ajax-amsterdam-fc-utrecht-eredivisie-netherlands-958802",
+          "quality": 1
+        },
+        "odd": 2.0898000000000003,
+        "p": 44.60679999999999,
+        "score": 46.26512410369392
+      },
+      {
+        "a": {
+          "id": "2026-12-06-ajax-fc-utrecht",
+          "home": "Ajax",
+          "pick": "3+",
+          "p": 71.6,
+          "odd": 1.29,
+          "bookmaker": "bwin",
+          "source": "https://tipsterarea.com/match/ajax-amsterdam-fc-utrecht-eredivisie-netherlands-958802",
+          "quality": 1
+        },
+        "b": {
+          "id": "2026-12-06-ado-den-haag-excelsior",
+          "home": "ADO Den Haag",
+          "pick": "3+",
+          "p": 58.6,
+          "odd": 1.67,
+          "bookmaker": "betfair",
+          "source": "https://tipsterarea.com/match/ado-den-haag-excelsior-eredivisie-netherlands-958804",
+          "quality": 1
+        },
+        "odd": 2.1543,
+        "p": 41.9576,
+        "score": 45.57032788791737
+      },
+      {
+        "a": {
+          "id": "2026-12-06-juventus-udinese",
+          "home": "Juventus",
+          "pick": "3+",
+          "p": 57,
+          "odd": 2.05,
+          "bookmaker": "betfair",
+          "source": "https://tipsterarea.com/match/juventus-udinese-serie-a-italy-958796",
+          "quality": 1
+        },
+        "b": {
+          "id": "2026-12-06-ajax-fc-utrecht",
+          "home": "Ajax",
+          "pick": "3+",
+          "p": 71.6,
+          "odd": 1.29,
+          "bookmaker": "bwin",
+          "source": "https://tipsterarea.com/match/ajax-amsterdam-fc-utrecht-eredivisie-netherlands-958802",
+          "quality": 1
+        },
+        "odd": 2.6445,
+        "p": 40.812,
+        "score": 44.11720363783489
+      },
+      {
+        "a": {
+          "id": "2026-12-06-juventus-udinese",
+          "home": "Juventus",
+          "pick": "1",
+          "p": 62.4,
+          "odd": 1.52,
+          "bookmaker": "1xbet",
+          "source": "https://tipsterarea.com/match/juventus-udinese-serie-a-italy-958796",
+          "quality": 1
+        },
+        "b": {
+          "id": "2026-12-06-ajax-fc-utrecht",
+          "home": "Ajax",
+          "pick": "1",
+          "p": 61.8,
+          "odd": 1.32,
+          "bookmaker": "bwin",
+          "source": "https://tipsterarea.com/match/ajax-amsterdam-fc-utrecht-eredivisie-netherlands-958802",
+          "quality": 1
+        },
+        "odd": 2.0064,
+        "p": 38.563199999999995,
+        "score": 42.35158210261014
+      },
+      {
+        "a": {
+          "id": "2026-12-06-athletic-club-real-madrid",
+          "home": "Athletic Club",
+          "pick": "3+",
+          "p": 61.3,
+          "odd": 1.46,
+          "bookmaker": "bwin",
+          "source": "https://tipsterarea.com/match/athletic-bilbao-real-madrid-primera-division-spain-958789",
+          "quality": 1
+        },
+        "b": {
+          "id": "2026-12-06-juventus-udinese",
+          "home": "Juventus",
+          "pick": "1",
+          "p": 62.4,
+          "odd": 1.52,
+          "bookmaker": "1xbet",
+          "source": "https://tipsterarea.com/match/juventus-udinese-serie-a-italy-958796",
+          "quality": 1
+        },
+        "odd": 2.2192,
+        "p": 38.2512,
+        "score": 42.19078915129309
+      },
+      {
+        "a": {
+          "id": "2026-12-06-athletic-club-real-madrid",
+          "home": "Athletic Club",
+          "pick": "2",
+          "p": 52.3,
+          "odd": 1.6,
+          "bookmaker": "bwin",
+          "source": "https://tipsterarea.com/match/athletic-bilbao-real-madrid-primera-division-spain-958789",
+          "quality": 1
+        },
+        "b": {
+          "id": "2026-12-06-ajax-fc-utrecht",
+          "home": "Ajax",
+          "pick": "3+",
+          "p": 71.6,
+          "odd": 1.29,
+          "bookmaker": "bwin",
+          "source": "https://tipsterarea.com/match/ajax-amsterdam-fc-utrecht-eredivisie-netherlands-958802",
+          "quality": 1
+        },
+        "odd": 2.064,
+        "p": 37.446799999999996,
+        "score": 41.123757883691766
+      },
+      {
+        "a": {
+          "id": "2026-12-06-rennes-brest",
+          "home": "Rennes",
+          "pick": "3+",
+          "p": 51.9,
+          "odd": 1.64,
+          "bookmaker": "1xbet",
+          "source": "https://tipsterarea.com/match/rennais-brest-ligue-1-france-958799",
+          "quality": 1
+        },
+        "b": {
+          "id": "2026-12-06-ajax-fc-utrecht",
+          "home": "Ajax",
+          "pick": "3+",
+          "p": 71.6,
+          "odd": 1.29,
+          "bookmaker": "bwin",
+          "source": "https://tipsterarea.com/match/ajax-amsterdam-fc-utrecht-eredivisie-netherlands-958802",
+          "quality": 1
+        },
+        "odd": 2.1156,
+        "p": 37.160399999999996,
+        "score": 40.80031896480621
+      },
+      {
+        "a": {
+          "id": "2026-12-06-juventus-udinese",
+          "home": "Juventus",
+          "pick": "1",
+          "p": 62.4,
+          "odd": 1.52,
+          "bookmaker": "1xbet",
+          "source": "https://tipsterarea.com/match/juventus-udinese-serie-a-italy-958796",
+          "quality": 1
+        },
+        "b": {
+          "id": "2026-12-06-ac-milan-parma",
+          "home": "AC Milan",
+          "pick": "3+",
+          "p": 62.3,
+          "odd": 1.62,
+          "bookmaker": "1xbet",
+          "source": "https://tipsterarea.com/match/milan-parma-serie-a-italy-958797",
+          "quality": 0
+        },
+        "odd": 2.4624,
+        "p": 38.87519999999999,
+        "score": 40.77962627842083
+      },
+      {
+        "a": {
+          "id": "2026-12-06-elversberg-vfb-stuttgart",
+          "home": "Elversberg",
+          "pick": "3+",
+          "p": 59.2,
+          "odd": 1.36,
+          "bookmaker": "bwin",
+          "source": "https://tipsterarea.com/match/elversberg-stuttgart-bundesliga-germany-958793",
+          "quality": 1
+        },
+        "b": {
+          "id": "2026-12-06-juventus-udinese",
+          "home": "Juventus",
+          "pick": "1",
+          "p": 62.4,
+          "odd": 1.52,
+          "bookmaker": "1xbet",
+          "source": "https://tipsterarea.com/match/juventus-udinese-serie-a-italy-958796",
+          "quality": 1
+        },
+        "odd": 2.0672,
+        "p": 36.940799999999996,
+        "score": 40.77396154733466
+      },
+      {
+        "a": {
+          "id": "2026-12-06-juventus-udinese",
+          "home": "Juventus",
+          "pick": "1",
+          "p": 62.4,
+          "odd": 1.52,
+          "bookmaker": "1xbet",
+          "source": "https://tipsterarea.com/match/juventus-udinese-serie-a-italy-958796",
+          "quality": 1
+        },
+        "b": {
+          "id": "2026-12-06-ado-den-haag-excelsior",
+          "home": "ADO Den Haag",
+          "pick": "3+",
+          "p": 58.6,
+          "odd": 1.67,
+          "bookmaker": "betfair",
+          "source": "https://tipsterarea.com/match/ado-den-haag-excelsior-eredivisie-netherlands-958804",
+          "quality": 1
+        },
+        "odd": 2.5383999999999998,
+        "p": 36.5664,
+        "score": 40.42523006264428
+      },
+      {
+        "a": {
+          "id": "2026-12-06-ajax-fc-utrecht",
+          "home": "Ajax",
+          "pick": "3+",
+          "p": 71.6,
+          "odd": 1.29,
+          "bookmaker": "bwin",
+          "source": "https://tipsterarea.com/match/ajax-amsterdam-fc-utrecht-eredivisie-netherlands-958802",
+          "quality": 1
+        },
+        "b": {
+          "id": "2026-12-06-pogon-szczecin-gornik-zabrze",
+          "home": "Pogon Szczecin",
+          "pick": "3+",
+          "p": 51.5,
+          "odd": 1.91,
+          "bookmaker": "1xbet",
+          "source": "https://tipsterarea.com/match/pogon-szczecin-gornik-zabrze-ekstraklasa-poland-958869",
+          "quality": 1
+        },
+        "odd": 2.4638999999999998,
+        "p": 36.873999999999995,
+        "score": 40.28530846447256
+      },
+      {
+        "a": {
+          "id": "2026-12-06-ac-milan-parma",
+          "home": "AC Milan",
+          "pick": "3+",
+          "p": 62.3,
+          "odd": 1.62,
+          "bookmaker": "1xbet",
+          "source": "https://tipsterarea.com/match/milan-parma-serie-a-italy-958797",
+          "quality": 0
+        },
+        "b": {
+          "id": "2026-12-06-ajax-fc-utrecht",
+          "home": "Ajax",
+          "pick": "1",
+          "p": 61.8,
+          "odd": 1.32,
+          "bookmaker": "bwin",
+          "source": "https://tipsterarea.com/match/ajax-amsterdam-fc-utrecht-eredivisie-netherlands-958802",
+          "quality": 1
+        },
+        "odd": 2.1384000000000003,
+        "p": 38.5014,
+        "score": 40.194208381030975
+      }
+    ]
   }
 }
