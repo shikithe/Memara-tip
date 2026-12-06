@@ -1,7 +1,7 @@
 {
   "date": "2026-12-06",
   "approval_source": "chatgpt_ai_analyst",
-  "approved_at_utc": "2026-12-06T11:31:58.041Z",
+  "approved_at_utc": "2026-12-06T11:32:53.709Z",
   "publication_allowed": true,
   "source_fingerprint": "ea58c094f49caaf6a80b0e434792d62cd806b2d6",
   "model": "independent_poisson_and_evidence_review",
@@ -385,6 +385,379 @@
       "combined_odds": 2.0898,
       "joint_probability_pct_if_independent": 44.6068,
       "analysis": "Najviša procijenjena zajednička vjerovatnoća među 37 kombinacija 3+ s provjerenim imenovanim cijenama i pojedinačnom procjenom ≥50%. Ajax 71,6%, Milan 62,3%. Oba tipa nose rizik; kombinovana cijena zahtijeva 47,85%, a procjena je 44,61%, stoga nema potvrđene pozitivne očekivane vrijednosti. Odabrano u okviru zadatog raspona za virtuelnu evidenciju. Nepotpuno istraživanje ostalih kandidata evidentirano u checkpointu."
+    },
+    {
+      "id": "A",
+      "matches": [
+        {
+          "fixture_id": "2026-12-06-juventus-udinese",
+          "home": "Juventus",
+          "away": "Udinese",
+          "match": "Juventus - Udinese",
+          "league": "ita.1",
+          "start_utc": "2026-12-06T17:00:00.000Z",
+          "pick": "1",
+          "odd": 1.52,
+          "odds_type": "bookmaker",
+          "bookmaker": "1xbet",
+          "source": "https://tipsterarea.com/match/juventus-udinese-serie-a-italy-958796",
+          "quote_checked_at_utc": "2026-12-06T11:26:55.261Z",
+          "final_probability_pct": 62.4,
+          "analysis": "Juventus 12:7 u pet (3 pobjede, remi, poraz), domaćih pet 14:4 (4 pobjede, remi). Udinese 5:8 u pet (1 pobjeda, 2 remija, 2 poraza), gostujućih pet 4:6 bez pobjede. Juventus dobio svih pet posljednjih H2H; četiri ispod 2,5. Posmatrani xG/xGA 1,45/1,29 i 1,12/2,06. Sudija Rosario Abisso prema najavi, puni uzorak nije potvrđen. Juventus tri dana odmora, Udinese sedam. Prema dostupnim najavama Kolo Muani suspendovan, više igrača Juventusa povrijeđeno, što smanjuje širinu sastava; Udinese ima izostanke u odbrani i napadu. Davis i Ekhator nisu jednako opisani u svim izvorima.",
+          "research_sources": [
+            "https://tipsterarea.com/match/juventus-udinese-serie-a-italy-958796",
+            "https://www.fotmob.com/matches/udinese-vs-juventus/2tq9mc",
+            "https://sport.sky.it/calcio/serie-a/partite/2026/giornata-14/juventus-udinese/formazioni",
+            "https://www.sofascore.com/news/juventus-chasing-a-sixth-straight-win-as-udinese-arrive-in-turin"
+          ],
+          "research": {
+            "summary": "Juventus 12:7 u pet (3 pobjede, remi, poraz), domaćih pet 14:4 (4 pobjede, remi). Udinese 5:8 u pet (1 pobjeda, 2 remija, 2 poraza), gostujućih pet 4:6 bez pobjede. Juventus dobio svih pet posljednjih H2H; četiri ispod 2,5. Posmatrani xG/xGA 1,45/1,29 i 1,12/2,06. Sudija Rosario Abisso prema najavi, puni uzorak nije potvrđen. Juventus tri dana odmora, Udinese sedam.",
+            "pros": [
+              "Domaća forma i loš gostujući učinak Udinesea.",
+              "H2H i razlika u primljenim očekivanim golovima."
+            ],
+            "risks": [
+              "Umor nakon kupa i brojni izostanci Juventusa.",
+              "Poisson daje nižu procjenu od FairXG-a; 1,52 traži 65,79%, više od naše procjene 62,4%. Konačne postave nisu potvrđene."
+            ],
+            "conclusion": "Radna procjena 62.4%; javno prikazana kvota 1.52, ažuriranje izvora 06.12.2026 08:03, nije direktni live feed.",
+            "injuries": "Prema dostupnim najavama Kolo Muani suspendovan, više igrača Juventusa povrijeđeno, što smanjuje širinu sastava; Udinese ima izostanke u odbrani i napadu. Davis i Ekhator nisu jednako opisani u svim izvorima.",
+            "form": {
+              "home": [
+                {
+                  "date": "2026-12-03",
+                  "opponent": "Sassuolo",
+                  "competition": "Coppa Italia",
+                  "venue": "home",
+                  "gf": 2,
+                  "ga": 1
+                },
+                {
+                  "date": "2026-11-29",
+                  "opponent": "Como",
+                  "competition": "Serie A",
+                  "venue": "away",
+                  "gf": 0,
+                  "ga": 3
+                },
+                {
+                  "date": "2026-11-26",
+                  "opponent": "Omonia Nicosia",
+                  "competition": "Europa League",
+                  "venue": "home",
+                  "gf": 4,
+                  "ga": 1
+                },
+                {
+                  "date": "2026-11-22",
+                  "opponent": "Venezia",
+                  "competition": "Serie A",
+                  "venue": "home",
+                  "gf": 4,
+                  "ga": 0
+                },
+                {
+                  "date": "2026-11-08",
+                  "opponent": "Fiorentina",
+                  "competition": "Serie A",
+                  "venue": "away",
+                  "gf": 2,
+                  "ga": 2
+                }
+              ],
+              "away": [
+                {
+                  "date": "2026-11-29",
+                  "opponent": "Fiorentina",
+                  "competition": "Serie A",
+                  "venue": "home",
+                  "gf": 1,
+                  "ga": 0
+                },
+                {
+                  "date": "2026-11-22",
+                  "opponent": "Bologna",
+                  "competition": "Serie A",
+                  "venue": "away",
+                  "gf": 1,
+                  "ga": 1
+                },
+                {
+                  "date": "2026-11-06",
+                  "opponent": "Venezia",
+                  "competition": "Serie A",
+                  "venue": "away",
+                  "gf": 1,
+                  "ga": 2
+                },
+                {
+                  "date": "2026-10-31",
+                  "opponent": "Roma",
+                  "competition": "Serie A",
+                  "venue": "home",
+                  "gf": 2,
+                  "ga": 5
+                },
+                {
+                  "date": "2026-10-28",
+                  "opponent": "Parma",
+                  "competition": "Serie A",
+                  "venue": "away",
+                  "gf": 0,
+                  "ga": 0
+                }
+              ]
+            },
+            "absences": {
+              "home": [
+                {
+                  "player": "Randal Kolo Muani",
+                  "status": "suspenzija prema najavi"
+                },
+                {
+                  "player": "Kamil Grabara",
+                  "status": "povreda prema najavi"
+                },
+                {
+                  "player": "Juan Cabal",
+                  "status": "povreda prema najavi"
+                },
+                {
+                  "player": "Khéphren Thuram",
+                  "status": "povreda prema najavi"
+                },
+                {
+                  "player": "Manuel Locatelli",
+                  "status": "povreda prema najavi"
+                },
+                {
+                  "player": "Kenan Yıldız",
+                  "status": "povreda prema najavi"
+                },
+                {
+                  "player": "Jeff Ekhator",
+                  "status": "upitan prema najavi"
+                }
+              ],
+              "away": [
+                {
+                  "player": "Alessandro Zanoli",
+                  "status": "povreda prema najavi"
+                },
+                {
+                  "player": "Nicolò Bertola",
+                  "status": "povreda prema najavi"
+                },
+                {
+                  "player": "Jakub Piotrowski",
+                  "status": "povreda prema najavi"
+                },
+                {
+                  "player": "Idrissa Gueye",
+                  "status": "povreda prema najavi"
+                },
+                {
+                  "player": "Keinan Davis",
+                  "status": "upitan; nesaglasni izvori"
+                }
+              ]
+            },
+            "sources": [
+              [
+                "Kvote i forma",
+                "https://tipsterarea.com/match/juventus-udinese-serie-a-italy-958796"
+              ],
+              [
+                "FotMob",
+                "https://www.fotmob.com/matches/udinese-vs-juventus/2tq9mc"
+              ],
+              [
+                "Sky sastavi",
+                "https://sport.sky.it/calcio/serie-a/partite/2026/giornata-14/juventus-udinese/formazioni"
+              ],
+              [
+                "Sofascore najava",
+                "https://www.sofascore.com/news/juventus-chasing-a-sixth-straight-win-as-udinese-arrive-in-turin"
+              ]
+            ]
+          }
+        },
+        {
+          "fixture_id": "2026-12-06-athletic-club-real-madrid",
+          "home": "Athletic Club",
+          "away": "Real Madrid",
+          "match": "Athletic Club - Real Madrid",
+          "league": "esp.1",
+          "start_utc": "2026-12-06T15:15:00.000Z",
+          "pick": "3+",
+          "odd": 1.46,
+          "odds_type": "bookmaker",
+          "bookmaker": "bwin",
+          "source": "https://tipsterarea.com/match/athletic-bilbao-real-madrid-primera-division-spain-958789",
+          "quote_checked_at_utc": "2026-12-06T11:26:55.257Z",
+          "final_probability_pct": 61.3,
+          "analysis": "Athletic zadnjih pet 9:6 (2/5 preko), Real 15:4 (5/5 preko). Athletic zadnje tri domaće 6:2, 2/3 preko; Real zadnjih pet gostujućih 15:3, svih pet preko. H2H 4:2, 0:3, 1:0, 2:1, 2:0 (3/5 preko). Nedavni xG/xGA 2,14/0,91 i 2,85/1,05; sezonski 1,77/1,17 i 2,45/0,99. Šutevi po meču 15,1 i 18,2. Odmor pet i četiri dana. Statistika sudije nije potvrđena. Athleticov spisak bez Viviana, Guruzete, Sannadija, Egiluza i Galarrete; razlog odsustva nije za svakog potvrđen. Real bez Konatéa, Asencija i Rodryga prema spisku. Endrick i Alexander-Arnold su na spisku, pa nisu označeni kao odsutni. Oslabljena odbrana može pomoći tipu 3+, ali odsustvo napadača djeluje suprotno.",
+          "research_sources": [
+            "https://tipsterarea.com/match/athletic-bilbao-real-madrid-primera-division-spain-958789",
+            "https://www.athletic-club.eus/noticias/2026/12/02/convocatoria-athletic-club-real-madrid-laliga-2026-27-j15/",
+            "https://www.realmadrid.com/es-ES/noticias/futbol/primer-equipo/convocatorias/convocatoria-del-real-madrid-frente-al-athletic-club-05-12-2026/"
+          ],
+          "research": {
+            "summary": "Athletic zadnjih pet 9:6 (2/5 preko), Real 15:4 (5/5 preko). Athletic zadnje tri domaće 6:2, 2/3 preko; Real zadnjih pet gostujućih 15:3, svih pet preko. H2H 4:2, 0:3, 1:0, 2:1, 2:0 (3/5 preko). Nedavni xG/xGA 2,14/0,91 i 2,85/1,05; sezonski 1,77/1,17 i 2,45/0,99. Šutevi po meču 15,1 i 18,2. Odmor pet i četiri dana. Statistika sudije nije potvrđena.",
+            "pros": [
+              "Realov niz gostujućih utakmica sa najmanje tri gola.",
+              "Napadačka produkcija i izostanci u odbrani oba kluba."
+            ],
+            "risks": [
+              "Athletic samo 2/5 preko u opštoj formi i mali domaći uzorak.",
+              "Cijena traži 68,49%, iznad procjene 61,3%; konačni sastavi nisu potvrđeni."
+            ],
+            "conclusion": "Radna procjena 61.3%; javno prikazana kvota 1.46, ažuriranje izvora 06.12.2026 08:03, nije direktni live feed.",
+            "injuries": "Athleticov spisak bez Viviana, Guruzete, Sannadija, Egiluza i Galarrete; razlog odsustva nije za svakog potvrđen. Real bez Konatéa, Asencija i Rodryga prema spisku. Endrick i Alexander-Arnold su na spisku, pa nisu označeni kao odsutni. Oslabljena odbrana može pomoći tipu 3+, ali odsustvo napadača djeluje suprotno.",
+            "form": {
+              "home": [
+                {
+                  "date": "2026-12-01",
+                  "opponent": "Numancia",
+                  "competition": "Copa del Rey",
+                  "venue": "away",
+                  "gf": 2,
+                  "ga": 0
+                },
+                {
+                  "date": "2026-11-28",
+                  "opponent": "Malaga",
+                  "competition": "La Liga",
+                  "venue": "away",
+                  "gf": 4,
+                  "ga": 3
+                },
+                {
+                  "date": "2026-11-20",
+                  "opponent": "Espanyol",
+                  "competition": "La Liga",
+                  "venue": "home",
+                  "gf": 0,
+                  "ga": 1
+                },
+                {
+                  "date": "2026-11-07",
+                  "opponent": "Osasuna",
+                  "competition": "La Liga",
+                  "venue": "away",
+                  "gf": 1,
+                  "ga": 1
+                },
+                {
+                  "date": "2026-11-01",
+                  "opponent": "Real Sociedad",
+                  "competition": "La Liga",
+                  "venue": "home",
+                  "gf": 2,
+                  "ga": 1
+                }
+              ],
+              "away": [
+                {
+                  "date": "2026-12-02",
+                  "opponent": "Real Sociedad",
+                  "competition": "La Liga",
+                  "venue": "away",
+                  "gf": 4,
+                  "ga": 0
+                },
+                {
+                  "date": "2026-11-28",
+                  "opponent": "Deportivo Alaves",
+                  "competition": "La Liga",
+                  "venue": "home",
+                  "gf": 1,
+                  "ga": 2
+                },
+                {
+                  "date": "2026-11-24",
+                  "opponent": "PSV Eindhoven",
+                  "competition": "ChL Group",
+                  "venue": "home",
+                  "gf": 5,
+                  "ga": 1
+                },
+                {
+                  "date": "2026-11-21",
+                  "opponent": "Celta Vigo",
+                  "competition": "La Liga",
+                  "venue": "home",
+                  "gf": 2,
+                  "ga": 1
+                },
+                {
+                  "date": "2026-11-07",
+                  "opponent": "Valencia",
+                  "competition": "La Liga",
+                  "venue": "away",
+                  "gf": 3,
+                  "ga": 0
+                }
+              ]
+            },
+            "absences": {
+              "home": [
+                {
+                  "player": "Dani Vivian",
+                  "status": "nije na spisku"
+                },
+                {
+                  "player": "Gorka Guruzeta",
+                  "status": "nije na spisku"
+                },
+                {
+                  "player": "Maroan Sannadi",
+                  "status": "nije na spisku"
+                },
+                {
+                  "player": "Unai Egiluz",
+                  "status": "nije na spisku"
+                },
+                {
+                  "player": "Iñigo Ruiz de Galarreta",
+                  "status": "nije na spisku"
+                }
+              ],
+              "away": [
+                {
+                  "player": "Ibrahima Konaté",
+                  "status": "nije na spisku"
+                },
+                {
+                  "player": "Raúl Asencio",
+                  "status": "nije na spisku"
+                },
+                {
+                  "player": "Rodrygo",
+                  "status": "nije na spisku"
+                }
+              ]
+            },
+            "sources": [
+              [
+                "Kvote i forma",
+                "https://tipsterarea.com/match/athletic-bilbao-real-madrid-primera-division-spain-958789"
+              ],
+              [
+                "Athletic zvanični spisak",
+                "https://www.athletic-club.eus/noticias/2026/12/02/convocatoria-athletic-club-real-madrid-laliga-2026-27-j15/"
+              ],
+              [
+                "Real zvanični spisak",
+                "https://www.realmadrid.com/es-ES/noticias/futbol/primer-equipo/convocatorias/convocatoria-del-real-madrid-frente-al-athletic-club-05-12-2026/"
+              ]
+            ]
+          }
+        }
+      ],
+      "combined_odds": 2.2192,
+      "joint_probability_pct_if_independent": 38.2512,
+      "analysis": "Nakon isključenja utakmica B, izbor među dostupnim kandidatima s provjerenim imenovanim cijenama. Procjene 62,4% i 61,3%, zajednički 38,25% uz nezavisnost. Cijena 2,2192 zahtijeva 45,06%, nema potvrđene pozitivne očekivane vrijednosti; virtuelna selekcija u zadanom rasponu, uz ograničenja istraživanja."
     }
   ]
 }
