@@ -1,0 +1,50 @@
+name: MemaraSix core regression after legacy workflow retirement
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/memarasix-core-regression.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  regression:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Confirm legacy workflows are archived and not runnable
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          archived = list(Path("legacy-workflows/2026-12-06").glob("*.yml"))
+          assert len(archived) == 11, len(archived)
+          for f in archived:
+              assert not (Path(".github/workflows") / f.name).exists(), f.name
+          print("11 legacy workflow definitions archived, no active definitions")
+          PY
+      - name: A/B approval publication and recovery tests
+        run: |
+          python -m unittest -v test_memarasix_espn_ab_publish test_check_ab_publication
+      - name: C isolated publication and NBA player-point validation
+        run: |
+          python -m unittest -v test_memarasix_nba_c_rule
+          python -m unittest discover -s tests -p 'test_nba_c_end_to_end_dry_run.py' -v
+          python -m unittest discover -s tests -p 'test_nba_c_rolling_window.py' -v
+      - name: Live tracking, settlement, archival and separate NBA system
+        run: |
+          for test in test_football_live_scores.py test_nba_live_points.py test_virtual_settlement.py test_archive_handoff.py test_live_tracking_contract.py test_nba_system_pipeline.py; do
+            python -m unittest discover -s tests -p "$test" -v || exit 1
+          done
+          node --test tests/test_browser_nba_c_fallback.cjs
+      - name: Ensure financial and public data are unchanged by the tests
+        if: always()
+        run: git diff --exit-code -- data.json archive.json live-scores.json nba-sistem.json memarasix-football-ai-approved.json memarasix-1455-approved.json
