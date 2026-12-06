@@ -1,11 +1,909 @@
 {
   "date": "2026-12-06",
-  "updated_at_utc": "2026-12-06T08:48:32.697Z",
-  "phase": "offer_discovery",
-  "next_step": "Cross-check FairXG stale snapshot against independent date-specific fixture schedules for all 11 leagues",
-  "league_coverage": {},
-  "groups": [],
-  "fixtures": {},
+  "updated_at_utc": "2026-12-06T08:49:40.480Z",
+  "phase": "research",
+  "next_step": "Group 1: complete deep research for fixtures 1–11; then groups 2 and 3. Verify alternative source for all fixture identities and times, and morning Dec 7 window.",
+  "league_coverage": {
+    "eng.1": {
+      "count": 3,
+      "status": "fixtures_found",
+      "sources": [
+        "https://www.livescore.mobi/football/2026-12-06/?tz=1",
+        "https://www.livescore.mobi/football/2026-12-07/?tz=1"
+      ]
+    },
+    "esp.1": {
+      "count": 4,
+      "status": "fixtures_found",
+      "sources": [
+        "https://www.livescore.mobi/football/2026-12-06/?tz=1",
+        "https://www.livescore.mobi/football/2026-12-07/?tz=1"
+      ]
+    },
+    "ger.1": {
+      "count": 2,
+      "status": "fixtures_found",
+      "sources": [
+        "https://www.livescore.mobi/football/2026-12-06/?tz=1",
+        "https://www.livescore.mobi/football/2026-12-07/?tz=1"
+      ]
+    },
+    "ita.1": {
+      "count": 4,
+      "status": "fixtures_found",
+      "sources": [
+        "https://www.livescore.mobi/football/2026-12-06/?tz=1",
+        "https://www.livescore.mobi/football/2026-12-07/?tz=1"
+      ]
+    },
+    "fra.1": {
+      "count": 3,
+      "status": "fixtures_found",
+      "sources": [
+        "https://www.livescore.mobi/football/2026-12-06/?tz=1",
+        "https://www.livescore.mobi/football/2026-12-07/?tz=1"
+      ]
+    },
+    "por.1": {
+      "count": 4,
+      "status": "fixtures_found",
+      "sources": [
+        "https://www.livescore.mobi/football/2026-12-06/?tz=1",
+        "https://www.livescore.mobi/football/2026-12-07/?tz=1"
+      ]
+    },
+    "ned.1": {
+      "count": 4,
+      "status": "fixtures_found",
+      "sources": [
+        "https://www.livescore.mobi/football/2026-12-06/?tz=1",
+        "https://www.livescore.mobi/football/2026-12-07/?tz=1"
+      ]
+    },
+    "bel.1": {
+      "count": 0,
+      "status": "confirmed_empty",
+      "sources": [
+        "https://www.livescore.mobi/football/2026-12-06/?tz=1",
+        "https://www.livescore.mobi/football/2026-12-07/?tz=1",
+        "https://www.proleague.be/nieuws/kalenders-van-fans-liggen-vast-tot-na-de-winterstop",
+        "https://442ball.com/en/belgium-pro-league/fixtures?month=2026-12"
+      ]
+    },
+    "pol.1": {
+      "count": 3,
+      "status": "fixtures_found",
+      "sources": [
+        "https://www.livescore.mobi/football/2026-12-06/?tz=1",
+        "https://www.livescore.mobi/football/2026-12-07/?tz=1"
+      ]
+    },
+    "svk.1": {
+      "count": 2,
+      "status": "fixtures_found",
+      "sources": [
+        "https://www.livescore.mobi/football/2026-12-06/?tz=1",
+        "https://www.livescore.mobi/football/2026-12-07/?tz=1"
+      ]
+    },
+    "srb.1": {
+      "count": 3,
+      "status": "fixtures_found",
+      "sources": [
+        "https://www.livescore.mobi/football/2026-12-06/?tz=1",
+        "https://www.livescore.mobi/football/2026-12-07/?tz=1"
+      ],
+      "excluded": "Radnicki 1923–Partizan postponed in LiveScore"
+    }
+  },
+  "groups": [
+    {
+      "id": 1,
+      "fixture_ids": [
+        "2026-12-06-everton-fulham",
+        "2026-12-06-newcastle-united-sunderland",
+        "2026-12-06-tottenham-hotspur-arsenal",
+        "2026-12-06-osasuna-elche",
+        "2026-12-06-athletic-club-real-madrid",
+        "2026-12-06-getafe-valencia",
+        "2026-12-06-atletico-madrid-real-betis",
+        "2026-12-06-schalke-04-borussia-dortmund",
+        "2026-12-06-elversberg-vfb-stuttgart",
+        "2026-12-06-genoa-torino",
+        "2026-12-06-lazio-atalanta"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": 2,
+      "fixture_ids": [
+        "2026-12-06-juventus-udinese",
+        "2026-12-06-ac-milan-parma",
+        "2026-12-06-troyes-lyon",
+        "2026-12-06-rennes-brest",
+        "2026-12-06-marseille-nice",
+        "2026-12-06-estrela-da-amadora-gil-vicente",
+        "2026-12-06-rio-ave-casa-pia",
+        "2026-12-06-estoril-vitoria-guimaraes",
+        "2026-12-06-famalicao-academico-viseu",
+        "2026-12-06-heerenveen-cambuur",
+        "2026-12-06-ajax-fc-utrecht"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": 3,
+      "fixture_ids": [
+        "2026-12-06-go-ahead-eagles-fc-twente",
+        "2026-12-06-ado-den-haag-excelsior",
+        "2026-12-06-radomiak-radom-rakow-czestochowa",
+        "2026-12-06-pogon-szczecin-gornik-zabrze",
+        "2026-12-06-piast-gliwice-jagiellonia-bialystok",
+        "2026-12-06-dac-dunajska-streda-skalica",
+        "2026-12-06-fc-kosice-zeleziarne-podbrezova",
+        "2026-12-06-macva-sabac-radnik-surdulica",
+        "2026-12-06-mladost-lucani-zemun",
+        "2026-12-06-vojvodina-novi-pazar"
+      ],
+      "status": "pending"
+    }
+  ],
+  "fixtures": {
+    "2026-12-06-everton-fulham": {
+      "fixture_id": "2026-12-06-everton-fulham",
+      "league": "eng.1",
+      "home": "Everton",
+      "away": "Fulham",
+      "start_utc": "2026-12-06T14:00:00.000Z",
+      "sources": [
+        "https://www.livescore.mobi/football/2026-12-06/?tz=1",
+        "https://fairxg.com/sport/football?competition=E0"
+      ],
+      "status": "partial",
+      "findings": {
+        "fairxg": {
+          "probabilities_pct": {
+            "1": 42,
+            "2": 31,
+            "X": 28,
+            "3+": 44,
+            "GG": 50
+          },
+          "expected_total_goals": 2.4,
+          "source": "https://fairxg.com/sport/football?competition=E0",
+          "data_up_to": "2026-12-04",
+          "note": "Model only; not independently calibrated or bookmaker prices."
+        }
+      },
+      "market_analysis": {},
+      "candidates": [],
+      "open_items": [
+        "Verify last five all competitions for both teams, venue splits, H2H, xG/xGA, absences, odds, independent assessment"
+      ]
+    },
+    "2026-12-06-newcastle-united-sunderland": {
+      "fixture_id": "2026-12-06-newcastle-united-sunderland",
+      "league": "eng.1",
+      "home": "Newcastle United",
+      "away": "Sunderland",
+      "start_utc": "2026-12-06T14:00:00.000Z",
+      "sources": [
+        "https://www.livescore.mobi/football/2026-12-06/?tz=1",
+        "https://fairxg.com/sport/football?competition=E0"
+      ],
+      "status": "partial",
+      "findings": {
+        "fairxg": {
+          "probabilities_pct": {
+            "1": 56,
+            "2": 20,
+            "X": 24,
+            "3+": 49,
+            "GG": 52
+          },
+          "expected_total_goals": 2.6,
+          "source": "https://fairxg.com/sport/football?competition=E0",
+          "data_up_to": "2026-12-04",
+          "note": "Model only; not independently calibrated or bookmaker prices."
+        }
+      },
+      "market_analysis": {},
+      "candidates": [],
+      "open_items": [
+        "Verify last five all competitions for both teams, venue splits, H2H, xG/xGA, absences, odds, independent assessment"
+      ]
+    },
+    "2026-12-06-tottenham-hotspur-arsenal": {
+      "fixture_id": "2026-12-06-tottenham-hotspur-arsenal",
+      "league": "eng.1",
+      "home": "Tottenham Hotspur",
+      "away": "Arsenal",
+      "start_utc": "2026-12-06T16:30:00.000Z",
+      "sources": [
+        "https://www.livescore.mobi/football/2026-12-06/?tz=1",
+        "https://fairxg.com/sport/football?competition=E0"
+      ],
+      "status": "partial",
+      "findings": {
+        "fairxg": {
+          "probabilities_pct": {
+            "1": 23,
+            "2": 50,
+            "X": 26,
+            "3+": 41,
+            "GG": 47
+          },
+          "expected_total_goals": 2.3,
+          "source": "https://fairxg.com/sport/football?competition=E0",
+          "data_up_to": "2026-12-04",
+          "note": "Model only; not independently calibrated or bookmaker prices."
+        }
+      },
+      "market_analysis": {},
+      "candidates": [],
+      "open_items": [
+        "Verify last five all competitions for both teams, venue splits, H2H, xG/xGA, absences, odds, independent assessment"
+      ]
+    },
+    "2026-12-06-osasuna-elche": {
+      "fixture_id": "2026-12-06-osasuna-elche",
+      "league": "esp.1",
+      "home": "Osasuna",
+      "away": "Elche",
+      "start_utc": "2026-12-06T13:00:00.000Z",
+      "sources": [
+        "https://www.livescore.mobi/football/2026-12-06/?tz=1"
+      ],
+      "status": "pending",
+      "findings": {},
+      "market_analysis": {},
+      "candidates": [],
+      "open_items": [
+        "Verify last five all competitions for both teams, venue splits, H2H, xG/xGA, absences, odds, independent assessment"
+      ]
+    },
+    "2026-12-06-athletic-club-real-madrid": {
+      "fixture_id": "2026-12-06-athletic-club-real-madrid",
+      "league": "esp.1",
+      "home": "Athletic Club",
+      "away": "Real Madrid",
+      "start_utc": "2026-12-06T15:15:00.000Z",
+      "sources": [
+        "https://www.livescore.mobi/football/2026-12-06/?tz=1"
+      ],
+      "status": "pending",
+      "findings": {},
+      "market_analysis": {},
+      "candidates": [],
+      "open_items": [
+        "Verify last five all competitions for both teams, venue splits, H2H, xG/xGA, absences, odds, independent assessment"
+      ]
+    },
+    "2026-12-06-getafe-valencia": {
+      "fixture_id": "2026-12-06-getafe-valencia",
+      "league": "esp.1",
+      "home": "Getafe",
+      "away": "Valencia",
+      "start_utc": "2026-12-06T17:30:00.000Z",
+      "sources": [
+        "https://www.livescore.mobi/football/2026-12-06/?tz=1"
+      ],
+      "status": "pending",
+      "findings": {},
+      "market_analysis": {},
+      "candidates": [],
+      "open_items": [
+        "Verify last five all competitions for both teams, venue splits, H2H, xG/xGA, absences, odds, independent assessment"
+      ]
+    },
+    "2026-12-06-atletico-madrid-real-betis": {
+      "fixture_id": "2026-12-06-atletico-madrid-real-betis",
+      "league": "esp.1",
+      "home": "Atletico Madrid",
+      "away": "Real Betis",
+      "start_utc": "2026-12-06T20:00:00.000Z",
+      "sources": [
+        "https://www.livescore.mobi/football/2026-12-06/?tz=1"
+      ],
+      "status": "pending",
+      "findings": {},
+      "market_analysis": {},
+      "candidates": [],
+      "open_items": [
+        "Verify last five all competitions for both teams, venue splits, H2H, xG/xGA, absences, odds, independent assessment"
+      ]
+    },
+    "2026-12-06-schalke-04-borussia-dortmund": {
+      "fixture_id": "2026-12-06-schalke-04-borussia-dortmund",
+      "league": "ger.1",
+      "home": "Schalke 04",
+      "away": "Borussia Dortmund",
+      "start_utc": "2026-12-06T14:30:00.000Z",
+      "sources": [
+        "https://www.livescore.mobi/football/2026-12-06/?tz=1"
+      ],
+      "status": "pending",
+      "findings": {},
+      "market_analysis": {},
+      "candidates": [],
+      "open_items": [
+        "Verify last five all competitions for both teams, venue splits, H2H, xG/xGA, absences, odds, independent assessment"
+      ]
+    },
+    "2026-12-06-elversberg-vfb-stuttgart": {
+      "fixture_id": "2026-12-06-elversberg-vfb-stuttgart",
+      "league": "ger.1",
+      "home": "Elversberg",
+      "away": "VfB Stuttgart",
+      "start_utc": "2026-12-06T16:30:00.000Z",
+      "sources": [
+        "https://www.livescore.mobi/football/2026-12-06/?tz=1"
+      ],
+      "status": "pending",
+      "findings": {},
+      "market_analysis": {},
+      "candidates": [],
+      "open_items": [
+        "Verify last five all competitions for both teams, venue splits, H2H, xG/xGA, absences, odds, independent assessment"
+      ]
+    },
+    "2026-12-06-genoa-torino": {
+      "fixture_id": "2026-12-06-genoa-torino",
+      "league": "ita.1",
+      "home": "Genoa",
+      "away": "Torino",
+      "start_utc": "2026-12-06T11:30:00.000Z",
+      "sources": [
+        "https://www.livescore.mobi/football/2026-12-06/?tz=1",
+        "https://fairxg.com/sport/football"
+      ],
+      "status": "partial",
+      "findings": {
+        "fairxg": {
+          "probabilities_pct": {
+            "1": 43,
+            "2": 27,
+            "X": 30,
+            "3+": 47,
+            "GG": 52
+          },
+          "expected_total_goals": 2.5,
+          "source": "https://fairxg.com/sport/football",
+          "data_up_to": "2026-12-04",
+          "note": "Model only; not independently calibrated or bookmaker prices."
+        }
+      },
+      "market_analysis": {},
+      "candidates": [],
+      "open_items": [
+        "Verify last five all competitions for both teams, venue splits, H2H, xG/xGA, absences, odds, independent assessment"
+      ]
+    },
+    "2026-12-06-lazio-atalanta": {
+      "fixture_id": "2026-12-06-lazio-atalanta",
+      "league": "ita.1",
+      "home": "Lazio",
+      "away": "Atalanta",
+      "start_utc": "2026-12-06T14:00:00.000Z",
+      "sources": [
+        "https://www.livescore.mobi/football/2026-12-06/?tz=1",
+        "https://fairxg.com/sport/football"
+      ],
+      "status": "partial",
+      "findings": {
+        "fairxg": {
+          "probabilities_pct": {
+            "1": 49,
+            "2": 27,
+            "X": 23,
+            "3+": 58,
+            "GG": 58
+          },
+          "expected_total_goals": 3,
+          "source": "https://fairxg.com/sport/football",
+          "data_up_to": "2026-12-04",
+          "note": "Model only; not independently calibrated or bookmaker prices."
+        }
+      },
+      "market_analysis": {},
+      "candidates": [],
+      "open_items": [
+        "Verify last five all competitions for both teams, venue splits, H2H, xG/xGA, absences, odds, independent assessment"
+      ]
+    },
+    "2026-12-06-juventus-udinese": {
+      "fixture_id": "2026-12-06-juventus-udinese",
+      "league": "ita.1",
+      "home": "Juventus",
+      "away": "Udinese",
+      "start_utc": "2026-12-06T17:00:00.000Z",
+      "sources": [
+        "https://www.livescore.mobi/football/2026-12-06/?tz=1",
+        "https://fairxg.com/sport/football"
+      ],
+      "status": "partial",
+      "findings": {
+        "fairxg": {
+          "probabilities_pct": {
+            "1": 69,
+            "2": 11,
+            "X": 19,
+            "3+": 55,
+            "GG": 51
+          },
+          "expected_total_goals": 2.9,
+          "source": "https://fairxg.com/sport/football",
+          "data_up_to": "2026-12-04",
+          "note": "Model only; not independently calibrated or bookmaker prices."
+        }
+      },
+      "market_analysis": {},
+      "candidates": [],
+      "open_items": [
+        "Verify last five all competitions for both teams, venue splits, H2H, xG/xGA, absences, odds, independent assessment"
+      ]
+    },
+    "2026-12-06-ac-milan-parma": {
+      "fixture_id": "2026-12-06-ac-milan-parma",
+      "league": "ita.1",
+      "home": "AC Milan",
+      "away": "Parma",
+      "start_utc": "2026-12-06T19:45:00.000Z",
+      "sources": [
+        "https://www.livescore.mobi/football/2026-12-06/?tz=1",
+        "https://fairxg.com/sport/football"
+      ],
+      "status": "partial",
+      "findings": {
+        "fairxg": {
+          "probabilities_pct": {
+            "1": 82,
+            "2": 6,
+            "X": 12,
+            "3+": 56,
+            "GG": 48
+          },
+          "expected_total_goals": 2.9,
+          "source": "https://fairxg.com/sport/football",
+          "data_up_to": "2026-12-04",
+          "note": "Model only; not independently calibrated or bookmaker prices."
+        }
+      },
+      "market_analysis": {},
+      "candidates": [],
+      "open_items": [
+        "Verify last five all competitions for both teams, venue splits, H2H, xG/xGA, absences, odds, independent assessment"
+      ]
+    },
+    "2026-12-06-troyes-lyon": {
+      "fixture_id": "2026-12-06-troyes-lyon",
+      "league": "fra.1",
+      "home": "Troyes",
+      "away": "Lyon",
+      "start_utc": "2026-12-06T14:00:00.000Z",
+      "sources": [
+        "https://www.livescore.mobi/football/2026-12-06/?tz=1"
+      ],
+      "status": "pending",
+      "findings": {},
+      "market_analysis": {},
+      "candidates": [],
+      "open_items": [
+        "Verify last five all competitions for both teams, venue splits, H2H, xG/xGA, absences, odds, independent assessment"
+      ]
+    },
+    "2026-12-06-rennes-brest": {
+      "fixture_id": "2026-12-06-rennes-brest",
+      "league": "fra.1",
+      "home": "Rennes",
+      "away": "Brest",
+      "start_utc": "2026-12-06T16:15:00.000Z",
+      "sources": [
+        "https://www.livescore.mobi/football/2026-12-06/?tz=1"
+      ],
+      "status": "pending",
+      "findings": {},
+      "market_analysis": {},
+      "candidates": [],
+      "open_items": [
+        "Verify last five all competitions for both teams, venue splits, H2H, xG/xGA, absences, odds, independent assessment"
+      ]
+    },
+    "2026-12-06-marseille-nice": {
+      "fixture_id": "2026-12-06-marseille-nice",
+      "league": "fra.1",
+      "home": "Marseille",
+      "away": "Nice",
+      "start_utc": "2026-12-06T19:45:00.000Z",
+      "sources": [
+        "https://www.livescore.mobi/football/2026-12-06/?tz=1"
+      ],
+      "status": "pending",
+      "findings": {},
+      "market_analysis": {},
+      "candidates": [],
+      "open_items": [
+        "Verify last five all competitions for both teams, venue splits, H2H, xG/xGA, absences, odds, independent assessment"
+      ]
+    },
+    "2026-12-06-estrela-da-amadora-gil-vicente": {
+      "fixture_id": "2026-12-06-estrela-da-amadora-gil-vicente",
+      "league": "por.1",
+      "home": "Estrela da Amadora",
+      "away": "Gil Vicente",
+      "start_utc": "2026-12-06T15:30:00.000Z",
+      "sources": [
+        "https://www.livescore.mobi/football/2026-12-06/?tz=1"
+      ],
+      "status": "pending",
+      "findings": {},
+      "market_analysis": {},
+      "candidates": [],
+      "open_items": [
+        "Verify last five all competitions for both teams, venue splits, H2H, xG/xGA, absences, odds, independent assessment"
+      ]
+    },
+    "2026-12-06-rio-ave-casa-pia": {
+      "fixture_id": "2026-12-06-rio-ave-casa-pia",
+      "league": "por.1",
+      "home": "Rio Ave",
+      "away": "Casa Pia",
+      "start_utc": "2026-12-06T15:30:00.000Z",
+      "sources": [
+        "https://www.livescore.mobi/football/2026-12-06/?tz=1"
+      ],
+      "status": "pending",
+      "findings": {},
+      "market_analysis": {},
+      "candidates": [],
+      "open_items": [
+        "Verify last five all competitions for both teams, venue splits, H2H, xG/xGA, absences, odds, independent assessment"
+      ]
+    },
+    "2026-12-06-estoril-vitoria-guimaraes": {
+      "fixture_id": "2026-12-06-estoril-vitoria-guimaraes",
+      "league": "por.1",
+      "home": "Estoril",
+      "away": "Vitoria Guimaraes",
+      "start_utc": "2026-12-06T18:00:00.000Z",
+      "sources": [
+        "https://www.livescore.mobi/football/2026-12-06/?tz=1"
+      ],
+      "status": "pending",
+      "findings": {},
+      "market_analysis": {},
+      "candidates": [],
+      "open_items": [
+        "Verify last five all competitions for both teams, venue splits, H2H, xG/xGA, absences, odds, independent assessment"
+      ]
+    },
+    "2026-12-06-famalicao-academico-viseu": {
+      "fixture_id": "2026-12-06-famalicao-academico-viseu",
+      "league": "por.1",
+      "home": "Famalicao",
+      "away": "Academico Viseu",
+      "start_utc": "2026-12-06T20:30:00.000Z",
+      "sources": [
+        "https://www.livescore.mobi/football/2026-12-06/?tz=1"
+      ],
+      "status": "pending",
+      "findings": {},
+      "market_analysis": {},
+      "candidates": [],
+      "open_items": [
+        "Verify last five all competitions for both teams, venue splits, H2H, xG/xGA, absences, odds, independent assessment"
+      ]
+    },
+    "2026-12-06-heerenveen-cambuur": {
+      "fixture_id": "2026-12-06-heerenveen-cambuur",
+      "league": "ned.1",
+      "home": "Heerenveen",
+      "away": "Cambuur",
+      "start_utc": "2026-12-06T11:15:00.000Z",
+      "sources": [
+        "https://www.livescore.mobi/football/2026-12-06/?tz=1",
+        "https://fairxg.com/sport/football"
+      ],
+      "status": "partial",
+      "findings": {
+        "fairxg": {
+          "probabilities_pct": {
+            "1": 63,
+            "2": 18,
+            "X": 19,
+            "3+": 67,
+            "GG": 62
+          },
+          "expected_total_goals": 3.4,
+          "source": "https://fairxg.com/sport/football",
+          "data_up_to": "2026-12-04",
+          "note": "Model only; not independently calibrated or bookmaker prices."
+        }
+      },
+      "market_analysis": {},
+      "candidates": [],
+      "open_items": [
+        "Verify last five all competitions for both teams, venue splits, H2H, xG/xGA, absences, odds, independent assessment"
+      ]
+    },
+    "2026-12-06-ajax-fc-utrecht": {
+      "fixture_id": "2026-12-06-ajax-fc-utrecht",
+      "league": "ned.1",
+      "home": "Ajax",
+      "away": "FC Utrecht",
+      "start_utc": "2026-12-06T13:30:00.000Z",
+      "sources": [
+        "https://www.livescore.mobi/football/2026-12-06/?tz=1",
+        "https://fairxg.com/sport/football"
+      ],
+      "status": "partial",
+      "findings": {
+        "fairxg": {
+          "probabilities_pct": {
+            "1": 75,
+            "2": 11,
+            "X": 14,
+            "3+": 73,
+            "GG": 61
+          },
+          "expected_total_goals": 3.8,
+          "source": "https://fairxg.com/sport/football",
+          "data_up_to": "2026-12-04",
+          "note": "Model only; not independently calibrated or bookmaker prices."
+        }
+      },
+      "market_analysis": {},
+      "candidates": [],
+      "open_items": [
+        "Verify last five all competitions for both teams, venue splits, H2H, xG/xGA, absences, odds, independent assessment"
+      ]
+    },
+    "2026-12-06-go-ahead-eagles-fc-twente": {
+      "fixture_id": "2026-12-06-go-ahead-eagles-fc-twente",
+      "league": "ned.1",
+      "home": "Go Ahead Eagles",
+      "away": "FC Twente",
+      "start_utc": "2026-12-06T13:30:00.000Z",
+      "sources": [
+        "https://www.livescore.mobi/football/2026-12-06/?tz=1",
+        "https://fairxg.com/sport/football"
+      ],
+      "status": "partial",
+      "findings": {
+        "fairxg": {
+          "probabilities_pct": {
+            "1": 18,
+            "2": 62,
+            "X": 19,
+            "3+": 65,
+            "GG": 62
+          },
+          "expected_total_goals": 3.4,
+          "source": "https://fairxg.com/sport/football",
+          "data_up_to": "2026-12-04",
+          "note": "Model only; not independently calibrated or bookmaker prices."
+        }
+      },
+      "market_analysis": {},
+      "candidates": [],
+      "open_items": [
+        "Verify last five all competitions for both teams, venue splits, H2H, xG/xGA, absences, odds, independent assessment"
+      ]
+    },
+    "2026-12-06-ado-den-haag-excelsior": {
+      "fixture_id": "2026-12-06-ado-den-haag-excelsior",
+      "league": "ned.1",
+      "home": "ADO Den Haag",
+      "away": "Excelsior",
+      "start_utc": "2026-12-06T15:45:00.000Z",
+      "sources": [
+        "https://www.livescore.mobi/football/2026-12-06/?tz=1",
+        "https://fairxg.com/sport/football"
+      ],
+      "status": "partial",
+      "findings": {
+        "fairxg": {
+          "probabilities_pct": {
+            "1": 41,
+            "2": 34,
+            "X": 25,
+            "3+": 58,
+            "GG": 60
+          },
+          "expected_total_goals": 3,
+          "source": "https://fairxg.com/sport/football",
+          "data_up_to": "2026-12-04",
+          "note": "Model only; not independently calibrated or bookmaker prices."
+        }
+      },
+      "market_analysis": {},
+      "candidates": [],
+      "open_items": [
+        "Verify last five all competitions for both teams, venue splits, H2H, xG/xGA, absences, odds, independent assessment"
+      ]
+    },
+    "2026-12-06-radomiak-radom-rakow-czestochowa": {
+      "fixture_id": "2026-12-06-radomiak-radom-rakow-czestochowa",
+      "league": "pol.1",
+      "home": "Radomiak Radom",
+      "away": "Rakow Czestochowa",
+      "start_utc": "2026-12-06T11:15:00.000Z",
+      "sources": [
+        "https://www.livescore.mobi/football/2026-12-06/?tz=1",
+        "https://fairxg.com/sport/football"
+      ],
+      "status": "partial",
+      "findings": {
+        "fairxg": {
+          "probabilities_pct": {
+            "1": 28,
+            "2": 48,
+            "X": 24,
+            "3+": 59,
+            "GG": 61
+          },
+          "expected_total_goals": 3.1,
+          "source": "https://fairxg.com/sport/football",
+          "data_up_to": "2026-12-04",
+          "note": "Model only; not independently calibrated or bookmaker prices."
+        }
+      },
+      "market_analysis": {},
+      "candidates": [],
+      "open_items": [
+        "Verify last five all competitions for both teams, venue splits, H2H, xG/xGA, absences, odds, independent assessment"
+      ]
+    },
+    "2026-12-06-pogon-szczecin-gornik-zabrze": {
+      "fixture_id": "2026-12-06-pogon-szczecin-gornik-zabrze",
+      "league": "pol.1",
+      "home": "Pogon Szczecin",
+      "away": "Gornik Zabrze",
+      "start_utc": "2026-12-06T13:45:00.000Z",
+      "sources": [
+        "https://www.livescore.mobi/football/2026-12-06/?tz=1",
+        "https://fairxg.com/sport/football"
+      ],
+      "status": "partial",
+      "findings": {
+        "fairxg": {
+          "probabilities_pct": {
+            "1": 28,
+            "2": 44,
+            "X": 28,
+            "3+": 49,
+            "GG": 54
+          },
+          "expected_total_goals": 2.6,
+          "source": "https://fairxg.com/sport/football",
+          "data_up_to": "2026-12-04",
+          "note": "Model only; not independently calibrated or bookmaker prices."
+        }
+      },
+      "market_analysis": {},
+      "candidates": [],
+      "open_items": [
+        "Verify last five all competitions for both teams, venue splits, H2H, xG/xGA, absences, odds, independent assessment"
+      ]
+    },
+    "2026-12-06-piast-gliwice-jagiellonia-bialystok": {
+      "fixture_id": "2026-12-06-piast-gliwice-jagiellonia-bialystok",
+      "league": "pol.1",
+      "home": "Piast Gliwice",
+      "away": "Jagiellonia Bialystok",
+      "start_utc": "2026-12-06T16:30:00.000Z",
+      "sources": [
+        "https://www.livescore.mobi/football/2026-12-06/?tz=1",
+        "https://fairxg.com/sport/football"
+      ],
+      "status": "partial",
+      "findings": {
+        "fairxg": {
+          "probabilities_pct": {
+            "1": 36,
+            "2": 39,
+            "X": 25,
+            "3+": 52,
+            "GG": 53
+          },
+          "expected_total_goals": 2.7,
+          "source": "https://fairxg.com/sport/football",
+          "data_up_to": "2026-12-04",
+          "note": "Model only; not independently calibrated or bookmaker prices."
+        }
+      },
+      "market_analysis": {},
+      "candidates": [],
+      "open_items": [
+        "Verify last five all competitions for both teams, venue splits, H2H, xG/xGA, absences, odds, independent assessment"
+      ]
+    },
+    "2026-12-06-dac-dunajska-streda-skalica": {
+      "fixture_id": "2026-12-06-dac-dunajska-streda-skalica",
+      "league": "svk.1",
+      "home": "DAC Dunajska Streda",
+      "away": "Skalica",
+      "start_utc": "2026-12-06T14:30:00.000Z",
+      "sources": [
+        "https://www.livescore.mobi/football/2026-12-06/?tz=1"
+      ],
+      "status": "pending",
+      "findings": {},
+      "market_analysis": {},
+      "candidates": [],
+      "open_items": [
+        "Verify last five all competitions for both teams, venue splits, H2H, xG/xGA, absences, odds, independent assessment"
+      ]
+    },
+    "2026-12-06-fc-kosice-zeleziarne-podbrezova": {
+      "fixture_id": "2026-12-06-fc-kosice-zeleziarne-podbrezova",
+      "league": "svk.1",
+      "home": "FC Kosice",
+      "away": "Zeleziarne Podbrezova",
+      "start_utc": "2026-12-06T17:00:00.000Z",
+      "sources": [
+        "https://www.livescore.mobi/football/2026-12-06/?tz=1"
+      ],
+      "status": "pending",
+      "findings": {},
+      "market_analysis": {},
+      "candidates": [],
+      "open_items": [
+        "Verify last five all competitions for both teams, venue splits, H2H, xG/xGA, absences, odds, independent assessment"
+      ]
+    },
+    "2026-12-06-macva-sabac-radnik-surdulica": {
+      "fixture_id": "2026-12-06-macva-sabac-radnik-surdulica",
+      "league": "srb.1",
+      "home": "Macva Sabac",
+      "away": "Radnik Surdulica",
+      "start_utc": "2026-12-06T14:00:00.000Z",
+      "sources": [
+        "https://www.livescore.mobi/football/2026-12-06/?tz=1"
+      ],
+      "status": "pending",
+      "findings": {},
+      "market_analysis": {},
+      "candidates": [],
+      "open_items": [
+        "Verify last five all competitions for both teams, venue splits, H2H, xG/xGA, absences, odds, independent assessment"
+      ]
+    },
+    "2026-12-06-mladost-lucani-zemun": {
+      "fixture_id": "2026-12-06-mladost-lucani-zemun",
+      "league": "srb.1",
+      "home": "Mladost Lucani",
+      "away": "Zemun",
+      "start_utc": "2026-12-06T14:00:00.000Z",
+      "sources": [
+        "https://www.livescore.mobi/football/2026-12-06/?tz=1"
+      ],
+      "status": "pending",
+      "findings": {},
+      "market_analysis": {},
+      "candidates": [],
+      "open_items": [
+        "Verify last five all competitions for both teams, venue splits, H2H, xG/xGA, absences, odds, independent assessment"
+      ]
+    },
+    "2026-12-06-vojvodina-novi-pazar": {
+      "fixture_id": "2026-12-06-vojvodina-novi-pazar",
+      "league": "srb.1",
+      "home": "Vojvodina",
+      "away": "Novi Pazar",
+      "start_utc": "2026-12-06T16:00:00.000Z",
+      "sources": [
+        "https://www.livescore.mobi/football/2026-12-06/?tz=1"
+      ],
+      "status": "pending",
+      "findings": {},
+      "market_analysis": {},
+      "candidates": [],
+      "open_items": [
+        "Verify last five all competitions for both teams, venue splits, H2H, xG/xGA, absences, odds, independent assessment"
+      ]
+    }
+  },
   "publication": {
     "A": {
       "status": "not_published"
@@ -16,6 +914,6 @@
   },
   "lease": {
     "id": "manual-chat-20261206-0947-1796546912697",
-    "expires_at_utc": "2026-12-06T09:18:32.697Z"
+    "expires_at_utc": "2026-12-06T09:19:40.480Z"
   }
 }
