@@ -1,8 +1,35 @@
 {
   "date": "2026-12-06",
-  "updated_at_utc": "2026-12-06T08:14:45.181819+00:00",
+  "updated_at_utc": "2026-12-06T11:32:20.080642+00:00",
   "source": "espn-public-unofficial",
   "errors_count": 0,
-  "matches": [],
+  "matches": [
+    {
+      "ticket": "B",
+      "index": 0,
+      "home": "Ajax",
+      "away": "FC Utrecht",
+      "state": "scheduled",
+      "fixture_id": "2026-12-06-ajax-fc-utrecht",
+      "source": "espn-public-unofficial",
+      "event_id": "401875528",
+      "league": "ned.1",
+      "minute": null,
+      "observed_at_utc": "2026-12-06T11:32:20.080642+00:00"
+    },
+    {
+      "ticket": "B",
+      "index": 1,
+      "home": "AC Milan",
+      "away": "Parma",
+      "state": "scheduled",
+      "fixture_id": "2026-12-06-ac-milan-parma",
+      "source": "espn-public-unofficial",
+      "event_id": "401874995",
+      "league": "ita.1",
+      "minute": null,
+      "observed_at_utc": "2026-12-06T11:32:20.080642+00:00"
+    }
+  ],
   "bank_unchanged": true
 }
