@@ -1,17 +1,413 @@
 {
   "date": "2026-12-06",
-  "published": "Čeka se današnja ponuda",
-  "publication_type": "awaiting_daily_publication",
+  "published": "06.12.2026. u 12:32 (Europe/Sarajevo)",
+  "publication_type": "independent_ai_fairxg_direct_github_publisher",
   "bank_before": 320.07,
-  "daily_stake": 0,
-  "bank_after": 320.07,
-  "bank_after_stakes": 320.07,
+  "daily_stake": 7.55,
+  "bank_after": 312.52,
+  "bank_after_stakes": 312.52,
   "provisional": false,
-  "settled": true,
+  "settled": false,
   "odds_verified": false,
-  "tickets": [],
+  "tickets": [
+    {
+      "id": "B",
+      "matches": [
+        {
+          "fixture_id": "2026-12-06-ajax-fc-utrecht",
+          "home": "Ajax",
+          "away": "FC Utrecht",
+          "match": "Ajax - FC Utrecht",
+          "league": "ned.1",
+          "start_utc": "2026-12-06T13:30:00.000Z",
+          "pick": "3+",
+          "odd": 1.29,
+          "odds_type": "bookmaker",
+          "bookmaker": "bwin",
+          "source": "https://tipsterarea.com/match/ajax-amsterdam-fc-utrecht-eredivisie-netherlands-958802",
+          "quote_checked_at_utc": "2026-12-06T11:26:55.264Z",
+          "final_probability_pct": 71.6,
+          "analysis": "Ajax 15:5 u zadnjih pet, četiri puta 3+; Utrecht 15:15, svih pet 3+. Ajax kod kuće u pet 15:2 (3/5 preko), Utrecht u gostima 13:15 (5/5 preko). Oba igrala kup 3. decembra. H2H: 1:1 uz penale 24.5.2026, zatim 1:2, 1:2, 0:4, 2:2. Sudija Dennis Higler prema najavi; statistika sudije nije potvrđena. Izostanci golmana i defanzivaca mogu povećati rizik primljenih golova; nedostupni napadači smanjuju potencijal realizacije. Podaci iz najava, ne konačne postave.",
+          "research_sources": [
+            "https://tipsterarea.com/match/ajax-amsterdam-fc-utrecht-eredivisie-netherlands-958802",
+            "https://www.sportsmole.co.uk/football/ajax/preview/ajax-vs-utrecht-prediction-team-news-lineups_610564.html",
+            "https://www.ajaxlife.nl/articles/drie-dingen-die-je-moet-weten-over-ajax-fc-utrecht-2026-2027",
+            "https://news.bet365.nl/nl-nl/article/ajax-fc-utrecht-in-eredivisie-blessures-opstellingen-tv-gids-h2h-vorm-voorspellingen-en-meer/2026120214403159466"
+          ],
+          "research": {
+            "summary": "Ajax 15:5 u zadnjih pet, četiri puta 3+; Utrecht 15:15, svih pet 3+. Ajax kod kuće u pet 15:2 (3/5 preko), Utrecht u gostima 13:15 (5/5 preko). Oba igrala kup 3. decembra. H2H: 1:1 uz penale 24.5.2026, zatim 1:2, 1:2, 0:4, 2:2. Sudija Dennis Higler prema najavi; statistika sudije nije potvrđena.",
+            "pros": [
+              "Utrechtov gostujući uzorak i napadačka forma oba kluba.",
+              "Poisson i prethodna procjena daju kombinovanu radnu procjenu 71,6%."
+            ],
+            "risks": [
+              "Niska cijena 1,29 traži 77,52%, više od naše procjene.",
+              "Izostanci napadača i mogućnost kontrolisanog ritma; početne postave nisu potvrđene."
+            ],
+            "conclusion": "Radna procjena 71.6%; javno prikazana kvota 1.29, ažuriranje izvora 06.12.2026 08:03, nije direktni live feed.",
+            "injuries": "Izostanci golmana i defanzivaca mogu povećati rizik primljenih golova; nedostupni napadači smanjuju potencijal realizacije. Podaci iz najava, ne konačne postave.",
+            "form": {
+              "home": [
+                {
+                  "date": "2026-12-03",
+                  "opponent": "FC Den Bosch",
+                  "competition": "KNVB Cup",
+                  "venue": "home",
+                  "gf": 5,
+                  "ga": 2
+                },
+                {
+                  "date": "2026-11-29",
+                  "opponent": "Feyenoord",
+                  "competition": "Eredivisie",
+                  "venue": "away",
+                  "gf": 1,
+                  "ga": 1
+                },
+                {
+                  "date": "2026-11-26",
+                  "opponent": "Thun",
+                  "competition": "Champions League",
+                  "venue": "home",
+                  "gf": 4,
+                  "ga": 0
+                },
+                {
+                  "date": "2026-11-22",
+                  "opponent": "ADO Den Haag",
+                  "competition": "Eredivisie",
+                  "venue": "home",
+                  "gf": 3,
+                  "ga": 0
+                },
+                {
+                  "date": "2026-11-08",
+                  "opponent": "Twente",
+                  "competition": "Eredivisie",
+                  "venue": "away",
+                  "gf": 2,
+                  "ga": 2
+                }
+              ],
+              "away": [
+                {
+                  "date": "2026-12-03",
+                  "opponent": "FC Emmen",
+                  "competition": "KNVB Cup",
+                  "venue": "away",
+                  "gf": 5,
+                  "ga": 2
+                },
+                {
+                  "date": "2026-11-29",
+                  "opponent": "ADO Den Haag",
+                  "competition": "Eredivisie",
+                  "venue": "away",
+                  "gf": 4,
+                  "ga": 3
+                },
+                {
+                  "date": "2026-11-21",
+                  "opponent": "SC Cambuur",
+                  "competition": "Eredivisie",
+                  "venue": "home",
+                  "gf": 2,
+                  "ga": 3
+                },
+                {
+                  "date": "2026-11-08",
+                  "opponent": "NEC Nijmegen",
+                  "competition": "Eredivisie",
+                  "venue": "home",
+                  "gf": 2,
+                  "ga": 3
+                },
+                {
+                  "date": "2026-11-01",
+                  "opponent": "Telstar Velsen",
+                  "competition": "Eredivisie",
+                  "venue": "away",
+                  "gf": 2,
+                  "ga": 4
+                }
+              ]
+            },
+            "absences": {
+              "home": [
+                {
+                  "player": "Marc-André ter Stegen",
+                  "status": "povreda prema najavi"
+                },
+                {
+                  "player": "Owen Wijndal",
+                  "status": "povreda prema najavi"
+                },
+                {
+                  "player": "Kasper Dolberg",
+                  "status": "povreda prema najavi"
+                },
+                {
+                  "player": "Simon Adingra",
+                  "status": "povreda prema najavi"
+                },
+                {
+                  "player": "Viktor Tsygankov",
+                  "status": "povreda prema najavi"
+                },
+                {
+                  "player": "Jorthy Mokio",
+                  "status": "povreda prema najavi"
+                },
+                {
+                  "player": "Marcos Leonardo",
+                  "status": "upitan"
+                },
+                {
+                  "player": "Rayane Bounida",
+                  "status": "upitan"
+                }
+              ],
+              "away": [
+                {
+                  "player": "Dani de Wit",
+                  "status": "suspenzija prema najavi"
+                },
+                {
+                  "player": "Noah Ohio",
+                  "status": "nedostupan prema najavi"
+                },
+                {
+                  "player": "Alonzo Engwanda",
+                  "status": "nedostupan prema najavi"
+                },
+                {
+                  "player": "Kevin Paredes",
+                  "status": "nedostupan prema najavi"
+                },
+                {
+                  "player": "Miliano Jonathans",
+                  "status": "nedostupan prema najavi"
+                },
+                {
+                  "player": "Victor Jensen",
+                  "status": "nedostupan prema najavi"
+                }
+              ]
+            },
+            "sources": [
+              [
+                "Kvote i forma",
+                "https://tipsterarea.com/match/ajax-amsterdam-fc-utrecht-eredivisie-netherlands-958802"
+              ],
+              [
+                "Najava sastava",
+                "https://www.sportsmole.co.uk/football/ajax/preview/ajax-vs-utrecht-prediction-team-news-lineups_610564.html"
+              ],
+              [
+                "AjaxLife",
+                "https://www.ajaxlife.nl/articles/drie-dingen-die-je-moet-weten-over-ajax-fc-utrecht-2026-2027"
+              ],
+              [
+                "H2H",
+                "https://news.bet365.nl/nl-nl/article/ajax-fc-utrecht-in-eredivisie-blessures-opstellingen-tv-gids-h2h-vorm-voorspellingen-en-meer/2026120214403159466"
+              ]
+            ]
+          }
+        },
+        {
+          "fixture_id": "2026-12-06-ac-milan-parma",
+          "home": "AC Milan",
+          "away": "Parma",
+          "match": "AC Milan - Parma",
+          "league": "ita.1",
+          "start_utc": "2026-12-06T19:45:00.000Z",
+          "pick": "3+",
+          "odd": 1.62,
+          "odds_type": "bookmaker",
+          "bookmaker": "1xbet",
+          "source": "https://tipsterarea.com/match/milan-parma-serie-a-italy-958797",
+          "quote_checked_at_utc": "2026-12-06T11:26:55.261Z",
+          "final_probability_pct": 62.3,
+          "analysis": "Milan posljednjih pet 12:6, 3/5 preko, Parma 5:10, 4/5 preko. Milan zadnjih pet domaćih 13:10 (4/5 preko), Parma zadnjih pet gostujućih 5:10 (5/5 preko). Milan četiri ligaške pobjede zaredom; Parma šest poraza u osam. Forepitch posljednjih deset xG/xGA 1,55/1,62 i 0,96/2,18; šutevi 10,7 i 11,7. Sudija Daniele Chiffi, 3,23 žuta po meču prema uzorku 56. Posljednji H2H Milan izgubio 0:1, rizik. Milan odmor šest dana, Parma osam. Mario Gila nedostupan prema najavi Milana; Pavlovic, Bartesaghi i Modric dostupni. David Romero i Sascha Britschgi odsutni prema najavi; Dominik Drobnič naveden u spisku Parme uprkos drugačijoj najavi, status nejasan. Izostanak Gile može oslabiti odbranu Milana.",
+          "research_sources": [
+            "https://tipsterarea.com/match/milan-parma-serie-a-italy-958797",
+            "https://www.acmilan.com/en/news/articles/serie-a/2026-12-06/ac-milan-vs-parma-match-preview",
+            "https://www.parmacalcio1913.com/en/main-news/serie-a-enilive-squad-list-for-ac-milan-vs-parma/",
+            "https://www.legaseriea.it/team/PARMA",
+            "https://forepitch.com/football/match/milan-parma-2026-12-06/",
+            "https://www.sofascore.com/news/ac-milan-eye-fifth-straight-win-as-parma-head-to-san-siro"
+          ],
+          "research": {
+            "summary": "Milan posljednjih pet 12:6, 3/5 preko, Parma 5:10, 4/5 preko. Milan zadnjih pet domaćih 13:10 (4/5 preko), Parma zadnjih pet gostujućih 5:10 (5/5 preko). Milan četiri ligaške pobjede zaredom; Parma šest poraza u osam. Forepitch posljednjih deset xG/xGA 1,55/1,62 i 0,96/2,18; šutevi 10,7 i 11,7. Sudija Daniele Chiffi, 3,23 žuta po meču prema uzorku 56. Posljednji H2H Milan izgubio 0:1, rizik. Milan odmor šest dana, Parma osam.",
+            "pros": [
+              "Milanova domaća produkcija i ranjiva odbrana Parme.",
+              "Sedam od deset posljednjih mečeva dva kluba preko granice."
+            ],
+            "risks": [
+              "Parma može igrati duboki blok; zadnji H2H 0:1.",
+              "Izvori se razilaze oko protivnika Parme 7.11; koristimo ligaški zapis Bologna. Konačni sastavi nisu objavljeni."
+            ],
+            "conclusion": "Radna procjena 62.3%; javno prikazana kvota 1.62, ažuriranje izvora 06.12.2026 08:03, nije direktni live feed.",
+            "injuries": "Mario Gila nedostupan prema najavi Milana; Pavlovic, Bartesaghi i Modric dostupni. David Romero i Sascha Britschgi odsutni prema najavi; Dominik Drobnič naveden u spisku Parme uprkos drugačijoj najavi, status nejasan. Izostanak Gile može oslabiti odbranu Milana.",
+            "form": {
+              "home": [
+                {
+                  "date": "2026-11-30",
+                  "opponent": "Cagliari",
+                  "competition": "Serie A",
+                  "venue": "away",
+                  "gf": 1,
+                  "ga": 0
+                },
+                {
+                  "date": "2026-11-26",
+                  "opponent": "Olympiacos Piraeus",
+                  "competition": "Europa League",
+                  "venue": "away",
+                  "gf": 4,
+                  "ga": 2
+                },
+                {
+                  "date": "2026-11-22",
+                  "opponent": "Frosinone",
+                  "competition": "Serie A",
+                  "venue": "home",
+                  "gf": 5,
+                  "ga": 1
+                },
+                {
+                  "date": "2026-11-08",
+                  "opponent": "Genoa",
+                  "competition": "Serie A",
+                  "venue": "away",
+                  "gf": 2,
+                  "ga": 1
+                },
+                {
+                  "date": "2026-11-05",
+                  "opponent": "Ferencvarosi",
+                  "competition": "Europa League",
+                  "venue": "home",
+                  "gf": 0,
+                  "ga": 2
+                }
+              ],
+              "away": [
+                {
+                  "date": "2026-11-28",
+                  "opponent": "Frosinone",
+                  "competition": "Serie A",
+                  "venue": "away",
+                  "gf": 0,
+                  "ga": 3
+                },
+                {
+                  "date": "2026-11-21",
+                  "opponent": "Roma",
+                  "competition": "Serie A",
+                  "venue": "home",
+                  "gf": 1,
+                  "ga": 5
+                },
+                {
+                  "date": "2026-11-07",
+                  "opponent": "Bologna",
+                  "competition": "Serie A",
+                  "venue": "home",
+                  "gf": 1,
+                  "ga": 2
+                },
+                {
+                  "date": "2026-11-02",
+                  "opponent": "Atalanta",
+                  "competition": "Serie A",
+                  "venue": "away",
+                  "gf": 3,
+                  "ga": 0
+                },
+                {
+                  "date": "2026-10-28",
+                  "opponent": "Udinese",
+                  "competition": "Serie A",
+                  "venue": "home",
+                  "gf": 0,
+                  "ga": 0
+                }
+              ]
+            },
+            "absences": {
+              "home": [
+                {
+                  "player": "Mario Gila",
+                  "status": "nedostupan prema klupskoj najavi"
+                }
+              ],
+              "away": [
+                {
+                  "player": "David Romero",
+                  "status": "nedostupan prema najavi"
+                },
+                {
+                  "player": "Sascha Britschgi",
+                  "status": "nedostupan prema najavi"
+                },
+                {
+                  "player": "Dominik Drobnič",
+                  "status": "status nejasan; na spisku ekipe"
+                }
+              ]
+            },
+            "sources": [
+              [
+                "Kvote i forma",
+                "https://tipsterarea.com/match/milan-parma-serie-a-italy-958797"
+              ],
+              [
+                "Klupska najava",
+                "https://www.acmilan.com/en/news/articles/serie-a/2026-12-06/ac-milan-vs-parma-match-preview"
+              ],
+              [
+                "Parma spisak",
+                "https://www.parmacalcio1913.com/en/main-news/serie-a-enilive-squad-list-for-ac-milan-vs-parma/"
+              ],
+              [
+                "Ligaška forma",
+                "https://www.legaseriea.it/team/PARMA"
+              ],
+              [
+                "Napredna statistika",
+                "https://forepitch.com/football/match/milan-parma-2026-12-06/"
+              ],
+              [
+                "Najava",
+                "https://www.sofascore.com/news/ac-milan-eye-fifth-straight-win-as-parma-head-to-san-siro"
+              ]
+            ]
+          }
+        }
+      ],
+      "combined_odds": 2.0898,
+      "joint_probability_pct_if_independent": 44.6068,
+      "analysis": "Najviša procijenjena zajednička vjerovatnoća među 37 kombinacija 3+ s provjerenim imenovanim cijenama i pojedinačnom procjenom ≥50%. Ajax 71,6%, Milan 62,3%. Oba tipa nose rizik; kombinovana cijena zahtijeva 47,85%, a procjena je 44,61%, stoga nema potvrđene pozitivne očekivane vrijednosti. Odabrano u okviru zadatog raspona za virtuelnu evidenciju. Nepotpuno istraživanje ostalih kandidata evidentirano u checkpointu.",
+      "label": "GOLOVI 3+",
+      "stake": 7.55,
+      "status": "objavljen",
+      "payout": 0
+    }
+  ],
   "total_payout": 0,
   "net_change": 0,
-  "analysis_status": "Prethodni tiket je u arhivi. Današnji tiketi još nisu objavljeni.",
-  "selection_method": "MemaraSix · nezavisna analiza"
+  "analysis_status": "MemaraSix A/B · nezavisna analiza fudbalske ponude",
+  "selection_method": "MemaraSix A/B · FairXG i alternativni izvori",
+  "published_at_utc": "2026-12-06T11:32:09.145401+00:00",
+  "daily_budget": 32.0,
+  "football_ab_budget": 27.19,
+  "reserved_nba_c_budget": 4.81,
+  "pending_ticket_statuses": {
+    "B": "objavljen"
+  },
+  "pending_ticket_reasons": {
+    "B": ""
+  },
+  "odds_verification_note": "Vrsta i izvor kvote navedeni su uz svaki virtuelni tip."
 }
