@@ -1,8 +1,8 @@
 {
   "date": "2026-12-06",
-  "updated_at_utc": "2026-12-06T08:53:11.921Z",
+  "updated_at_utc": "2026-12-06T08:55:57.608Z",
   "phase": "research",
-  "next_step": "Group 1 preliminary preview for all 11 stored; continue group 2 (11), group 3 (10), then return to verify unresolved items. No fixtures marked complete yet.",
+  "next_step": "Group 3 preliminary research, then resolve open items across all groups; no selection approved",
   "league_coverage": {
     "eng.1": {
       "count": 3,
@@ -1043,7 +1043,10 @@
       "start_utc": "2026-12-06T17:00:00.000Z",
       "sources": [
         "https://www.livescore.mobi/football/2026-12-06/?tz=1",
-        "https://fairxg.com/sport/football"
+        "https://fairxg.com/sport/football",
+        "https://www.udinese.it/news/squad/juventus-v-udinese-match-preview",
+        "https://www.sofascore.com/news/juventus-chasing-a-sixth-straight-win-as-udinese-arrive-in-turin",
+        "https://www.sportsmole.co.uk/football/juventus/preview/juventus-vs-udinese-prediction-team-news-lineups_610538.html"
       ],
       "status": "partial",
       "findings": {
@@ -1059,12 +1062,18 @@
           "source": "https://fairxg.com/sport/football",
           "data_up_to": "2026-12-04",
           "note": "Model only; not independently calibrated or bookmaker prices."
+        },
+        "preliminary": {
+          "context": "Five consecutive H2H wins; most recent 1:0 March 14 and 3:1 October 29 2025. Five of six H2H under 2.5; Juventus without clean sheet in three. Udinese official preview reports 10.2 xGA versus 15 conceded; scope must be confirmed."
         }
       },
       "market_analysis": {},
       "candidates": [],
       "open_items": [
-        "Verify last five all competitions for both teams, venue splits, H2H, xG/xGA, absences, odds, independent assessment"
+        "Reconcile five dated results in all competitions for both clubs and verify competition/venue",
+        "Verify last five relevant home/away and H2H",
+        "Check official availability, rest and referee",
+        "Independent assessment of all five markets and exact verified price"
       ]
     },
     "2026-12-06-ac-milan-parma": {
@@ -1075,7 +1084,9 @@
       "start_utc": "2026-12-06T19:45:00.000Z",
       "sources": [
         "https://www.livescore.mobi/football/2026-12-06/?tz=1",
-        "https://fairxg.com/sport/football"
+        "https://fairxg.com/sport/football",
+        "https://www.sportsmole.co.uk/football/ac-milan/preview/ac-milan-vs-parma-prediction-team-news-lineups_610512.html",
+        "https://pitchlabstats.com/match/2026-12-06-milan-parma"
       ],
       "status": "partial",
       "findings": {
@@ -1091,12 +1102,18 @@
           "source": "https://fairxg.com/sport/football",
           "data_up_to": "2026-12-04",
           "note": "Model only; not independently calibrated or bookmaker prices."
+        },
+        "preliminary": {
+          "context": "Four straight league wins. Recent scoring average reported 2.6 versus 1.0; sample scope needs confirmation. Last H2H Milan 0:1 Parma on 22 Feb 2026. Modric, Pavlovic and Bartesaghi returning; starting status uncertain."
         }
       },
       "market_analysis": {},
       "candidates": [],
       "open_items": [
-        "Verify last five all competitions for both teams, venue splits, H2H, xG/xGA, absences, odds, independent assessment"
+        "Reconcile five dated results in all competitions for both clubs and verify competition/venue",
+        "Verify last five relevant home/away and H2H",
+        "Check official availability, rest and referee",
+        "Independent assessment of all five markets and exact verified price"
       ]
     },
     "2026-12-06-troyes-lyon": {
@@ -1107,7 +1124,8 @@
       "start_utc": "2026-12-06T14:00:00.000Z",
       "sources": [
         "https://www.livescore.mobi/football/2026-12-06/?tz=1",
-        "https://fairxg.com/sport/football?competition=F1"
+        "https://fairxg.com/sport/football?competition=F1",
+        "https://www.sportsmole.co.uk/football/troyes/preview/troyes-vs-lyon-prediction-team-news-lineups_610569.html"
       ],
       "status": "partial",
       "findings": {
@@ -1122,12 +1140,18 @@
           "expected_total_goals": 2.7,
           "source": "https://fairxg.com/sport/football?competition=F1",
           "note": "FairXG model inputs only; not independent assessment"
+        },
+        "preliminary": {
+          "context": "15th, 11 points; Lyon 7th, lost 1:3 to Monaco, new coach. Lyon won eleven consecutive topflight H2H. Troyes only two league wins since Aug 29, both at home against Le Mans and Le Havre."
         }
       },
       "market_analysis": {},
       "candidates": [],
       "open_items": [
-        "Verify last five all competitions for both teams, venue splits, H2H, xG/xGA, absences, odds, independent assessment"
+        "Reconcile five dated results in all competitions for both clubs and verify competition/venue",
+        "Verify last five relevant home/away and H2H",
+        "Check official availability, rest and referee",
+        "Independent assessment of all five markets and exact verified price"
       ]
     },
     "2026-12-06-rennes-brest": {
@@ -1138,7 +1162,9 @@
       "start_utc": "2026-12-06T16:15:00.000Z",
       "sources": [
         "https://www.livescore.mobi/football/2026-12-06/?tz=1",
-        "https://fairxg.com/sport/football?competition=F1"
+        "https://fairxg.com/sport/football?competition=F1",
+        "https://www.sportsmole.co.uk/football/rennes/preview/rennes-vs-brest-prediction-team-news-lineups_610488.html",
+        "https://pitchlabstats.com/match/2026-12-06-rennes-brest"
       ],
       "status": "partial",
       "findings": {
@@ -1153,12 +1179,18 @@
           "expected_total_goals": 3.1,
           "source": "https://fairxg.com/sport/football?competition=F1",
           "note": "FairXG model inputs only; not independent assessment"
+        },
+        "preliminary": {
+          "context": "Rennes lost 2:3 Toulouse; 11th, all five domestic wins at home. Brest fourth after 1:0 Paris FC; two away league wins. Last H2H Brest 3:4 Rennes April 4."
         }
       },
       "market_analysis": {},
       "candidates": [],
       "open_items": [
-        "Verify last five all competitions for both teams, venue splits, H2H, xG/xGA, absences, odds, independent assessment"
+        "Reconcile five dated results in all competitions for both clubs and verify competition/venue",
+        "Verify last five relevant home/away and H2H",
+        "Check official availability, rest and referee",
+        "Independent assessment of all five markets and exact verified price"
       ]
     },
     "2026-12-06-marseille-nice": {
@@ -1169,7 +1201,9 @@
       "start_utc": "2026-12-06T19:45:00.000Z",
       "sources": [
         "https://www.livescore.mobi/football/2026-12-06/?tz=1",
-        "https://fairxg.com/sport/football?competition=F1"
+        "https://fairxg.com/sport/football?competition=F1",
+        "https://www.sportsmole.co.uk/football/marseille/preview/marseille-vs-nice-prediction-team-news-lineups_610489.html",
+        "https://www.sofascore.com/news/marseille-vs-nice-preview-fast-starters-meet-at-the-velodrome"
       ],
       "status": "partial",
       "findings": {
@@ -1184,12 +1218,18 @@
           "expected_total_goals": 3.2,
           "source": "https://fairxg.com/sport/football?competition=F1",
           "note": "FairXG model inputs only; not independent assessment"
+        },
+        "preliminary": {
+          "context": "Nice four wins in last five league matches, at least two goals in each win. Marseille unbeaten last three home H2H; scored first seven straight, halftime lead five. Derek Cornelius hip injury per Sofascore preview."
         }
       },
       "market_analysis": {},
       "candidates": [],
       "open_items": [
-        "Verify last five all competitions for both teams, venue splits, H2H, xG/xGA, absences, odds, independent assessment"
+        "Reconcile five dated results in all competitions for both clubs and verify competition/venue",
+        "Verify last five relevant home/away and H2H",
+        "Check official availability, rest and referee",
+        "Independent assessment of all five markets and exact verified price"
       ]
     },
     "2026-12-06-estrela-da-amadora-gil-vicente": {
@@ -1200,7 +1240,8 @@
       "start_utc": "2026-12-06T15:30:00.000Z",
       "sources": [
         "https://www.livescore.mobi/football/2026-12-06/?tz=1",
-        "https://fairxg.com/sport/football?competition=P1"
+        "https://fairxg.com/sport/football?competition=P1",
+        "https://forepitch.com/football/match/estrela-da-amadora-gil-vicente-2026-12-06/"
       ],
       "status": "partial",
       "findings": {
@@ -1215,12 +1256,38 @@
           "expected_total_goals": 2.4,
           "source": "https://fairxg.com/sport/football?competition=P1",
           "note": "FairXG model inputs only; not independent assessment"
+        },
+        "preliminary": {
+          "last10": {
+            "home": {
+              "WDL": "2/3/5",
+              "gf": 1.4,
+              "ga": 1.9,
+              "xg": 1.27,
+              "xga": 1.1,
+              "shots": 12.7,
+              "sot": 3.4
+            },
+            "away": {
+              "WDL": "4/3/3",
+              "gf": 1.1,
+              "ga": 0.9,
+              "xg": 1.2,
+              "xga": 1.06,
+              "shots": 14,
+              "sot": 3.5
+            }
+          },
+          "context": "Jeremy Arevalo back injury; Beni Souza and Luis Pinto suspension until Dec 6, eligibility unconfirmed; Marvin Gilbert and Arthur Tchaptchet day-to-day. Ref Bruno Jose Ribeiro Pires Costa: 3.75 yellow, .17 red, 26.6 fouls over 36 matches since 2024. Expected XI not confirmed."
         }
       },
       "market_analysis": {},
       "candidates": [],
       "open_items": [
-        "Verify last five all competitions for both teams, venue splits, H2H, xG/xGA, absences, odds, independent assessment"
+        "Reconcile five dated results in all competitions for both clubs and verify competition/venue",
+        "Verify last five relevant home/away and H2H",
+        "Check official availability, rest and referee",
+        "Independent assessment of all five markets and exact verified price"
       ]
     },
     "2026-12-06-rio-ave-casa-pia": {
@@ -1231,7 +1298,9 @@
       "start_utc": "2026-12-06T15:30:00.000Z",
       "sources": [
         "https://www.livescore.mobi/football/2026-12-06/?tz=1",
-        "https://fairxg.com/sport/football?competition=P1"
+        "https://fairxg.com/sport/football?competition=P1",
+        "https://forepitch.com/football/match/rio-ave-casa-pia-ac-2026-12-06/",
+        "https://www.fotmob.com/matches/rio-ave-vs-casa-pia-ac/b6mysb2?player=1693611"
       ],
       "status": "partial",
       "findings": {
@@ -1246,12 +1315,54 @@
           "expected_total_goals": 2.5,
           "source": "https://fairxg.com/sport/football?competition=P1",
           "note": "FairXG model inputs only; not independent assessment"
+        },
+        "preliminary": {
+          "last10": {
+            "home": {
+              "WDL": "2/2/6",
+              "gf": 0.9,
+              "ga": 2.1,
+              "xg": 0.7,
+              "xga": 1.68,
+              "shots": 7.6,
+              "sot": 3.5
+            },
+            "away": {
+              "WDL": "2/3/5",
+              "gf": 0.7,
+              "ga": 1.3,
+              "xg": 0.91,
+              "xga": 1.65,
+              "shots": 10.8,
+              "sot": 3.1
+            }
+          },
+          "form_unreconciled": {
+            "home": [
+              "28 Nov A Arouca 0:0",
+              "22 Nov A Vianense 0:1",
+              "8 Nov H Braga 0:1",
+              "1 Nov A Academico Viseu 1:2",
+              "25 Oct H Famalicao 0:4"
+            ],
+            "away": [
+              "30 Nov H Braga 1:1",
+              "21 Nov A Atletico 0:1",
+              "7 Nov A Alverca 1:1",
+              "30 Oct H Sporting CP 0:2",
+              "24 Oct A Estrela 2:0"
+            ]
+          },
+          "context": "Rio injuries listed Marios Vrousai, Ze Carlos, Cezary Miszta. Competition labels and completeness of form need confirmation."
         }
       },
       "market_analysis": {},
       "candidates": [],
       "open_items": [
-        "Verify last five all competitions for both teams, venue splits, H2H, xG/xGA, absences, odds, independent assessment"
+        "Reconcile five dated results in all competitions for both clubs and verify competition/venue",
+        "Verify last five relevant home/away and H2H",
+        "Check official availability, rest and referee",
+        "Independent assessment of all five markets and exact verified price"
       ]
     },
     "2026-12-06-estoril-vitoria-guimaraes": {
@@ -1262,16 +1373,60 @@
       "start_utc": "2026-12-06T18:00:00.000Z",
       "sources": [
         "https://www.livescore.mobi/football/2026-12-06/?tz=1",
-        "https://fairxg.com/sport/football?competition=P1"
+        "https://fairxg.com/sport/football?competition=P1",
+        "https://forepitch.com/football/match/estoril-vitoria-de-guimaraes-2026-12-06/",
+        "https://www.fotmob.com/matches/estoril-vs-vitoria-de-guimaraes/219715"
       ],
       "status": "partial",
       "findings": {
-        "fairxg_issue": "Two apparent duplicate identity entries (Guimaraes and Vitoria) show contradictory estimates. Verify exact fixture before using any model data."
+        "fairxg_issue": "Two apparent duplicate identity entries (Guimaraes and Vitoria) show contradictory estimates. Verify exact fixture before using any model data.",
+        "preliminary": {
+          "last10": {
+            "home": {
+              "WDL": "0/1/9",
+              "gf": 0.5,
+              "ga": 2.2,
+              "xg": 1.02,
+              "xga": 1.75,
+              "shots": 13.4,
+              "sot": 4.8
+            },
+            "away": {
+              "WDL": "2/4/4",
+              "gf": 1,
+              "ga": 0.9,
+              "xg": 1.33,
+              "xga": 1.05,
+              "shots": 16.6,
+              "sot": 4.9
+            }
+          },
+          "form_unreconciled": {
+            "home": [
+              "29 Nov A Gil Vicente 1:4",
+              "21 Nov H Felgueiras 2:3",
+              "31 Oct A Porto 0:4",
+              "25 Oct H Moreirense 1:3",
+              "18 Oct A Salgueiros 1:1"
+            ],
+            "away": [
+              "28 Nov H Estrela 1:1",
+              "21 Nov H Braga 0:2",
+              "8 Nov H Porto 1:2",
+              "2 Nov A Gil Vicente 0:0",
+              "23 Oct H Maritimo 5:0"
+            ]
+          },
+          "context": "Estoril Fabricio Garcia and Isra Salazar injured; Vitoria Gui, Francisco Dias, Joao Mendes injured, Gustavo Silva suspension until Dec6 eligibility uncertain. FotMob lists Miguel Nogueira referee, 18 UTC, previous H2H Estoril 4:2 Jan24. Duplicate FairXG model identity remains unresolved."
+        }
       },
       "market_analysis": {},
       "candidates": [],
       "open_items": [
-        "Verify last five all competitions for both teams, venue splits, H2H, xG/xGA, absences, odds, independent assessment"
+        "Reconcile five dated results in all competitions for both clubs and verify competition/venue",
+        "Verify last five relevant home/away and H2H",
+        "Check official availability, rest and referee",
+        "Independent assessment of all five markets and exact verified price"
       ]
     },
     "2026-12-06-famalicao-academico-viseu": {
@@ -1282,7 +1437,9 @@
       "start_utc": "2026-12-06T20:30:00.000Z",
       "sources": [
         "https://www.livescore.mobi/football/2026-12-06/?tz=1",
-        "https://fairxg.com/sport/football?competition=P1"
+        "https://fairxg.com/sport/football?competition=P1",
+        "https://www.fotmob.com/en-GB/matches/famalicao-vs-academico-viseu/3hf74",
+        "https://injuriesandsuspensions.com/matches/2524/fc-famalicao-vs-academico-viseu-2026-12-06-g4"
       ],
       "status": "partial",
       "findings": {
@@ -1297,12 +1454,18 @@
           "expected_total_goals": 2.5,
           "source": "https://fairxg.com/sport/football?competition=P1",
           "note": "FairXG model inputs only; not independent assessment"
+        },
+        "preliminary": {
+          "context": "FotMob lists Matheus Mattara injury. Viseu last reported 1:2 Alverca Nov 28. Remaining form and model evidence insufficient."
         }
       },
       "market_analysis": {},
       "candidates": [],
       "open_items": [
-        "Verify last five all competitions for both teams, venue splits, H2H, xG/xGA, absences, odds, independent assessment"
+        "Reconcile five dated results in all competitions for both clubs and verify competition/venue",
+        "Verify last five relevant home/away and H2H",
+        "Check official availability, rest and referee",
+        "Independent assessment of all five markets and exact verified price"
       ]
     },
     "2026-12-06-heerenveen-cambuur": {
@@ -1313,7 +1476,9 @@
       "start_utc": "2026-12-06T11:15:00.000Z",
       "sources": [
         "https://www.livescore.mobi/football/2026-12-06/?tz=1",
-        "https://fairxg.com/sport/football"
+        "https://fairxg.com/sport/football",
+        "https://forepitch.com/football/match/sc-heerenveen-cambuur-2026-12-06/",
+        "https://www.sportsmole.co.uk/football/heerenveen/preview/heerenveen-vs-cambuur-prediction-team-news-lineups_610499.html"
       ],
       "status": "partial",
       "findings": {
@@ -1329,12 +1494,45 @@
           "source": "https://fairxg.com/sport/football",
           "data_up_to": "2026-12-04",
           "note": "Model only; not independently calibrated or bookmaker prices."
+        },
+        "preliminary": {
+          "last10": {
+            "home": {
+              "gf": 2.4,
+              "ga": 1.2,
+              "xg": 1.85,
+              "xga": 1.3,
+              "shots": 16,
+              "sot": 5.9
+            },
+            "away": {
+              "gf": 2.6,
+              "ga": 1.5,
+              "xg": 1.48,
+              "xga": 1.48,
+              "shots": 13.3,
+              "sot": 5.5
+            }
+          },
+          "external_model": {
+            "home": 56,
+            "draw": 24,
+            "away": 20,
+            "over25": 66,
+            "btts": 66,
+            "xg_home": 2.1,
+            "xg_away": 1.3
+          },
+          "context": "Heerenveen ten scored, five conceded in last three home fixtures; Cambuur nine conceded in six away league matches. Derby risk; exact form and availability pending."
         }
       },
       "market_analysis": {},
       "candidates": [],
       "open_items": [
-        "Verify last five all competitions for both teams, venue splits, H2H, xG/xGA, absences, odds, independent assessment"
+        "Reconcile five dated results in all competitions for both clubs and verify competition/venue",
+        "Verify last five relevant home/away and H2H",
+        "Check official availability, rest and referee",
+        "Independent assessment of all five markets and exact verified price"
       ]
     },
     "2026-12-06-ajax-fc-utrecht": {
@@ -1345,7 +1543,10 @@
       "start_utc": "2026-12-06T13:30:00.000Z",
       "sources": [
         "https://www.livescore.mobi/football/2026-12-06/?tz=1",
-        "https://fairxg.com/sport/football"
+        "https://fairxg.com/sport/football",
+        "https://forepitch.com/football/match/ajax-fc-utrecht-2026-12-06/",
+        "https://www.sportsmole.co.uk/football/ajax/preview/ajax-vs-utrecht-prediction-team-news-lineups_610564.html",
+        "https://pitchsidelab.com/football/netherlands-eredivisie/ajax-vs-utrecht-2026-12-06/"
       ],
       "status": "partial",
       "findings": {
@@ -1361,12 +1562,38 @@
           "source": "https://fairxg.com/sport/football",
           "data_up_to": "2026-12-04",
           "note": "Model only; not independently calibrated or bookmaker prices."
+        },
+        "preliminary": {
+          "last10": {
+            "home": {
+              "WDL": "7/2/1",
+              "gf": 2.7,
+              "ga": 0.9,
+              "xg": 1.65,
+              "xga": 1.43,
+              "shots": 15.5,
+              "sot": 6.5
+            },
+            "away": {
+              "WDL": "4/2/4",
+              "gf": 2.1,
+              "ga": 2.5,
+              "xg": 1.57,
+              "xga": 1.75,
+              "shots": 15.5,
+              "sot": 5.5
+            }
+          },
+          "context": "Ajax beat Den Bosch 5:2 in cup, ten unbeaten; Utrecht unbeaten in last four league H2H, three wins. Ref Dennis Johan Higler 2.96 yellow, .19 red, 22.4 fouls over 54 games since 2023. Utrecht injuries listed Alonzo Engwanda, Kevin Paredes, Victor Jensen, Miliano Jonathans, Noah Ohio; Dani de Wit suspension until Dec6 eligibility uncertain. Ajax last six home 2.17 scored/1.17 conceded per PitchsideLab."
         }
       },
       "market_analysis": {},
       "candidates": [],
       "open_items": [
-        "Verify last five all competitions for both teams, venue splits, H2H, xG/xGA, absences, odds, independent assessment"
+        "Reconcile five dated results in all competitions for both clubs and verify competition/venue",
+        "Verify last five relevant home/away and H2H",
+        "Check official availability, rest and referee",
+        "Independent assessment of all five markets and exact verified price"
       ]
     },
     "2026-12-06-go-ahead-eagles-fc-twente": {
@@ -1625,6 +1852,6 @@
   },
   "lease": {
     "id": "manual-chat-20261206-0947-1796546912697",
-    "expires_at_utc": "2026-12-06T09:23:11.921Z"
+    "expires_at_utc": "2026-12-06T09:25:57.608Z"
   }
 }
