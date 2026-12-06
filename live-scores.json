@@ -1,6 +1,6 @@
 {
   "date": "2026-12-06",
-  "updated_at_utc": "2026-12-06T13:14:28.196637+00:00",
+  "updated_at_utc": "2026-12-06T17:11:18.461691+00:00",
   "source": "espn-public-unofficial",
   "errors_count": 0,
   "matches": [
@@ -9,13 +9,15 @@
       "index": 0,
       "home": "Ajax",
       "away": "FC Utrecht",
-      "state": "scheduled",
+      "state": "final",
       "fixture_id": "2026-12-06-ajax-fc-utrecht",
       "source": "espn-public-unofficial",
       "event_id": "401875528",
       "league": "ned.1",
       "minute": null,
-      "observed_at_utc": "2026-12-06T13:14:28.196637+00:00"
+      "observed_at_utc": "2026-12-06T17:11:18.461691+00:00",
+      "score": "4:0",
+      "result_status": "pogođen"
     },
     {
       "ticket": "B",
@@ -28,33 +30,35 @@
       "event_id": "401874995",
       "league": "ita.1",
       "minute": null,
-      "observed_at_utc": "2026-12-06T13:14:28.196637+00:00"
+      "observed_at_utc": "2026-12-06T17:11:18.461691+00:00"
     },
     {
       "ticket": "A",
       "index": 0,
       "home": "Juventus",
       "away": "Udinese",
-      "state": "scheduled",
+      "state": "live",
       "fixture_id": "2026-12-06-juventus-udinese",
       "source": "espn-public-unofficial",
       "event_id": "401875006",
       "league": "ita.1",
-      "minute": null,
-      "observed_at_utc": "2026-12-06T13:14:28.196637+00:00"
+      "minute": "10",
+      "observed_at_utc": "2026-12-06T17:11:18.461691+00:00",
+      "score": "0:0"
     },
     {
       "ticket": "A",
       "index": 1,
       "home": "Athletic Club",
       "away": "Real Madrid",
-      "state": "scheduled",
+      "state": "live",
       "fixture_id": "2026-12-06-athletic-club-real-madrid",
       "source": "espn-public-unofficial",
       "event_id": "401882785",
       "league": "esp.1",
-      "minute": null,
-      "observed_at_utc": "2026-12-06T13:14:28.196637+00:00"
+      "minute": "90+4",
+      "observed_at_utc": "2026-12-06T17:11:18.461691+00:00",
+      "score": "1:1"
     }
   ],
   "bank_unchanged": true
