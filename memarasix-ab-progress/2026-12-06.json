@@ -1,8 +1,8 @@
 {
   "date": "2026-12-06",
-  "updated_at_utc": "2026-12-06T08:51:10.365Z",
+  "updated_at_utc": "2026-12-06T08:53:11.921Z",
   "phase": "research",
-  "next_step": "Continue group 1: verify missing all-competition form and odds for first three, research remaining eight fixtures; groups 2 and 3 follow. FairXG model snapshot recorded on 26 fixtures, one duplicate identity ambiguity, five not supported.",
+  "next_step": "Group 1 preliminary preview for all 11 stored; continue group 2 (11), group 3 (10), then return to verify unresolved items. No fixtures marked complete yet.",
   "league_coverage": {
     "eng.1": {
       "count": 3,
@@ -112,7 +112,7 @@
         "2026-12-06-genoa-torino",
         "2026-12-06-lazio-atalanta"
       ],
-      "status": "in_progress"
+      "status": "partial"
     },
     {
       "id": 2,
@@ -540,7 +540,9 @@
       "start_utc": "2026-12-06T13:00:00.000Z",
       "sources": [
         "https://www.livescore.mobi/football/2026-12-06/?tz=1",
-        "https://fairxg.com/sport/football?competition=SP1"
+        "https://fairxg.com/sport/football?competition=SP1",
+        "https://football-fixtures.co.uk/match/osasuna-vs-elche-2026-12-06",
+        "https://www.sportsmole.co.uk/football/osasuna/preview/osasuna-vs-elche-prediction-team-news-lineups_610561.html"
       ],
       "status": "partial",
       "findings": {
@@ -555,12 +557,52 @@
           "expected_total_goals": 2.6,
           "source": "https://fairxg.com/sport/football?competition=SP1",
           "note": "FairXG model inputs only; not independent assessment"
+        },
+        "preview": {
+          "form_league_home": [
+            "29 Nov A Valencia 1:1",
+            "22 Nov H Malaga 1:0",
+            "7 Nov H Athletic 1:1",
+            "2 Nov A Deportivo 1:2",
+            "26 Oct A Sevilla 0:2"
+          ],
+          "form_league_away": [
+            "28 Nov H Atletico 2:3",
+            "23 Nov A Levante 1:1",
+            "8 Nov H Betis 0:2",
+            "1 Nov H Valencia 0:1",
+            "24 Oct A Rayo 3:0"
+          ],
+          "xg_xga_shots": {
+            "home": [
+              1.31,
+              1.45,
+              11.4
+            ],
+            "away": [
+              1.14,
+              1.69,
+              11.3
+            ]
+          },
+          "absences_reported_home": [
+            "Abel Bretones injured",
+            "Aitor Fernandez injured",
+            "Rockson Yeboah injured",
+            "Asier Bonel doubtful"
+          ],
+          "absences_reported_away": [
+            "Thomas Lemar injured",
+            "Adam Boayar doubtful",
+            "Yago Santiago doubtful"
+          ],
+          "context": "Elche 4 draws in 7 away league matches; five of six recent H2H drawn. Elche cup loss 1 Dec not included in league sample. Both modest scoring, neither clear favorite. Referee Mateo Busquets Ferrer listed 5.4 yellows per game in aggregator; sample unspecified."
         }
       },
       "market_analysis": {},
       "candidates": [],
       "open_items": [
-        "Verify last five all competitions for both teams, venue splits, H2H, xG/xGA, absences, odds, independent assessment"
+        "Complete or reconcile latest five all-competition results and venues; relevant H2H/venue splits; official absences; named odds and independent market assessment"
       ]
     },
     "2026-12-06-athletic-club-real-madrid": {
@@ -571,7 +613,10 @@
       "start_utc": "2026-12-06T15:15:00.000Z",
       "sources": [
         "https://www.livescore.mobi/football/2026-12-06/?tz=1",
-        "https://fairxg.com/sport/football?competition=SP1"
+        "https://fairxg.com/sport/football?competition=SP1",
+        "https://football-fixtures.co.uk/match/athletic-club-vs-real-madrid-2026-12-06",
+        "https://www.sportsmole.co.uk/football/real-madrid/preview/athletic-bilbao-vs-real-madrid-prediction-team-news-lineups_610510.html",
+        "https://nilescore.com/football/athletic-club-vs-real-madrid-prediction-lineups-odds-1570474/?d=2026-12-06"
       ],
       "status": "partial",
       "findings": {
@@ -586,12 +631,61 @@
           "expected_total_goals": 2.9,
           "source": "https://fairxg.com/sport/football?competition=SP1",
           "note": "FairXG model inputs only; not independent assessment"
+        },
+        "preview": {
+          "form_display_home": [
+            "28 Nov A Malaga 4:3",
+            "20 Nov H Espanyol 0:1",
+            "7 Nov A Osasuna 1:1",
+            "1 Nov H Sociedad 2:1",
+            "25 Oct H Getafe 4:0"
+          ],
+          "form_display_away": [
+            "2 Dec A Sociedad 4:0",
+            "28 Nov H Alaves 1:2",
+            "24 Nov H PSV 5:1",
+            "21 Nov H Celta 2:1",
+            "7 Nov A Valencia 3:0"
+          ],
+          "xg_xga_shots": {
+            "home": [
+              1.77,
+              1.17,
+              15.1
+            ],
+            "away": [
+              2.45,
+              0.99,
+              18.2
+            ]
+          },
+          "h2h_recent": [
+            "23 May 2026 Real 4:2 Athletic",
+            "3 Dec 2025 Athletic 0:3 Real",
+            "20 Apr 2025 Real 1:0 Athletic",
+            "4 Dec 2024 Athletic 2:1 Real",
+            "31 Mar 2024 Real 2:0 Athletic"
+          ],
+          "absences_reported_home": [
+            "Dani Vivian injured",
+            "Gorka Guruzeta injured",
+            "Maroan Sannadi injured",
+            "Unai Egiluz injured",
+            "Inigo Ruiz de Galarreta suspended"
+          ],
+          "absences_reported_away": [
+            "Rodrygo injured",
+            "Raul Asencio injured",
+            "Endrick injured",
+            "Ibrahima Konate doubtful"
+          ],
+          "context": "Real 6W2L away in league; Bellingham returns from suspension; Real had midweek fixture and Champions League upcoming; Athletic all-competition run differs from displayed league-only sample, must reconcile. Real 2.53 league goals/match vs Athletic 1.15 conceded; historical Real edge, defensive absences and scheduling risk. Unnamed aggregate odds 2 at 1.57 and over at 1.50, not approved."
         }
       },
       "market_analysis": {},
       "candidates": [],
       "open_items": [
-        "Verify last five all competitions for both teams, venue splits, H2H, xG/xGA, absences, odds, independent assessment"
+        "Complete or reconcile latest five all-competition results and venues; relevant H2H/venue splits; official absences; named odds and independent market assessment"
       ]
     },
     "2026-12-06-getafe-valencia": {
@@ -602,7 +696,9 @@
       "start_utc": "2026-12-06T17:30:00.000Z",
       "sources": [
         "https://www.livescore.mobi/football/2026-12-06/?tz=1",
-        "https://fairxg.com/sport/football?competition=SP1"
+        "https://fairxg.com/sport/football?competition=SP1",
+        "https://football-fixtures.co.uk/match/getafe-vs-valencia-2026-12-06",
+        "https://www.sportsmole.co.uk/football/getafe/preview/getafe-vs-valencia-prediction-team-news-lineups_610563.html"
       ],
       "status": "partial",
       "findings": {
@@ -617,12 +713,52 @@
           "expected_total_goals": 2.1,
           "source": "https://fairxg.com/sport/football?competition=SP1",
           "note": "FairXG model inputs only; not independent assessment"
+        },
+        "preview": {
+          "form_display_home": [
+            "30 Nov A Espanyol 0:0",
+            "26 Nov A Iberia 1999 0:1",
+            "22 Nov H Atletico 0:3",
+            "8 Nov A Villarreal 0:2",
+            "5 Nov H Brighton 0:1"
+          ],
+          "form_display_away": [
+            "29 Nov H Osasuna 1:1",
+            "21 Nov A Rayo 1:0",
+            "7 Nov H Real Madrid 0:3",
+            "1 Nov A Elche 1:0",
+            "24 Oct H Villarreal 1:2"
+          ],
+          "xg_xga_shots": {
+            "home": [
+              0.66,
+              1.56,
+              10.6
+            ],
+            "away": [
+              0.9,
+              1.43,
+              10.1
+            ]
+          },
+          "absences_reported_home": [
+            "Christantus Uche injured",
+            "Dani Carvajal injured",
+            "Juanmi injured"
+          ],
+          "absences_reported_away": [
+            "Diego Lopez injured",
+            "Jesus Vazquez injured (conflicting report doubtful)",
+            "Sergi Canos injured",
+            "Guido Rodriguez suspended"
+          ],
+          "context": "Displayed samples omit more recent Copa del Rey matches, do not treat as final. Getafe low scoring, Valencia recent H2H advantage (won last 3 per Sports Mole). Djene returns, likely rotation. Both weak attack xG; FairXG over only 35%, GG 43%."
         }
       },
       "market_analysis": {},
       "candidates": [],
       "open_items": [
-        "Verify last five all competitions for both teams, venue splits, H2H, xG/xGA, absences, odds, independent assessment"
+        "Complete or reconcile latest five all-competition results and venues; relevant H2H/venue splits; official absences; named odds and independent market assessment"
       ]
     },
     "2026-12-06-atletico-madrid-real-betis": {
@@ -633,7 +769,10 @@
       "start_utc": "2026-12-06T20:00:00.000Z",
       "sources": [
         "https://www.livescore.mobi/football/2026-12-06/?tz=1",
-        "https://fairxg.com/sport/football?competition=SP1"
+        "https://fairxg.com/sport/football?competition=SP1",
+        "https://football-fixtures.co.uk/match/atletico-madrid-vs-real-betis-2026-12-06",
+        "https://www.flashscore.com/match/football/atl-madrid-jaarqpLQ/betis-vJbTeCGP/",
+        "https://nilescore.com/football/atletico-madrid-vs-real-betis-prediction-lineups-odds-1570475/?d=2026-12-06"
       ],
       "status": "partial",
       "findings": {
@@ -648,12 +787,49 @@
           "expected_total_goals": 3.2,
           "source": "https://fairxg.com/sport/football?competition=SP1",
           "note": "FairXG model inputs only; not independent assessment"
+        },
+        "preview": {
+          "form_display_home": [
+            "2 Dec A Barcelona 1:2",
+            "28 Nov A Elche 3:2",
+            "25 Nov H Viking FK 2:0",
+            "22 Nov A Getafe 3:0",
+            "8 Nov H Barcelona 1:2"
+          ],
+          "form_display_away": [
+            "28 Nov H Rayo 0:1",
+            "24 Nov A Slovan Bratislava 2:0",
+            "21 Nov A Sevilla 1:1",
+            "8 Nov A Elche 2:0",
+            "4 Nov A Dortmund 1:2"
+          ],
+          "xg_xga_shots": {
+            "home": [
+              1.7,
+              1.14,
+              16.3
+            ],
+            "away": [
+              1.47,
+              1.73,
+              16
+            ]
+          },
+          "absences_reported_home": [
+            "Ademola Lookman injured",
+            "Alexander Sorloth injured",
+            "Cristian Romero injured"
+          ],
+          "absences_reported_away": [
+            "Giovani Lo Celso injured"
+          ],
+          "context": "Home 3W2L 10:6 displayed, four of five over; away 2W1D2L 6:4, one of five over. Third vs fourth; home midweek played (4 days rest), away 8 days. Home attack/away xGA favor scoring; Betis low recent totals and reported attacking absences oppose. Unnamed odds 1.62/1.53 over not approved."
         }
       },
       "market_analysis": {},
       "candidates": [],
       "open_items": [
-        "Verify last five all competitions for both teams, venue splits, H2H, xG/xGA, absences, odds, independent assessment"
+        "Complete or reconcile latest five all-competition results and venues; relevant H2H/venue splits; official absences; named odds and independent market assessment"
       ]
     },
     "2026-12-06-schalke-04-borussia-dortmund": {
@@ -664,7 +840,9 @@
       "start_utc": "2026-12-06T14:30:00.000Z",
       "sources": [
         "https://www.livescore.mobi/football/2026-12-06/?tz=1",
-        "https://fairxg.com/sport/football?competition=D1"
+        "https://fairxg.com/sport/football?competition=D1",
+        "https://nilescore.com/football/fc-schalke-04-vs-borussia-dortmund-prediction-lineups-odds-1575246/?d=2026-12-06",
+        "https://footballedgeuk.co.uk/board/2026-12-06/fc-schalke-04-v-borussia-dortmund/"
       ],
       "status": "partial",
       "findings": {
@@ -679,12 +857,23 @@
           "expected_total_goals": 2.9,
           "source": "https://fairxg.com/sport/football?competition=D1",
           "note": "FairXG model inputs only; not independent assessment"
+        },
+        "preview": {
+          "aggregate_recent": {
+            "home": "0W1D4L 2:14, 2/5 over, 2/5 GG",
+            "away": "2W1D2L 7:9, 3/5 over, 4/5 GG"
+          },
+          "table": {
+            "home": "16th 7 points 11 matches",
+            "away": "4th 24 points 11 matches"
+          },
+          "context": "Schalke poor offense and heavy conceded goals; Dortmund significantly stronger league record; derby risk. Source reports six home and five away absences, full names not verified. Unnamed aggregate odds 2 at 1.57, over 1.57, GG 1.62, not eligible without named bookmaker or fair source."
         }
       },
       "market_analysis": {},
       "candidates": [],
       "open_items": [
-        "Verify last five all competitions for both teams, venue splits, H2H, xG/xGA, absences, odds, independent assessment"
+        "Complete or reconcile latest five all-competition results and venues; relevant H2H/venue splits; official absences; named odds and independent market assessment"
       ]
     },
     "2026-12-06-elversberg-vfb-stuttgart": {
@@ -695,7 +884,8 @@
       "start_utc": "2026-12-06T16:30:00.000Z",
       "sources": [
         "https://www.livescore.mobi/football/2026-12-06/?tz=1",
-        "https://fairxg.com/sport/football?competition=D1"
+        "https://fairxg.com/sport/football?competition=D1",
+        "https://www.sportsmole.co.uk/football/elversberg/preview/elversberg-vs-stuttgart-prediction-team-news-lineups_610579.html"
       ],
       "status": "partial",
       "findings": {
@@ -710,12 +900,27 @@
           "expected_total_goals": 3.2,
           "source": "https://fairxg.com/sport/football?competition=D1",
           "note": "FairXG model inputs only; not independent assessment"
+        },
+        "preview": {
+          "context": "Elversberg lost five of six all competitions, 0:5 Koln last, scored one in last three and failed to score in four of six. Stuttgart four unbeaten league, 2:2 Frankfurt, 0:0 Schalke, cup win 2:1 Dresden Tuesday. First meeting per Sports Mole. Over/GG model support but home attack weak and Stuttgart workload; defensive absences on both sides.",
+          "absences_reported_home": [
+            "Cole Campbell doubtful",
+            "Noah Darvich injured",
+            "Nicholas Mickelson injured",
+            "Luis Seifert injured"
+          ],
+          "absences_reported_away": [
+            "Jeff Chabot injured",
+            "Finn Jeltsch doubtful",
+            "Yanik Spalt injured",
+            "Justin Diehl injured"
+          ]
         }
       },
       "market_analysis": {},
       "candidates": [],
       "open_items": [
-        "Verify last five all competitions for both teams, venue splits, H2H, xG/xGA, absences, odds, independent assessment"
+        "Complete or reconcile latest five all-competition results and venues; relevant H2H/venue splits; official absences; named odds and independent market assessment"
       ]
     },
     "2026-12-06-genoa-torino": {
@@ -726,7 +931,9 @@
       "start_utc": "2026-12-06T11:30:00.000Z",
       "sources": [
         "https://www.livescore.mobi/football/2026-12-06/?tz=1",
-        "https://fairxg.com/sport/football"
+        "https://fairxg.com/sport/football",
+        "https://livefootyguide.com/matches/genoa-vs-torino-1550221",
+        "https://www.flashscore.com/match/football/genoa-d0PJxeie/torino-MZFZnvX4/odds/?mid=hfAwFRWP"
       ],
       "status": "partial",
       "findings": {
@@ -742,12 +949,21 @@
           "source": "https://fairxg.com/sport/football",
           "data_up_to": "2026-12-04",
           "note": "Model only; not independently calibrated or bookmaker prices."
+        },
+        "preview": {
+          "aggregate_league_home": "3W2L 7:7",
+          "aggregate_league_away": "0W1D4L 3:9",
+          "venue_season": {
+            "home": "3W1D2L",
+            "away": "2W1D3L"
+          },
+          "context": "Recent H2H 1 win each and 3 draws in five, latest Genoa 3:0. Home 16pts vs 14 away; Torino poor recent attack. Over 47% model, no strong goal candidate. Need named absences and individual results."
         }
       },
       "market_analysis": {},
       "candidates": [],
       "open_items": [
-        "Verify last five all competitions for both teams, venue splits, H2H, xG/xGA, absences, odds, independent assessment"
+        "Complete or reconcile latest five all-competition results and venues; relevant H2H/venue splits; official absences; named odds and independent market assessment"
       ]
     },
     "2026-12-06-lazio-atalanta": {
@@ -758,7 +974,10 @@
       "start_utc": "2026-12-06T14:00:00.000Z",
       "sources": [
         "https://www.livescore.mobi/football/2026-12-06/?tz=1",
-        "https://fairxg.com/sport/football"
+        "https://fairxg.com/sport/football",
+        "https://football-fixtures.co.uk/match/lazio-vs-atalanta-2026-12-06",
+        "https://soccerstats.ie/match/lazio-atalanta-2026-12-06/",
+        "https://nilescore.com/football/lazio-vs-atalanta-prediction-lineups-odds-1550223/?d=2026-12-06"
       ],
       "status": "partial",
       "findings": {
@@ -774,12 +993,46 @@
           "source": "https://fairxg.com/sport/football",
           "data_up_to": "2026-12-04",
           "note": "Model only; not independently calibrated or bookmaker prices."
+        },
+        "preview": {
+          "form_display_home": [
+            "28 Nov A Torino 2:1",
+            "21 Nov H Lecce 3:0",
+            "8 Nov A Napoli 1:1",
+            "1 Nov H Cagliari 2:1",
+            "27 Oct A Sassuolo 6:2"
+          ],
+          "form_display_away": [
+            "30 Nov A Lecce 2:1",
+            "26 Nov A Borac Banja Luka 3:2",
+            "22 Nov H Inter 4:4",
+            "8 Nov A Monza 1:0",
+            "5 Nov H Kairat 1:1"
+          ],
+          "xg_xga_shots": {
+            "home": [
+              1.51,
+              1.22,
+              14.1
+            ],
+            "away": [
+              1.64,
+              1.92,
+              13.9
+            ]
+          },
+          "absences_reported_away": [
+            "Giacomo Raspadori injured",
+            "Marco Carnesecchi injured",
+            "Nikola Krstovic broken nose"
+          ],
+          "context": "Lazio top of league 35 points, high goals 2.31/game against Atalanta 1.92 conceded. Displayed five games 14:5 home and 11:8 away but conflicting aggregate from another preview for Atalanta, check completeness. Referee Juan Luca Sacchi listed 2.4 yellows/game, sample unspecified, rain 11 C forecast. Unnamed aggregate over 1.50 not approved."
         }
       },
       "market_analysis": {},
       "candidates": [],
       "open_items": [
-        "Verify last five all competitions for both teams, venue splits, H2H, xG/xGA, absences, odds, independent assessment"
+        "Complete or reconcile latest five all-competition results and venues; relevant H2H/venue splits; official absences; named odds and independent market assessment"
       ]
     },
     "2026-12-06-juventus-udinese": {
@@ -1372,6 +1625,6 @@
   },
   "lease": {
     "id": "manual-chat-20261206-0947-1796546912697",
-    "expires_at_utc": "2026-12-06T09:21:10.365Z"
+    "expires_at_utc": "2026-12-06T09:23:11.921Z"
   }
 }
