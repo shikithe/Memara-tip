@@ -590,7 +590,9 @@
                 "https://www.sofascore.com/news/juventus-chasing-a-sixth-straight-win-as-udinese-arrive-in-turin"
               ]
             ]
-          }
+          },
+          "result_status": "pogođen",
+          "final_score": "4:0"
         },
         {
           "fixture_id": "2026-12-06-athletic-club-real-madrid",
@@ -762,7 +764,9 @@
                 "https://www.realmadrid.com/es-ES/noticias/futbol/primer-equipo/convocatorias/convocatoria-del-real-madrid-frente-al-athletic-club-05-12-2026/"
               ]
             ]
-          }
+          },
+          "result_status": "promašen",
+          "final_score": "1:1"
         }
       ],
       "combined_odds": 2.2192,
@@ -770,8 +774,9 @@
       "analysis": "Nakon isključenja utakmica B, izbor među dostupnim kandidatima s provjerenim imenovanim cijenama. Procjene 62,4% i 61,3%, zajednički 38,25% uz nezavisnost. Cijena 2,2192 zahtijeva 45,06%, nema potvrđene pozitivne očekivane vrijednosti; virtuelna selekcija u zadanom rasponu, uz ograničenja istraživanja.",
       "label": "FIXEVI",
       "stake": 19.64,
-      "status": "objavljen",
-      "payout": 0
+      "status": "izgubljen",
+      "payout": 0.0,
+      "settled_at_utc": "2026-12-06T21:17:16.953846+00:00"
     }
   ],
   "total_payout": 0.0,

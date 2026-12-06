@@ -1,6 +1,6 @@
 {
   "date": "2026-12-06",
-  "updated_at_utc": "2026-12-06T17:11:18.461691+00:00",
+  "updated_at_utc": "2026-12-06T21:17:16.953846+00:00",
   "source": "espn-public-unofficial",
   "errors_count": 0,
   "matches": [
@@ -15,7 +15,7 @@
       "event_id": "401875528",
       "league": "ned.1",
       "minute": null,
-      "observed_at_utc": "2026-12-06T17:11:18.461691+00:00",
+      "observed_at_utc": "2026-12-06T21:17:16.953846+00:00",
       "score": "4:0",
       "result_status": "pogođen"
     },
@@ -24,41 +24,44 @@
       "index": 1,
       "home": "AC Milan",
       "away": "Parma",
-      "state": "scheduled",
+      "state": "live",
       "fixture_id": "2026-12-06-ac-milan-parma",
       "source": "espn-public-unofficial",
       "event_id": "401874995",
       "league": "ita.1",
-      "minute": null,
-      "observed_at_utc": "2026-12-06T17:11:18.461691+00:00"
+      "minute": "75",
+      "observed_at_utc": "2026-12-06T21:17:16.953846+00:00",
+      "score": "0:0"
     },
     {
       "ticket": "A",
       "index": 0,
       "home": "Juventus",
       "away": "Udinese",
-      "state": "live",
+      "state": "final",
       "fixture_id": "2026-12-06-juventus-udinese",
       "source": "espn-public-unofficial",
       "event_id": "401875006",
       "league": "ita.1",
-      "minute": "10",
-      "observed_at_utc": "2026-12-06T17:11:18.461691+00:00",
-      "score": "0:0"
+      "minute": null,
+      "observed_at_utc": "2026-12-06T21:17:16.953846+00:00",
+      "score": "4:0",
+      "result_status": "pogođen"
     },
     {
       "ticket": "A",
       "index": 1,
       "home": "Athletic Club",
       "away": "Real Madrid",
-      "state": "live",
+      "state": "final",
       "fixture_id": "2026-12-06-athletic-club-real-madrid",
       "source": "espn-public-unofficial",
       "event_id": "401882785",
       "league": "esp.1",
-      "minute": "90+4",
-      "observed_at_utc": "2026-12-06T17:11:18.461691+00:00",
-      "score": "1:1"
+      "minute": null,
+      "observed_at_utc": "2026-12-06T21:17:16.953846+00:00",
+      "score": "1:1",
+      "result_status": "promašen"
     }
   ],
   "bank_unchanged": true
