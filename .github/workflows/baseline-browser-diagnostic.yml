@@ -1,0 +1,36 @@
+name: Baseline NBA browser test diagnostic
+on:
+  push:
+    branches: [test-baseline-browser-2026-12-06]
+    paths: ['.github/workflows/baseline-browser-diagnostic.yml']
+permissions:
+  contents: read
+jobs:
+  baseline:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Reproduce unchanged baseline test
+        id: old
+        continue-on-error: true
+        run: node --test tests/test_browser_nba_c_fallback.cjs
+      - name: Check stale mock hypothesis without changing production
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          p=Path("tests/test_browser_nba_c_fallback.cjs")
+          s=p.read_text()
+          old='fetch:async url=>{calls++;assert(url.includes("401909315"));return {ok:true,json:async()=>doc}},'
+          new='fetchLiveJson:async url=>{calls++;assert(url.includes("401909315"));return doc},'
+          assert s.count(old)==1
+          p.write_text(s.replace(old,new))
+          PY
+          node --test tests/test_browser_nba_c_fallback.cjs
+      - name: Report baseline status
+        if: always()
+        run: echo 'Original baseline outcome was ${{ steps.old.outcome }}; production index.html unchanged.'
