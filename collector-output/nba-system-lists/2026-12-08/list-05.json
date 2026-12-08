@@ -1,0 +1,161 @@
+{
+  "date": "2026-12-08",
+  "list_number": 5,
+  "total_lists": 10,
+  "source": "BetSharp",
+  "source_url": "https://betsharp.com/nba/props?m=points",
+  "source_snapshot": "collector-output/betsharp-nba-daily.json",
+  "captured_at_utc": "2026-12-08T21:33:51.759055+00:00",
+  "total_offers": 31,
+  "group_size": 3,
+  "original_positions": [
+    14,
+    16
+  ],
+  "status": "awaiting_scout",
+  "analysis_complete": false,
+  "publication_allowed": false,
+  "offers": [
+    {
+      "player": "Paul George",
+      "team": "BOS",
+      "game": "BOS @ ATL",
+      "game_date_et": "2026-12-08",
+      "game_time_et": "Tue 7:00PM",
+      "player_url": "https://betsharp.com/nba/player/paul-george",
+      "game_url": "https://betsharp.com/nba/game/2026-12-08-tbd-at-tbd#props",
+      "points_market": {
+        "DK": {
+          "line": 18.5,
+          "over_american": -111,
+          "under_american": -115,
+          "over_decimal": 1.9009,
+          "under_decimal": 1.8696
+        },
+        "FD": {
+          "line": 18.5,
+          "over_american": 100,
+          "under_american": -128,
+          "over_decimal": 2.0,
+          "under_decimal": 1.7812
+        },
+        "MGM": {
+          "line": 19.5,
+          "over_american": 105,
+          "under_american": -145,
+          "over_decimal": 2.05,
+          "under_decimal": 1.6897
+        },
+        "BR": {
+          "line": 18.5,
+          "over_american": -120,
+          "under_american": -113,
+          "over_decimal": 1.8333,
+          "under_decimal": 1.885
+        },
+        "KAL": {
+          "line": 19.5,
+          "over_american": 122,
+          "under_american": -150,
+          "over_decimal": 2.22,
+          "under_decimal": 1.6667
+        }
+      },
+      "original_offer_position": 14
+    },
+    {
+      "player": "Payton Pritchard",
+      "team": "BOS",
+      "game": "BOS @ ATL",
+      "game_date_et": "2026-12-08",
+      "game_time_et": "Tue 7:00PM",
+      "player_url": "https://betsharp.com/nba/player/payton-pritchard",
+      "game_url": "https://betsharp.com/nba/game/2026-12-08-tbd-at-tbd#props",
+      "points_market": {
+        "DK": {
+          "line": 13.5,
+          "over_american": -116,
+          "under_american": -110,
+          "over_decimal": 1.8621,
+          "under_decimal": 1.9091
+        },
+        "FD": {
+          "line": 13.5,
+          "over_american": -115,
+          "under_american": -111,
+          "over_decimal": 1.8696,
+          "under_decimal": 1.9009
+        },
+        "MGM": {
+          "line": 13.5,
+          "over_american": -120,
+          "under_american": -110,
+          "over_decimal": 1.8333,
+          "under_decimal": 1.9091
+        },
+        "BR": {
+          "line": 13.5,
+          "over_american": -122,
+          "under_american": -110,
+          "over_decimal": 1.8197,
+          "under_decimal": 1.9091
+        },
+        "KAL": {
+          "line": 14.5,
+          "over_american": 113,
+          "under_american": -138,
+          "over_decimal": 2.13,
+          "under_decimal": 1.7246
+        }
+      },
+      "original_offer_position": 15
+    },
+    {
+      "player": "Sam Hauser",
+      "team": "BOS",
+      "game": "BOS @ ATL",
+      "game_date_et": "2026-12-08",
+      "game_time_et": "Tue 7:00PM",
+      "player_url": "https://betsharp.com/nba/player/sam-hauser",
+      "game_url": "https://betsharp.com/nba/game/2026-12-08-tbd-at-tbd#props",
+      "points_market": {
+        "DK": {
+          "line": 5.5,
+          "over_american": -143,
+          "under_american": 112,
+          "over_decimal": 1.6993,
+          "under_decimal": 2.12
+        },
+        "FD": {
+          "line": 6.5,
+          "over_american": 106,
+          "under_american": -136,
+          "over_decimal": 2.06,
+          "under_decimal": 1.7353
+        },
+        "MGM": {
+          "line": 5.5,
+          "over_american": -155,
+          "under_american": 115,
+          "over_decimal": 1.6452,
+          "under_decimal": 2.15
+        },
+        "BR": {
+          "line": 5.5,
+          "over_american": -136,
+          "under_american": 100,
+          "over_decimal": 1.7353,
+          "under_decimal": 2.0
+        },
+        "KAL": {
+          "line": 4.5,
+          "over_american": -203,
+          "under_american": 163,
+          "over_decimal": 1.4926,
+          "under_decimal": 2.63
+        }
+      },
+      "original_offer_position": 16
+    }
+  ]
+}
