@@ -1,8 +1,8 @@
 {
   "date": "2026-12-08",
-  "updated_at_utc": "2026-12-08T12:13:35.304Z",
-  "phase": "manual_analysis_partial_proposals",
-  "next_step": "Proposals only; no production approval after deadline. Confirm fresh bookmaker quotes and remaining stats before publication.",
+  "updated_at_utc": "2026-12-08T12:18:59.459Z",
+  "phase": "manual_approval_submitted",
+  "next_step": "Verify standard publisher run and public data; release lease after verification.",
   "window": {
     "start": "2026-12-08T08:00:00Z",
     "end": "2026-12-09T08:00:00Z"
@@ -4932,54 +4932,12 @@
   ],
   "publication": {
     "A": {
-      "status": "proposed_not_published",
-      "reason": "production deadline elapsed; incomplete confirmation",
-      "proposal": {
-        "a": {
-          "i": 0,
-          "n": "Viking Stavanger – Feyenoord",
-          "k": "3+",
-          "p": 0.7140088266386453,
-          "book": "1xbet",
-          "odd": 1.33
-        },
-        "b": {
-          "i": 1,
-          "n": "Villarreal – Sabah Baku",
-          "k": "GG",
-          "p": 0.6296843255743164,
-          "book": "bwin",
-          "odd": 1.7
-        },
-        "odd": 2.261,
-        "p": 0.4496001664560644,
-        "ev": 0.016545976357161596
-      }
+      "status": "approval_submitted",
+      "override": "user_requested_2026-12-08"
     },
     "B": {
-      "status": "proposed_not_published",
-      "reason": "production deadline elapsed; incomplete confirmation; negative modeled expected value",
-      "proposal": {
-        "a": {
-          "i": 2,
-          "n": "AEK Athens – Galatasaray",
-          "k": "3+",
-          "p": 0.5372956501609687,
-          "book": "1xbet",
-          "odd": 1.68
-        },
-        "b": {
-          "i": 7,
-          "n": "Manchester United – RB Leipzig",
-          "k": "3+",
-          "p": 0.7185711476239457,
-          "book": "betano",
-          "odd": 1.34
-        },
-        "odd": 2.2512,
-        "p": 0.3860851519495213,
-        "ev": -0.13084510593123766
-      }
+      "status": "approval_submitted",
+      "override": "user_requested_2026-12-08"
     }
   },
   "offer_verification": {
@@ -5042,5 +5000,14 @@
       "p": 0.4496001664560644,
       "ev": 0.016545976357161596
     }
+  },
+  "lease": {
+    "id": "manual-publication-2026-12-08T12:18:59.459Z",
+    "expires_at_utc": "2026-12-08T12:48:59.459Z"
+  },
+  "manual_publication": {
+    "approved_at_utc": "2026-12-08T12:18:59.459Z",
+    "override": "user_requested_2026-12-08",
+    "quote_revision": "Betalzer recheck shows Betano 1.36 for United–Leipzig 3+, previously 1.34. Morning quotes other three rechecked on TipsterArea. Not direct bookmaker quotes."
   }
 }
