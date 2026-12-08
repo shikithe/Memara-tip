@@ -93,8 +93,35 @@ def extract(events, league):
                     clock_value=(e.get("status") or {}).get("clock")
                     if isinstance(clock_value,(int,float)) and 0<=clock_value<=130*60:
                         minute=str(int(clock_value//60))
-            if finished and re.search(r"penalt|extra time|aet",detail,re.I):
-                finished=False
+            # Cup matches are settled on regulation only. Never credit goals scored
+            # during extra time/shootouts. If no explicit regulation score is supplied,
+            # retain an unverified state instead of guessing the 90-minute outcome.
+            status_info = e.get("status") or {}
+            status_text = " ".join(str(state.get(key) or "") for key in
+                                   ("name", "description", "detail", "shortDetail"))
+            period = status_info.get("period")
+            beyond_regulation = (isinstance(period, int) and period > 2) or bool(
+                re.search(r"extra[ _-]?time|after[ _-]?extra|\baet\b|shoot[ _-]?out|penalt(?:y|ies)[ _-]?(?:shootout|kicks)|\b(?:penalties|pens)\b", status_text, re.I))
+            if beyond_regulation:
+                # Period-tagged half scores, when explicitly supplied by ESPN, exclude ET.
+                def regulation_score(competitor):
+                    halves = [row for row in competitor.get("linescores", [])
+                              if isinstance(row, dict) and row.get("period") in (1, 2)]
+                    if len(halves) != 2 or {row["period"] for row in halves} != {1, 2}:
+                        return None
+                    values = [row.get("value") for row in halves]
+                    if not all(isinstance(value, (int, float)) and value >= 0 and int(value) == value for value in values):
+                        return None
+                    return sum(int(value) for value in values)
+                rh, ra = regulation_score(h), regulation_score(a)
+                if rh is not None and ra is not None and status in ("in", "post"):
+                    sh, sa, finished = rh, ra, True
+                    status = "post"
+                    minute = None
+                else:
+                    sh, sa, finished = None, None, False
+                    status = "unverified"
+                    minute = None
             paused=status=="in" and (short_detail.upper()=="HT"
                     or bool(re.search(r"half.?time|interval|break",detail+" "+short_detail,re.I)))
             if paused and minute == "0":
