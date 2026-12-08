@@ -1,8 +1,8 @@
 {
   "date": "2026-12-08",
-  "updated_at_utc": "2026-12-08T12:11:57.108Z",
-  "phase": "manual_model_comparison",
-  "next_step": "Review odds parsing, uncertainty and final proposals",
+  "updated_at_utc": "2026-12-08T12:13:35.304Z",
+  "phase": "manual_analysis_partial_proposals",
+  "next_step": "Proposals only; no production approval after deadline. Confirm fresh bookmaker quotes and remaining stats before publication.",
   "window": {
     "start": "2026-12-08T08:00:00Z",
     "end": "2026-12-09T08:00:00Z"
@@ -194,7 +194,8 @@
         "https://www.uefa.com/uefachampionsleague/news/02ac-2239f7c406c6-21d2b427ccbd-1000--champions-league-matchday-6-key-stats-and-what-to-look-o/",
         "https://www.footymind.com/leagues/champions-league",
         "https://thefootballsimulator.com/football-predictions/2026-12-08",
-        "https://balonario.com/en/matches/2026-12-08/"
+        "https://balonario.com/en/matches/2026-12-08/",
+        "https://www.uefa.com/uefachampionsleague/news/02a9-218880e7a2aa-96adf63aa534-1000--who-is-the-referee-which-officials-are-in-charge-of-the-uefa/"
       ],
       "findings": {
         "form": {
@@ -554,12 +555,29 @@
             "3+": 1.33,
             "GG": 1.32
           }
+        },
+        "fairxg": {
+          "p": [
+            55,
+            20,
+            25,
+            75,
+            72
+          ],
+          "xg": [
+            2.36,
+            1.58
+          ],
+          "slug": "viking-vs-feyenoord",
+          "type": "undated what-if",
+          "url": "https://fairxg.com/sport/football/match/viking-vs-feyenoord",
+          "verified_as_live_dated": false
         }
       },
       "markets": [
         {
           "market": "1",
-          "p": 0.48812445541802557,
+          "p": 0.5004995643344204,
           "price_candidates": [
             {
               "book": "1xbet",
@@ -577,11 +595,14 @@
               "book": "bwin",
               "odd": 2.15
             }
-          ]
+          ],
+          "p_before_fairxg": 0.48812445541802557,
+          "arguments": "Home L5 5 wins; model disagreement",
+          "risk": "Uncalibrated model; lineup and market freshness limitations"
         },
         {
           "market": "X",
-          "p": 0.21227924368276244,
+          "p": 0.20982339494620997,
           "price_candidates": [
             {
               "book": "1xbet",
@@ -599,11 +620,14 @@
               "book": "bwin",
               "odd": 3.9
             }
-          ]
+          ],
+          "p_before_fairxg": 0.21227924368276244,
+          "arguments": "Feyenoord poor form makes draw less persuasive; models diverge",
+          "risk": "Uncalibrated model; lineup and market freshness limitations"
         },
         {
           "market": "2",
-          "p": 0.2995963008112899,
+          "p": 0.28967704064903194,
           "price_candidates": [
             {
               "book": "1xbet",
@@ -621,11 +645,14 @@
               "book": "bwin",
               "odd": 2.85
             }
-          ]
+          ],
+          "p_before_fairxg": 0.2995963008112899,
+          "arguments": "Away squad weakened, but one model favors Feyenoord",
+          "risk": "Uncalibrated model; lineup and market freshness limitations"
         },
         {
           "market": "3+",
-          "p": 0.7050110332983066,
+          "p": 0.7140088266386453,
           "price_candidates": [
             {
               "book": "1xbet",
@@ -643,11 +670,14 @@
               "book": "betfair",
               "odd": 1.29
             }
-          ]
+          ],
+          "p_before_fairxg": 0.7050110332983066,
+          "arguments": "Viking 5/5 home over; Feyenoord 2/5 away over",
+          "risk": "Uncalibrated model; lineup and market freshness limitations"
         },
         {
           "market": "GG",
-          "p": 0.6937401068529985,
+          "p": 0.6989920854823988,
           "price_candidates": [
             {
               "book": "unibet",
@@ -665,7 +695,10 @@
               "book": "1xbet",
               "odd": 1.29
             }
-          ]
+          ],
+          "p_before_fairxg": 0.6937401068529985,
+          "arguments": "Both conceded in all five recent games; Feyenoord blanked twice",
+          "risk": "Uncalibrated model; lineup and market freshness limitations"
         }
       ],
       "open_items": [
@@ -688,7 +721,8 @@
         "https://www.uefa.com/uefachampionsleague/news/02ac-2239f7c406c6-21d2b427ccbd-1000--champions-league-matchday-6-key-stats-and-what-to-look-o/",
         "https://www.footymind.com/leagues/champions-league",
         "https://thefootballsimulator.com/football-predictions/2026-12-08",
-        "https://balonario.com/en/matches/2026-12-08/"
+        "https://balonario.com/en/matches/2026-12-08/",
+        "https://www.uefa.com/uefachampionsleague/news/02a9-218880e7a2aa-96adf63aa534-1000--who-is-the-referee-which-officials-are-in-charge-of-the-uefa/"
       ],
       "findings": {
         "form": {
@@ -1024,12 +1058,29 @@
             "3+": 1.2,
             "GG": 1.65
           }
+        },
+        "fairxg": {
+          "p": [
+            83,
+            11,
+            7,
+            69,
+            56
+          ],
+          "xg": [
+            2.61,
+            0.92
+          ],
+          "slug": "villarreal-vs-sabah-fk",
+          "type": "dated cached search result six days old",
+          "url": "https://fairxg.com/sport/football/match/villarreal-vs-sabah-fk",
+          "verified_as_live_dated": false
         }
       },
       "markets": [
         {
           "market": "1",
-          "p": 0.5911805194873594,
+          "p": 0.6373008512334519,
           "price_candidates": [
             {
               "book": "1xbet",
@@ -1047,11 +1098,14 @@
               "book": "betfair",
               "odd": 1.15
             }
-          ]
+          ],
+          "p_before_fairxg": 0.5911805194873594,
+          "arguments": "Quality gap and Sabah lost three UCL matches; Villarreal uneven home in UCL",
+          "risk": "Uncalibrated model; lineup and market freshness limitations"
         },
         {
           "market": "X",
-          "p": 0.1981365803558166,
+          "p": 0.18029144250247506,
           "price_candidates": [
             {
               "book": "unibet",
@@ -1069,11 +1123,14 @@
               "book": "bwin",
               "odd": 8
             }
-          ]
+          ],
+          "p_before_fairxg": 0.1981365803558166,
+          "arguments": "Sabah can defend compactly; large strength gap",
+          "risk": "Uncalibrated model; lineup and market freshness limitations"
         },
         {
           "market": "2",
-          "p": 0.21068289983321437,
+          "p": 0.18240770600518538,
           "price_candidates": [
             {
               "book": "betfair",
@@ -1091,11 +1148,14 @@
               "book": "bwin",
               "odd": 11.5
             }
-          ]
+          ],
+          "p_before_fairxg": 0.21068289983321437,
+          "arguments": "Villarreal conceded in four of L5; away win still low external model support",
+          "risk": "Uncalibrated model; lineup and market freshness limitations"
         },
         {
           "market": "3+",
-          "p": 0.6852917113012552,
+          "p": 0.6862333690410042,
           "price_candidates": [
             {
               "book": "1xbet",
@@ -1113,11 +1173,14 @@
               "book": "unibet",
               "odd": 1.2
             }
-          ]
+          ],
+          "p_before_fairxg": 0.6852917113012552,
+          "arguments": "Villarreal 4/5 over; Sabah only 2/5; away defensive sample",
+          "risk": "Uncalibrated model; lineup and market freshness limitations"
         },
         {
           "market": "GG",
-          "p": 0.6471054069678955,
+          "p": 0.6296843255743164,
           "price_candidates": [
             {
               "book": "bwin",
@@ -1135,7 +1198,10 @@
               "book": "1xbet",
               "odd": 1.64
             }
-          ]
+          ],
+          "p_before_fairxg": 0.6471054069678955,
+          "arguments": "Sabah scored all five but opposition strength difference and FairXG only 56%",
+          "risk": "Uncalibrated model; lineup and market freshness limitations"
         }
       ],
       "open_items": [
@@ -1158,7 +1224,8 @@
         "https://www.uefa.com/uefachampionsleague/news/02ac-2239f7c406c6-21d2b427ccbd-1000--champions-league-matchday-6-key-stats-and-what-to-look-o/",
         "https://www.footymind.com/leagues/champions-league",
         "https://thefootballsimulator.com/football-predictions/2026-12-08",
-        "https://balonario.com/en/matches/2026-12-08/"
+        "https://balonario.com/en/matches/2026-12-08/",
+        "https://www.uefa.com/uefachampionsleague/news/02a9-218880e7a2aa-96adf63aa534-1000--who-is-the-referee-which-officials-are-in-charge-of-the-uefa/"
       ],
       "findings": {
         "form": {
@@ -1515,6 +1582,9 @@
             "3+": 1.56,
             "GG": 1.46
           }
+        },
+        "fairxg": {
+          "status": "no verified individual page retrieved"
         }
       },
       "markets": [
@@ -1538,7 +1608,9 @@
               "book": "betfair",
               "odd": 2.45
             }
-          ]
+          ],
+          "arguments": "AEK good home L5; missing Koita and uncertainty Varga",
+          "risk": "Uncalibrated model; lineup and market freshness limitations"
         },
         {
           "market": "X",
@@ -1560,7 +1632,9 @@
               "book": "bwin",
               "odd": 3.4
             }
-          ]
+          ],
+          "arguments": "Even models; both attacks weakened",
+          "risk": "Uncalibrated model; lineup and market freshness limitations"
         },
         {
           "market": "2",
@@ -1582,7 +1656,9 @@
               "book": "unibet",
               "odd": 2.55
             }
-          ]
+          ],
+          "arguments": "Galatasaray three UCL wins; no Osimhen or Leão",
+          "risk": "Uncalibrated model; lineup and market freshness limitations"
         },
         {
           "market": "3+",
@@ -1604,7 +1680,9 @@
               "book": "unibet",
               "odd": 1.56
             }
-          ]
+          ],
+          "arguments": "Only five of ten combined recent games over; absent scorers",
+          "risk": "Uncalibrated model; lineup and market freshness limitations"
         },
         {
           "market": "GG",
@@ -1626,7 +1704,9 @@
               "book": "unibet",
               "odd": 1.46
             }
-          ]
+          ],
+          "arguments": "Galatasaray scored every L5; AEK scored four, but absences lower confidence",
+          "risk": "Uncalibrated model; lineup and market freshness limitations"
         }
       ],
       "open_items": [
@@ -1649,7 +1729,8 @@
         "https://www.uefa.com/uefachampionsleague/news/02ac-2239f7c406c6-21d2b427ccbd-1000--champions-league-matchday-6-key-stats-and-what-to-look-o/",
         "https://www.footymind.com/leagues/champions-league",
         "https://thefootballsimulator.com/football-predictions/2026-12-08",
-        "https://balonario.com/en/matches/2026-12-08/"
+        "https://balonario.com/en/matches/2026-12-08/",
+        "https://www.uefa.com/uefachampionsleague/news/02a9-218880e7a2aa-96adf63aa534-1000--who-is-the-referee-which-officials-are-in-charge-of-the-uefa/"
       ],
       "findings": {
         "form": {
@@ -2018,6 +2099,9 @@
             "3+": 1.44,
             "GG": 1.56
           }
+        },
+        "fairxg": {
+          "status": "no verified individual page retrieved"
         }
       },
       "markets": [
@@ -2041,7 +2125,9 @@
               "book": "unibet",
               "odd": 1.48
             }
-          ]
+          ],
+          "arguments": "Roma strong home record and Malen scoring; Sporting resilient away",
+          "risk": "Uncalibrated model; lineup and market freshness limitations"
         },
         {
           "market": "X",
@@ -2063,7 +2149,9 @@
               "book": "bwin",
               "odd": 4.6
             }
-          ]
+          ],
+          "arguments": "Sporting away low totals; Roma strong home attack",
+          "risk": "Uncalibrated model; lineup and market freshness limitations"
         },
         {
           "market": "2",
@@ -2085,7 +2173,9 @@
               "book": "bwin",
               "odd": 5
             }
-          ]
+          ],
+          "arguments": "Sporting unbeaten three UCL away, but Roma home attack",
+          "risk": "Uncalibrated model; lineup and market freshness limitations"
         },
         {
           "market": "3+",
@@ -2107,7 +2197,9 @@
               "book": "betfair",
               "odd": 1.36
             }
-          ]
+          ],
+          "arguments": "Roma four home overs, Sporting zero in four away",
+          "risk": "Uncalibrated model; lineup and market freshness limitations"
         },
         {
           "market": "GG",
@@ -2129,7 +2221,9 @@
               "book": "1xbet",
               "odd": 1.48
             }
-          ]
+          ],
+          "arguments": "Sporting no GG in four away; Roma only one of four home",
+          "risk": "Uncalibrated model; lineup and market freshness limitations"
         }
       ],
       "open_items": [
@@ -2152,7 +2246,8 @@
         "https://www.uefa.com/uefachampionsleague/news/02ac-2239f7c406c6-21d2b427ccbd-1000--champions-league-matchday-6-key-stats-and-what-to-look-o/",
         "https://www.footymind.com/leagues/champions-league",
         "https://thefootballsimulator.com/football-predictions/2026-12-08",
-        "https://balonario.com/en/matches/2026-12-08/"
+        "https://balonario.com/en/matches/2026-12-08/",
+        "https://www.uefa.com/uefachampionsleague/news/02a9-218880e7a2aa-96adf63aa534-1000--who-is-the-referee-which-officials-are-in-charge-of-the-uefa/"
       ],
       "findings": {
         "form": {
@@ -2537,12 +2632,29 @@
             "3+": 1.44,
             "GG": 1.42
           }
+        },
+        "fairxg": {
+          "p": [
+            27,
+            24,
+            49,
+            59,
+            61
+          ],
+          "xg": [
+            1.27,
+            1.8
+          ],
+          "slug": "aston-villa-vs-paris-sg",
+          "type": "undated what-if",
+          "url": "https://fairxg.com/sport/football/match/aston-villa-vs-paris-sg",
+          "verified_as_live_dated": false
         }
       },
       "markets": [
         {
           "market": "1",
-          "p": 0.3198041847349814,
+          "p": 0.3098433477879851,
           "price_candidates": [
             {
               "book": "unibet",
@@ -2560,11 +2672,14 @@
               "book": "bwin",
               "odd": 3.25
             }
-          ]
+          ],
+          "p_before_fairxg": 0.3198041847349814,
+          "arguments": "Villa unbeaten five home; PSG much stronger",
+          "risk": "Uncalibrated model; lineup and market freshness limitations"
         },
         {
           "market": "X",
-          "p": 0.23198567982370993,
+          "p": 0.23358854385896793,
           "price_candidates": [
             {
               "book": "1xbet",
@@ -2582,11 +2697,14 @@
               "book": "bwin",
               "odd": 3.75
             }
-          ]
+          ],
+          "p_before_fairxg": 0.23198567982370993,
+          "arguments": "Villa three draws in five; PSG five recent away wins",
+          "risk": "Uncalibrated model; lineup and market freshness limitations"
         },
         {
           "market": "2",
-          "p": 0.44821013543392146,
+          "p": 0.45656810834713724,
           "price_candidates": [
             {
               "book": "1xbet",
@@ -2604,11 +2722,14 @@
               "book": "unibet",
               "odd": 1.88
             }
-          ]
+          ],
+          "p_before_fairxg": 0.44821013543392146,
+          "arguments": "PSG away 5/5 wins; missing Doué, Kvaratskhelia and Ruiz",
+          "risk": "Uncalibrated model; lineup and market freshness limitations"
         },
         {
           "market": "3+",
-          "p": 0.6178167550944805,
+          "p": 0.6122534040755845,
           "price_candidates": [
             {
               "book": "1xbet",
@@ -2626,11 +2747,14 @@
               "book": "unibet",
               "odd": 1.44
             }
-          ]
+          ],
+          "p_before_fairxg": 0.6178167550944805,
+          "arguments": "Both away/home samples favorable; PSG absences",
+          "risk": "Uncalibrated model; lineup and market freshness limitations"
         },
         {
           "market": "GG",
-          "p": 0.6305994764109893,
+          "p": 0.6264795811287915,
           "price_candidates": [
             {
               "book": "betfair",
@@ -2648,7 +2772,10 @@
               "book": "1xbet",
               "odd": 1.41
             }
-          ]
+          ],
+          "p_before_fairxg": 0.6305994764109893,
+          "arguments": "Three historical H2H GG; PSG clean sheets 3/5 and reduced attack",
+          "risk": "Uncalibrated model; lineup and market freshness limitations"
         }
       ],
       "open_items": [
@@ -2671,7 +2798,8 @@
         "https://www.uefa.com/uefachampionsleague/news/02ac-2239f7c406c6-21d2b427ccbd-1000--champions-league-matchday-6-key-stats-and-what-to-look-o/",
         "https://www.footymind.com/leagues/champions-league",
         "https://thefootballsimulator.com/football-predictions/2026-12-08",
-        "https://balonario.com/en/matches/2026-12-08/"
+        "https://balonario.com/en/matches/2026-12-08/",
+        "https://www.uefa.com/uefachampionsleague/news/02a9-218880e7a2aa-96adf63aa534-1000--who-is-the-referee-which-officials-are-in-charge-of-the-uefa/"
       ],
       "findings": {
         "form": {
@@ -3072,12 +3200,29 @@
             "3+": 1.28,
             "GG": 1.29
           }
+        },
+        "fairxg": {
+          "p": [
+            57,
+            21,
+            22,
+            67,
+            64
+          ],
+          "xg": [
+            2.17,
+            1.28
+          ],
+          "slug": "barcelona-vs-man-city",
+          "type": "undated what-if",
+          "url": "https://fairxg.com/sport/football/match/barcelona-vs-man-city",
+          "verified_as_live_dated": false
         }
       },
       "markets": [
         {
           "market": "1",
-          "p": 0.5628655671355395,
+          "p": 0.5642924537084316,
           "price_candidates": [
             {
               "book": "1xbet",
@@ -3095,11 +3240,14 @@
               "book": "bwin",
               "odd": 1.93
             }
-          ]
+          ],
+          "p_before_fairxg": 0.5628655671355395,
+          "arguments": "Barca five straight wins; missing Yamal/Pedri",
+          "risk": "Uncalibrated model; lineup and market freshness limitations"
         },
         {
           "market": "X",
-          "p": 0.20217924182736038,
+          "p": 0.20374339346188833,
           "price_candidates": [
             {
               "book": "1xbet",
@@ -3117,11 +3265,14 @@
               "book": "bwin",
               "odd": 4
             }
-          ]
+          ],
+          "p_before_fairxg": 0.20217924182736038,
+          "arguments": "City four draws L5, Barcelona strong at home",
+          "risk": "Uncalibrated model; lineup and market freshness limitations"
         },
         {
           "market": "2",
-          "p": 0.23495519077868904,
+          "p": 0.23196415262295125,
           "price_candidates": [
             {
               "book": "1xbet",
@@ -3139,11 +3290,14 @@
               "book": "unibet",
               "odd": 3.2
             }
-          ]
+          ],
+          "p_before_fairxg": 0.23495519077868904,
+          "arguments": "City attack including Haaland; poor away results",
+          "risk": "Uncalibrated model; lineup and market freshness limitations"
         },
         {
           "market": "3+",
-          "p": 0.6970760579566955,
+          "p": 0.6916608463653564,
           "price_candidates": [
             {
               "book": "1xbet",
@@ -3161,11 +3315,14 @@
               "book": "betfair",
               "odd": 1.25
             }
-          ]
+          ],
+          "p_before_fairxg": 0.6970760579566955,
+          "arguments": "Barca 5/5 home over, City 4/5 away; injuries may reduce tempo",
+          "risk": "Uncalibrated model; lineup and market freshness limitations"
         },
         {
           "market": "GG",
-          "p": 0.6677645374930424,
+          "p": 0.662211629994434,
           "price_candidates": [
             {
               "book": "betfair",
@@ -3183,7 +3340,10 @@
               "book": "unibet",
               "odd": 1.29
             }
-          ]
+          ],
+          "p_before_fairxg": 0.6677645374930424,
+          "arguments": "City 5/5 away GG; Barcelona 4/5 home GG, missing creators",
+          "risk": "Uncalibrated model; lineup and market freshness limitations"
         }
       ],
       "open_items": [
@@ -3206,7 +3366,8 @@
         "https://www.uefa.com/uefachampionsleague/news/02ac-2239f7c406c6-21d2b427ccbd-1000--champions-league-matchday-6-key-stats-and-what-to-look-o/",
         "https://www.footymind.com/leagues/champions-league",
         "https://thefootballsimulator.com/football-predictions/2026-12-08",
-        "https://balonario.com/en/matches/2026-12-08/"
+        "https://balonario.com/en/matches/2026-12-08/",
+        "https://www.uefa.com/uefachampionsleague/news/02a9-218880e7a2aa-96adf63aa534-1000--who-is-the-referee-which-officials-are-in-charge-of-the-uefa/"
       ],
       "findings": {
         "form": {
@@ -3554,12 +3715,29 @@
             "3+": 1.24,
             "GG": 1.7
           }
+        },
+        "fairxg": {
+          "p": [
+            78,
+            14,
+            8,
+            71,
+            54
+          ],
+          "xg": [
+            2.84,
+            0.83
+          ],
+          "slug": "bayern-munich-vs-slavia-prague",
+          "type": "undated what-if",
+          "url": "https://fairxg.com/sport/football/match/bayern-munich-vs-slavia-prague",
+          "verified_as_live_dated": false
         }
       },
       "markets": [
         {
           "market": "1",
-          "p": 0.633310771585956,
+          "p": 0.6626486172687648,
           "price_candidates": [
             {
               "book": "bwin",
@@ -3577,11 +3755,14 @@
               "book": "unibet",
               "odd": 1.16
             }
-          ]
+          ],
+          "p_before_fairxg": 0.633310771585956,
+          "arguments": "Bayern unbeaten 40 UCL home; Kane and Musiala out",
+          "risk": "Uncalibrated model; lineup and market freshness limitations"
         },
         {
           "market": "X",
-          "p": 0.19261095776867743,
+          "p": 0.18208876621494194,
           "price_candidates": [
             {
               "book": "1xbet",
@@ -3599,11 +3780,14 @@
               "book": "bwin",
               "odd": 7.5
             }
-          ]
+          ],
+          "p_before_fairxg": 0.19261095776867743,
+          "arguments": "Bayern drew twice L5; Slavia poor UCL away",
+          "risk": "Uncalibrated model; lineup and market freshness limitations"
         },
         {
           "market": "2",
-          "p": 0.17407827030502393,
+          "p": 0.15526261624401916,
           "price_candidates": [
             {
               "book": "1xbet",
@@ -3621,11 +3805,14 @@
               "book": "bwin",
               "odd": 9.25
             }
-          ]
+          ],
+          "p_before_fairxg": 0.17407827030502393,
+          "arguments": "Slavia 3 wins and draw last four away but weaker domestic opposition",
+          "risk": "Uncalibrated model; lineup and market freshness limitations"
         },
         {
           "market": "3+",
-          "p": 0.6521923670460009,
+          "p": 0.6637538936368008,
           "price_candidates": [
             {
               "book": "unibet",
@@ -3643,11 +3830,14 @@
               "book": "betfair",
               "odd": 1.18
             }
-          ]
+          ],
+          "p_before_fairxg": 0.6521923670460009,
+          "arguments": "Both L5 only 2/5 over; Bayern attacking absences",
+          "risk": "Uncalibrated model; lineup and market freshness limitations"
         },
         {
           "market": "GG",
-          "p": 0.5981239283299443,
+          "p": 0.5864991426639555,
           "price_candidates": [
             {
               "book": "unibet",
@@ -3665,7 +3855,10 @@
               "book": "bwin",
               "odd": 1.58
             }
-          ]
+          ],
+          "p_before_fairxg": 0.5981239283299443,
+          "arguments": "Neuer absent; Slavia goals uncertain versus stronger opposition",
+          "risk": "Uncalibrated model; lineup and market freshness limitations"
         }
       ],
       "open_items": [
@@ -3688,7 +3881,9 @@
         "https://www.uefa.com/uefachampionsleague/news/02ac-2239f7c406c6-21d2b427ccbd-1000--champions-league-matchday-6-key-stats-and-what-to-look-o/",
         "https://www.footymind.com/leagues/champions-league",
         "https://thefootballsimulator.com/football-predictions/2026-12-08",
-        "https://balonario.com/en/matches/2026-12-08/"
+        "https://balonario.com/en/matches/2026-12-08/",
+        "https://www.uefa.com/uefachampionsleague/news/02a9-218880e7a2aa-96adf63aa534-1000--who-is-the-referee-which-officials-are-in-charge-of-the-uefa/",
+        "https://betalzer.com/match/1635696-manchester-united-vs-rb-leipzig/"
       ],
       "findings": {
         "form": {
@@ -4049,12 +4244,45 @@
             "X": 4.35,
             "3+": 1.34
           }
+        },
+        "fairxg": {
+          "p": [
+            54,
+            21,
+            25,
+            74,
+            71
+          ],
+          "xg": [
+            2.3,
+            1.55
+          ],
+          "slug": "man-united-vs-rb-leipzig",
+          "type": "dated cached two weeks old",
+          "url": "https://fairxg.com/sport/football/match/man-united-vs-rb-leipzig",
+          "verified_as_live_dated": false
+        },
+        "referee_cards": "4.2 cards per game, 87 tracked matches (Betalzer)",
+        "historical_ucl_xg_xga": {
+          "home": [
+            1.86,
+            1.72
+          ],
+          "away": [
+            1.47,
+            2.14
+          ],
+          "shots_on_target": [
+            5.2,
+            6
+          ],
+          "source": "Betalzer season sample, 5 games each"
         }
       },
       "markets": [
         {
           "market": "1",
-          "p": 0.40505980272317005,
+          "p": 0.4320478421785361,
           "price_candidates": [
             {
               "book": "betano",
@@ -4064,11 +4292,14 @@
               "book": "1xbet",
               "odd": 2.02
             }
-          ]
+          ],
+          "p_before_fairxg": 0.40505980272317005,
+          "arguments": "United vulnerable defense and L5 poor; some models favor home",
+          "risk": "Uncalibrated model; lineup and market freshness limitations"
         },
         {
           "market": "X",
-          "p": 0.2161992360670478,
+          "p": 0.21495938885363827,
           "price_candidates": [
             {
               "book": "1xbet",
@@ -4078,11 +4309,14 @@
               "book": "betano",
               "odd": 4.35
             }
-          ]
+          ],
+          "p_before_fairxg": 0.2161992360670478,
+          "arguments": "Both defensive weakness suggests fewer controlled draws; 1-1 plausible",
+          "risk": "Uncalibrated model; lineup and market freshness limitations"
         },
         {
           "market": "2",
-          "p": 0.37874096117545575,
+          "p": 0.35299276894036463,
           "price_candidates": [
             {
               "book": "1xbet",
@@ -4092,11 +4326,14 @@
               "book": "betano",
               "odd": 3.25
             }
-          ]
+          ],
+          "p_before_fairxg": 0.37874096117545575,
+          "arguments": "Leipzig good away record; missing Seiwald and Estève",
+          "risk": "Uncalibrated model; lineup and market freshness limitations"
         },
         {
           "market": "3+",
-          "p": 0.7132139345299321,
+          "p": 0.7185711476239457,
           "price_candidates": [
             {
               "book": "betano",
@@ -4106,12 +4343,35 @@
               "book": "1xbet",
               "odd": 1.31
             }
-          ]
+          ],
+          "p_before_fairxg": 0.7132139345299321,
+          "arguments": "10/10 combined L5 over; injuries in United defense and midfield",
+          "risk": "Uncalibrated model; lineup and market freshness limitations"
         },
         {
           "market": "GG",
-          "p": 0.7090193345003034,
-          "price_candidates": []
+          "p": 0.7092154676002428,
+          "price_candidates": [
+            {
+              "book": "betano",
+              "odd": 1.33
+            },
+            {
+              "book": "bet365",
+              "odd": 1.33
+            },
+            {
+              "book": "williamhill",
+              "odd": 1.33
+            },
+            {
+              "book": "1xbet",
+              "odd": 1.29
+            }
+          ],
+          "p_before_fairxg": 0.7090193345003034,
+          "arguments": "Leipzig 5/5 recent GG; United blanked twice, Šeško out",
+          "risk": "Uncalibrated model; lineup and market freshness limitations"
         }
       ],
       "open_items": [
@@ -4134,7 +4394,8 @@
         "https://www.uefa.com/uefachampionsleague/news/02ac-2239f7c406c6-21d2b427ccbd-1000--champions-league-matchday-6-key-stats-and-what-to-look-o/",
         "https://www.footymind.com/leagues/champions-league",
         "https://thefootballsimulator.com/football-predictions/2026-12-08",
-        "https://balonario.com/en/matches/2026-12-08/"
+        "https://balonario.com/en/matches/2026-12-08/",
+        "https://www.uefa.com/uefachampionsleague/news/02a9-218880e7a2aa-96adf63aa534-1000--who-is-the-referee-which-officials-are-in-charge-of-the-uefa/"
       ],
       "findings": {
         "form": {
@@ -4499,12 +4760,29 @@
             "3+": 1.33,
             "GG": 1.36
           }
+        },
+        "fairxg": {
+          "p": [
+            36,
+            26,
+            39,
+            56,
+            60
+          ],
+          "xg": [
+            1.43,
+            1.5
+          ],
+          "slug": "napoli-vs-club-brugge",
+          "type": "undated what-if",
+          "url": "https://fairxg.com/sport/football/match/napoli-vs-club-brugge",
+          "verified_as_live_dated": false
         }
       },
       "markets": [
         {
           "market": "1",
-          "p": 0.43179960457180006,
+          "p": 0.41672681237031134,
           "price_candidates": [
             {
               "book": "1xbet",
@@ -4522,11 +4800,14 @@
               "book": "unibet",
               "odd": 1.8
             }
-          ]
+          ],
+          "p_before_fairxg": 0.43179960457180006,
+          "arguments": "Napoli home advantage but only 4 goals L5 and injuries",
+          "risk": "Uncalibrated model; lineup and market freshness limitations"
         },
         {
           "market": "X",
-          "p": 0.22961211795705397,
+          "p": 0.23517484288049467,
           "price_candidates": [
             {
               "book": "1xbet",
@@ -4544,11 +4825,14 @@
               "book": "bwin",
               "odd": 4.1
             }
-          ]
+          ],
+          "p_before_fairxg": 0.22961211795705397,
+          "arguments": "Napoli 3 draws L5; Brugge away open games",
+          "risk": "Uncalibrated model; lineup and market freshness limitations"
         },
         {
           "market": "2",
-          "p": 0.3385882774628763,
+          "p": 0.3480983447425783,
           "price_candidates": [
             {
               "book": "1xbet",
@@ -4566,11 +4850,14 @@
               "book": "bwin",
               "odd": 3.7
             }
-          ]
+          ],
+          "p_before_fairxg": 0.3385882774628763,
+          "arguments": "Brugge away 3/4 wins, Napoli missing key players; opposition differences",
+          "risk": "Uncalibrated model; lineup and market freshness limitations"
         },
         {
           "market": "3+",
-          "p": 0.636544177979752,
+          "p": 0.6212353423838016,
           "price_candidates": [
             {
               "book": "1xbet",
@@ -4588,11 +4875,14 @@
               "book": "betfair",
               "odd": 1.29
             }
-          ]
+          ],
+          "p_before_fairxg": 0.636544177979752,
+          "arguments": "Brugge away 4/4 over, Napoli only 1/5 recent",
+          "risk": "Uncalibrated model; lineup and market freshness limitations"
         },
         {
           "market": "GG",
-          "p": 0.6472992572496942,
+          "p": 0.6378394057997554,
           "price_candidates": [
             {
               "book": "unibet",
@@ -4610,7 +4900,10 @@
               "book": "betfair",
               "odd": 1.33
             }
-          ]
+          ],
+          "p_before_fairxg": 0.6472992572496942,
+          "arguments": "Brugge 4/4 away GG, Napoli twice scoreless L5",
+          "risk": "Uncalibrated model; lineup and market freshness limitations"
         }
       ],
       "open_items": [
@@ -4639,12 +4932,54 @@
   ],
   "publication": {
     "A": {
-      "status": "not_published",
-      "reason": "no eligible fixtures"
+      "status": "proposed_not_published",
+      "reason": "production deadline elapsed; incomplete confirmation",
+      "proposal": {
+        "a": {
+          "i": 0,
+          "n": "Viking Stavanger – Feyenoord",
+          "k": "3+",
+          "p": 0.7140088266386453,
+          "book": "1xbet",
+          "odd": 1.33
+        },
+        "b": {
+          "i": 1,
+          "n": "Villarreal – Sabah Baku",
+          "k": "GG",
+          "p": 0.6296843255743164,
+          "book": "bwin",
+          "odd": 1.7
+        },
+        "odd": 2.261,
+        "p": 0.4496001664560644,
+        "ev": 0.016545976357161596
+      }
     },
     "B": {
-      "status": "not_published",
-      "reason": "no eligible fixtures"
+      "status": "proposed_not_published",
+      "reason": "production deadline elapsed; incomplete confirmation; negative modeled expected value",
+      "proposal": {
+        "a": {
+          "i": 2,
+          "n": "AEK Athens – Galatasaray",
+          "k": "3+",
+          "p": 0.5372956501609687,
+          "book": "1xbet",
+          "odd": 1.68
+        },
+        "b": {
+          "i": 7,
+          "n": "Manchester United – RB Leipzig",
+          "k": "3+",
+          "p": 0.7185711476239457,
+          "book": "betano",
+          "odd": 1.34
+        },
+        "odd": 2.2512,
+        "p": 0.3860851519495213,
+        "ev": -0.13084510593123766
+      }
     }
   },
   "offer_verification": {
@@ -4659,12 +4994,8 @@
     "confirmed_fixtures": 0,
     "limitations": "Independent dated schedule pages agree within requested window. No league-by-league official federation verification; recheck if fixtures change."
   },
-  "lease": {
-    "id": "manual-master-20261208-2026-12-08T12:10:27.095Z",
-    "expires_at_utc": "2026-12-08T12:41:57.108Z"
-  },
   "manual_model": {
-    "method": "35% FootyMind forecast, 35% FootballSimulator forecast, 15% L5 actual scoring/conceding, 15% venue sample scoring/conceding; disclosed heuristic lineup multipliers; Poisson independent goals; not calibrated",
+    "method": "35% FootyMind forecast, 35% FootballSimulator forecast, 15% L5 actual scoring/conceding, 15% venue sample scoring/conceding; disclosed heuristic lineup multipliers; Poisson independent goals; not calibrated; 20% corroborating FairXG probabilities only when retrieved (cached or undated matchup explicitly marked), 80% original blend; no claim of dated fresh forecast",
     "combination_counts": {
       "B": 99,
       "A": 1281
@@ -4682,20 +5013,20 @@
         "i": 7,
         "n": "Manchester United – RB Leipzig",
         "k": "3+",
-        "p": 0.7132139345299321,
+        "p": 0.7185711476239457,
         "book": "betano",
         "odd": 1.34
       },
       "odd": 2.2512,
-      "p": 0.3832067446571224,
-      "ev": -0.1373249764278861
+      "p": 0.3860851519495213,
+      "ev": -0.13084510593123766
     },
     "bestA": {
       "a": {
         "i": 0,
         "n": "Viking Stavanger – Feyenoord",
         "k": "3+",
-        "p": 0.7050110332983066,
+        "p": 0.7140088266386453,
         "book": "1xbet",
         "odd": 1.33
       },
@@ -4703,13 +5034,13 @@
         "i": 1,
         "n": "Villarreal – Sabah Baku",
         "k": "GG",
-        "p": 0.6471054069678955,
+        "p": 0.6296843255743164,
         "book": "bwin",
         "odd": 1.7
       },
       "odd": 2.261,
-      "p": 0.45621645161935725,
-      "ev": 0.031505397111366795
+      "p": 0.4496001664560644,
+      "ev": 0.016545976357161596
     }
   }
 }
