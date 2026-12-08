@@ -13,7 +13,8 @@ SAR = ZoneInfo("Europe/Sarajevo")
 APPROVAL = "memarasix-football-ai-approved.json"
 CENT = Decimal("0.01")
 LEAGUES = frozenset(("eng.1", "esp.1", "ger.1", "ita.1", "fra.1", "por.1",
-                     "ned.1", "bel.1", "pol.1", "svk.1", "srb.1"))
+                     "ned.1", "bel.1", "pol.1", "svk.1", "srb.1", "tur.1",
+                     "uefa.champions", "uefa.europa", "uefa.europa.conf"))
 MARKETS = {"A": {"1", "X", "2", "3+", "GG"}, "B": {"3+"}}
 
 def utc(value):
@@ -64,6 +65,8 @@ def validate_leg(match, tid, now, approved_at, start, end):
         raise ValueError("missing fixture identity or unsupported league")
     if match.get("pick") not in MARKETS[tid]:
         raise ValueError(f"invalid market for ticket {tid}")
+    if match["league"] == "uefa.europa.conf" and match.get("pick") not in {"3+", "GG"}:
+        raise ValueError("invalid market for UEFA Conference League: only 3+ and GG")
     kickoff = utc(match.get("start_utc") or match.get("datetime"))
     if not start <= kickoff < end:
         raise ValueError("kickoff outside the daily 09:00-to-09:00 offer")
