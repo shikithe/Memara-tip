@@ -44,6 +44,27 @@ CURRENT = {"date":"2026-11-20","settled":True,"bank_after":200.0,
            "tickets":[{"id":"C","stake":2.0,"status":"objavljen"}]}
 
 class ESPNABTests(unittest.TestCase):
+    def test_new_competitions_and_conference_market_restrictions(self):
+        for league in ("tur.1", "uefa.champions", "uefa.europa", "uefa.europa.conf"):
+            for pick in ("1", "X", "2", "3+", "GG"):
+                with self.subTest(league=league, pick=pick):
+                    altered = copy.deepcopy(APPROVAL)
+                    altered["tickets"][0]["matches"][0].update(league=league, pick=pick)
+                    altered["tickets"][1]["matches"][0].update(league=league)
+                    if league == "uefa.europa.conf" and pick not in ("3+", "GG"):
+                        with self.assertRaisesRegex(ValueError, "Conference League"):
+                            verify(altered, None, CURRENT, NOW)
+                    else:
+                        self.assertEqual(len(verify(altered, None, CURRENT, NOW)), 2)
+        altered = copy.deepcopy(APPROVAL)
+        altered["tickets"][1]["matches"][0].update(league="uefa.europa.conf", pick="GG")
+        with self.assertRaisesRegex(ValueError, "invalid market"):
+            verify(altered, None, CURRENT, NOW)
+        altered = copy.deepcopy(APPROVAL)
+        altered["tickets"][0]["matches"][0].update(league="eng.2")
+        with self.assertRaisesRegex(ValueError, "unsupported league"):
+            verify(altered, None, CURRENT, NOW)
+
     def test_two_tickets_without_kvoter(self):
         self.assertEqual([t["id"] for t in verify(APPROVAL, FEED, CURRENT, NOW)],["A","B"])
 
