@@ -12,6 +12,57 @@ from sync_live_scores import extract, run
 
 
 class FootballLiveScoreTests(unittest.TestCase):
+    def test_european_competitions_live_score_and_regular_time_settlement(self):
+        for league in ("uefa.champions", "uefa.europa", "uefa.europa.conf"):
+            with self.subTest(league=league), tempfile.TemporaryDirectory() as tmp:
+                now = datetime.now(timezone.utc).replace(microsecond=0)
+                match = {"fixture_id": f"espn:football:{league}:1234",
+                         "start_utc": now.isoformat(), "league": league,
+                         "home": "Alpha", "away": "Beta", "pick": "3+", "odd": 1.5}
+                data = {"date": now.date().isoformat(), "bank_before": 100,
+                        "bank_after_stakes": 95, "bank_after": 95, "tickets": [
+                            {"id": "B", "status": "objavljen", "stake": 5,
+                             "odds": 1.5, "matches": [match]}]}
+                event = {"id": "1234", "date": now.isoformat(),
+                         "status": {"period": 2, "type": {"state": "in", "shortDetail": "67'"}},
+                         "competitions": [{"competitors": [
+                             {"homeAway": "home", "score": "2", "team": {"name": "Alpha"}},
+                             {"homeAway": "away", "score": "1", "team": {"name": "Beta"}},
+                         ]}]}
+                published, output = Path(tmp)/"data.json", Path(tmp)/"live.json"
+                published.write_text(json.dumps(data), encoding="utf-8")
+                with patch("sync_live_scores.fetch", return_value=[event]):
+                    run(published, output)
+                    row, = json.loads(output.read_text())["matches"]
+                    self.assertEqual((row["league"], row["score"], row["minute"], row["state"]),
+                                     (league, "2:1", "67", "live"))
+                    event["status"] = {"period": 2, "type": {"state": "post", "completed": True}}
+                    run(published, output)
+                snapshot = json.loads(output.read_text())
+                booked, settled = settle(data, snapshot)
+                self.assertEqual(settled, ["B"])
+                self.assertEqual(booked["bank_after"], 102.5)
+                self.assertEqual(settle(booked, snapshot), (booked, []))
+
+    def test_extra_time_does_not_count_as_regular_time(self):
+        event = {"id": "1234", "date": "2026-12-02T19:30:00Z",
+                 "status": {"period": 3, "type": {"state": "in", "shortDetail": "105'"}},
+                 "competitions": [{"competitors": [
+                     {"homeAway": "home", "score": "2", "team": {"name": "Alpha"}},
+                     {"homeAway": "away", "score": "1", "team": {"name": "Beta"}},
+                 ]}]}
+        row, = extract([event], "uefa.europa")
+        self.assertEqual((row["state"], row["home_score"], row["away_score"]), ("unverified", None, None))
+        home, away = event["competitions"][0]["competitors"]
+        home["linescores"] = [{"period": 1, "value": 0}, {"period": 2, "value": 1}, {"period": 3, "value": 1}]
+        away["linescores"] = [{"period": 1, "value": 1}, {"period": 2, "value": 0}, {"period": 3, "value": 0}]
+        row, = extract([event], "uefa.europa")
+        self.assertEqual((row["state"], row["home_score"], row["away_score"]), ("final", 1, 1))
+        del home["linescores"]
+        event["status"] = {"type": {"state": "post", "completed": True, "description": "After Extra Time"}}
+        row, = extract([event], "uefa.europa")
+        self.assertEqual(row["state"], "unverified")
+
     def test_livescore_fallback_maps_minute_and_settles_only_the_matched_fixture(self):
         now = datetime.now(timezone.utc).replace(microsecond=0)
         match = {"fixture_id": "espn:football:pol.1:1234", "start_utc": now.isoformat(),
