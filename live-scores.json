@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "updated_at_utc": "2026-12-08T12:19:40.788765+00:00",
+  "updated_at_utc": "2026-12-08T12:21:10.412412+00:00",
   "source": "espn-public-unofficial",
   "errors_count": 0,
   "matches": [
@@ -15,7 +15,7 @@
       "event_id": "401915289",
       "league": "uefa.champions",
       "minute": null,
-      "observed_at_utc": "2026-12-08T12:19:40.788765+00:00"
+      "observed_at_utc": "2026-12-08T12:21:10.412412+00:00"
     },
     {
       "ticket": "B",
@@ -28,23 +28,33 @@
       "event_id": "401915371",
       "league": "uefa.champions",
       "minute": null,
-      "observed_at_utc": "2026-12-08T12:19:40.788765+00:00"
+      "observed_at_utc": "2026-12-08T12:21:10.412412+00:00"
     },
     {
       "ticket": "A",
       "index": 0,
       "home": "Viking Stavanger",
       "away": "Feyenoord",
-      "state": "unverified",
-      "fixture_id": "2026-12-08-viking-stavanger-feyenoord"
+      "state": "scheduled",
+      "fixture_id": "2026-12-08-viking-stavanger-feyenoord",
+      "source": "espn-public-unofficial",
+      "event_id": "401915290",
+      "league": "uefa.champions",
+      "minute": null,
+      "observed_at_utc": "2026-12-08T12:21:10.412412+00:00"
     },
     {
       "ticket": "A",
       "index": 1,
       "home": "Villarreal",
       "away": "Sabah Baku",
-      "state": "unverified",
-      "fixture_id": "2026-12-08-villarreal-sabah-baku"
+      "state": "scheduled",
+      "fixture_id": "2026-12-08-villarreal-sabah-baku",
+      "source": "espn-public-unofficial",
+      "event_id": "401915372",
+      "league": "uefa.champions",
+      "minute": null,
+      "observed_at_utc": "2026-12-08T12:21:10.412412+00:00"
     }
   ],
   "bank_unchanged": true
