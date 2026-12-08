@@ -1,8 +1,8 @@
 {
   "date": "2026-12-08",
-  "updated_at_utc": "2026-12-08T12:18:59.459Z",
-  "phase": "manual_approval_submitted",
-  "next_step": "Verify standard publisher run and public data; release lease after verification.",
+  "updated_at_utc": "2026-12-08T12:21:17.839Z",
+  "phase": "published_main_and_public_verified",
+  "next_step": "All four scheduled identities verified; normal live tracking and final settlement.",
   "window": {
     "start": "2026-12-08T08:00:00Z",
     "end": "2026-12-09T08:00:00Z"
@@ -4932,12 +4932,18 @@
   ],
   "publication": {
     "A": {
-      "status": "approval_submitted",
-      "override": "user_requested_2026-12-08"
+      "status": "published",
+      "stake": 17.97,
+      "combined_odds": 2.261,
+      "public_data_verified": true,
+      "live_mapped": 2
     },
     "B": {
-      "status": "approval_submitted",
-      "override": "user_requested_2026-12-08"
+      "status": "published",
+      "stake": 6.91,
+      "combined_odds": 2.2848,
+      "public_data_verified": true,
+      "live_mapped": 2
     }
   },
   "offer_verification": {
@@ -5001,13 +5007,19 @@
       "ev": 0.016545976357161596
     }
   },
-  "lease": {
-    "id": "manual-publication-2026-12-08T12:18:59.459Z",
-    "expires_at_utc": "2026-12-08T12:48:59.459Z"
-  },
   "manual_publication": {
     "approved_at_utc": "2026-12-08T12:18:59.459Z",
     "override": "user_requested_2026-12-08",
-    "quote_revision": "Betalzer recheck shows Betano 1.36 for United–Leipzig 3+, previously 1.34. Morning quotes other three rechecked on TipsterArea. Not direct bookmaker quotes."
+    "quote_revision": "Betalzer recheck shows Betano 1.36 for United–Leipzig 3+, previously 1.34. Morning quotes other three rechecked on TipsterArea. Not direct bookmaker quotes.",
+    "bank_before": 292.88,
+    "bank_after_stakes": 268,
+    "daily_stake": 24.88,
+    "reserve_c": 4.4,
+    "publisher_run": 48058394189,
+    "public_check": "https://shikithe.github.io/Memara-tip/data.json?verify=20261208T1221",
+    "live_run": 48058688431,
+    "live_run_status": "in_progress",
+    "live_mapped": 4,
+    "alias_fix": "8114effe44f91a0a38e30b20a5a7516b96e952a9"
   }
 }
