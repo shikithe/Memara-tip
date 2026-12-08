@@ -1,8 +1,51 @@
 {
   "date": "2026-12-08",
-  "updated_at_utc": "2026-12-08T11:51:28.996797+00:00",
+  "updated_at_utc": "2026-12-08T12:19:40.788765+00:00",
   "source": "espn-public-unofficial",
   "errors_count": 0,
-  "matches": [],
+  "matches": [
+    {
+      "ticket": "B",
+      "index": 0,
+      "home": "AEK Athens",
+      "away": "Galatasaray",
+      "state": "scheduled",
+      "fixture_id": "2026-12-08-aek-athens-galatasaray",
+      "source": "espn-public-unofficial",
+      "event_id": "401915289",
+      "league": "uefa.champions",
+      "minute": null,
+      "observed_at_utc": "2026-12-08T12:19:40.788765+00:00"
+    },
+    {
+      "ticket": "B",
+      "index": 1,
+      "home": "Manchester United",
+      "away": "RB Leipzig",
+      "state": "scheduled",
+      "fixture_id": "2026-12-08-manchester-united-rb-leipzig",
+      "source": "espn-public-unofficial",
+      "event_id": "401915371",
+      "league": "uefa.champions",
+      "minute": null,
+      "observed_at_utc": "2026-12-08T12:19:40.788765+00:00"
+    },
+    {
+      "ticket": "A",
+      "index": 0,
+      "home": "Viking Stavanger",
+      "away": "Feyenoord",
+      "state": "unverified",
+      "fixture_id": "2026-12-08-viking-stavanger-feyenoord"
+    },
+    {
+      "ticket": "A",
+      "index": 1,
+      "home": "Villarreal",
+      "away": "Sabah Baku",
+      "state": "unverified",
+      "fixture_id": "2026-12-08-villarreal-sabah-baku"
+    }
+  ],
   "bank_unchanged": true
 }
