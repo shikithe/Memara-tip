@@ -1,8 +1,8 @@
 {
   "date": "2026-12-08",
-  "updated_at_utc": "2026-12-08T12:10:27.095Z",
-  "phase": "manual_extended_research",
-  "next_step": "Rebuild offer for all 15 competitions, including nine UEFA Champions League fixtures; analyze all markets; user requests analysis regardless of daily publication deadline.",
+  "updated_at_utc": "2026-12-08T12:11:57.108Z",
+  "phase": "manual_model_comparison",
+  "next_step": "Review odds parsing, uncertainty and final proposals",
   "window": {
     "start": "2026-12-08T08:00:00Z",
     "end": "2026-12-09T08:00:00Z"
@@ -151,10 +151,4492 @@
       ],
       "checked_at_utc": "2026-12-08T11:37:34.519Z",
       "note": "Both dated schedule listings extracted and reviewed: no matching senior domestic top-flight fixture in the window; international cups and lower divisions excluded."
+    },
+    "uefa.champions": {
+      "count": 9,
+      "status": "confirmed",
+      "sources": [
+        "https://www.uefa.com/uefachampionsleague/news/02ac-2239f7c406c6-21d2b427ccbd-1000--champions-league-matchday-6-key-stats-and-what-to-look-o/",
+        "https://tipsterarea.com/matches/date-08-12-2026"
+      ]
+    },
+    "uefa.europa": {
+      "count": 0,
+      "status": "confirmed_empty",
+      "sources": [
+        "https://tipsterarea.com/matches/date-08-12-2026",
+        "https://www.livescore.mobi/football/2026-12-08/"
+      ],
+      "note": "Dated listings no games in defined window"
+    },
+    "uefa.europa.conf": {
+      "count": 0,
+      "status": "confirmed_empty",
+      "sources": [
+        "https://tipsterarea.com/matches/date-08-12-2026",
+        "https://www.livescore.mobi/football/2026-12-08/"
+      ],
+      "note": "Dated listings no games in defined window"
     }
   },
-  "fixtures": {},
-  "groups": [],
+  "fixtures": {
+    "tipsterarea:959179": {
+      "i": 0,
+      "fixture_id": "tipsterarea:959179",
+      "home": "Viking Stavanger",
+      "away": "Feyenoord",
+      "league": "uefa.champions",
+      "start_utc": "2026-12-08T17:45:00Z",
+      "status": "partial",
+      "sources": [
+        "https://tipsterarea.com/match/viking-stavanger-feyenoord-champions-league-group-stage-959179",
+        "https://www.uefa.com/uefachampionsleague/news/02ac-223fe667cad3-596597a381b6-1000--champions-league-predicted-line-ups-matchday-6-team-news-/",
+        "https://www.uefa.com/uefachampionsleague/news/02ac-2239f7c406c6-21d2b427ccbd-1000--champions-league-matchday-6-key-stats-and-what-to-look-o/",
+        "https://www.footymind.com/leagues/champions-league",
+        "https://thefootballsimulator.com/football-predictions/2026-12-08",
+        "https://balonario.com/en/matches/2026-12-08/"
+      ],
+      "findings": {
+        "form": {
+          "home": [
+            {
+              "date": "2026-12-04",
+              "competition": "Eliteserien",
+              "home": "Molde",
+              "away": "Viking Stavanger",
+              "hg": 3,
+              "ag": 5,
+              "venue": "away",
+              "opponent": "Molde",
+              "gf": 5,
+              "ga": 3
+            },
+            {
+              "date": "2026-11-29",
+              "competition": "Eliteserien",
+              "home": "Viking Stavanger",
+              "away": "Valerenga Oslo",
+              "hg": 7,
+              "ag": 2,
+              "venue": "home",
+              "opponent": "Valerenga Oslo",
+              "gf": 7,
+              "ga": 2
+            },
+            {
+              "date": "2026-11-25",
+              "competition": "ChL Group",
+              "home": "Atletico Madrid",
+              "away": "Viking Stavanger",
+              "hg": 2,
+              "ag": 0,
+              "venue": "away",
+              "opponent": "Atletico Madrid",
+              "gf": 0,
+              "ga": 2
+            },
+            {
+              "date": "2026-11-21",
+              "competition": "Eliteserien",
+              "home": "Tromso",
+              "away": "Viking Stavanger",
+              "hg": 3,
+              "ag": 2,
+              "venue": "away",
+              "opponent": "Tromso",
+              "gf": 2,
+              "ga": 3
+            },
+            {
+              "date": "2026-11-08",
+              "competition": "Eliteserien",
+              "home": "Viking Stavanger",
+              "away": "KFUM Oslo",
+              "hg": 5,
+              "ag": 1,
+              "venue": "home",
+              "opponent": "KFUM Oslo",
+              "gf": 5,
+              "ga": 1
+            }
+          ],
+          "away": [
+            {
+              "date": "2026-12-05",
+              "competition": "Eredivisie",
+              "home": "Willem II Tilburg",
+              "away": "Feyenoord",
+              "hg": 1,
+              "ag": 0,
+              "venue": "away",
+              "opponent": "Willem II Tilburg",
+              "gf": 0,
+              "ga": 1
+            },
+            {
+              "date": "2026-11-29",
+              "competition": "Eredivisie",
+              "home": "Feyenoord",
+              "away": "Ajax Amsterdam",
+              "hg": 1,
+              "ag": 1,
+              "venue": "home",
+              "opponent": "Ajax Amsterdam",
+              "gf": 1,
+              "ga": 1
+            },
+            {
+              "date": "2026-11-24",
+              "competition": "ChL Group",
+              "home": "Feyenoord",
+              "away": "Porto",
+              "hg": 0,
+              "ag": 1,
+              "venue": "home",
+              "opponent": "Porto",
+              "gf": 0,
+              "ga": 1
+            },
+            {
+              "date": "2026-11-21",
+              "competition": "Eredivisie",
+              "home": "Feyenoord",
+              "away": "Excelsior",
+              "hg": 2,
+              "ag": 3,
+              "venue": "home",
+              "opponent": "Excelsior",
+              "gf": 2,
+              "ga": 3
+            },
+            {
+              "date": "2026-11-08",
+              "competition": "Eredivisie",
+              "home": "Heerenveen",
+              "away": "Feyenoord",
+              "hg": 5,
+              "ag": 3,
+              "venue": "away",
+              "opponent": "Heerenveen",
+              "gf": 3,
+              "ga": 5
+            }
+          ]
+        },
+        "venue": {
+          "home": [
+            {
+              "date": "2026-11-29",
+              "competition": "Eliteserien",
+              "home": "Viking Stavanger",
+              "away": "Valerenga Oslo",
+              "hg": 7,
+              "ag": 2,
+              "venue": "home",
+              "opponent": "Valerenga Oslo",
+              "gf": 7,
+              "ga": 2
+            },
+            {
+              "date": "2026-11-08",
+              "competition": "Eliteserien",
+              "home": "Viking Stavanger",
+              "away": "KFUM Oslo",
+              "hg": 5,
+              "ag": 1,
+              "venue": "home",
+              "opponent": "KFUM Oslo",
+              "gf": 5,
+              "ga": 1
+            },
+            {
+              "date": "2026-11-04",
+              "competition": "ChL Group",
+              "home": "Viking Stavanger",
+              "away": "Sabah Baku",
+              "hg": 4,
+              "ag": 1,
+              "venue": "home",
+              "opponent": "Sabah Baku",
+              "gf": 4,
+              "ga": 1
+            },
+            {
+              "date": "2026-10-25",
+              "competition": "Eliteserien",
+              "home": "Viking Stavanger",
+              "away": "Tromso",
+              "hg": 3,
+              "ag": 1,
+              "venue": "home",
+              "opponent": "Tromso",
+              "gf": 3,
+              "ga": 1
+            },
+            {
+              "date": "2026-10-17",
+              "competition": "Eliteserien",
+              "home": "Viking Stavanger",
+              "away": "Fredrikstad",
+              "hg": 3,
+              "ag": 2,
+              "venue": "home",
+              "opponent": "Fredrikstad",
+              "gf": 3,
+              "ga": 2
+            }
+          ],
+          "away": [
+            {
+              "date": "2026-12-05",
+              "competition": "Eredivisie",
+              "home": "Willem II Tilburg",
+              "away": "Feyenoord",
+              "hg": 1,
+              "ag": 0,
+              "venue": "away",
+              "opponent": "Willem II Tilburg",
+              "gf": 0,
+              "ga": 1
+            },
+            {
+              "date": "2026-11-08",
+              "competition": "Eredivisie",
+              "home": "Heerenveen",
+              "away": "Feyenoord",
+              "hg": 5,
+              "ag": 3,
+              "venue": "away",
+              "opponent": "Heerenveen",
+              "gf": 3,
+              "ga": 5
+            },
+            {
+              "date": "2026-10-25",
+              "competition": "Eredivisie",
+              "home": "PSV Eindhoven",
+              "away": "Feyenoord",
+              "hg": 1,
+              "ag": 1,
+              "venue": "away",
+              "opponent": "PSV Eindhoven",
+              "gf": 1,
+              "ga": 1
+            },
+            {
+              "date": "2026-10-21",
+              "competition": "ChL Group",
+              "home": "Real Betis",
+              "away": "Feyenoord",
+              "hg": 1,
+              "ag": 0,
+              "venue": "away",
+              "opponent": "Real Betis",
+              "gf": 0,
+              "ga": 1
+            },
+            {
+              "date": "2026-10-17",
+              "competition": "Eredivisie",
+              "home": "Telstar Velsen",
+              "away": "Feyenoord",
+              "hg": 3,
+              "ag": 4,
+              "venue": "away",
+              "opponent": "Telstar Velsen",
+              "gf": 4,
+              "ga": 3
+            }
+          ]
+        },
+        "summary": {
+          "home": {
+            "n": 5,
+            "w": 3,
+            "d": 0,
+            "l": 2,
+            "gf": 19,
+            "ga": 11,
+            "over": 4,
+            "gg": 4,
+            "cs": 0,
+            "blank": 1
+          },
+          "away": {
+            "n": 5,
+            "w": 0,
+            "d": 1,
+            "l": 4,
+            "gf": 6,
+            "ga": 11,
+            "over": 2,
+            "gg": 3,
+            "cs": 0,
+            "blank": 2
+          },
+          "homeVenue": {
+            "n": 5,
+            "w": 5,
+            "d": 0,
+            "l": 0,
+            "gf": 22,
+            "ga": 7,
+            "over": 5,
+            "gg": 5,
+            "cs": 0,
+            "blank": 0
+          },
+          "awayVenue": {
+            "n": 5,
+            "w": 1,
+            "d": 1,
+            "l": 3,
+            "gf": 8,
+            "ga": 11,
+            "over": 2,
+            "gg": 3,
+            "cs": 0,
+            "blank": 2
+          }
+        },
+        "h2h": [],
+        "absences": {
+          "home": "Bjørshol, D'Agostino, Falchener (suspended), Roseth; Bjørdal doubtful",
+          "away": "Bos, Hadj Moussa, Nieuwkoop, St. Juste, Wessels; Vanhoutte, Zechiël doubtful"
+        },
+        "referee": "Andrea Colombo",
+        "context": "Both need points, Viking European home scoring strong, Feyenoord poor recent form but model disagreement extreme.",
+        "xg": {
+          "footymind": [
+            2.2,
+            1.4
+          ],
+          "footballsimulator": [
+            0.98,
+            2.05
+          ],
+          "combined": [
+            2.058,
+            1.58625
+          ],
+          "adjustments": [
+            1,
+            0.94
+          ]
+        },
+        "quote_update": "*** Odds are pre-match odds and they are accurate at last update 08.12.2026 08:00. They may vary at this moment.",
+        "prices": {
+          "1xbet": {
+            "1": 2.24,
+            "2": 3.07,
+            "X": 4.11,
+            "3+": 1.33,
+            "GG": 1.29
+          },
+          "betfair": {
+            "1": 2.15,
+            "2": 3,
+            "X": 4,
+            "3+": 1.29,
+            "GG": 1.3
+          },
+          "bwin": {
+            "1": 2.15,
+            "2": 2.85,
+            "X": 3.9,
+            "3+": 1.3,
+            "GG": 1.3
+          },
+          "unibet": {
+            "1": 2.18,
+            "2": 2.9,
+            "X": 4.1,
+            "3+": 1.33,
+            "GG": 1.32
+          }
+        }
+      },
+      "markets": [
+        {
+          "market": "1",
+          "p": 0.48812445541802557,
+          "price_candidates": [
+            {
+              "book": "1xbet",
+              "odd": 2.24
+            },
+            {
+              "book": "unibet",
+              "odd": 2.18
+            },
+            {
+              "book": "betfair",
+              "odd": 2.15
+            },
+            {
+              "book": "bwin",
+              "odd": 2.15
+            }
+          ]
+        },
+        {
+          "market": "X",
+          "p": 0.21227924368276244,
+          "price_candidates": [
+            {
+              "book": "1xbet",
+              "odd": 4.11
+            },
+            {
+              "book": "unibet",
+              "odd": 4.1
+            },
+            {
+              "book": "betfair",
+              "odd": 4
+            },
+            {
+              "book": "bwin",
+              "odd": 3.9
+            }
+          ]
+        },
+        {
+          "market": "2",
+          "p": 0.2995963008112899,
+          "price_candidates": [
+            {
+              "book": "1xbet",
+              "odd": 3.07
+            },
+            {
+              "book": "betfair",
+              "odd": 3
+            },
+            {
+              "book": "unibet",
+              "odd": 2.9
+            },
+            {
+              "book": "bwin",
+              "odd": 2.85
+            }
+          ]
+        },
+        {
+          "market": "3+",
+          "p": 0.7050110332983066,
+          "price_candidates": [
+            {
+              "book": "1xbet",
+              "odd": 1.33
+            },
+            {
+              "book": "unibet",
+              "odd": 1.33
+            },
+            {
+              "book": "bwin",
+              "odd": 1.3
+            },
+            {
+              "book": "betfair",
+              "odd": 1.29
+            }
+          ]
+        },
+        {
+          "market": "GG",
+          "p": 0.6937401068529985,
+          "price_candidates": [
+            {
+              "book": "unibet",
+              "odd": 1.32
+            },
+            {
+              "book": "betfair",
+              "odd": 1.3
+            },
+            {
+              "book": "bwin",
+              "odd": 1.3
+            },
+            {
+              "book": "1xbet",
+              "odd": 1.29
+            }
+          ]
+        }
+      ],
+      "open_items": [
+        "Actual xG/xGA and shot/large chance data not comprehensively confirmed for every club; model forecast xG is not actual historical xG.",
+        "Referee rates and current official lineups not confirmed; projected lineup only.",
+        "Bookmaker prices from aggregator snapshots, not directly executable live prices."
+      ]
+    },
+    "tipsterarea:959180": {
+      "i": 1,
+      "fixture_id": "tipsterarea:959180",
+      "home": "Villarreal",
+      "away": "Sabah Baku",
+      "league": "uefa.champions",
+      "start_utc": "2026-12-08T17:45:00Z",
+      "status": "partial",
+      "sources": [
+        "https://tipsterarea.com/match/villarreal-sabah-baku-champions-league-group-stage-959180",
+        "https://www.uefa.com/uefachampionsleague/news/02ac-223fe667cad3-596597a381b6-1000--champions-league-predicted-line-ups-matchday-6-team-news-/",
+        "https://www.uefa.com/uefachampionsleague/news/02ac-2239f7c406c6-21d2b427ccbd-1000--champions-league-matchday-6-key-stats-and-what-to-look-o/",
+        "https://www.footymind.com/leagues/champions-league",
+        "https://thefootballsimulator.com/football-predictions/2026-12-08",
+        "https://balonario.com/en/matches/2026-12-08/"
+      ],
+      "findings": {
+        "form": {
+          "home": [
+            {
+              "date": "2026-12-05",
+              "competition": "Primera Division",
+              "home": "Villarreal",
+              "away": "Real Sociedad",
+              "hg": 3,
+              "ag": 1,
+              "venue": "home",
+              "opponent": "Real Sociedad",
+              "gf": 3,
+              "ga": 1
+            },
+            {
+              "date": "2026-12-02",
+              "competition": "Copa del Rey",
+              "home": "Sestao River Club",
+              "away": "Villarreal",
+              "hg": 1,
+              "ag": 2,
+              "venue": "away",
+              "opponent": "Sestao River Club",
+              "gf": 2,
+              "ga": 1
+            },
+            {
+              "date": "2026-11-29",
+              "competition": "Primera Division",
+              "home": "Celta Vigo",
+              "away": "Villarreal",
+              "hg": 1,
+              "ag": 2,
+              "venue": "away",
+              "opponent": "Celta Vigo",
+              "gf": 2,
+              "ga": 1
+            },
+            {
+              "date": "2026-11-25",
+              "competition": "ChL Group",
+              "home": "Slavia Prague",
+              "away": "Villarreal",
+              "hg": 0,
+              "ag": 1,
+              "venue": "away",
+              "opponent": "Slavia Prague",
+              "gf": 1,
+              "ga": 0
+            },
+            {
+              "date": "2026-11-22",
+              "competition": "Primera Division",
+              "home": "Barcelona",
+              "away": "Villarreal",
+              "hg": 3,
+              "ag": 2,
+              "venue": "away",
+              "opponent": "Barcelona",
+              "gf": 2,
+              "ga": 3
+            }
+          ],
+          "away": [
+            {
+              "date": "2026-12-04",
+              "competition": "Premier League",
+              "home": "Zira Baku",
+              "away": "Sabah Baku",
+              "hg": 0,
+              "ag": 1,
+              "venue": "away",
+              "opponent": "Zira Baku",
+              "gf": 1,
+              "ga": 0
+            },
+            {
+              "date": "2026-12-01",
+              "competition": "Azerbaijan Cup",
+              "home": "Sabah Baku",
+              "away": "Imishli FK",
+              "hg": 1,
+              "ag": 1,
+              "venue": "home",
+              "opponent": "Imishli FK",
+              "gf": 1,
+              "ga": 1
+            },
+            {
+              "date": "2026-11-28",
+              "competition": "Premier League",
+              "home": "Sabah Baku",
+              "away": "Araz-Naxcivan",
+              "hg": 2,
+              "ag": 0,
+              "venue": "home",
+              "opponent": "Araz-Naxcivan",
+              "gf": 2,
+              "ga": 0
+            },
+            {
+              "date": "2026-11-25",
+              "competition": "ChL Group",
+              "home": "Sabah Baku",
+              "away": "Barcelona",
+              "hg": 1,
+              "ag": 4,
+              "venue": "home",
+              "opponent": "Barcelona",
+              "gf": 1,
+              "ga": 4
+            },
+            {
+              "date": "2026-11-20",
+              "competition": "Premier League",
+              "home": "Sumgayit FK",
+              "away": "Sabah Baku",
+              "hg": 1,
+              "ag": 5,
+              "venue": "away",
+              "opponent": "Sumgayit FK",
+              "gf": 5,
+              "ga": 1
+            }
+          ]
+        },
+        "venue": {
+          "home": [
+            {
+              "date": "2026-12-05",
+              "competition": "Primera Division",
+              "home": "Villarreal",
+              "away": "Real Sociedad",
+              "hg": 3,
+              "ag": 1,
+              "venue": "home",
+              "opponent": "Real Sociedad",
+              "gf": 3,
+              "ga": 1
+            },
+            {
+              "date": "2026-11-08",
+              "competition": "Primera Division",
+              "home": "Villarreal",
+              "away": "Getafe",
+              "hg": 2,
+              "ag": 0,
+              "venue": "home",
+              "opponent": "Getafe",
+              "gf": 2,
+              "ga": 0
+            },
+            {
+              "date": "2026-11-03",
+              "competition": "ChL Group",
+              "home": "Villarreal",
+              "away": "Paris Saint Germain",
+              "hg": 0,
+              "ag": 6,
+              "venue": "home",
+              "opponent": "Paris Saint Germain",
+              "gf": 0,
+              "ga": 6
+            },
+            {
+              "date": "2026-10-30",
+              "competition": "Primera Division",
+              "home": "Villarreal",
+              "away": "Espanyol",
+              "hg": 0,
+              "ag": 1,
+              "venue": "home",
+              "opponent": "Espanyol",
+              "gf": 0,
+              "ga": 1
+            }
+          ],
+          "away": [
+            {
+              "date": "2026-12-04",
+              "competition": "Premier League",
+              "home": "Zira Baku",
+              "away": "Sabah Baku",
+              "hg": 0,
+              "ag": 1,
+              "venue": "away",
+              "opponent": "Zira Baku",
+              "gf": 1,
+              "ga": 0
+            },
+            {
+              "date": "2026-11-20",
+              "competition": "Premier League",
+              "home": "Sumgayit FK",
+              "away": "Sabah Baku",
+              "hg": 1,
+              "ag": 5,
+              "venue": "away",
+              "opponent": "Sumgayit FK",
+              "gf": 5,
+              "ga": 1
+            },
+            {
+              "date": "2026-11-04",
+              "competition": "ChL Group",
+              "home": "Viking Stavanger",
+              "away": "Sabah Baku",
+              "hg": 4,
+              "ag": 1,
+              "venue": "away",
+              "opponent": "Viking Stavanger",
+              "gf": 1,
+              "ga": 4
+            },
+            {
+              "date": "2026-10-30",
+              "competition": "Premier League",
+              "home": "Turan Tovuz",
+              "away": "Sabah Baku",
+              "hg": 3,
+              "ag": 2,
+              "venue": "away",
+              "opponent": "Turan Tovuz",
+              "gf": 2,
+              "ga": 3
+            }
+          ]
+        },
+        "summary": {
+          "home": {
+            "n": 5,
+            "w": 4,
+            "d": 0,
+            "l": 1,
+            "gf": 10,
+            "ga": 6,
+            "over": 4,
+            "gg": 4,
+            "cs": 1,
+            "blank": 0
+          },
+          "away": {
+            "n": 5,
+            "w": 3,
+            "d": 1,
+            "l": 1,
+            "gf": 10,
+            "ga": 6,
+            "over": 2,
+            "gg": 3,
+            "cs": 2,
+            "blank": 0
+          },
+          "homeVenue": {
+            "n": 4,
+            "w": 2,
+            "d": 0,
+            "l": 2,
+            "gf": 5,
+            "ga": 8,
+            "over": 2,
+            "gg": 1,
+            "cs": 1,
+            "blank": 2
+          },
+          "awayVenue": {
+            "n": 4,
+            "w": 2,
+            "d": 0,
+            "l": 2,
+            "gf": 9,
+            "ga": 8,
+            "over": 3,
+            "gg": 3,
+            "cs": 1,
+            "blank": 0
+          }
+        },
+        "h2h": [],
+        "absences": {
+          "home": "Alassane, Renato Veiga",
+          "away": "McCarthy suspended; Isaev doubtful"
+        },
+        "referee": "Irfan Peljto",
+        "context": "Sabah lost three UCL games; stronger opponent in Spain; Sabah scoring in Azerbaijan not directly transferable.",
+        "xg": {
+          "footymind": [
+            2.4,
+            1.4
+          ],
+          "footballsimulator": [
+            2.64,
+            0.83
+          ],
+          "combined": [
+            2.2477499999999995,
+            1.2856799999999997
+          ],
+          "adjustments": [
+            1,
+            0.96
+          ]
+        },
+        "quote_update": "*** Odds are pre-match odds and they are accurate at last update 08.12.2026 08:00. They may vary at this moment.",
+        "prices": {
+          "1xbet": {
+            "1": 1.2,
+            "2": 14.3,
+            "X": 8.75,
+            "3+": 1.24,
+            "GG": 1.64
+          },
+          "betfair": {
+            "1": 1.15,
+            "2": 15,
+            "X": 8.5,
+            "3+": 1.2,
+            "GG": 1.67
+          },
+          "bwin": {
+            "1": 1.18,
+            "2": 11.5,
+            "X": 8,
+            "3+": 1.24,
+            "GG": 1.7
+          },
+          "unibet": {
+            "1": 1.16,
+            "2": 14,
+            "X": 9,
+            "3+": 1.2,
+            "GG": 1.65
+          }
+        }
+      },
+      "markets": [
+        {
+          "market": "1",
+          "p": 0.5911805194873594,
+          "price_candidates": [
+            {
+              "book": "1xbet",
+              "odd": 1.2
+            },
+            {
+              "book": "bwin",
+              "odd": 1.18
+            },
+            {
+              "book": "unibet",
+              "odd": 1.16
+            },
+            {
+              "book": "betfair",
+              "odd": 1.15
+            }
+          ]
+        },
+        {
+          "market": "X",
+          "p": 0.1981365803558166,
+          "price_candidates": [
+            {
+              "book": "unibet",
+              "odd": 9
+            },
+            {
+              "book": "1xbet",
+              "odd": 8.75
+            },
+            {
+              "book": "betfair",
+              "odd": 8.5
+            },
+            {
+              "book": "bwin",
+              "odd": 8
+            }
+          ]
+        },
+        {
+          "market": "2",
+          "p": 0.21068289983321437,
+          "price_candidates": [
+            {
+              "book": "betfair",
+              "odd": 15
+            },
+            {
+              "book": "1xbet",
+              "odd": 14.3
+            },
+            {
+              "book": "unibet",
+              "odd": 14
+            },
+            {
+              "book": "bwin",
+              "odd": 11.5
+            }
+          ]
+        },
+        {
+          "market": "3+",
+          "p": 0.6852917113012552,
+          "price_candidates": [
+            {
+              "book": "1xbet",
+              "odd": 1.24
+            },
+            {
+              "book": "bwin",
+              "odd": 1.24
+            },
+            {
+              "book": "betfair",
+              "odd": 1.2
+            },
+            {
+              "book": "unibet",
+              "odd": 1.2
+            }
+          ]
+        },
+        {
+          "market": "GG",
+          "p": 0.6471054069678955,
+          "price_candidates": [
+            {
+              "book": "bwin",
+              "odd": 1.7
+            },
+            {
+              "book": "betfair",
+              "odd": 1.67
+            },
+            {
+              "book": "unibet",
+              "odd": 1.65
+            },
+            {
+              "book": "1xbet",
+              "odd": 1.64
+            }
+          ]
+        }
+      ],
+      "open_items": [
+        "Actual xG/xGA and shot/large chance data not comprehensively confirmed for every club; model forecast xG is not actual historical xG.",
+        "Referee rates and current official lineups not confirmed; projected lineup only.",
+        "Bookmaker prices from aggregator snapshots, not directly executable live prices."
+      ]
+    },
+    "tipsterarea:959181": {
+      "i": 2,
+      "fixture_id": "tipsterarea:959181",
+      "home": "AEK Athens",
+      "away": "Galatasaray",
+      "league": "uefa.champions",
+      "start_utc": "2026-12-08T20:00:00Z",
+      "status": "partial",
+      "sources": [
+        "https://tipsterarea.com/match/aek-athens-galatasaray-champions-league-group-stage-959181",
+        "https://www.uefa.com/uefachampionsleague/news/02ac-223fe667cad3-596597a381b6-1000--champions-league-predicted-line-ups-matchday-6-team-news-/",
+        "https://www.uefa.com/uefachampionsleague/news/02ac-2239f7c406c6-21d2b427ccbd-1000--champions-league-matchday-6-key-stats-and-what-to-look-o/",
+        "https://www.footymind.com/leagues/champions-league",
+        "https://thefootballsimulator.com/football-predictions/2026-12-08",
+        "https://balonario.com/en/matches/2026-12-08/"
+      ],
+      "findings": {
+        "form": {
+          "home": [
+            {
+              "date": "2026-12-02",
+              "competition": "Greek Cup",
+              "home": "AEK Athens",
+              "away": "Asteras Tripolis",
+              "hg": 1,
+              "ag": 0,
+              "venue": "home",
+              "opponent": "Asteras Tripolis",
+              "gf": 1,
+              "ga": 0
+            },
+            {
+              "date": "2026-11-29",
+              "competition": "Super League",
+              "home": "AEK Athens",
+              "away": "PAOK Thessaloniki",
+              "hg": 3,
+              "ag": 2,
+              "venue": "home",
+              "opponent": "PAOK Thessaloniki",
+              "gf": 3,
+              "ga": 2
+            },
+            {
+              "date": "2026-11-24",
+              "competition": "ChL Group",
+              "home": "Como",
+              "away": "AEK Athens",
+              "hg": 1,
+              "ag": 0,
+              "venue": "away",
+              "opponent": "Como",
+              "gf": 0,
+              "ga": 1
+            },
+            {
+              "date": "2026-11-21",
+              "competition": "Super League",
+              "home": "Kalamata FC",
+              "away": "AEK Athens",
+              "hg": 0,
+              "ag": 1,
+              "venue": "away",
+              "opponent": "Kalamata FC",
+              "gf": 1,
+              "ga": 0
+            },
+            {
+              "date": "2026-11-08",
+              "competition": "Super League",
+              "home": "AEK Athens",
+              "away": "Levadiakos",
+              "hg": 2,
+              "ag": 1,
+              "venue": "home",
+              "opponent": "Levadiakos",
+              "gf": 2,
+              "ga": 1
+            }
+          ],
+          "away": [
+            {
+              "date": "2026-12-04",
+              "competition": "Super Lig",
+              "home": "Galatasaray",
+              "away": "Caykur Rizespor",
+              "hg": 3,
+              "ag": 2,
+              "venue": "home",
+              "opponent": "Caykur Rizespor",
+              "gf": 3,
+              "ga": 2
+            },
+            {
+              "date": "2026-11-30",
+              "competition": "Super Lig",
+              "home": "Besiktas",
+              "away": "Galatasaray",
+              "hg": 1,
+              "ag": 1,
+              "venue": "away",
+              "opponent": "Besiktas",
+              "gf": 1,
+              "ga": 1
+            },
+            {
+              "date": "2026-11-24",
+              "competition": "ChL Group",
+              "home": "Galatasaray",
+              "away": "Aston Villa",
+              "hg": 1,
+              "ag": 0,
+              "venue": "home",
+              "opponent": "Aston Villa",
+              "gf": 1,
+              "ga": 0
+            },
+            {
+              "date": "2026-11-21",
+              "competition": "Super Lig",
+              "home": "Galatasaray",
+              "away": "Samsunspor",
+              "hg": 2,
+              "ag": 1,
+              "venue": "home",
+              "opponent": "Samsunspor",
+              "gf": 2,
+              "ga": 1
+            },
+            {
+              "date": "2026-11-07",
+              "competition": "Super Lig",
+              "home": "Galatasaray",
+              "away": "Amed SFK",
+              "hg": 4,
+              "ag": 3,
+              "venue": "home",
+              "opponent": "Amed SFK",
+              "gf": 4,
+              "ga": 3
+            }
+          ]
+        },
+        "venue": {
+          "home": [
+            {
+              "date": "2026-12-02",
+              "competition": "Greek Cup",
+              "home": "AEK Athens",
+              "away": "Asteras Tripolis",
+              "hg": 1,
+              "ag": 0,
+              "venue": "home",
+              "opponent": "Asteras Tripolis",
+              "gf": 1,
+              "ga": 0
+            },
+            {
+              "date": "2026-11-29",
+              "competition": "Super League",
+              "home": "AEK Athens",
+              "away": "PAOK Thessaloniki",
+              "hg": 3,
+              "ag": 2,
+              "venue": "home",
+              "opponent": "PAOK Thessaloniki",
+              "gf": 3,
+              "ga": 2
+            },
+            {
+              "date": "2026-11-08",
+              "competition": "Super League",
+              "home": "AEK Athens",
+              "away": "Levadiakos",
+              "hg": 2,
+              "ag": 1,
+              "venue": "home",
+              "opponent": "Levadiakos",
+              "gf": 2,
+              "ga": 1
+            },
+            {
+              "date": "2026-11-04",
+              "competition": "ChL Group",
+              "home": "AEK Athens",
+              "away": "Real Madrid",
+              "hg": 2,
+              "ag": 3,
+              "venue": "home",
+              "opponent": "Real Madrid",
+              "gf": 2,
+              "ga": 3
+            },
+            {
+              "date": "2026-10-24",
+              "competition": "Super League",
+              "home": "AEK Athens",
+              "away": "Panetolikos",
+              "hg": 5,
+              "ag": 0,
+              "venue": "home",
+              "opponent": "Panetolikos",
+              "gf": 5,
+              "ga": 0
+            }
+          ],
+          "away": [
+            {
+              "date": "2026-11-30",
+              "competition": "Super Lig",
+              "home": "Besiktas",
+              "away": "Galatasaray",
+              "hg": 1,
+              "ag": 1,
+              "venue": "away",
+              "opponent": "Besiktas",
+              "gf": 1,
+              "ga": 1
+            },
+            {
+              "date": "2026-10-30",
+              "competition": "Super Lig",
+              "home": "Konyaspor",
+              "away": "Galatasaray",
+              "hg": 0,
+              "ag": 4,
+              "venue": "away",
+              "opponent": "Konyaspor",
+              "gf": 4,
+              "ga": 0
+            },
+            {
+              "date": "2026-10-21",
+              "competition": "ChL Group",
+              "home": "Lille",
+              "away": "Galatasaray",
+              "hg": 2,
+              "ag": 4,
+              "venue": "away",
+              "opponent": "Lille",
+              "gf": 4,
+              "ga": 2
+            },
+            {
+              "date": "2026-10-17",
+              "competition": "Super Lig",
+              "home": "Genclerbirligi",
+              "away": "Galatasaray",
+              "hg": 0,
+              "ag": 1,
+              "venue": "away",
+              "opponent": "Genclerbirligi",
+              "gf": 1,
+              "ga": 0
+            }
+          ]
+        },
+        "summary": {
+          "home": {
+            "n": 5,
+            "w": 4,
+            "d": 0,
+            "l": 1,
+            "gf": 7,
+            "ga": 4,
+            "over": 2,
+            "gg": 2,
+            "cs": 2,
+            "blank": 1
+          },
+          "away": {
+            "n": 5,
+            "w": 4,
+            "d": 1,
+            "l": 0,
+            "gf": 11,
+            "ga": 7,
+            "over": 3,
+            "gg": 4,
+            "cs": 1,
+            "blank": 0
+          },
+          "homeVenue": {
+            "n": 5,
+            "w": 4,
+            "d": 0,
+            "l": 1,
+            "gf": 13,
+            "ga": 6,
+            "over": 4,
+            "gg": 3,
+            "cs": 2,
+            "blank": 0
+          },
+          "awayVenue": {
+            "n": 4,
+            "w": 3,
+            "d": 1,
+            "l": 0,
+            "gf": 10,
+            "ga": 3,
+            "over": 2,
+            "gg": 2,
+            "cs": 2,
+            "blank": 0
+          }
+        },
+        "h2h": [
+          {
+            "date": "2018-07-31",
+            "competition": "Club Friendly",
+            "home": "AEK Athens",
+            "away": "Galatasaray",
+            "hg": 3,
+            "ag": 2
+          }
+        ],
+        "absences": {
+          "home": "Arriaga, Koita suspended; Varga doubtful",
+          "away": "Osimhen, Rafael Leão"
+        },
+        "referee": "Sandro Schärer",
+        "context": "Galatasaray won last three UCL matches; missing Osimhen and Leão reduces attack; AEK needs points.",
+        "xg": {
+          "footymind": [
+            1.6,
+            1.5
+          ],
+          "footballsimulator": [
+            1.4,
+            1.39
+          ],
+          "combined": [
+            1.5112499999999998,
+            1.31718
+          ],
+          "adjustments": [
+            1,
+            0.87
+          ]
+        },
+        "quote_update": "*** Odds are pre-match odds and they are accurate at last update 08.12.2026 08:00. They may vary at this moment.",
+        "prices": {
+          "1xbet": {
+            "1": 2.66,
+            "2": 2.76,
+            "X": 3.61,
+            "3+": 1.68,
+            "GG": 1.49
+          },
+          "betfair": {
+            "1": 2.45,
+            "2": 2.8,
+            "X": 3.6,
+            "3+": 1.57,
+            "GG": 1.5
+          },
+          "bwin": {
+            "1": 2.5,
+            "2": 2.6,
+            "X": 3.4,
+            "3+": 1.58,
+            "GG": 1.49
+          },
+          "unibet": {
+            "1": 2.63,
+            "2": 2.55,
+            "X": 3.65,
+            "3+": 1.56,
+            "GG": 1.46
+          }
+        }
+      },
+      "markets": [
+        {
+          "market": "1",
+          "p": 0.41874241251690575,
+          "price_candidates": [
+            {
+              "book": "1xbet",
+              "odd": 2.66
+            },
+            {
+              "book": "unibet",
+              "odd": 2.63
+            },
+            {
+              "book": "bwin",
+              "odd": 2.5
+            },
+            {
+              "book": "betfair",
+              "odd": 2.45
+            }
+          ]
+        },
+        {
+          "market": "X",
+          "p": 0.25000786905036493,
+          "price_candidates": [
+            {
+              "book": "unibet",
+              "odd": 3.65
+            },
+            {
+              "book": "1xbet",
+              "odd": 3.61
+            },
+            {
+              "book": "betfair",
+              "odd": 3.6
+            },
+            {
+              "book": "bwin",
+              "odd": 3.4
+            }
+          ]
+        },
+        {
+          "market": "2",
+          "p": 0.3312497184318841,
+          "price_candidates": [
+            {
+              "book": "betfair",
+              "odd": 2.8
+            },
+            {
+              "book": "1xbet",
+              "odd": 2.76
+            },
+            {
+              "book": "bwin",
+              "odd": 2.6
+            },
+            {
+              "book": "unibet",
+              "odd": 2.55
+            }
+          ]
+        },
+        {
+          "market": "3+",
+          "p": 0.5372956501609687,
+          "price_candidates": [
+            {
+              "book": "1xbet",
+              "odd": 1.68
+            },
+            {
+              "book": "bwin",
+              "odd": 1.58
+            },
+            {
+              "book": "betfair",
+              "odd": 1.57
+            },
+            {
+              "book": "unibet",
+              "odd": 1.56
+            }
+          ]
+        },
+        {
+          "market": "GG",
+          "p": 0.5705818769166554,
+          "price_candidates": [
+            {
+              "book": "betfair",
+              "odd": 1.5
+            },
+            {
+              "book": "1xbet",
+              "odd": 1.49
+            },
+            {
+              "book": "bwin",
+              "odd": 1.49
+            },
+            {
+              "book": "unibet",
+              "odd": 1.46
+            }
+          ]
+        }
+      ],
+      "open_items": [
+        "Actual xG/xGA and shot/large chance data not comprehensively confirmed for every club; model forecast xG is not actual historical xG.",
+        "Referee rates and current official lineups not confirmed; projected lineup only.",
+        "Bookmaker prices from aggregator snapshots, not directly executable live prices."
+      ]
+    },
+    "tipsterarea:959182": {
+      "i": 3,
+      "fixture_id": "tipsterarea:959182",
+      "home": "Roma",
+      "away": "Sporting CP",
+      "league": "uefa.champions",
+      "start_utc": "2026-12-08T20:00:00Z",
+      "status": "partial",
+      "sources": [
+        "https://tipsterarea.com/match/roma-sporting-cp-champions-league-group-stage-959182",
+        "https://www.uefa.com/uefachampionsleague/news/02ac-223fe667cad3-596597a381b6-1000--champions-league-predicted-line-ups-matchday-6-team-news-/",
+        "https://www.uefa.com/uefachampionsleague/news/02ac-2239f7c406c6-21d2b427ccbd-1000--champions-league-matchday-6-key-stats-and-what-to-look-o/",
+        "https://www.footymind.com/leagues/champions-league",
+        "https://thefootballsimulator.com/football-predictions/2026-12-08",
+        "https://balonario.com/en/matches/2026-12-08/"
+      ],
+      "findings": {
+        "form": {
+          "home": [
+            {
+              "date": "2026-12-04",
+              "competition": "Serie A",
+              "home": "Bologna",
+              "away": "Roma",
+              "hg": 1,
+              "ag": 0,
+              "venue": "away",
+              "opponent": "Bologna",
+              "gf": 0,
+              "ga": 1
+            },
+            {
+              "date": "2026-11-29",
+              "competition": "Serie A",
+              "home": "Roma",
+              "away": "Monza",
+              "hg": 4,
+              "ag": 0,
+              "venue": "home",
+              "opponent": "Monza",
+              "gf": 4,
+              "ga": 0
+            },
+            {
+              "date": "2026-11-25",
+              "competition": "ChL Group",
+              "home": "Paris Saint Germain",
+              "away": "Roma",
+              "hg": 2,
+              "ag": 2,
+              "venue": "away",
+              "opponent": "Paris Saint Germain",
+              "gf": 2,
+              "ga": 2
+            },
+            {
+              "date": "2026-11-21",
+              "competition": "Serie A",
+              "home": "Parma",
+              "away": "Roma",
+              "hg": 1,
+              "ag": 5,
+              "venue": "away",
+              "opponent": "Parma",
+              "gf": 5,
+              "ga": 1
+            },
+            {
+              "date": "2026-11-07",
+              "competition": "Serie A",
+              "home": "Roma",
+              "away": "Sassuolo",
+              "hg": 3,
+              "ag": 0,
+              "venue": "home",
+              "opponent": "Sassuolo",
+              "gf": 3,
+              "ga": 0
+            }
+          ],
+          "away": [
+            {
+              "date": "2026-12-04",
+              "competition": "Primeira Liga",
+              "home": "Sporting CP",
+              "away": "Maritimo",
+              "hg": 3,
+              "ag": 2,
+              "venue": "home",
+              "opponent": "Maritimo",
+              "gf": 3,
+              "ga": 2
+            },
+            {
+              "date": "2026-11-29",
+              "competition": "Primeira Liga",
+              "home": "Porto",
+              "away": "Sporting CP",
+              "hg": 2,
+              "ag": 0,
+              "venue": "away",
+              "opponent": "Porto",
+              "gf": 0,
+              "ga": 2
+            },
+            {
+              "date": "2026-11-25",
+              "competition": "ChL Group",
+              "home": "Sporting CP",
+              "away": "Manchester United",
+              "hg": 2,
+              "ag": 2,
+              "venue": "home",
+              "opponent": "Manchester United",
+              "gf": 2,
+              "ga": 2
+            },
+            {
+              "date": "2026-11-07",
+              "competition": "Primeira Liga",
+              "home": "Sporting CP",
+              "away": "Moreirense",
+              "hg": 1,
+              "ag": 0,
+              "venue": "home",
+              "opponent": "Moreirense",
+              "gf": 1,
+              "ga": 0
+            },
+            {
+              "date": "2026-11-03",
+              "competition": "ChL Group",
+              "home": "Shakhtar Donetsk",
+              "away": "Sporting CP",
+              "hg": 0,
+              "ag": 1,
+              "venue": "away",
+              "opponent": "Shakhtar Donetsk",
+              "gf": 1,
+              "ga": 0
+            }
+          ]
+        },
+        "venue": {
+          "home": [
+            {
+              "date": "2026-11-29",
+              "competition": "Serie A",
+              "home": "Roma",
+              "away": "Monza",
+              "hg": 4,
+              "ag": 0,
+              "venue": "home",
+              "opponent": "Monza",
+              "gf": 4,
+              "ga": 0
+            },
+            {
+              "date": "2026-11-07",
+              "competition": "Serie A",
+              "home": "Roma",
+              "away": "Sassuolo",
+              "hg": 3,
+              "ag": 0,
+              "venue": "home",
+              "opponent": "Sassuolo",
+              "gf": 3,
+              "ga": 0
+            },
+            {
+              "date": "2026-10-27",
+              "competition": "Serie A",
+              "home": "Roma",
+              "away": "Cagliari",
+              "hg": 4,
+              "ag": 2,
+              "venue": "home",
+              "opponent": "Cagliari",
+              "gf": 4,
+              "ga": 2
+            },
+            {
+              "date": "2026-10-20",
+              "competition": "ChL Group",
+              "home": "Roma",
+              "away": "Slovan Bratislava",
+              "hg": 4,
+              "ag": 0,
+              "venue": "home",
+              "opponent": "Slovan Bratislava",
+              "gf": 4,
+              "ga": 0
+            }
+          ],
+          "away": [
+            {
+              "date": "2026-11-29",
+              "competition": "Primeira Liga",
+              "home": "Porto",
+              "away": "Sporting CP",
+              "hg": 2,
+              "ag": 0,
+              "venue": "away",
+              "opponent": "Porto",
+              "gf": 0,
+              "ga": 2
+            },
+            {
+              "date": "2026-11-03",
+              "competition": "ChL Group",
+              "home": "Shakhtar Donetsk",
+              "away": "Sporting CP",
+              "hg": 0,
+              "ag": 1,
+              "venue": "away",
+              "opponent": "Shakhtar Donetsk",
+              "gf": 1,
+              "ga": 0
+            },
+            {
+              "date": "2026-10-30",
+              "competition": "Primeira Liga",
+              "home": "Casa Pia",
+              "away": "Sporting CP",
+              "hg": 0,
+              "ag": 2,
+              "venue": "away",
+              "opponent": "Casa Pia",
+              "gf": 2,
+              "ga": 0
+            },
+            {
+              "date": "2026-10-13",
+              "competition": "ChL Group",
+              "home": "Lens",
+              "away": "Sporting CP",
+              "hg": 0,
+              "ag": 2,
+              "venue": "away",
+              "opponent": "Lens",
+              "gf": 2,
+              "ga": 0
+            }
+          ]
+        },
+        "summary": {
+          "home": {
+            "n": 5,
+            "w": 3,
+            "d": 1,
+            "l": 1,
+            "gf": 14,
+            "ga": 4,
+            "over": 4,
+            "gg": 2,
+            "cs": 2,
+            "blank": 1
+          },
+          "away": {
+            "n": 5,
+            "w": 3,
+            "d": 1,
+            "l": 1,
+            "gf": 7,
+            "ga": 6,
+            "over": 2,
+            "gg": 2,
+            "cs": 2,
+            "blank": 1
+          },
+          "homeVenue": {
+            "n": 4,
+            "w": 4,
+            "d": 0,
+            "l": 0,
+            "gf": 15,
+            "ga": 2,
+            "over": 4,
+            "gg": 1,
+            "cs": 3,
+            "blank": 0
+          },
+          "awayVenue": {
+            "n": 4,
+            "w": 3,
+            "d": 0,
+            "l": 1,
+            "gf": 5,
+            "ga": 2,
+            "over": 0,
+            "gg": 0,
+            "cs": 3,
+            "blank": 1
+          }
+        },
+        "h2h": [
+          {
+            "date": "2022-07-19",
+            "competition": "Club Friendly",
+            "home": "Sporting CP",
+            "away": "Roma",
+            "hg": 3,
+            "ag": 2
+          },
+          {
+            "date": "2015-08-01",
+            "competition": "Club Friendly",
+            "home": "Sporting CP",
+            "away": "Roma",
+            "hg": 2,
+            "ag": 0
+          },
+          {
+            "date": "2007-11-07",
+            "competition": "Champions League",
+            "home": "Sporting CP",
+            "away": "Roma",
+            "hg": 2,
+            "ag": 2
+          },
+          {
+            "date": "2007-10-23",
+            "competition": "Champions League",
+            "home": "Roma",
+            "away": "Sporting CP",
+            "hg": 2,
+            "ag": 1
+          }
+        ],
+        "absences": {
+          "home": "Wesley França, Pellegrini, Rensch",
+          "away": "Ioannidis, Nuno Santos"
+        },
+        "referee": "Istvan Kovacs",
+        "context": "Roma 12 UCL goals in five matches; Sporting unbeaten in three UCL away games, so not a simple home banker.",
+        "xg": {
+          "footymind": [
+            2.2,
+            1.3
+          ],
+          "footballsimulator": [
+            1.48,
+            1.31
+          ],
+          "combined": [
+            1.8686150000000001,
+            1.1855550000000001
+          ],
+          "adjustments": [
+            0.98,
+            0.98
+          ]
+        },
+        "quote_update": "*** Odds are pre-match odds and they are accurate at last update 08.12.2026 08:00. They may vary at this moment.",
+        "prices": {
+          "1xbet": {
+            "1": 1.54,
+            "2": 6.01,
+            "X": 4.99,
+            "3+": 1.39,
+            "GG": 1.48
+          },
+          "betfair": {
+            "1": 1.5,
+            "2": 5.5,
+            "X": 4.6,
+            "3+": 1.36,
+            "GG": 1.5
+          },
+          "bwin": {
+            "1": 1.52,
+            "2": 5,
+            "X": 4.6,
+            "3+": 1.38,
+            "GG": 1.5
+          },
+          "unibet": {
+            "1": 1.48,
+            "2": 6.25,
+            "X": 4.7,
+            "3+": 1.44,
+            "GG": 1.56
+          }
+        }
+      },
+      "markets": [
+        {
+          "market": "1",
+          "p": 0.5334130241265191,
+          "price_candidates": [
+            {
+              "book": "1xbet",
+              "odd": 1.54
+            },
+            {
+              "book": "bwin",
+              "odd": 1.52
+            },
+            {
+              "book": "betfair",
+              "odd": 1.5
+            },
+            {
+              "book": "unibet",
+              "odd": 1.48
+            }
+          ]
+        },
+        {
+          "market": "X",
+          "p": 0.22590789813740234,
+          "price_candidates": [
+            {
+              "book": "1xbet",
+              "odd": 4.99
+            },
+            {
+              "book": "unibet",
+              "odd": 4.7
+            },
+            {
+              "book": "betfair",
+              "odd": 4.6
+            },
+            {
+              "book": "bwin",
+              "odd": 4.6
+            }
+          ]
+        },
+        {
+          "market": "2",
+          "p": 0.24067907771608468,
+          "price_candidates": [
+            {
+              "book": "unibet",
+              "odd": 6.25
+            },
+            {
+              "book": "1xbet",
+              "odd": 6.01
+            },
+            {
+              "book": "betfair",
+              "odd": 5.5
+            },
+            {
+              "book": "bwin",
+              "odd": 5
+            }
+          ]
+        },
+        {
+          "market": "3+",
+          "p": 0.5888360596170634,
+          "price_candidates": [
+            {
+              "book": "unibet",
+              "odd": 1.44
+            },
+            {
+              "book": "1xbet",
+              "odd": 1.39
+            },
+            {
+              "book": "bwin",
+              "odd": 1.38
+            },
+            {
+              "book": "betfair",
+              "odd": 1.36
+            }
+          ]
+        },
+        {
+          "market": "GG",
+          "p": 0.5872480404245356,
+          "price_candidates": [
+            {
+              "book": "unibet",
+              "odd": 1.56
+            },
+            {
+              "book": "betfair",
+              "odd": 1.5
+            },
+            {
+              "book": "bwin",
+              "odd": 1.5
+            },
+            {
+              "book": "1xbet",
+              "odd": 1.48
+            }
+          ]
+        }
+      ],
+      "open_items": [
+        "Actual xG/xGA and shot/large chance data not comprehensively confirmed for every club; model forecast xG is not actual historical xG.",
+        "Referee rates and current official lineups not confirmed; projected lineup only.",
+        "Bookmaker prices from aggregator snapshots, not directly executable live prices."
+      ]
+    },
+    "tipsterarea:959183": {
+      "i": 4,
+      "fixture_id": "tipsterarea:959183",
+      "home": "Aston Villa",
+      "away": "Paris Saint Germain",
+      "league": "uefa.champions",
+      "start_utc": "2026-12-08T20:00:00Z",
+      "status": "partial",
+      "sources": [
+        "https://tipsterarea.com/match/aston-villa-paris-saint-germain-champions-league-group-stage-959183",
+        "https://www.uefa.com/uefachampionsleague/news/02ac-223fe667cad3-596597a381b6-1000--champions-league-predicted-line-ups-matchday-6-team-news-/",
+        "https://www.uefa.com/uefachampionsleague/news/02ac-2239f7c406c6-21d2b427ccbd-1000--champions-league-matchday-6-key-stats-and-what-to-look-o/",
+        "https://www.footymind.com/leagues/champions-league",
+        "https://thefootballsimulator.com/football-predictions/2026-12-08",
+        "https://balonario.com/en/matches/2026-12-08/"
+      ],
+      "findings": {
+        "form": {
+          "home": [
+            {
+              "date": "2026-12-05",
+              "competition": "Premier League",
+              "home": "Aston Villa",
+              "away": "Crystal Palace",
+              "hg": 3,
+              "ag": 3,
+              "venue": "home",
+              "opponent": "Crystal Palace",
+              "gf": 3,
+              "ga": 3
+            },
+            {
+              "date": "2026-12-02",
+              "competition": "Premier League",
+              "home": "Aston Villa",
+              "away": "Everton",
+              "hg": 2,
+              "ag": 1,
+              "venue": "home",
+              "opponent": "Everton",
+              "gf": 2,
+              "ga": 1
+            },
+            {
+              "date": "2026-11-28",
+              "competition": "Premier League",
+              "home": "Ipswich",
+              "away": "Aston Villa",
+              "hg": 2,
+              "ag": 2,
+              "venue": "away",
+              "opponent": "Ipswich",
+              "gf": 2,
+              "ga": 2
+            },
+            {
+              "date": "2026-11-24",
+              "competition": "ChL Group",
+              "home": "Galatasaray",
+              "away": "Aston Villa",
+              "hg": 1,
+              "ag": 0,
+              "venue": "away",
+              "opponent": "Galatasaray",
+              "gf": 0,
+              "ga": 1
+            },
+            {
+              "date": "2026-11-21",
+              "competition": "Premier League",
+              "home": "Aston Villa",
+              "away": "Sunderland",
+              "hg": 0,
+              "ag": 0,
+              "venue": "home",
+              "opponent": "Sunderland",
+              "gf": 0,
+              "ga": 0
+            }
+          ],
+          "away": [
+            {
+              "date": "2026-12-04",
+              "competition": "Ligue 1",
+              "home": "Toulouse",
+              "away": "Paris Saint Germain",
+              "hg": 0,
+              "ag": 2,
+              "venue": "away",
+              "opponent": "Toulouse",
+              "gf": 2,
+              "ga": 0
+            },
+            {
+              "date": "2026-11-28",
+              "competition": "Ligue 1",
+              "home": "Paris Saint Germain",
+              "away": "Lorient",
+              "hg": 2,
+              "ag": 0,
+              "venue": "home",
+              "opponent": "Lorient",
+              "gf": 2,
+              "ga": 0
+            },
+            {
+              "date": "2026-11-25",
+              "competition": "ChL Group",
+              "home": "Paris Saint Germain",
+              "away": "Roma",
+              "hg": 2,
+              "ag": 2,
+              "venue": "home",
+              "opponent": "Roma",
+              "gf": 2,
+              "ga": 2
+            },
+            {
+              "date": "2026-11-21",
+              "competition": "Ligue 1",
+              "home": "Nice",
+              "away": "Paris Saint Germain",
+              "hg": 2,
+              "ag": 3,
+              "venue": "away",
+              "opponent": "Nice",
+              "gf": 3,
+              "ga": 2
+            },
+            {
+              "date": "2026-11-07",
+              "competition": "Ligue 1",
+              "home": "Paris Saint Germain",
+              "away": "Troyes",
+              "hg": 1,
+              "ag": 0,
+              "venue": "home",
+              "opponent": "Troyes",
+              "gf": 1,
+              "ga": 0
+            }
+          ]
+        },
+        "venue": {
+          "home": [
+            {
+              "date": "2026-12-05",
+              "competition": "Premier League",
+              "home": "Aston Villa",
+              "away": "Crystal Palace",
+              "hg": 3,
+              "ag": 3,
+              "venue": "home",
+              "opponent": "Crystal Palace",
+              "gf": 3,
+              "ga": 3
+            },
+            {
+              "date": "2026-12-02",
+              "competition": "Premier League",
+              "home": "Aston Villa",
+              "away": "Everton",
+              "hg": 2,
+              "ag": 1,
+              "venue": "home",
+              "opponent": "Everton",
+              "gf": 2,
+              "ga": 1
+            },
+            {
+              "date": "2026-11-21",
+              "competition": "Premier League",
+              "home": "Aston Villa",
+              "away": "Sunderland",
+              "hg": 0,
+              "ag": 0,
+              "venue": "home",
+              "opponent": "Sunderland",
+              "gf": 0,
+              "ga": 0
+            },
+            {
+              "date": "2026-10-31",
+              "competition": "Premier League",
+              "home": "Aston Villa",
+              "away": "Fulham",
+              "hg": 1,
+              "ag": 1,
+              "venue": "home",
+              "opponent": "Fulham",
+              "gf": 1,
+              "ga": 1
+            },
+            {
+              "date": "2026-10-24",
+              "competition": "Premier League",
+              "home": "Aston Villa",
+              "away": "Manchester City",
+              "hg": 2,
+              "ag": 1,
+              "venue": "home",
+              "opponent": "Manchester City",
+              "gf": 2,
+              "ga": 1
+            }
+          ],
+          "away": [
+            {
+              "date": "2026-12-04",
+              "competition": "Ligue 1",
+              "home": "Toulouse",
+              "away": "Paris Saint Germain",
+              "hg": 0,
+              "ag": 2,
+              "venue": "away",
+              "opponent": "Toulouse",
+              "gf": 2,
+              "ga": 0
+            },
+            {
+              "date": "2026-11-21",
+              "competition": "Ligue 1",
+              "home": "Nice",
+              "away": "Paris Saint Germain",
+              "hg": 2,
+              "ag": 3,
+              "venue": "away",
+              "opponent": "Nice",
+              "gf": 3,
+              "ga": 2
+            },
+            {
+              "date": "2026-11-03",
+              "competition": "ChL Group",
+              "home": "Villarreal",
+              "away": "Paris Saint Germain",
+              "hg": 0,
+              "ag": 6,
+              "venue": "away",
+              "opponent": "Villarreal",
+              "gf": 6,
+              "ga": 0
+            },
+            {
+              "date": "2026-10-30",
+              "competition": "Ligue 1",
+              "home": "Le Havre",
+              "away": "Paris Saint Germain",
+              "hg": 1,
+              "ag": 5,
+              "venue": "away",
+              "opponent": "Le Havre",
+              "gf": 5,
+              "ga": 1
+            },
+            {
+              "date": "2026-10-17",
+              "competition": "Ligue 1",
+              "home": "Strasbourg",
+              "away": "Paris Saint Germain",
+              "hg": 1,
+              "ag": 3,
+              "venue": "away",
+              "opponent": "Strasbourg",
+              "gf": 3,
+              "ga": 1
+            }
+          ]
+        },
+        "summary": {
+          "home": {
+            "n": 5,
+            "w": 1,
+            "d": 3,
+            "l": 1,
+            "gf": 7,
+            "ga": 7,
+            "over": 3,
+            "gg": 3,
+            "cs": 1,
+            "blank": 2
+          },
+          "away": {
+            "n": 5,
+            "w": 4,
+            "d": 1,
+            "l": 0,
+            "gf": 10,
+            "ga": 4,
+            "over": 2,
+            "gg": 2,
+            "cs": 3,
+            "blank": 0
+          },
+          "homeVenue": {
+            "n": 5,
+            "w": 2,
+            "d": 3,
+            "l": 0,
+            "gf": 8,
+            "ga": 6,
+            "over": 3,
+            "gg": 4,
+            "cs": 1,
+            "blank": 1
+          },
+          "awayVenue": {
+            "n": 5,
+            "w": 5,
+            "d": 0,
+            "l": 0,
+            "gf": 19,
+            "ga": 4,
+            "over": 4,
+            "gg": 3,
+            "cs": 2,
+            "blank": 0
+          }
+        },
+        "h2h": [
+          {
+            "date": "2026-08-12",
+            "competition": "UEFA Super Cup",
+            "home": "Paris Saint Germain",
+            "away": "Aston Villa",
+            "hg": 2,
+            "ag": 1
+          },
+          {
+            "date": "2025-04-15",
+            "competition": "ChL Final Stage",
+            "home": "Aston Villa",
+            "away": "Paris Saint Germain",
+            "hg": 3,
+            "ag": 2
+          },
+          {
+            "date": "2025-04-09",
+            "competition": "ChL Final Stage",
+            "home": "Paris Saint Germain",
+            "away": "Aston Villa",
+            "hg": 3,
+            "ag": 1
+          }
+        ],
+        "absences": {
+          "home": "Mings, Ruggeri doubtful",
+          "away": "Doué, Fabián Ruiz, Kvaratskhelia, Longoni"
+        },
+        "referee": "Alejandro Hernández Hernández",
+        "context": "PSG strong UCL campaign, but multiple attacking absences; Villa home form mixed.",
+        "xg": {
+          "footymind": [
+            1.8,
+            2.2
+          ],
+          "footballsimulator": [
+            1.34,
+            1.54
+          ],
+          "combined": [
+            1.444,
+            1.7451
+          ],
+          "adjustments": [
+            1,
+            0.9
+          ]
+        },
+        "quote_update": "*** Odds are pre-match odds and they are accurate at last update 08.12.2026 08:00. They may vary at this moment.",
+        "prices": {
+          "1xbet": {
+            "1": 3.6,
+            "2": 2.04,
+            "X": 4.04,
+            "3+": 1.46,
+            "GG": 1.41
+          },
+          "betfair": {
+            "1": 3.4,
+            "2": 2,
+            "X": 3.9,
+            "3+": 1.44,
+            "GG": 1.5
+          },
+          "bwin": {
+            "1": 3.25,
+            "2": 1.98,
+            "X": 3.75,
+            "3+": 1.44,
+            "GG": 1.42
+          },
+          "unibet": {
+            "1": 3.7,
+            "2": 1.88,
+            "X": 4,
+            "3+": 1.44,
+            "GG": 1.42
+          }
+        }
+      },
+      "markets": [
+        {
+          "market": "1",
+          "p": 0.3198041847349814,
+          "price_candidates": [
+            {
+              "book": "unibet",
+              "odd": 3.7
+            },
+            {
+              "book": "1xbet",
+              "odd": 3.6
+            },
+            {
+              "book": "betfair",
+              "odd": 3.4
+            },
+            {
+              "book": "bwin",
+              "odd": 3.25
+            }
+          ]
+        },
+        {
+          "market": "X",
+          "p": 0.23198567982370993,
+          "price_candidates": [
+            {
+              "book": "1xbet",
+              "odd": 4.04
+            },
+            {
+              "book": "unibet",
+              "odd": 4
+            },
+            {
+              "book": "betfair",
+              "odd": 3.9
+            },
+            {
+              "book": "bwin",
+              "odd": 3.75
+            }
+          ]
+        },
+        {
+          "market": "2",
+          "p": 0.44821013543392146,
+          "price_candidates": [
+            {
+              "book": "1xbet",
+              "odd": 2.04
+            },
+            {
+              "book": "betfair",
+              "odd": 2
+            },
+            {
+              "book": "bwin",
+              "odd": 1.98
+            },
+            {
+              "book": "unibet",
+              "odd": 1.88
+            }
+          ]
+        },
+        {
+          "market": "3+",
+          "p": 0.6178167550944805,
+          "price_candidates": [
+            {
+              "book": "1xbet",
+              "odd": 1.46
+            },
+            {
+              "book": "betfair",
+              "odd": 1.44
+            },
+            {
+              "book": "bwin",
+              "odd": 1.44
+            },
+            {
+              "book": "unibet",
+              "odd": 1.44
+            }
+          ]
+        },
+        {
+          "market": "GG",
+          "p": 0.6305994764109893,
+          "price_candidates": [
+            {
+              "book": "betfair",
+              "odd": 1.5
+            },
+            {
+              "book": "bwin",
+              "odd": 1.42
+            },
+            {
+              "book": "unibet",
+              "odd": 1.42
+            },
+            {
+              "book": "1xbet",
+              "odd": 1.41
+            }
+          ]
+        }
+      ],
+      "open_items": [
+        "Actual xG/xGA and shot/large chance data not comprehensively confirmed for every club; model forecast xG is not actual historical xG.",
+        "Referee rates and current official lineups not confirmed; projected lineup only.",
+        "Bookmaker prices from aggregator snapshots, not directly executable live prices."
+      ]
+    },
+    "tipsterarea:959184": {
+      "i": 5,
+      "fixture_id": "tipsterarea:959184",
+      "home": "Barcelona",
+      "away": "Manchester City",
+      "league": "uefa.champions",
+      "start_utc": "2026-12-08T20:00:00Z",
+      "status": "partial",
+      "sources": [
+        "https://tipsterarea.com/match/barcelona-manchester-city-champions-league-group-stage-959184",
+        "https://www.uefa.com/uefachampionsleague/news/02ac-223fe667cad3-596597a381b6-1000--champions-league-predicted-line-ups-matchday-6-team-news-/",
+        "https://www.uefa.com/uefachampionsleague/news/02ac-2239f7c406c6-21d2b427ccbd-1000--champions-league-matchday-6-key-stats-and-what-to-look-o/",
+        "https://www.footymind.com/leagues/champions-league",
+        "https://thefootballsimulator.com/football-predictions/2026-12-08",
+        "https://balonario.com/en/matches/2026-12-08/"
+      ],
+      "findings": {
+        "form": {
+          "home": [
+            {
+              "date": "2026-12-05",
+              "competition": "Primera Division",
+              "home": "Barcelona",
+              "away": "Celta Vigo",
+              "hg": 4,
+              "ag": 1,
+              "venue": "home",
+              "opponent": "Celta Vigo",
+              "gf": 4,
+              "ga": 1
+            },
+            {
+              "date": "2026-12-02",
+              "competition": "Primera Division",
+              "home": "Barcelona",
+              "away": "Atletico Madrid",
+              "hg": 2,
+              "ag": 1,
+              "venue": "home",
+              "opponent": "Atletico Madrid",
+              "gf": 2,
+              "ga": 1
+            },
+            {
+              "date": "2026-11-29",
+              "competition": "Primera Division",
+              "home": "Deportivo La Coruna",
+              "away": "Barcelona",
+              "hg": 1,
+              "ag": 5,
+              "venue": "away",
+              "opponent": "Deportivo La Coruna",
+              "gf": 5,
+              "ga": 1
+            },
+            {
+              "date": "2026-11-25",
+              "competition": "ChL Group",
+              "home": "Sabah Baku",
+              "away": "Barcelona",
+              "hg": 1,
+              "ag": 4,
+              "venue": "away",
+              "opponent": "Sabah Baku",
+              "gf": 4,
+              "ga": 1
+            },
+            {
+              "date": "2026-11-22",
+              "competition": "Primera Division",
+              "home": "Barcelona",
+              "away": "Villarreal",
+              "hg": 3,
+              "ag": 2,
+              "venue": "home",
+              "opponent": "Villarreal",
+              "gf": 3,
+              "ga": 2
+            }
+          ],
+          "away": [
+            {
+              "date": "2026-12-05",
+              "competition": "Premier League",
+              "home": "Brentford",
+              "away": "Manchester City",
+              "hg": 1,
+              "ag": 1,
+              "venue": "away",
+              "opponent": "Brentford",
+              "gf": 1,
+              "ga": 1
+            },
+            {
+              "date": "2026-12-02",
+              "competition": "Premier League",
+              "home": "Manchester City",
+              "away": "Leeds",
+              "hg": 2,
+              "ag": 0,
+              "venue": "home",
+              "opponent": "Leeds",
+              "gf": 2,
+              "ga": 0
+            },
+            {
+              "date": "2026-11-29",
+              "competition": "Premier League",
+              "home": "Arsenal",
+              "away": "Manchester City",
+              "hg": 2,
+              "ag": 2,
+              "venue": "away",
+              "opponent": "Arsenal",
+              "gf": 2,
+              "ga": 2
+            },
+            {
+              "date": "2026-11-24",
+              "competition": "ChL Group",
+              "home": "Manchester City",
+              "away": "Napoli",
+              "hg": 2,
+              "ag": 2,
+              "venue": "home",
+              "opponent": "Napoli",
+              "gf": 2,
+              "ga": 2
+            },
+            {
+              "date": "2026-11-21",
+              "competition": "Premier League",
+              "home": "Manchester City",
+              "away": "Fulham",
+              "hg": 1,
+              "ag": 1,
+              "venue": "home",
+              "opponent": "Fulham",
+              "gf": 1,
+              "ga": 1
+            }
+          ]
+        },
+        "venue": {
+          "home": [
+            {
+              "date": "2026-12-05",
+              "competition": "Primera Division",
+              "home": "Barcelona",
+              "away": "Celta Vigo",
+              "hg": 4,
+              "ag": 1,
+              "venue": "home",
+              "opponent": "Celta Vigo",
+              "gf": 4,
+              "ga": 1
+            },
+            {
+              "date": "2026-12-02",
+              "competition": "Primera Division",
+              "home": "Barcelona",
+              "away": "Atletico Madrid",
+              "hg": 2,
+              "ag": 1,
+              "venue": "home",
+              "opponent": "Atletico Madrid",
+              "gf": 2,
+              "ga": 1
+            },
+            {
+              "date": "2026-11-22",
+              "competition": "Primera Division",
+              "home": "Barcelona",
+              "away": "Villarreal",
+              "hg": 3,
+              "ag": 2,
+              "venue": "home",
+              "opponent": "Villarreal",
+              "gf": 3,
+              "ga": 2
+            },
+            {
+              "date": "2026-11-03",
+              "competition": "ChL Group",
+              "home": "Barcelona",
+              "away": "Aston Villa",
+              "hg": 3,
+              "ag": 0,
+              "venue": "home",
+              "opponent": "Aston Villa",
+              "gf": 3,
+              "ga": 0
+            },
+            {
+              "date": "2026-10-31",
+              "competition": "Primera Division",
+              "home": "Barcelona",
+              "away": "Deportivo Alaves",
+              "hg": 6,
+              "ag": 1,
+              "venue": "home",
+              "opponent": "Deportivo Alaves",
+              "gf": 6,
+              "ga": 1
+            }
+          ],
+          "away": [
+            {
+              "date": "2026-12-05",
+              "competition": "Premier League",
+              "home": "Brentford",
+              "away": "Manchester City",
+              "hg": 1,
+              "ag": 1,
+              "venue": "away",
+              "opponent": "Brentford",
+              "gf": 1,
+              "ga": 1
+            },
+            {
+              "date": "2026-11-29",
+              "competition": "Premier League",
+              "home": "Arsenal",
+              "away": "Manchester City",
+              "hg": 2,
+              "ag": 2,
+              "venue": "away",
+              "opponent": "Arsenal",
+              "gf": 2,
+              "ga": 2
+            },
+            {
+              "date": "2026-11-07",
+              "competition": "Premier League",
+              "home": "Nottingham",
+              "away": "Manchester City",
+              "hg": 3,
+              "ag": 1,
+              "venue": "away",
+              "opponent": "Nottingham",
+              "gf": 1,
+              "ga": 3
+            },
+            {
+              "date": "2026-11-04",
+              "competition": "ChL Group",
+              "home": "RB Leipzig",
+              "away": "Manchester City",
+              "hg": 2,
+              "ag": 3,
+              "venue": "away",
+              "opponent": "RB Leipzig",
+              "gf": 3,
+              "ga": 2
+            },
+            {
+              "date": "2026-10-24",
+              "competition": "Premier League",
+              "home": "Aston Villa",
+              "away": "Manchester City",
+              "hg": 2,
+              "ag": 1,
+              "venue": "away",
+              "opponent": "Aston Villa",
+              "gf": 1,
+              "ga": 2
+            }
+          ]
+        },
+        "summary": {
+          "home": {
+            "n": 5,
+            "w": 5,
+            "d": 0,
+            "l": 0,
+            "gf": 18,
+            "ga": 6,
+            "over": 5,
+            "gg": 5,
+            "cs": 0,
+            "blank": 0
+          },
+          "away": {
+            "n": 5,
+            "w": 1,
+            "d": 4,
+            "l": 0,
+            "gf": 8,
+            "ga": 6,
+            "over": 2,
+            "gg": 4,
+            "cs": 1,
+            "blank": 0
+          },
+          "homeVenue": {
+            "n": 5,
+            "w": 5,
+            "d": 0,
+            "l": 0,
+            "gf": 18,
+            "ga": 5,
+            "over": 5,
+            "gg": 4,
+            "cs": 1,
+            "blank": 0
+          },
+          "awayVenue": {
+            "n": 5,
+            "w": 1,
+            "d": 2,
+            "l": 2,
+            "gf": 8,
+            "ga": 10,
+            "over": 4,
+            "gg": 5,
+            "cs": 0,
+            "blank": 0
+          }
+        },
+        "h2h": [
+          {
+            "date": "2024-07-31",
+            "competition": "Club Friendly",
+            "home": "Manchester City",
+            "away": "Barcelona",
+            "hg": 2,
+            "ag": 2
+          },
+          {
+            "date": "2022-08-24",
+            "competition": "Club Friendly",
+            "home": "Barcelona",
+            "away": "Manchester City",
+            "hg": 3,
+            "ag": 3
+          },
+          {
+            "date": "2016-11-01",
+            "competition": "ChL Group C",
+            "home": "Manchester City",
+            "away": "Barcelona",
+            "hg": 3,
+            "ag": 1
+          },
+          {
+            "date": "2016-10-19",
+            "competition": "ChL Group C",
+            "home": "Barcelona",
+            "away": "Manchester City",
+            "hg": 4,
+            "ag": 0
+          },
+          {
+            "date": "2015-03-18",
+            "competition": "ChL Group of 16",
+            "home": "Barcelona",
+            "away": "Manchester City",
+            "hg": 1,
+            "ag": 0
+          }
+        ],
+        "absences": {
+          "home": "De Jong, Espart, Pedri, Yamal; João Cancelo, Christensen doubtful",
+          "away": "Cherki, Kovačić doubtful"
+        },
+        "referee": "Clément Turpin",
+        "context": "Barcelona strong league and European home form, City recent draws and missing Barcelona creators lower confidence in goals.",
+        "xg": {
+          "footymind": [
+            3,
+            1.6
+          ],
+          "footballsimulator": [
+            1.8,
+            1.2
+          ],
+          "combined": [
+            2.2139999999999995,
+            1.385
+          ],
+          "adjustments": [
+            0.9,
+            1
+          ]
+        },
+        "quote_update": "*** Odds are pre-match odds and they are accurate at last update 08.12.2026 08:00. They may vary at this moment.",
+        "prices": {
+          "1xbet": {
+            "1": 2.02,
+            "2": 3.4,
+            "X": 4.42,
+            "3+": 1.3,
+            "GG": 1.29
+          },
+          "betfair": {
+            "1": 1.95,
+            "2": 3.3,
+            "X": 4.4,
+            "3+": 1.25,
+            "GG": 1.3
+          },
+          "bwin": {
+            "1": 1.93,
+            "2": 3.25,
+            "X": 4,
+            "3+": 1.28,
+            "GG": 1.29
+          },
+          "unibet": {
+            "1": 1.97,
+            "2": 3.2,
+            "X": 4.25,
+            "3+": 1.28,
+            "GG": 1.29
+          }
+        }
+      },
+      "markets": [
+        {
+          "market": "1",
+          "p": 0.5628655671355395,
+          "price_candidates": [
+            {
+              "book": "1xbet",
+              "odd": 2.02
+            },
+            {
+              "book": "unibet",
+              "odd": 1.97
+            },
+            {
+              "book": "betfair",
+              "odd": 1.95
+            },
+            {
+              "book": "bwin",
+              "odd": 1.93
+            }
+          ]
+        },
+        {
+          "market": "X",
+          "p": 0.20217924182736038,
+          "price_candidates": [
+            {
+              "book": "1xbet",
+              "odd": 4.42
+            },
+            {
+              "book": "betfair",
+              "odd": 4.4
+            },
+            {
+              "book": "unibet",
+              "odd": 4.25
+            },
+            {
+              "book": "bwin",
+              "odd": 4
+            }
+          ]
+        },
+        {
+          "market": "2",
+          "p": 0.23495519077868904,
+          "price_candidates": [
+            {
+              "book": "1xbet",
+              "odd": 3.4
+            },
+            {
+              "book": "betfair",
+              "odd": 3.3
+            },
+            {
+              "book": "bwin",
+              "odd": 3.25
+            },
+            {
+              "book": "unibet",
+              "odd": 3.2
+            }
+          ]
+        },
+        {
+          "market": "3+",
+          "p": 0.6970760579566955,
+          "price_candidates": [
+            {
+              "book": "1xbet",
+              "odd": 1.3
+            },
+            {
+              "book": "bwin",
+              "odd": 1.28
+            },
+            {
+              "book": "unibet",
+              "odd": 1.28
+            },
+            {
+              "book": "betfair",
+              "odd": 1.25
+            }
+          ]
+        },
+        {
+          "market": "GG",
+          "p": 0.6677645374930424,
+          "price_candidates": [
+            {
+              "book": "betfair",
+              "odd": 1.3
+            },
+            {
+              "book": "1xbet",
+              "odd": 1.29
+            },
+            {
+              "book": "bwin",
+              "odd": 1.29
+            },
+            {
+              "book": "unibet",
+              "odd": 1.29
+            }
+          ]
+        }
+      ],
+      "open_items": [
+        "Actual xG/xGA and shot/large chance data not comprehensively confirmed for every club; model forecast xG is not actual historical xG.",
+        "Referee rates and current official lineups not confirmed; projected lineup only.",
+        "Bookmaker prices from aggregator snapshots, not directly executable live prices."
+      ]
+    },
+    "tipsterarea:959185": {
+      "i": 6,
+      "fixture_id": "tipsterarea:959185",
+      "home": "Bayern Munchen",
+      "away": "Slavia Prague",
+      "league": "uefa.champions",
+      "start_utc": "2026-12-08T20:00:00Z",
+      "status": "partial",
+      "sources": [
+        "https://tipsterarea.com/match/bayern-munchen-slavia-prague-champions-league-group-stage-959185",
+        "https://www.uefa.com/uefachampionsleague/news/02ac-223fe667cad3-596597a381b6-1000--champions-league-predicted-line-ups-matchday-6-team-news-/",
+        "https://www.uefa.com/uefachampionsleague/news/02ac-2239f7c406c6-21d2b427ccbd-1000--champions-league-matchday-6-key-stats-and-what-to-look-o/",
+        "https://www.footymind.com/leagues/champions-league",
+        "https://thefootballsimulator.com/football-predictions/2026-12-08",
+        "https://balonario.com/en/matches/2026-12-08/"
+      ],
+      "findings": {
+        "form": {
+          "home": [
+            {
+              "date": "2026-12-04",
+              "competition": "Bundesliga",
+              "home": "Bayern Munchen",
+              "away": "Paderborn",
+              "hg": 1,
+              "ag": 0,
+              "venue": "home",
+              "opponent": "Paderborn",
+              "gf": 1,
+              "ga": 0
+            },
+            {
+              "date": "2026-12-01",
+              "competition": "Cup Germany",
+              "home": "Bayern Munchen",
+              "away": "Hertha Berlin",
+              "hg": 6,
+              "ag": 1,
+              "venue": "home",
+              "opponent": "Hertha Berlin",
+              "gf": 6,
+              "ga": 1
+            },
+            {
+              "date": "2026-11-28",
+              "competition": "Bundesliga",
+              "home": "Hamburger",
+              "away": "Bayern Munchen",
+              "hg": 0,
+              "ag": 0,
+              "venue": "away",
+              "opponent": "Hamburger",
+              "gf": 0,
+              "ga": 0
+            },
+            {
+              "date": "2026-11-25",
+              "competition": "ChL Group",
+              "home": "Lille",
+              "away": "Bayern Munchen",
+              "hg": 2,
+              "ag": 1,
+              "venue": "away",
+              "opponent": "Lille",
+              "gf": 1,
+              "ga": 2
+            },
+            {
+              "date": "2026-11-20",
+              "competition": "Bundesliga",
+              "home": "Bayern Munchen",
+              "away": "FC Koln",
+              "hg": 1,
+              "ag": 1,
+              "venue": "home",
+              "opponent": "FC Koln",
+              "gf": 1,
+              "ga": 1
+            }
+          ],
+          "away": [
+            {
+              "date": "2026-12-04",
+              "competition": "1. Liga",
+              "home": "FK Pardubice",
+              "away": "Slavia Prague",
+              "hg": 0,
+              "ag": 1,
+              "venue": "away",
+              "opponent": "FK Pardubice",
+              "gf": 1,
+              "ga": 0
+            },
+            {
+              "date": "2026-11-29",
+              "competition": "1. Liga",
+              "home": "Slavia Prague",
+              "away": "Banik Ostrava",
+              "hg": 3,
+              "ag": 2,
+              "venue": "home",
+              "opponent": "Banik Ostrava",
+              "gf": 3,
+              "ga": 2
+            },
+            {
+              "date": "2026-11-25",
+              "competition": "ChL Group",
+              "home": "Slavia Prague",
+              "away": "Villarreal",
+              "hg": 0,
+              "ag": 1,
+              "venue": "home",
+              "opponent": "Villarreal",
+              "gf": 0,
+              "ga": 1
+            },
+            {
+              "date": "2026-11-21",
+              "competition": "1. Liga",
+              "home": "Sigma Olomouc",
+              "away": "Slavia Prague",
+              "hg": 0,
+              "ag": 2,
+              "venue": "away",
+              "opponent": "Sigma Olomouc",
+              "gf": 2,
+              "ga": 0
+            },
+            {
+              "date": "2026-11-08",
+              "competition": "1. Liga",
+              "home": "Slavia Prague",
+              "away": "Artis Brno",
+              "hg": 4,
+              "ag": 1,
+              "venue": "home",
+              "opponent": "Artis Brno",
+              "gf": 4,
+              "ga": 1
+            }
+          ]
+        },
+        "venue": {
+          "home": [
+            {
+              "date": "2026-12-04",
+              "competition": "Bundesliga",
+              "home": "Bayern Munchen",
+              "away": "Paderborn",
+              "hg": 1,
+              "ag": 0,
+              "venue": "home",
+              "opponent": "Paderborn",
+              "gf": 1,
+              "ga": 0
+            },
+            {
+              "date": "2026-12-01",
+              "competition": "Cup Germany",
+              "home": "Bayern Munchen",
+              "away": "Hertha Berlin",
+              "hg": 6,
+              "ag": 1,
+              "venue": "home",
+              "opponent": "Hertha Berlin",
+              "gf": 6,
+              "ga": 1
+            },
+            {
+              "date": "2026-11-20",
+              "competition": "Bundesliga",
+              "home": "Bayern Munchen",
+              "away": "FC Koln",
+              "hg": 1,
+              "ag": 1,
+              "venue": "home",
+              "opponent": "FC Koln",
+              "gf": 1,
+              "ga": 1
+            },
+            {
+              "date": "2026-10-31",
+              "competition": "Bundesliga",
+              "home": "Bayern Munchen",
+              "away": "Borussia Dortmund",
+              "hg": 2,
+              "ag": 2,
+              "venue": "home",
+              "opponent": "Borussia Dortmund",
+              "gf": 2,
+              "ga": 2
+            },
+            {
+              "date": "2026-10-28",
+              "competition": "Cup Germany",
+              "home": "Bayern Munchen",
+              "away": "Magdeburg",
+              "hg": 6,
+              "ag": 1,
+              "venue": "home",
+              "opponent": "Magdeburg",
+              "gf": 6,
+              "ga": 1
+            }
+          ],
+          "away": [
+            {
+              "date": "2026-12-04",
+              "competition": "1. Liga",
+              "home": "FK Pardubice",
+              "away": "Slavia Prague",
+              "hg": 0,
+              "ag": 1,
+              "venue": "away",
+              "opponent": "FK Pardubice",
+              "gf": 1,
+              "ga": 0
+            },
+            {
+              "date": "2026-11-21",
+              "competition": "1. Liga",
+              "home": "Sigma Olomouc",
+              "away": "Slavia Prague",
+              "hg": 0,
+              "ag": 2,
+              "venue": "away",
+              "opponent": "Sigma Olomouc",
+              "gf": 2,
+              "ga": 0
+            },
+            {
+              "date": "2026-10-31",
+              "competition": "1. Liga",
+              "home": "Jablonec",
+              "away": "Slavia Prague",
+              "hg": 0,
+              "ag": 5,
+              "venue": "away",
+              "opponent": "Jablonec",
+              "gf": 5,
+              "ga": 0
+            },
+            {
+              "date": "2026-10-20",
+              "competition": "ChL Group",
+              "home": "Fenerbahce",
+              "away": "Slavia Prague",
+              "hg": 2,
+              "ag": 2,
+              "venue": "away",
+              "opponent": "Fenerbahce",
+              "gf": 2,
+              "ga": 2
+            }
+          ]
+        },
+        "summary": {
+          "home": {
+            "n": 5,
+            "w": 2,
+            "d": 2,
+            "l": 1,
+            "gf": 9,
+            "ga": 4,
+            "over": 2,
+            "gg": 3,
+            "cs": 2,
+            "blank": 1
+          },
+          "away": {
+            "n": 5,
+            "w": 4,
+            "d": 0,
+            "l": 1,
+            "gf": 10,
+            "ga": 4,
+            "over": 2,
+            "gg": 2,
+            "cs": 2,
+            "blank": 1
+          },
+          "homeVenue": {
+            "n": 5,
+            "w": 3,
+            "d": 2,
+            "l": 0,
+            "gf": 16,
+            "ga": 5,
+            "over": 3,
+            "gg": 4,
+            "cs": 1,
+            "blank": 0
+          },
+          "awayVenue": {
+            "n": 4,
+            "w": 3,
+            "d": 1,
+            "l": 0,
+            "gf": 10,
+            "ga": 2,
+            "over": 2,
+            "gg": 1,
+            "cs": 3,
+            "blank": 0
+          }
+        },
+        "h2h": [],
+        "absences": {
+          "home": "Gnabry, Laimer, Kane, Musiala, Neuer, Saibari; Upamecano, Urbig doubtful",
+          "away": "Chaloupek, Diakité, Moses, Ouanda, Provod, Šturm"
+        },
+        "referee": "Goga Kikacheishvili",
+        "context": "Bayern unbeaten in 40 UCL league/group home games; Slavia winless in 12 away; Kane/Musiala/Neuer out.",
+        "xg": {
+          "footymind": [
+            2.9,
+            1
+          ],
+          "footballsimulator": [
+            2.91,
+            0.71
+          ],
+          "combined": [
+            2.2554,
+            1.10313
+          ],
+          "adjustments": [
+            0.9,
+            1.03
+          ]
+        },
+        "quote_update": "*** Odds are pre-match odds and they are accurate at last update 08.12.2026 08:00. They may vary at this moment.",
+        "prices": {
+          "1xbet": {
+            "1": 1.21,
+            "2": 14.2,
+            "X": 8.5,
+            "3+": 1.21,
+            "GG": 1.58
+          },
+          "betfair": {
+            "1": 1.18,
+            "2": 14,
+            "X": 7.5,
+            "3+": 1.18,
+            "GG": 1.62
+          },
+          "bwin": {
+            "1": 1.22,
+            "2": 9.25,
+            "X": 7.5,
+            "3+": 1.22,
+            "GG": 1.58
+          },
+          "unibet": {
+            "1": 1.16,
+            "2": 14,
+            "X": 8.5,
+            "3+": 1.24,
+            "GG": 1.7
+          }
+        }
+      },
+      "markets": [
+        {
+          "market": "1",
+          "p": 0.633310771585956,
+          "price_candidates": [
+            {
+              "book": "bwin",
+              "odd": 1.22
+            },
+            {
+              "book": "1xbet",
+              "odd": 1.21
+            },
+            {
+              "book": "betfair",
+              "odd": 1.18
+            },
+            {
+              "book": "unibet",
+              "odd": 1.16
+            }
+          ]
+        },
+        {
+          "market": "X",
+          "p": 0.19261095776867743,
+          "price_candidates": [
+            {
+              "book": "1xbet",
+              "odd": 8.5
+            },
+            {
+              "book": "unibet",
+              "odd": 8.5
+            },
+            {
+              "book": "betfair",
+              "odd": 7.5
+            },
+            {
+              "book": "bwin",
+              "odd": 7.5
+            }
+          ]
+        },
+        {
+          "market": "2",
+          "p": 0.17407827030502393,
+          "price_candidates": [
+            {
+              "book": "1xbet",
+              "odd": 14.2
+            },
+            {
+              "book": "betfair",
+              "odd": 14
+            },
+            {
+              "book": "unibet",
+              "odd": 14
+            },
+            {
+              "book": "bwin",
+              "odd": 9.25
+            }
+          ]
+        },
+        {
+          "market": "3+",
+          "p": 0.6521923670460009,
+          "price_candidates": [
+            {
+              "book": "unibet",
+              "odd": 1.24
+            },
+            {
+              "book": "bwin",
+              "odd": 1.22
+            },
+            {
+              "book": "1xbet",
+              "odd": 1.21
+            },
+            {
+              "book": "betfair",
+              "odd": 1.18
+            }
+          ]
+        },
+        {
+          "market": "GG",
+          "p": 0.5981239283299443,
+          "price_candidates": [
+            {
+              "book": "unibet",
+              "odd": 1.7
+            },
+            {
+              "book": "betfair",
+              "odd": 1.62
+            },
+            {
+              "book": "1xbet",
+              "odd": 1.58
+            },
+            {
+              "book": "bwin",
+              "odd": 1.58
+            }
+          ]
+        }
+      ],
+      "open_items": [
+        "Actual xG/xGA and shot/large chance data not comprehensively confirmed for every club; model forecast xG is not actual historical xG.",
+        "Referee rates and current official lineups not confirmed; projected lineup only.",
+        "Bookmaker prices from aggregator snapshots, not directly executable live prices."
+      ]
+    },
+    "tipsterarea:959186": {
+      "i": 7,
+      "fixture_id": "tipsterarea:959186",
+      "home": "Manchester United",
+      "away": "RB Leipzig",
+      "league": "uefa.champions",
+      "start_utc": "2026-12-08T20:00:00Z",
+      "status": "partial",
+      "sources": [
+        "https://tipsterarea.com/match/manchester-united-rb-leipzig-champions-league-group-stage-959186",
+        "https://www.uefa.com/uefachampionsleague/news/02ac-223fe667cad3-596597a381b6-1000--champions-league-predicted-line-ups-matchday-6-team-news-/",
+        "https://www.uefa.com/uefachampionsleague/news/02ac-2239f7c406c6-21d2b427ccbd-1000--champions-league-matchday-6-key-stats-and-what-to-look-o/",
+        "https://www.footymind.com/leagues/champions-league",
+        "https://thefootballsimulator.com/football-predictions/2026-12-08",
+        "https://balonario.com/en/matches/2026-12-08/"
+      ],
+      "findings": {
+        "form": {
+          "home": [
+            {
+              "date": "2026-12-05",
+              "competition": "Premier League",
+              "home": "Manchester United",
+              "away": "Coventry",
+              "hg": 3,
+              "ag": 1,
+              "venue": "home",
+              "opponent": "Coventry",
+              "gf": 3,
+              "ga": 1
+            },
+            {
+              "date": "2026-12-02",
+              "competition": "Premier League",
+              "home": "Newcastle",
+              "away": "Manchester United",
+              "hg": 2,
+              "ag": 1,
+              "venue": "away",
+              "opponent": "Newcastle",
+              "gf": 1,
+              "ga": 2
+            },
+            {
+              "date": "2026-11-28",
+              "competition": "Premier League",
+              "home": "Manchester United",
+              "away": "Brentford",
+              "hg": 0,
+              "ag": 4,
+              "venue": "home",
+              "opponent": "Brentford",
+              "gf": 0,
+              "ga": 4
+            },
+            {
+              "date": "2026-11-25",
+              "competition": "ChL Group",
+              "home": "Sporting CP",
+              "away": "Manchester United",
+              "hg": 2,
+              "ag": 2,
+              "venue": "away",
+              "opponent": "Sporting CP",
+              "gf": 2,
+              "ga": 2
+            },
+            {
+              "date": "2026-11-22",
+              "competition": "Premier League",
+              "home": "Liverpool",
+              "away": "Manchester United",
+              "hg": 4,
+              "ag": 0,
+              "venue": "away",
+              "opponent": "Liverpool",
+              "gf": 0,
+              "ga": 4
+            }
+          ],
+          "away": [
+            {
+              "date": "2026-12-05",
+              "competition": "Bundesliga",
+              "home": "RB Leipzig",
+              "away": "Mainz",
+              "hg": 1,
+              "ag": 3,
+              "venue": "home",
+              "opponent": "Mainz",
+              "gf": 1,
+              "ga": 3
+            },
+            {
+              "date": "2026-12-02",
+              "competition": "Cup Germany",
+              "home": "Bayer Leverkusen",
+              "away": "RB Leipzig",
+              "hg": 3,
+              "ag": 3,
+              "venue": "away",
+              "opponent": "Bayer Leverkusen",
+              "gf": 3,
+              "ga": 3
+            },
+            {
+              "date": "2026-11-29",
+              "competition": "Bundesliga",
+              "home": "Freiburg",
+              "away": "RB Leipzig",
+              "hg": 2,
+              "ag": 2,
+              "venue": "away",
+              "opponent": "Freiburg",
+              "gf": 2,
+              "ga": 2
+            },
+            {
+              "date": "2026-11-24",
+              "competition": "ChL Group",
+              "home": "RB Leipzig",
+              "away": "Lens",
+              "hg": 3,
+              "ag": 1,
+              "venue": "home",
+              "opponent": "Lens",
+              "gf": 3,
+              "ga": 1
+            },
+            {
+              "date": "2026-11-21",
+              "competition": "Bundesliga",
+              "home": "Union Berlin",
+              "away": "RB Leipzig",
+              "hg": 1,
+              "ag": 5,
+              "venue": "away",
+              "opponent": "Union Berlin",
+              "gf": 5,
+              "ga": 1
+            }
+          ]
+        },
+        "venue": {
+          "home": [
+            {
+              "date": "2026-12-05",
+              "competition": "Premier League",
+              "home": "Manchester United",
+              "away": "Coventry",
+              "hg": 3,
+              "ag": 1,
+              "venue": "home",
+              "opponent": "Coventry",
+              "gf": 3,
+              "ga": 1
+            },
+            {
+              "date": "2026-11-28",
+              "competition": "Premier League",
+              "home": "Manchester United",
+              "away": "Brentford",
+              "hg": 0,
+              "ag": 4,
+              "venue": "home",
+              "opponent": "Brentford",
+              "gf": 0,
+              "ga": 4
+            },
+            {
+              "date": "2026-11-08",
+              "competition": "Premier League",
+              "home": "Manchester United",
+              "away": "Aston Villa",
+              "hg": 4,
+              "ag": 4,
+              "venue": "home",
+              "opponent": "Aston Villa",
+              "gf": 4,
+              "ga": 4
+            },
+            {
+              "date": "2026-11-03",
+              "competition": "ChL Group",
+              "home": "Manchester United",
+              "away": "Roma",
+              "hg": 3,
+              "ag": 2,
+              "venue": "home",
+              "opponent": "Roma",
+              "gf": 3,
+              "ga": 2
+            },
+            {
+              "date": "2026-10-25",
+              "competition": "Premier League",
+              "home": "Manchester United",
+              "away": "Bournemouth",
+              "hg": 0,
+              "ag": 3,
+              "venue": "home",
+              "opponent": "Bournemouth",
+              "gf": 0,
+              "ga": 3
+            }
+          ],
+          "away": [
+            {
+              "date": "2026-12-02",
+              "competition": "Cup Germany",
+              "home": "Bayer Leverkusen",
+              "away": "RB Leipzig",
+              "hg": 3,
+              "ag": 3,
+              "venue": "away",
+              "opponent": "Bayer Leverkusen",
+              "gf": 3,
+              "ga": 3
+            },
+            {
+              "date": "2026-11-29",
+              "competition": "Bundesliga",
+              "home": "Freiburg",
+              "away": "RB Leipzig",
+              "hg": 2,
+              "ag": 2,
+              "venue": "away",
+              "opponent": "Freiburg",
+              "gf": 2,
+              "ga": 2
+            },
+            {
+              "date": "2026-11-21",
+              "competition": "Bundesliga",
+              "home": "Union Berlin",
+              "away": "RB Leipzig",
+              "hg": 1,
+              "ag": 5,
+              "venue": "away",
+              "opponent": "Union Berlin",
+              "gf": 5,
+              "ga": 1
+            },
+            {
+              "date": "2026-10-31",
+              "competition": "Bundesliga",
+              "home": "Schalke 04",
+              "away": "RB Leipzig",
+              "hg": 0,
+              "ag": 2,
+              "venue": "away",
+              "opponent": "Schalke 04",
+              "gf": 2,
+              "ga": 0
+            },
+            {
+              "date": "2026-10-27",
+              "competition": "Cup Germany",
+              "home": "Rot-Weiss Essen",
+              "away": "RB Leipzig",
+              "hg": 1,
+              "ag": 2,
+              "venue": "away",
+              "opponent": "Rot-Weiss Essen",
+              "gf": 2,
+              "ga": 1
+            }
+          ]
+        },
+        "summary": {
+          "home": {
+            "n": 5,
+            "w": 1,
+            "d": 1,
+            "l": 3,
+            "gf": 6,
+            "ga": 13,
+            "over": 5,
+            "gg": 3,
+            "cs": 0,
+            "blank": 2
+          },
+          "away": {
+            "n": 5,
+            "w": 2,
+            "d": 2,
+            "l": 1,
+            "gf": 14,
+            "ga": 10,
+            "over": 5,
+            "gg": 5,
+            "cs": 0,
+            "blank": 0
+          },
+          "homeVenue": {
+            "n": 5,
+            "w": 2,
+            "d": 1,
+            "l": 2,
+            "gf": 10,
+            "ga": 14,
+            "over": 5,
+            "gg": 3,
+            "cs": 0,
+            "blank": 2
+          },
+          "awayVenue": {
+            "n": 5,
+            "w": 3,
+            "d": 2,
+            "l": 0,
+            "gf": 14,
+            "ga": 7,
+            "over": 4,
+            "gg": 4,
+            "cs": 1,
+            "blank": 0
+          }
+        },
+        "h2h": [
+          {
+            "date": "2020-12-08",
+            "competition": "ChL Group H",
+            "home": "RB Leipzig",
+            "away": "Manchester United",
+            "hg": 3,
+            "ag": 2
+          },
+          {
+            "date": "2020-10-28",
+            "competition": "ChL Group H",
+            "home": "Manchester United",
+            "away": "RB Leipzig",
+            "hg": 5,
+            "ag": 0
+          }
+        ],
+        "absences": {
+          "home": "Baleba, Martínez, Šeško, Tielemans suspended, Ugarte, Yoro; Mainoo, Maguire, Rashford, Shaw doubtful",
+          "away": "Estève, Ouédraogo, Seiwald"
+        },
+        "referee": "Davide Massa",
+        "context": "Both sides recent high goal totals; United defensive and midfield absences vs Leipzig attack; two old H2H not given high weight.",
+        "xg": {
+          "footymind": [
+            2.4,
+            1.4
+          ],
+          "footballsimulator": [
+            1.72,
+            1.13
+          ],
+          "combined": [
+            1.8788899999999997,
+            1.81313
+          ],
+          "adjustments": [
+            0.97,
+            1.06
+          ]
+        },
+        "quote_update": "\\*\\** Odds are pre-match odds and they are accurate at last update 08.12.2026 04:02. They may vary at this moment.",
+        "prices": {
+          "1xbet": {
+            "1": 2.02,
+            "2": 3.43,
+            "X": 4.36,
+            "3+": 1.31
+          },
+          "betano": {
+            "1": 2.05,
+            "2": 3.25,
+            "X": 4.35,
+            "3+": 1.34
+          }
+        }
+      },
+      "markets": [
+        {
+          "market": "1",
+          "p": 0.40505980272317005,
+          "price_candidates": [
+            {
+              "book": "betano",
+              "odd": 2.05
+            },
+            {
+              "book": "1xbet",
+              "odd": 2.02
+            }
+          ]
+        },
+        {
+          "market": "X",
+          "p": 0.2161992360670478,
+          "price_candidates": [
+            {
+              "book": "1xbet",
+              "odd": 4.36
+            },
+            {
+              "book": "betano",
+              "odd": 4.35
+            }
+          ]
+        },
+        {
+          "market": "2",
+          "p": 0.37874096117545575,
+          "price_candidates": [
+            {
+              "book": "1xbet",
+              "odd": 3.43
+            },
+            {
+              "book": "betano",
+              "odd": 3.25
+            }
+          ]
+        },
+        {
+          "market": "3+",
+          "p": 0.7132139345299321,
+          "price_candidates": [
+            {
+              "book": "betano",
+              "odd": 1.34
+            },
+            {
+              "book": "1xbet",
+              "odd": 1.31
+            }
+          ]
+        },
+        {
+          "market": "GG",
+          "p": 0.7090193345003034,
+          "price_candidates": []
+        }
+      ],
+      "open_items": [
+        "Actual xG/xGA and shot/large chance data not comprehensively confirmed for every club; model forecast xG is not actual historical xG.",
+        "Referee rates and current official lineups not confirmed; projected lineup only.",
+        "Bookmaker prices from aggregator snapshots, not directly executable live prices."
+      ]
+    },
+    "tipsterarea:959187": {
+      "i": 8,
+      "fixture_id": "tipsterarea:959187",
+      "home": "Napoli",
+      "away": "Club Brugge",
+      "league": "uefa.champions",
+      "start_utc": "2026-12-08T20:00:00Z",
+      "status": "partial",
+      "sources": [
+        "https://tipsterarea.com/match/napoli-club-brugge-champions-league-group-stage-959187",
+        "https://www.uefa.com/uefachampionsleague/news/02ac-223fe667cad3-596597a381b6-1000--champions-league-predicted-line-ups-matchday-6-team-news-/",
+        "https://www.uefa.com/uefachampionsleague/news/02ac-2239f7c406c6-21d2b427ccbd-1000--champions-league-matchday-6-key-stats-and-what-to-look-o/",
+        "https://www.footymind.com/leagues/champions-league",
+        "https://thefootballsimulator.com/football-predictions/2026-12-08",
+        "https://balonario.com/en/matches/2026-12-08/"
+      ],
+      "findings": {
+        "form": {
+          "home": [
+            {
+              "date": "2026-12-05",
+              "competition": "Serie A",
+              "home": "Napoli",
+              "away": "Lecce",
+              "hg": 0,
+              "ag": 1,
+              "venue": "home",
+              "opponent": "Lecce",
+              "gf": 0,
+              "ga": 1
+            },
+            {
+              "date": "2026-11-29",
+              "competition": "Serie A",
+              "home": "Sassuolo",
+              "away": "Napoli",
+              "hg": 0,
+              "ag": 0,
+              "venue": "away",
+              "opponent": "Sassuolo",
+              "gf": 0,
+              "ga": 0
+            },
+            {
+              "date": "2026-11-24",
+              "competition": "ChL Group",
+              "home": "Manchester City",
+              "away": "Napoli",
+              "hg": 2,
+              "ag": 2,
+              "venue": "away",
+              "opponent": "Manchester City",
+              "gf": 2,
+              "ga": 2
+            },
+            {
+              "date": "2026-11-21",
+              "competition": "Serie A",
+              "home": "Napoli",
+              "away": "Torino",
+              "hg": 1,
+              "ag": 0,
+              "venue": "home",
+              "opponent": "Torino",
+              "gf": 1,
+              "ga": 0
+            },
+            {
+              "date": "2026-11-08",
+              "competition": "Serie A",
+              "home": "Napoli",
+              "away": "Lazio",
+              "hg": 1,
+              "ag": 1,
+              "venue": "home",
+              "opponent": "Lazio",
+              "gf": 1,
+              "ga": 1
+            }
+          ],
+          "away": [
+            {
+              "date": "2026-12-04",
+              "competition": "Belgian Cup",
+              "home": "Club Brugge",
+              "away": "SK Beveren",
+              "hg": 1,
+              "ag": 2,
+              "venue": "home",
+              "opponent": "SK Beveren",
+              "gf": 1,
+              "ga": 2
+            },
+            {
+              "date": "2026-11-29",
+              "competition": "Pro League",
+              "home": "Standard Liege",
+              "away": "Club Brugge",
+              "hg": 3,
+              "ag": 1,
+              "venue": "away",
+              "opponent": "Standard Liege",
+              "gf": 1,
+              "ga": 3
+            },
+            {
+              "date": "2026-11-25",
+              "competition": "ChL Group",
+              "home": "Club Brugge",
+              "away": "Liverpool",
+              "hg": 0,
+              "ag": 3,
+              "venue": "home",
+              "opponent": "Liverpool",
+              "gf": 0,
+              "ga": 3
+            },
+            {
+              "date": "2026-11-21",
+              "competition": "Pro League",
+              "home": "Mechelen",
+              "away": "Club Brugge",
+              "hg": 1,
+              "ag": 5,
+              "venue": "away",
+              "opponent": "Mechelen",
+              "gf": 5,
+              "ga": 1
+            },
+            {
+              "date": "2026-11-08",
+              "competition": "Pro League",
+              "home": "Club Brugge",
+              "away": "Anderlecht",
+              "hg": 1,
+              "ag": 1,
+              "venue": "home",
+              "opponent": "Anderlecht",
+              "gf": 1,
+              "ga": 1
+            }
+          ]
+        },
+        "venue": {
+          "home": [
+            {
+              "date": "2026-12-05",
+              "competition": "Serie A",
+              "home": "Napoli",
+              "away": "Lecce",
+              "hg": 0,
+              "ag": 1,
+              "venue": "home",
+              "opponent": "Lecce",
+              "gf": 0,
+              "ga": 1
+            },
+            {
+              "date": "2026-11-21",
+              "competition": "Serie A",
+              "home": "Napoli",
+              "away": "Torino",
+              "hg": 1,
+              "ag": 0,
+              "venue": "home",
+              "opponent": "Torino",
+              "gf": 1,
+              "ga": 0
+            },
+            {
+              "date": "2026-11-08",
+              "competition": "Serie A",
+              "home": "Napoli",
+              "away": "Lazio",
+              "hg": 1,
+              "ag": 1,
+              "venue": "home",
+              "opponent": "Lazio",
+              "gf": 1,
+              "ga": 1
+            },
+            {
+              "date": "2026-10-24",
+              "competition": "Serie A",
+              "home": "Napoli",
+              "away": "Roma",
+              "hg": 3,
+              "ag": 3,
+              "venue": "home",
+              "opponent": "Roma",
+              "gf": 3,
+              "ga": 3
+            },
+            {
+              "date": "2026-10-20",
+              "competition": "ChL Group",
+              "home": "Napoli",
+              "away": "Bodo Glimt",
+              "hg": 4,
+              "ag": 3,
+              "venue": "home",
+              "opponent": "Bodo Glimt",
+              "gf": 4,
+              "ga": 3
+            }
+          ],
+          "away": [
+            {
+              "date": "2026-11-29",
+              "competition": "Pro League",
+              "home": "Standard Liege",
+              "away": "Club Brugge",
+              "hg": 3,
+              "ag": 1,
+              "venue": "away",
+              "opponent": "Standard Liege",
+              "gf": 1,
+              "ga": 3
+            },
+            {
+              "date": "2026-11-21",
+              "competition": "Pro League",
+              "home": "Mechelen",
+              "away": "Club Brugge",
+              "hg": 1,
+              "ag": 5,
+              "venue": "away",
+              "opponent": "Mechelen",
+              "gf": 5,
+              "ga": 1
+            },
+            {
+              "date": "2026-11-04",
+              "competition": "ChL Group",
+              "home": "PSV Eindhoven",
+              "away": "Club Brugge",
+              "hg": 1,
+              "ag": 2,
+              "venue": "away",
+              "opponent": "PSV Eindhoven",
+              "gf": 2,
+              "ga": 1
+            },
+            {
+              "date": "2026-10-30",
+              "competition": "Pro League",
+              "home": "Zulte Waregem",
+              "away": "Club Brugge",
+              "hg": 2,
+              "ag": 4,
+              "venue": "away",
+              "opponent": "Zulte Waregem",
+              "gf": 4,
+              "ga": 2
+            }
+          ]
+        },
+        "summary": {
+          "home": {
+            "n": 5,
+            "w": 1,
+            "d": 3,
+            "l": 1,
+            "gf": 4,
+            "ga": 4,
+            "over": 1,
+            "gg": 2,
+            "cs": 2,
+            "blank": 2
+          },
+          "away": {
+            "n": 5,
+            "w": 1,
+            "d": 1,
+            "l": 3,
+            "gf": 8,
+            "ga": 10,
+            "over": 4,
+            "gg": 4,
+            "cs": 0,
+            "blank": 1
+          },
+          "homeVenue": {
+            "n": 5,
+            "w": 2,
+            "d": 2,
+            "l": 1,
+            "gf": 9,
+            "ga": 8,
+            "over": 2,
+            "gg": 3,
+            "cs": 1,
+            "blank": 1
+          },
+          "awayVenue": {
+            "n": 4,
+            "w": 3,
+            "d": 0,
+            "l": 1,
+            "gf": 12,
+            "ga": 7,
+            "over": 4,
+            "gg": 4,
+            "cs": 0,
+            "blank": 0
+          }
+        },
+        "h2h": [
+          {
+            "date": "2015-11-26",
+            "competition": "EL Group D",
+            "home": "Club Brugge",
+            "away": "Napoli",
+            "hg": 0,
+            "ag": 1
+          },
+          {
+            "date": "2015-09-17",
+            "competition": "EL Group D",
+            "home": "Napoli",
+            "away": "Club Brugge",
+            "hg": 5,
+            "ag": 0
+          }
+        ],
+        "absences": {
+          "home": "Lobotka, Meret, Neres, Alisson Santos, Vergara; De Bruyne doubtful",
+          "away": "Ordóñez"
+        },
+        "referee": "Felix Zwayer",
+        "context": "Napoli recent low scoring and midfield/attacking absences; Brugge conceding lately; old H2H irrelevant.",
+        "xg": {
+          "footymind": [
+            2.2,
+            1.7
+          ],
+          "footballsimulator": [
+            1.76,
+            1.17
+          ],
+          "combined": [
+            1.7505149999999998,
+            1.5294999999999999
+          ],
+          "adjustments": [
+            0.94,
+            1
+          ]
+        },
+        "quote_update": "*** Odds are pre-match odds and they are accurate at last update 08.12.2026 08:00. They may vary at this moment.",
+        "prices": {
+          "1xbet": {
+            "1": 1.85,
+            "2": 4.04,
+            "X": 4.41,
+            "3+": 1.34,
+            "GG": 1.33
+          },
+          "betfair": {
+            "1": 1.8,
+            "2": 3.9,
+            "X": 4.2,
+            "3+": 1.29,
+            "GG": 1.33
+          },
+          "bwin": {
+            "1": 1.8,
+            "2": 3.7,
+            "X": 4.1,
+            "3+": 1.31,
+            "GG": 1.34
+          },
+          "unibet": {
+            "1": 1.8,
+            "2": 3.8,
+            "X": 4.25,
+            "3+": 1.33,
+            "GG": 1.36
+          }
+        }
+      },
+      "markets": [
+        {
+          "market": "1",
+          "p": 0.43179960457180006,
+          "price_candidates": [
+            {
+              "book": "1xbet",
+              "odd": 1.85
+            },
+            {
+              "book": "betfair",
+              "odd": 1.8
+            },
+            {
+              "book": "bwin",
+              "odd": 1.8
+            },
+            {
+              "book": "unibet",
+              "odd": 1.8
+            }
+          ]
+        },
+        {
+          "market": "X",
+          "p": 0.22961211795705397,
+          "price_candidates": [
+            {
+              "book": "1xbet",
+              "odd": 4.41
+            },
+            {
+              "book": "unibet",
+              "odd": 4.25
+            },
+            {
+              "book": "betfair",
+              "odd": 4.2
+            },
+            {
+              "book": "bwin",
+              "odd": 4.1
+            }
+          ]
+        },
+        {
+          "market": "2",
+          "p": 0.3385882774628763,
+          "price_candidates": [
+            {
+              "book": "1xbet",
+              "odd": 4.04
+            },
+            {
+              "book": "betfair",
+              "odd": 3.9
+            },
+            {
+              "book": "unibet",
+              "odd": 3.8
+            },
+            {
+              "book": "bwin",
+              "odd": 3.7
+            }
+          ]
+        },
+        {
+          "market": "3+",
+          "p": 0.636544177979752,
+          "price_candidates": [
+            {
+              "book": "1xbet",
+              "odd": 1.34
+            },
+            {
+              "book": "unibet",
+              "odd": 1.33
+            },
+            {
+              "book": "bwin",
+              "odd": 1.31
+            },
+            {
+              "book": "betfair",
+              "odd": 1.29
+            }
+          ]
+        },
+        {
+          "market": "GG",
+          "p": 0.6472992572496942,
+          "price_candidates": [
+            {
+              "book": "unibet",
+              "odd": 1.36
+            },
+            {
+              "book": "bwin",
+              "odd": 1.34
+            },
+            {
+              "book": "1xbet",
+              "odd": 1.33
+            },
+            {
+              "book": "betfair",
+              "odd": 1.33
+            }
+          ]
+        }
+      ],
+      "open_items": [
+        "Actual xG/xGA and shot/large chance data not comprehensively confirmed for every club; model forecast xG is not actual historical xG.",
+        "Referee rates and current official lineups not confirmed; projected lineup only.",
+        "Bookmaker prices from aggregator snapshots, not directly executable live prices."
+      ]
+    }
+  },
+  "groups": [
+    {
+      "id": 1,
+      "fixture_ids": [
+        "tipsterarea:959179",
+        "tipsterarea:959180",
+        "tipsterarea:959181",
+        "tipsterarea:959182",
+        "tipsterarea:959183",
+        "tipsterarea:959184",
+        "tipsterarea:959185",
+        "tipsterarea:959186",
+        "tipsterarea:959187"
+      ],
+      "status": "partial"
+    }
+  ],
   "publication": {
     "A": {
       "status": "not_published",
@@ -179,6 +4661,55 @@
   },
   "lease": {
     "id": "manual-master-20261208-2026-12-08T12:10:27.095Z",
-    "expires_at_utc": "2026-12-08T12:40:27.095Z"
+    "expires_at_utc": "2026-12-08T12:41:57.108Z"
+  },
+  "manual_model": {
+    "method": "35% FootyMind forecast, 35% FootballSimulator forecast, 15% L5 actual scoring/conceding, 15% venue sample scoring/conceding; disclosed heuristic lineup multipliers; Poisson independent goals; not calibrated",
+    "combination_counts": {
+      "B": 99,
+      "A": 1281
+    },
+    "bestB": {
+      "a": {
+        "i": 2,
+        "n": "AEK Athens – Galatasaray",
+        "k": "3+",
+        "p": 0.5372956501609687,
+        "book": "1xbet",
+        "odd": 1.68
+      },
+      "b": {
+        "i": 7,
+        "n": "Manchester United – RB Leipzig",
+        "k": "3+",
+        "p": 0.7132139345299321,
+        "book": "betano",
+        "odd": 1.34
+      },
+      "odd": 2.2512,
+      "p": 0.3832067446571224,
+      "ev": -0.1373249764278861
+    },
+    "bestA": {
+      "a": {
+        "i": 0,
+        "n": "Viking Stavanger – Feyenoord",
+        "k": "3+",
+        "p": 0.7050110332983066,
+        "book": "1xbet",
+        "odd": 1.33
+      },
+      "b": {
+        "i": 1,
+        "n": "Villarreal – Sabah Baku",
+        "k": "GG",
+        "p": 0.6471054069678955,
+        "book": "bwin",
+        "odd": 1.7
+      },
+      "odd": 2.261,
+      "p": 0.45621645161935725,
+      "ev": 0.031505397111366795
+    }
   }
 }
