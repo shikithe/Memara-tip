@@ -5,13 +5,19 @@ from datetime import datetime, timezone
 from pathlib import Path
 from unittest.mock import patch
 
-from football_identity import identity
+from football_identity import identity, norm
 from football_scores_livescore import extract as extract_livescore
 from settle_virtual_tickets import settle
 from sync_live_scores import extract, run
 
 
 class FootballLiveScoreTests(unittest.TestCase):
+    def test_champions_league_provider_name_aliases(self):
+        self.assertEqual(norm('Viking Stavanger'), norm('Viking FK'))
+        self.assertEqual(norm('Feyenoord Rotterdam'), norm('Feyenoord'))
+        self.assertEqual(norm('Sabah Baku'), norm('Sabah FK'))
+        self.assertNotEqual(norm('Viking Stavanger'), norm('Villarreal'))
+
     def test_european_competitions_live_score_and_regular_time_settlement(self):
         for league in ("uefa.champions", "uefa.europa", "uefa.europa.conf"):
             with self.subTest(league=league), tempfile.TemporaryDirectory() as tmp:
