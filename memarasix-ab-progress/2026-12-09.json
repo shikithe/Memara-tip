@@ -1,8 +1,8 @@
 {
   "date": "2026-12-09",
-  "updated_at_utc": "2026-12-09T13:06:42.158Z",
-  "phase": "manual_research",
-  "next_step": "model all matches; confirm absences and quotes; select",
+  "updated_at_utc": "2026-12-09T13:08:36.372Z",
+  "phase": "manual_analysis_partial_proposals",
+  "next_step": "Publish standard virtual A/B with one-day user exception after source review",
   "league_coverage": {
     "eng.1": {
       "count": 0,
@@ -165,7 +165,11 @@
       "start_utc": "2026-12-09T17:45:00Z",
       "status": "partial",
       "sources": [
-        "https://tipsterarea.com/match/real-betis-como-champions-league-group-stage-959248"
+        "https://tipsterarea.com/match/real-betis-como-champions-league-group-stage-959248",
+        "https://betalzer.com/match/1635637-real-betis-vs-como/",
+        "https://www.uefa.com/uefachampionsleague/news/02ac-223fe667cad3-596597a381b6-1000--champions-league-predicted-line-ups-matchday-6-team-news-/",
+        "https://www.uefa.com/uefachampionsleague/news/02a9-218880e7a2aa-96adf63aa534-1000--who-is-the-referee-which-officials-are-in-charge-of-the-uefa/",
+        "https://www.uefa.com/uefachampionsleague/news/02ac-2239f7c406c6-21d2b427ccbd-1000--champions-league-matchday-6-key-stats-and-what-to-look-o/"
       ],
       "findings": {
         "form": {
@@ -427,11 +431,211 @@
             "noGG": 2.75
           }
         },
-        "quote_update": "*** Odds are pre-match odds and they are accurate at last update 09.12.2026 12:06. They may vary at this moment."
+        "quote_update": "*** Odds are pre-match odds and they are accurate at last update 09.12.2026 12:06. They may vary at this moment.",
+        "summary": {
+          "home": {
+            "n": 5,
+            "gf": 12,
+            "ga": 8,
+            "over": 2,
+            "gg": 3
+          },
+          "away": {
+            "n": 5,
+            "gf": 6,
+            "ga": 4,
+            "over": 1,
+            "gg": 0
+          },
+          "homeVenue": {
+            "n": 2,
+            "gf": 2,
+            "ga": 2,
+            "over": 1,
+            "gg": 1
+          },
+          "awayVenue": {
+            "n": 4,
+            "gf": 12,
+            "ga": 6,
+            "over": 2,
+            "gg": 2
+          }
+        },
+        "absences": {
+          "home": [
+            {
+              "player": "Giovani Lo Celso",
+              "status": "povreda koljena"
+            }
+          ],
+          "away": [
+            {
+              "player": "Moise Kean",
+              "status": "povreda noge"
+            },
+            {
+              "player": "Milla",
+              "status": "mišićna povreda"
+            }
+          ]
+        },
+        "referee": "François Letexier",
+        "context": "Oba kluba visoko na tabeli; Lo Celso i Kean odsutni. Domaći uzorak samo dva meča; Como je imao dvije uzastopne utakmice bez gola.",
+        "model": {
+          "external": [
+            1.78,
+            1.49
+          ],
+          "external_split_estimated": false,
+          "form": [
+            1.6,
+            1.4
+          ],
+          "venue": [
+            1.25,
+            2
+          ],
+          "adjustments": [
+            0.98,
+            0.96
+          ],
+          "lambda": [
+            1.65718,
+            1.4620799999999998
+          ]
+        }
       },
       "open_items": [
         "FairXG current match forecast not confirmed",
-        "Actual historical xG and full referee statistics missing"
+        "Actual historical xG and full referee statistics missing",
+        "Uncalibrated heuristic; projected lineups; not all actual historical xG and referee stats confirmed. PSV named prices partial; Rayo excluded."
+      ],
+      "markets": [
+        {
+          "market": "1",
+          "p": 0.42385393974313634,
+          "prices": [
+            {
+              "book": "1xbet",
+              "odd": 2.64,
+              "source": "https://tipsterarea.com/match/real-betis-como-champions-league-group-stage-959248"
+            },
+            {
+              "book": "bet-at-home",
+              "odd": 2.5,
+              "source": "https://tipsterarea.com/match/real-betis-como-champions-league-group-stage-959248"
+            },
+            {
+              "book": "betfair",
+              "odd": 2.63,
+              "source": "https://tipsterarea.com/match/real-betis-como-champions-league-group-stage-959248"
+            },
+            {
+              "book": "bwin",
+              "odd": 2.5,
+              "source": "https://tipsterarea.com/match/real-betis-como-champions-league-group-stage-959248"
+            },
+            {
+              "book": "unibet",
+              "odd": 2.4,
+              "source": "https://tipsterarea.com/match/real-betis-como-champions-league-group-stage-959248"
+            }
+          ]
+        },
+        {
+          "market": "X",
+          "p": 0.23649221796818612,
+          "prices": []
+        },
+        {
+          "market": "2",
+          "p": 0.3396538422886496,
+          "prices": [
+            {
+              "book": "1xbet",
+              "odd": 2.63,
+              "source": "https://tipsterarea.com/match/real-betis-como-champions-league-group-stage-959248"
+            },
+            {
+              "book": "bet-at-home",
+              "odd": 2.6,
+              "source": "https://tipsterarea.com/match/real-betis-como-champions-league-group-stage-959248"
+            },
+            {
+              "book": "betfair",
+              "odd": 2.5,
+              "source": "https://tipsterarea.com/match/real-betis-como-champions-league-group-stage-959248"
+            },
+            {
+              "book": "bwin",
+              "odd": 2.5,
+              "source": "https://tipsterarea.com/match/real-betis-como-champions-league-group-stage-959248"
+            },
+            {
+              "book": "unibet",
+              "odd": 2.63,
+              "source": "https://tipsterarea.com/match/real-betis-como-champions-league-group-stage-959248"
+            }
+          ]
+        },
+        {
+          "market": "3+",
+          "p": 0.6029916327456678,
+          "prices": [
+            {
+              "book": "1xbet",
+              "odd": 1.51,
+              "source": "https://tipsterarea.com/match/real-betis-como-champions-league-group-stage-959248"
+            },
+            {
+              "book": "betfair",
+              "odd": 1.5,
+              "source": "https://tipsterarea.com/match/real-betis-como-champions-league-group-stage-959248"
+            },
+            {
+              "book": "bwin",
+              "odd": 1.49,
+              "source": "https://tipsterarea.com/match/real-betis-como-champions-league-group-stage-959248"
+            },
+            {
+              "book": "unibet",
+              "odd": 1.49,
+              "source": "https://tipsterarea.com/match/real-betis-como-champions-league-group-stage-959248"
+            }
+          ]
+        },
+        {
+          "market": "GG",
+          "p": 0.621760202746628,
+          "prices": [
+            {
+              "book": "1xbet",
+              "odd": 1.42,
+              "source": "https://tipsterarea.com/match/real-betis-como-champions-league-group-stage-959248"
+            },
+            {
+              "book": "bet-at-home",
+              "odd": 1.38,
+              "source": "https://tipsterarea.com/match/real-betis-como-champions-league-group-stage-959248"
+            },
+            {
+              "book": "betfair",
+              "odd": 1.44,
+              "source": "https://tipsterarea.com/match/real-betis-como-champions-league-group-stage-959248"
+            },
+            {
+              "book": "bwin",
+              "odd": 1.43,
+              "source": "https://tipsterarea.com/match/real-betis-como-champions-league-group-stage-959248"
+            },
+            {
+              "book": "unibet",
+              "odd": 1.42,
+              "source": "https://tipsterarea.com/match/real-betis-como-champions-league-group-stage-959248"
+            }
+          ]
+        }
       ]
     },
     "tipsterarea:959249": {
@@ -443,7 +647,11 @@
       "start_utc": "2026-12-09T17:45:00Z",
       "status": "partial",
       "sources": [
-        "https://tipsterarea.com/match/slovan-bratislava-shakhtar-donetsk-champions-league-group-stage-959249"
+        "https://tipsterarea.com/match/slovan-bratislava-shakhtar-donetsk-champions-league-group-stage-959249",
+        "https://betalzer.com/match/1635732-slovan-bratislava-vs-shakhtar-donetsk/",
+        "https://www.uefa.com/uefachampionsleague/news/02ac-223fe667cad3-596597a381b6-1000--champions-league-predicted-line-ups-matchday-6-team-news-/",
+        "https://www.uefa.com/uefachampionsleague/news/02a9-218880e7a2aa-96adf63aa534-1000--who-is-the-referee-which-officials-are-in-charge-of-the-uefa/",
+        "https://www.uefa.com/uefachampionsleague/news/02ac-2239f7c406c6-21d2b427ccbd-1000--champions-league-matchday-6-key-stats-and-what-to-look-o/"
       ],
       "findings": {
         "form": {
@@ -693,11 +901,181 @@
             "noGG": 2.16
           }
         },
-        "quote_update": "*** Odds are pre-match odds and they are accurate at last update 09.12.2026 12:06. They may vary at this moment."
+        "quote_update": "*** Odds are pre-match odds and they are accurate at last update 09.12.2026 12:06. They may vary at this moment.",
+        "summary": {
+          "home": {
+            "n": 5,
+            "gf": 7,
+            "ga": 5,
+            "over": 2,
+            "gg": 2
+          },
+          "away": {
+            "n": 5,
+            "gf": 1,
+            "ga": 2,
+            "over": 0,
+            "gg": 1
+          },
+          "homeVenue": {
+            "n": 4,
+            "gf": 7,
+            "ga": 6,
+            "over": 3,
+            "gg": 2
+          },
+          "awayVenue": {
+            "n": 1,
+            "gf": 0,
+            "ga": 1,
+            "over": 0,
+            "gg": 0
+          }
+        },
+        "absences": {
+          "home": [
+            {
+              "player": "Wimmer",
+              "status": "upitan"
+            }
+          ],
+          "away": [
+            {
+              "player": "Kauã Elias",
+              "status": "povreda stopala"
+            }
+          ]
+        },
+        "referee": "Tobias Stieler",
+        "context": "Slovan posljednji u LŠ prema alternativnom izvoru, Shakhtar bez dobre forme; Kauã Elias odsutan, mali gostujući uzorak.",
+        "model": {
+          "external": [
+            1.05,
+            2.05
+          ],
+          "external_split_estimated": true,
+          "form": [
+            0.8999999999999999,
+            0.6
+          ],
+          "venue": [
+            1.375,
+            0.75
+          ],
+          "adjustments": [
+            1,
+            0.97
+          ],
+          "lambda": [
+            1.0525,
+            1.5810999999999997
+          ]
+        }
       },
       "open_items": [
         "FairXG current match forecast not confirmed",
-        "Actual historical xG and full referee statistics missing"
+        "Actual historical xG and full referee statistics missing",
+        "Uncalibrated heuristic; projected lineups; not all actual historical xG and referee stats confirmed. PSV named prices partial; Rayo excluded."
+      ],
+      "markets": [
+        {
+          "market": "1",
+          "p": 0.2526575733646877,
+          "prices": []
+        },
+        {
+          "market": "X",
+          "p": 0.2512727755726482,
+          "prices": []
+        },
+        {
+          "market": "2",
+          "p": 0.4960696510626527,
+          "prices": [
+            {
+              "book": "1xbet",
+              "odd": 1.73,
+              "source": "https://tipsterarea.com/match/slovan-bratislava-shakhtar-donetsk-champions-league-group-stage-959249"
+            },
+            {
+              "book": "bet-at-home",
+              "odd": 1.65,
+              "source": "https://tipsterarea.com/match/slovan-bratislava-shakhtar-donetsk-champions-league-group-stage-959249"
+            },
+            {
+              "book": "betfair",
+              "odd": 1.67,
+              "source": "https://tipsterarea.com/match/slovan-bratislava-shakhtar-donetsk-champions-league-group-stage-959249"
+            },
+            {
+              "book": "bwin",
+              "odd": 1.66,
+              "source": "https://tipsterarea.com/match/slovan-bratislava-shakhtar-donetsk-champions-league-group-stage-959249"
+            },
+            {
+              "book": "unibet",
+              "odd": 1.63,
+              "source": "https://tipsterarea.com/match/slovan-bratislava-shakhtar-donetsk-champions-league-group-stage-959249"
+            }
+          ]
+        },
+        {
+          "market": "3+",
+          "p": 0.48997244408005586,
+          "prices": [
+            {
+              "book": "1xbet",
+              "odd": 1.78,
+              "source": "https://tipsterarea.com/match/slovan-bratislava-shakhtar-donetsk-champions-league-group-stage-959249"
+            },
+            {
+              "book": "betfair",
+              "odd": 1.73,
+              "source": "https://tipsterarea.com/match/slovan-bratislava-shakhtar-donetsk-champions-league-group-stage-959249"
+            },
+            {
+              "book": "bwin",
+              "odd": 1.7,
+              "source": "https://tipsterarea.com/match/slovan-bratislava-shakhtar-donetsk-champions-league-group-stage-959249"
+            },
+            {
+              "book": "unibet",
+              "odd": 1.65,
+              "source": "https://tipsterarea.com/match/slovan-bratislava-shakhtar-donetsk-champions-league-group-stage-959249"
+            }
+          ]
+        },
+        {
+          "market": "GG",
+          "p": 0.5170067987339267,
+          "prices": [
+            {
+              "book": "1xbet",
+              "odd": 1.69,
+              "source": "https://tipsterarea.com/match/slovan-bratislava-shakhtar-donetsk-champions-league-group-stage-959249"
+            },
+            {
+              "book": "bet-at-home",
+              "odd": 1.68,
+              "source": "https://tipsterarea.com/match/slovan-bratislava-shakhtar-donetsk-champions-league-group-stage-959249"
+            },
+            {
+              "book": "betfair",
+              "odd": 1.75,
+              "source": "https://tipsterarea.com/match/slovan-bratislava-shakhtar-donetsk-champions-league-group-stage-959249"
+            },
+            {
+              "book": "bwin",
+              "odd": 1.7,
+              "source": "https://tipsterarea.com/match/slovan-bratislava-shakhtar-donetsk-champions-league-group-stage-959249"
+            },
+            {
+              "book": "unibet",
+              "odd": 1.66,
+              "source": "https://tipsterarea.com/match/slovan-bratislava-shakhtar-donetsk-champions-league-group-stage-959249"
+            }
+          ]
+        }
       ]
     },
     "tipsterarea:959250": {
@@ -709,7 +1087,11 @@
       "start_utc": "2026-12-09T20:00:00Z",
       "status": "partial",
       "sources": [
-        "https://tipsterarea.com/match/arsenal-real-madrid-champions-league-group-stage-959250"
+        "https://tipsterarea.com/match/arsenal-real-madrid-champions-league-group-stage-959250",
+        "https://betalzer.com/match/1635610-arsenal-vs-real-madrid/",
+        "https://www.uefa.com/uefachampionsleague/news/02ac-223fe667cad3-596597a381b6-1000--champions-league-predicted-line-ups-matchday-6-team-news-/",
+        "https://www.uefa.com/uefachampionsleague/news/02a9-218880e7a2aa-96adf63aa534-1000--who-is-the-referee-which-officials-are-in-charge-of-the-uefa/",
+        "https://www.uefa.com/uefachampionsleague/news/02ac-2239f7c406c6-21d2b427ccbd-1000--champions-league-matchday-6-key-stats-and-what-to-look-o/"
       ],
       "findings": {
         "form": {
@@ -1039,11 +1421,214 @@
             "noGG": 2.35
           }
         },
-        "quote_update": "*** Odds are pre-match odds and they are accurate at last update 09.12.2026 12:06. They may vary at this moment."
+        "quote_update": "*** Odds are pre-match odds and they are accurate at last update 09.12.2026 12:06. They may vary at this moment.",
+        "summary": {
+          "home": {
+            "n": 5,
+            "gf": 7,
+            "ga": 7,
+            "over": 2,
+            "gg": 5
+          },
+          "away": {
+            "n": 5,
+            "gf": 13,
+            "ga": 5,
+            "over": 4,
+            "gg": 4
+          },
+          "homeVenue": {
+            "n": 4,
+            "gf": 6,
+            "ga": 3,
+            "over": 1,
+            "gg": 2
+          },
+          "awayVenue": {
+            "n": 5,
+            "gf": 14,
+            "ga": 3,
+            "over": 4,
+            "gg": 2
+          }
+        },
+        "absences": {
+          "home": [
+            {
+              "player": "Bukayo Saka",
+              "status": "povreda"
+            },
+            {
+              "player": "Martín Zubimendi",
+              "status": "povreda"
+            }
+          ],
+          "away": [
+            {
+              "player": "Raúl Asencio",
+              "status": "povreda"
+            },
+            {
+              "player": "Rodrygo",
+              "status": "povreda"
+            },
+            {
+              "player": "Ibrahima Konaté",
+              "status": "upitan"
+            }
+          ]
+        },
+        "referee": "Sven Jablonski",
+        "context": "Arsenal bez Sake i Zubimendija, Real bez Rodryga. Real odličan u LŠ; Arsenal serija remija; H2H mješovit.",
+        "model": {
+          "external": [
+            1.9,
+            1.6
+          ],
+          "external_split_estimated": false,
+          "form": [
+            1.2,
+            2
+          ],
+          "venue": [
+            1.05,
+            1.775
+          ],
+          "adjustments": [
+            0.94,
+            0.98
+          ],
+          "lambda": [
+            1.5744999999999998,
+            1.66355
+          ]
+        }
       },
       "open_items": [
         "FairXG current match forecast not confirmed",
-        "Actual historical xG and full referee statistics missing"
+        "Actual historical xG and full referee statistics missing",
+        "Uncalibrated heuristic; projected lineups; not all actual historical xG and referee stats confirmed. PSV named prices partial; Rayo excluded."
+      ],
+      "markets": [
+        {
+          "market": "1",
+          "p": 0.3648445705876087,
+          "prices": [
+            {
+              "book": "1xbet",
+              "odd": 2.33,
+              "source": "https://tipsterarea.com/match/arsenal-real-madrid-champions-league-group-stage-959250"
+            },
+            {
+              "book": "bet-at-home",
+              "odd": 2.35,
+              "source": "https://tipsterarea.com/match/arsenal-real-madrid-champions-league-group-stage-959250"
+            },
+            {
+              "book": "betfair",
+              "odd": 2.25,
+              "source": "https://tipsterarea.com/match/arsenal-real-madrid-champions-league-group-stage-959250"
+            },
+            {
+              "book": "bwin",
+              "odd": 2.25,
+              "source": "https://tipsterarea.com/match/arsenal-real-madrid-champions-league-group-stage-959250"
+            },
+            {
+              "book": "unibet",
+              "odd": 2.28,
+              "source": "https://tipsterarea.com/match/arsenal-real-madrid-champions-league-group-stage-959250"
+            }
+          ]
+        },
+        {
+          "market": "X",
+          "p": 0.2324783536529624,
+          "prices": []
+        },
+        {
+          "market": "2",
+          "p": 0.40267707575939155,
+          "prices": [
+            {
+              "book": "bet-at-home",
+              "odd": 2.85,
+              "source": "https://tipsterarea.com/match/arsenal-real-madrid-champions-league-group-stage-959250"
+            },
+            {
+              "book": "betfair",
+              "odd": 2.9,
+              "source": "https://tipsterarea.com/match/arsenal-real-madrid-champions-league-group-stage-959250"
+            },
+            {
+              "book": "bwin",
+              "odd": 2.87,
+              "source": "https://tipsterarea.com/match/arsenal-real-madrid-champions-league-group-stage-959250"
+            },
+            {
+              "book": "unibet",
+              "odd": 2.9,
+              "source": "https://tipsterarea.com/match/arsenal-real-madrid-champions-league-group-stage-959250"
+            }
+          ]
+        },
+        {
+          "market": "3+",
+          "p": 0.6279806338873944,
+          "prices": [
+            {
+              "book": "1xbet",
+              "odd": 1.75,
+              "source": "https://tipsterarea.com/match/arsenal-real-madrid-champions-league-group-stage-959250"
+            },
+            {
+              "book": "betfair",
+              "odd": 1.67,
+              "source": "https://tipsterarea.com/match/arsenal-real-madrid-champions-league-group-stage-959250"
+            },
+            {
+              "book": "bwin",
+              "odd": 1.68,
+              "source": "https://tipsterarea.com/match/arsenal-real-madrid-champions-league-group-stage-959250"
+            },
+            {
+              "book": "unibet",
+              "odd": 1.68,
+              "source": "https://tipsterarea.com/match/arsenal-real-madrid-champions-league-group-stage-959250"
+            }
+          ]
+        },
+        {
+          "market": "GG",
+          "p": 0.642664073446529,
+          "prices": [
+            {
+              "book": "1xbet",
+              "odd": 1.56,
+              "source": "https://tipsterarea.com/match/arsenal-real-madrid-champions-league-group-stage-959250"
+            },
+            {
+              "book": "bet-at-home",
+              "odd": 1.55,
+              "source": "https://tipsterarea.com/match/arsenal-real-madrid-champions-league-group-stage-959250"
+            },
+            {
+              "book": "betfair",
+              "odd": 1.62,
+              "source": "https://tipsterarea.com/match/arsenal-real-madrid-champions-league-group-stage-959250"
+            },
+            {
+              "book": "bwin",
+              "odd": 1.58,
+              "source": "https://tipsterarea.com/match/arsenal-real-madrid-champions-league-group-stage-959250"
+            },
+            {
+              "book": "unibet",
+              "odd": 1.56,
+              "source": "https://tipsterarea.com/match/arsenal-real-madrid-champions-league-group-stage-959250"
+            }
+          ]
+        }
       ]
     },
     "tipsterarea:959251": {
@@ -1055,7 +1640,11 @@
       "start_utc": "2026-12-09T20:00:00Z",
       "status": "partial",
       "sources": [
-        "https://tipsterarea.com/match/borussia-dortmund-inter-champions-league-group-stage-959251"
+        "https://tipsterarea.com/match/borussia-dortmund-inter-champions-league-group-stage-959251",
+        "https://betalzer.com/match/1635650-borussia-dortmund-vs-inter/",
+        "https://www.uefa.com/uefachampionsleague/news/02ac-223fe667cad3-596597a381b6-1000--champions-league-predicted-line-ups-matchday-6-team-news-/",
+        "https://www.uefa.com/uefachampionsleague/news/02a9-218880e7a2aa-96adf63aa534-1000--who-is-the-referee-which-officials-are-in-charge-of-the-uefa/",
+        "https://www.uefa.com/uefachampionsleague/news/02ac-2239f7c406c6-21d2b427ccbd-1000--champions-league-matchday-6-key-stats-and-what-to-look-o/"
       ],
       "findings": {
         "form": {
@@ -1381,11 +1970,239 @@
             "noGG": 2.95
           }
         },
-        "quote_update": "*** Odds are pre-match odds and they are accurate at last update 09.12.2026 12:06. They may vary at this moment."
+        "quote_update": "*** Odds are pre-match odds and they are accurate at last update 09.12.2026 12:06. They may vary at this moment.",
+        "summary": {
+          "home": {
+            "n": 5,
+            "gf": 6,
+            "ga": 8,
+            "over": 2,
+            "gg": 3
+          },
+          "away": {
+            "n": 5,
+            "gf": 15,
+            "ga": 8,
+            "over": 3,
+            "gg": 2
+          },
+          "homeVenue": {
+            "n": 5,
+            "gf": 9,
+            "ga": 6,
+            "over": 4,
+            "gg": 4
+          },
+          "awayVenue": {
+            "n": 5,
+            "gf": 14,
+            "ga": 11,
+            "over": 4,
+            "gg": 3
+          }
+        },
+        "absences": {
+          "home": [
+            {
+              "player": "Inácio",
+              "status": "povreda"
+            },
+            {
+              "player": "Kaba",
+              "status": "povreda"
+            },
+            {
+              "player": "Reggiani",
+              "status": "povreda"
+            },
+            {
+              "player": "Anton",
+              "status": "upitan"
+            },
+            {
+              "player": "Karetsas",
+              "status": "upitan"
+            },
+            {
+              "player": "Ryerson",
+              "status": "upitan"
+            },
+            {
+              "player": "Svensson",
+              "status": "upitan"
+            }
+          ],
+          "away": [
+            {
+              "player": "Alessandro Bastoni",
+              "status": "povreda"
+            },
+            {
+              "player": "Hakan Çalhanoğlu",
+              "status": "povreda"
+            },
+            {
+              "player": "Bisseck",
+              "status": "upitan"
+            }
+          ]
+        },
+        "referee": "Michael Oliver",
+        "context": "Inter bez Bastonija i Çalhanoğlua, Dortmund nekoliko upitnih defanzivaca; visoki gostujući golovi Intera, ali obje ekipe imaju kvalitetnu odbranu.",
+        "model": {
+          "external": [
+            1.45,
+            2.05
+          ],
+          "external_split_estimated": true,
+          "form": [
+            1.4,
+            2.3
+          ],
+          "venue": [
+            2,
+            2
+          ],
+          "adjustments": [
+            1.02,
+            0.98
+          ],
+          "lambda": [
+            1.5249,
+            2.0530999999999997
+          ]
+        }
       },
       "open_items": [
         "FairXG current match forecast not confirmed",
-        "Actual historical xG and full referee statistics missing"
+        "Actual historical xG and full referee statistics missing",
+        "Uncalibrated heuristic; projected lineups; not all actual historical xG and referee stats confirmed. PSV named prices partial; Rayo excluded."
+      ],
+      "markets": [
+        {
+          "market": "1",
+          "p": 0.28731803564858965,
+          "prices": [
+            {
+              "book": "1xbet",
+              "odd": 2.71,
+              "source": "https://tipsterarea.com/match/borussia-dortmund-inter-champions-league-group-stage-959251"
+            },
+            {
+              "book": "bet-at-home",
+              "odd": 2.65,
+              "source": "https://tipsterarea.com/match/borussia-dortmund-inter-champions-league-group-stage-959251"
+            },
+            {
+              "book": "betfair",
+              "odd": 2.63,
+              "source": "https://tipsterarea.com/match/borussia-dortmund-inter-champions-league-group-stage-959251"
+            },
+            {
+              "book": "bwin",
+              "odd": 2.5,
+              "source": "https://tipsterarea.com/match/borussia-dortmund-inter-champions-league-group-stage-959251"
+            },
+            {
+              "book": "unibet",
+              "odd": 2.55,
+              "source": "https://tipsterarea.com/match/borussia-dortmund-inter-champions-league-group-stage-959251"
+            }
+          ]
+        },
+        {
+          "market": "X",
+          "p": 0.2129286803300262,
+          "prices": []
+        },
+        {
+          "market": "2",
+          "p": 0.4997532840203646,
+          "prices": [
+            {
+              "book": "1xbet",
+              "odd": 2.62,
+              "source": "https://tipsterarea.com/match/borussia-dortmund-inter-champions-league-group-stage-959251"
+            },
+            {
+              "book": "bet-at-home",
+              "odd": 2.55,
+              "source": "https://tipsterarea.com/match/borussia-dortmund-inter-champions-league-group-stage-959251"
+            },
+            {
+              "book": "betfair",
+              "odd": 2.5,
+              "source": "https://tipsterarea.com/match/borussia-dortmund-inter-champions-league-group-stage-959251"
+            },
+            {
+              "book": "bwin",
+              "odd": 2.5,
+              "source": "https://tipsterarea.com/match/borussia-dortmund-inter-champions-league-group-stage-959251"
+            },
+            {
+              "book": "unibet",
+              "odd": 2.6,
+              "source": "https://tipsterarea.com/match/borussia-dortmund-inter-champions-league-group-stage-959251"
+            }
+          ]
+        },
+        {
+          "market": "3+",
+          "p": 0.6933388286462566,
+          "prices": [
+            {
+              "book": "1xbet",
+              "odd": 1.48,
+              "source": "https://tipsterarea.com/match/borussia-dortmund-inter-champions-league-group-stage-959251"
+            },
+            {
+              "book": "betfair",
+              "odd": 1.4,
+              "source": "https://tipsterarea.com/match/borussia-dortmund-inter-champions-league-group-stage-959251"
+            },
+            {
+              "book": "bwin",
+              "odd": 1.44,
+              "source": "https://tipsterarea.com/match/borussia-dortmund-inter-champions-league-group-stage-959251"
+            },
+            {
+              "book": "unibet",
+              "odd": 1.45,
+              "source": "https://tipsterarea.com/match/borussia-dortmund-inter-champions-league-group-stage-959251"
+            }
+          ]
+        },
+        {
+          "market": "GG",
+          "p": 0.681952242061283,
+          "prices": [
+            {
+              "book": "1xbet",
+              "odd": 1.39,
+              "source": "https://tipsterarea.com/match/borussia-dortmund-inter-champions-league-group-stage-959251"
+            },
+            {
+              "book": "bet-at-home",
+              "odd": 1.35,
+              "source": "https://tipsterarea.com/match/borussia-dortmund-inter-champions-league-group-stage-959251"
+            },
+            {
+              "book": "betfair",
+              "odd": 1.4,
+              "source": "https://tipsterarea.com/match/borussia-dortmund-inter-champions-league-group-stage-959251"
+            },
+            {
+              "book": "bwin",
+              "odd": 1.39,
+              "source": "https://tipsterarea.com/match/borussia-dortmund-inter-champions-league-group-stage-959251"
+            },
+            {
+              "book": "unibet",
+              "odd": 1.38,
+              "source": "https://tipsterarea.com/match/borussia-dortmund-inter-champions-league-group-stage-959251"
+            }
+          ]
+        }
       ]
     },
     "tipsterarea:959252": {
@@ -1397,7 +2214,11 @@
       "start_utc": "2026-12-09T20:00:00Z",
       "status": "partial",
       "sources": [
-        "https://tipsterarea.com/match/lask-linz-fenerbahce-champions-league-group-stage-959252"
+        "https://tipsterarea.com/match/lask-linz-fenerbahce-champions-league-group-stage-959252",
+        "https://betalzer.com/match/1635676-lask-linz-vs-fenerbahce/",
+        "https://www.uefa.com/uefachampionsleague/news/02ac-223fe667cad3-596597a381b6-1000--champions-league-predicted-line-ups-matchday-6-team-news-/",
+        "https://www.uefa.com/uefachampionsleague/news/02a9-218880e7a2aa-96adf63aa534-1000--who-is-the-referee-which-officials-are-in-charge-of-the-uefa/",
+        "https://www.uefa.com/uefachampionsleague/news/02ac-2239f7c406c6-21d2b427ccbd-1000--champions-league-matchday-6-key-stats-and-what-to-look-o/"
       ],
       "findings": {
         "form": {
@@ -1707,11 +2528,211 @@
             "noGG": 2.85
           }
         },
-        "quote_update": "*** Odds are pre-match odds and they are accurate at last update 09.12.2026 12:06. They may vary at this moment."
+        "quote_update": "*** Odds are pre-match odds and they are accurate at last update 09.12.2026 12:06. They may vary at this moment.",
+        "summary": {
+          "home": {
+            "n": 5,
+            "gf": 8,
+            "ga": 5,
+            "over": 2,
+            "gg": 3
+          },
+          "away": {
+            "n": 5,
+            "gf": 13,
+            "ga": 4,
+            "over": 4,
+            "gg": 2
+          },
+          "homeVenue": {
+            "n": 5,
+            "gf": 12,
+            "ga": 8,
+            "over": 5,
+            "gg": 4
+          },
+          "awayVenue": {
+            "n": 5,
+            "gf": 11,
+            "ga": 6,
+            "over": 4,
+            "gg": 3
+          }
+        },
+        "absences": {
+          "home": [
+            {
+              "player": "Andrade",
+              "status": "povreda"
+            },
+            {
+              "player": "Jungwirth",
+              "status": "upitan"
+            }
+          ],
+          "away": [
+            {
+              "player": "Marco Asensio",
+              "status": "povreda"
+            }
+          ]
+        },
+        "referee": "João Pinheiro",
+        "context": "Fenerbahce bez Asensija; Jungwirth upitan, Andrade odsutan. LASK efikasan doma, Fenerbahce bez poraza u posljednjih pet.",
+        "model": {
+          "external": [
+            1.87,
+            1.48
+          ],
+          "external_split_estimated": false,
+          "form": [
+            1.2000000000000002,
+            1.8
+          ],
+          "venue": [
+            1.7999999999999998,
+            1.9000000000000001
+          ],
+          "adjustments": [
+            0.98,
+            0.97
+          ],
+          "lambda": [
+            1.6944199999999998,
+            1.5384200000000001
+          ]
+        }
       },
       "open_items": [
         "FairXG current match forecast not confirmed",
-        "Actual historical xG and full referee statistics missing"
+        "Actual historical xG and full referee statistics missing",
+        "Uncalibrated heuristic; projected lineups; not all actual historical xG and referee stats confirmed. PSV named prices partial; Rayo excluded."
+      ],
+      "markets": [
+        {
+          "market": "1",
+          "p": 0.41704112680620076,
+          "prices": [
+            {
+              "book": "1xbet",
+              "odd": 2.95,
+              "source": "https://tipsterarea.com/match/lask-linz-fenerbahce-champions-league-group-stage-959252"
+            },
+            {
+              "book": "bet-at-home",
+              "odd": 2.95,
+              "source": "https://tipsterarea.com/match/lask-linz-fenerbahce-champions-league-group-stage-959252"
+            },
+            {
+              "book": "betfair",
+              "odd": 2.88,
+              "source": "https://tipsterarea.com/match/lask-linz-fenerbahce-champions-league-group-stage-959252"
+            },
+            {
+              "book": "bwin",
+              "odd": 2.75,
+              "source": "https://tipsterarea.com/match/lask-linz-fenerbahce-champions-league-group-stage-959252"
+            },
+            {
+              "book": "unibet",
+              "odd": 2.85,
+              "source": "https://tipsterarea.com/match/lask-linz-fenerbahce-champions-league-group-stage-959252"
+            }
+          ]
+        },
+        {
+          "market": "X",
+          "p": 0.23220156156859076,
+          "prices": []
+        },
+        {
+          "market": "2",
+          "p": 0.3507573116251646,
+          "prices": [
+            {
+              "book": "1xbet",
+              "odd": 2.4,
+              "source": "https://tipsterarea.com/match/lask-linz-fenerbahce-champions-league-group-stage-959252"
+            },
+            {
+              "book": "bet-at-home",
+              "odd": 2.3,
+              "source": "https://tipsterarea.com/match/lask-linz-fenerbahce-champions-league-group-stage-959252"
+            },
+            {
+              "book": "betfair",
+              "odd": 2.3,
+              "source": "https://tipsterarea.com/match/lask-linz-fenerbahce-champions-league-group-stage-959252"
+            },
+            {
+              "book": "bwin",
+              "odd": 2.3,
+              "source": "https://tipsterarea.com/match/lask-linz-fenerbahce-champions-league-group-stage-959252"
+            },
+            {
+              "book": "unibet",
+              "odd": 2.3,
+              "source": "https://tipsterarea.com/match/lask-linz-fenerbahce-champions-league-group-stage-959252"
+            }
+          ]
+        },
+        {
+          "market": "3+",
+          "p": 0.6269077818296344,
+          "prices": [
+            {
+              "book": "1xbet",
+              "odd": 1.46,
+              "source": "https://tipsterarea.com/match/lask-linz-fenerbahce-champions-league-group-stage-959252"
+            },
+            {
+              "book": "betfair",
+              "odd": 1.4,
+              "source": "https://tipsterarea.com/match/lask-linz-fenerbahce-champions-league-group-stage-959252"
+            },
+            {
+              "book": "bwin",
+              "odd": 1.42,
+              "source": "https://tipsterarea.com/match/lask-linz-fenerbahce-champions-league-group-stage-959252"
+            },
+            {
+              "book": "unibet",
+              "odd": 1.46,
+              "source": "https://tipsterarea.com/match/lask-linz-fenerbahce-champions-league-group-stage-959252"
+            }
+          ]
+        },
+        {
+          "market": "GG",
+          "p": 0.641019476101748,
+          "prices": [
+            {
+              "book": "1xbet",
+              "odd": 1.38,
+              "source": "https://tipsterarea.com/match/lask-linz-fenerbahce-champions-league-group-stage-959252"
+            },
+            {
+              "book": "bet-at-home",
+              "odd": 1.35,
+              "source": "https://tipsterarea.com/match/lask-linz-fenerbahce-champions-league-group-stage-959252"
+            },
+            {
+              "book": "betfair",
+              "odd": 1.4,
+              "source": "https://tipsterarea.com/match/lask-linz-fenerbahce-champions-league-group-stage-959252"
+            },
+            {
+              "book": "bwin",
+              "odd": 1.38,
+              "source": "https://tipsterarea.com/match/lask-linz-fenerbahce-champions-league-group-stage-959252"
+            },
+            {
+              "book": "unibet",
+              "odd": 1.4,
+              "source": "https://tipsterarea.com/match/lask-linz-fenerbahce-champions-league-group-stage-959252"
+            }
+          ]
+        }
       ]
     },
     "tipsterarea:959253": {
@@ -1723,7 +2744,11 @@
       "start_utc": "2026-12-09T20:00:00Z",
       "status": "partial",
       "sources": [
-        "https://tipsterarea.com/match/lens-bodo-glimt-champions-league-group-stage-959253"
+        "https://tipsterarea.com/match/lens-bodo-glimt-champions-league-group-stage-959253",
+        "https://betalzer.com/match/1635680-lens-vs-bodo-glimt/",
+        "https://www.uefa.com/uefachampionsleague/news/02ac-223fe667cad3-596597a381b6-1000--champions-league-predicted-line-ups-matchday-6-team-news-/",
+        "https://www.uefa.com/uefachampionsleague/news/02a9-218880e7a2aa-96adf63aa534-1000--who-is-the-referee-which-officials-are-in-charge-of-the-uefa/",
+        "https://www.uefa.com/uefachampionsleague/news/02ac-2239f7c406c6-21d2b427ccbd-1000--champions-league-matchday-6-key-stats-and-what-to-look-o/"
       ],
       "findings": {
         "form": {
@@ -2024,11 +3049,215 @@
             "noGG": 3.05
           }
         },
-        "quote_update": "*** Odds are pre-match odds and they are accurate at last update 09.12.2026 12:06. They may vary at this moment."
+        "quote_update": "*** Odds are pre-match odds and they are accurate at last update 09.12.2026 12:06. They may vary at this moment.",
+        "summary": {
+          "home": {
+            "n": 5,
+            "gf": 8,
+            "ga": 9,
+            "over": 3,
+            "gg": 4
+          },
+          "away": {
+            "n": 5,
+            "gf": 17,
+            "ga": 3,
+            "over": 3,
+            "gg": 2
+          },
+          "homeVenue": {
+            "n": 5,
+            "gf": 5,
+            "ga": 14,
+            "over": 3,
+            "gg": 4
+          },
+          "awayVenue": {
+            "n": 5,
+            "gf": 15,
+            "ga": 7,
+            "over": 3,
+            "gg": 3
+          }
+        },
+        "absences": {
+          "home": [
+            {
+              "player": "Odsonne Édouard",
+              "status": "povreda"
+            }
+          ],
+          "away": [
+            {
+              "player": "Evjen",
+              "status": "povreda"
+            },
+            {
+              "player": "Mikkelsen",
+              "status": "povreda"
+            },
+            {
+              "player": "Kitolano",
+              "status": "upitan"
+            }
+          ]
+        },
+        "referee": "Danny Makkelie",
+        "context": "Lens u slaboj formi, Bodo pet pobjeda u L5; Édouard i Evjen odsutni. Norveška domaća forma nije direktno prenosiva na LŠ.",
+        "model": {
+          "external": [
+            1.39,
+            2.01
+          ],
+          "external_split_estimated": false,
+          "form": [
+            1.1,
+            2.6
+          ],
+          "venue": [
+            1.2,
+            2.9
+          ],
+          "adjustments": [
+            0.95,
+            0.98
+          ],
+          "lambda": [
+            1.2473499999999997,
+            2.1726599999999996
+          ]
+        }
       },
       "open_items": [
         "FairXG current match forecast not confirmed",
-        "Actual historical xG and full referee statistics missing"
+        "Actual historical xG and full referee statistics missing",
+        "Uncalibrated heuristic; projected lineups; not all actual historical xG and referee stats confirmed. PSV named prices partial; Rayo excluded."
+      ],
+      "markets": [
+        {
+          "market": "1",
+          "p": 0.2124871613022103,
+          "prices": [
+            {
+              "book": "1xbet",
+              "odd": 2.52,
+              "source": "https://tipsterarea.com/match/lens-bodo-glimt-champions-league-group-stage-959253"
+            },
+            {
+              "book": "bet-at-home",
+              "odd": 2.5,
+              "source": "https://tipsterarea.com/match/lens-bodo-glimt-champions-league-group-stage-959253"
+            },
+            {
+              "book": "betfair",
+              "odd": 2.4,
+              "source": "https://tipsterarea.com/match/lens-bodo-glimt-champions-league-group-stage-959253"
+            },
+            {
+              "book": "bwin",
+              "odd": 2.37,
+              "source": "https://tipsterarea.com/match/lens-bodo-glimt-champions-league-group-stage-959253"
+            },
+            {
+              "book": "unibet",
+              "odd": 2.33,
+              "source": "https://tipsterarea.com/match/lens-bodo-glimt-champions-league-group-stage-959253"
+            }
+          ]
+        },
+        {
+          "market": "X",
+          "p": 0.20293546687345662,
+          "prices": []
+        },
+        {
+          "market": "2",
+          "p": 0.5845773718216802,
+          "prices": [
+            {
+              "book": "1xbet",
+              "odd": 2.76,
+              "source": "https://tipsterarea.com/match/lens-bodo-glimt-champions-league-group-stage-959253"
+            },
+            {
+              "book": "bet-at-home",
+              "odd": 2.6,
+              "source": "https://tipsterarea.com/match/lens-bodo-glimt-champions-league-group-stage-959253"
+            },
+            {
+              "book": "betfair",
+              "odd": 2.63,
+              "source": "https://tipsterarea.com/match/lens-bodo-glimt-champions-league-group-stage-959253"
+            },
+            {
+              "book": "bwin",
+              "odd": 2.6,
+              "source": "https://tipsterarea.com/match/lens-bodo-glimt-champions-league-group-stage-959253"
+            },
+            {
+              "book": "unibet",
+              "odd": 2.75,
+              "source": "https://tipsterarea.com/match/lens-bodo-glimt-champions-league-group-stage-959253"
+            }
+          ]
+        },
+        {
+          "market": "3+",
+          "p": 0.6641040886411523,
+          "prices": [
+            {
+              "book": "1xbet",
+              "odd": 1.43,
+              "source": "https://tipsterarea.com/match/lens-bodo-glimt-champions-league-group-stage-959253"
+            },
+            {
+              "book": "betfair",
+              "odd": 1.4,
+              "source": "https://tipsterarea.com/match/lens-bodo-glimt-champions-league-group-stage-959253"
+            },
+            {
+              "book": "bwin",
+              "odd": 1.42,
+              "source": "https://tipsterarea.com/match/lens-bodo-glimt-champions-league-group-stage-959253"
+            },
+            {
+              "book": "unibet",
+              "odd": 1.4,
+              "source": "https://tipsterarea.com/match/lens-bodo-glimt-champions-league-group-stage-959253"
+            }
+          ]
+        },
+        {
+          "market": "GG",
+          "p": 0.6315727583338574,
+          "prices": [
+            {
+              "book": "1xbet",
+              "odd": 1.36,
+              "source": "https://tipsterarea.com/match/lens-bodo-glimt-champions-league-group-stage-959253"
+            },
+            {
+              "book": "bet-at-home",
+              "odd": 1.35,
+              "source": "https://tipsterarea.com/match/lens-bodo-glimt-champions-league-group-stage-959253"
+            },
+            {
+              "book": "betfair",
+              "odd": 1.4,
+              "source": "https://tipsterarea.com/match/lens-bodo-glimt-champions-league-group-stage-959253"
+            },
+            {
+              "book": "bwin",
+              "odd": 1.37,
+              "source": "https://tipsterarea.com/match/lens-bodo-glimt-champions-league-group-stage-959253"
+            },
+            {
+              "book": "unibet",
+              "odd": 1.36,
+              "source": "https://tipsterarea.com/match/lens-bodo-glimt-champions-league-group-stage-959253"
+            }
+          ]
+        }
       ]
     },
     "tipsterarea:959254": {
@@ -2040,7 +3269,11 @@
       "start_utc": "2026-12-09T20:00:00Z",
       "status": "partial",
       "sources": [
-        "https://tipsterarea.com/match/liverpool-porto-champions-league-group-stage-959254"
+        "https://tipsterarea.com/match/liverpool-porto-champions-league-group-stage-959254",
+        "https://betalzer.com/match/1635687-liverpool-vs-fc-porto/",
+        "https://www.uefa.com/uefachampionsleague/news/02ac-223fe667cad3-596597a381b6-1000--champions-league-predicted-line-ups-matchday-6-team-news-/",
+        "https://www.uefa.com/uefachampionsleague/news/02a9-218880e7a2aa-96adf63aa534-1000--who-is-the-referee-which-officials-are-in-charge-of-the-uefa/",
+        "https://www.uefa.com/uefachampionsleague/news/02ac-2239f7c406c6-21d2b427ccbd-1000--champions-league-matchday-6-key-stats-and-what-to-look-o/"
       ],
       "findings": {
         "form": {
@@ -2382,11 +3615,201 @@
             "noGG": 2.28
           }
         },
-        "quote_update": "*** Odds are pre-match odds and they are accurate at last update 09.12.2026 12:06. They may vary at this moment."
+        "quote_update": "*** Odds are pre-match odds and they are accurate at last update 09.12.2026 12:06. They may vary at this moment.",
+        "summary": {
+          "home": {
+            "n": 5,
+            "gf": 10,
+            "ga": 5,
+            "over": 4,
+            "gg": 2
+          },
+          "away": {
+            "n": 5,
+            "gf": 11,
+            "ga": 4,
+            "over": 3,
+            "gg": 3
+          },
+          "homeVenue": {
+            "n": 5,
+            "gf": 9,
+            "ga": 3,
+            "over": 2,
+            "gg": 2
+          },
+          "awayVenue": {
+            "n": 5,
+            "gf": 8,
+            "ga": 6,
+            "over": 3,
+            "gg": 3
+          }
+        },
+        "absences": {
+          "home": [
+            {
+              "player": "Conor Bradley",
+              "status": "povreda"
+            },
+            {
+              "player": "Hugo Ekitiké",
+              "status": "povreda"
+            },
+            {
+              "player": "Ryan Gravenberch",
+              "status": "povreda"
+            },
+            {
+              "player": "Giovanni Leoni",
+              "status": "povreda"
+            },
+            {
+              "player": "Jeremie Frimpong",
+              "status": "upitan"
+            },
+            {
+              "player": "Cody Gakpo",
+              "status": "upitan"
+            }
+          ],
+          "away": [
+            {
+              "player": "Giménez",
+              "status": "upitan"
+            }
+          ]
+        },
+        "referee": "Serdar Gözübüyük",
+        "context": "Liverpool bez Ekitikéa i Gravenbercha, Gakpo upitan; Porto neporažen u pet. H2H daje prednost Liverpoolu, ali Porto stabilan.",
+        "model": {
+          "external": [
+            1.96,
+            1.43
+          ],
+          "external_split_estimated": false,
+          "form": [
+            1.4,
+            1.6
+          ],
+          "venue": [
+            1.5,
+            1.1
+          ],
+          "adjustments": [
+            0.95,
+            1
+          ],
+          "lambda": [
+            1.7119,
+            1.431
+          ]
+        }
       },
       "open_items": [
         "FairXG current match forecast not confirmed",
-        "Actual historical xG and full referee statistics missing"
+        "Actual historical xG and full referee statistics missing",
+        "Uncalibrated heuristic; projected lineups; not all actual historical xG and referee stats confirmed. PSV named prices partial; Rayo excluded."
+      ],
+      "markets": [
+        {
+          "market": "1",
+          "p": 0.4431979785773259,
+          "prices": [
+            {
+              "book": "1xbet",
+              "odd": 1.53,
+              "source": "https://tipsterarea.com/match/liverpool-porto-champions-league-group-stage-959254"
+            },
+            {
+              "book": "bet-at-home",
+              "odd": 1.5,
+              "source": "https://tipsterarea.com/match/liverpool-porto-champions-league-group-stage-959254"
+            },
+            {
+              "book": "betfair",
+              "odd": 1.47,
+              "source": "https://tipsterarea.com/match/liverpool-porto-champions-league-group-stage-959254"
+            },
+            {
+              "book": "bwin",
+              "odd": 1.49,
+              "source": "https://tipsterarea.com/match/liverpool-porto-champions-league-group-stage-959254"
+            },
+            {
+              "book": "unibet",
+              "odd": 1.47,
+              "source": "https://tipsterarea.com/match/liverpool-porto-champions-league-group-stage-959254"
+            }
+          ]
+        },
+        {
+          "market": "X",
+          "p": 0.23423622324369178,
+          "prices": []
+        },
+        {
+          "market": "2",
+          "p": 0.32256579817893627,
+          "prices": []
+        },
+        {
+          "market": "3+",
+          "p": 0.6080521428338062,
+          "prices": [
+            {
+              "book": "1xbet",
+              "odd": 1.55,
+              "source": "https://tipsterarea.com/match/liverpool-porto-champions-league-group-stage-959254"
+            },
+            {
+              "book": "betfair",
+              "odd": 1.5,
+              "source": "https://tipsterarea.com/match/liverpool-porto-champions-league-group-stage-959254"
+            },
+            {
+              "book": "bwin",
+              "odd": 1.52,
+              "source": "https://tipsterarea.com/match/liverpool-porto-champions-league-group-stage-959254"
+            },
+            {
+              "book": "unibet",
+              "odd": 1.48,
+              "source": "https://tipsterarea.com/match/liverpool-porto-champions-league-group-stage-959254"
+            }
+          ]
+        },
+        {
+          "market": "GG",
+          "p": 0.6235652528130285,
+          "prices": [
+            {
+              "book": "1xbet",
+              "odd": 1.64,
+              "source": "https://tipsterarea.com/match/liverpool-porto-champions-league-group-stage-959254"
+            },
+            {
+              "book": "bet-at-home",
+              "odd": 1.6,
+              "source": "https://tipsterarea.com/match/liverpool-porto-champions-league-group-stage-959254"
+            },
+            {
+              "book": "betfair",
+              "odd": 1.67,
+              "source": "https://tipsterarea.com/match/liverpool-porto-champions-league-group-stage-959254"
+            },
+            {
+              "book": "bwin",
+              "odd": 1.66,
+              "source": "https://tipsterarea.com/match/liverpool-porto-champions-league-group-stage-959254"
+            },
+            {
+              "book": "unibet",
+              "odd": 1.61,
+              "source": "https://tipsterarea.com/match/liverpool-porto-champions-league-group-stage-959254"
+            }
+          ]
+        }
       ]
     },
     "tipsterarea:959255": {
@@ -2398,7 +3821,12 @@
       "start_utc": "2026-12-09T20:00:00Z",
       "status": "partial",
       "sources": [
-        "https://tipsterarea.com/match/psv-eindhoven-atletico-madrid-champions-league-group-stage-959255"
+        "https://tipsterarea.com/match/psv-eindhoven-atletico-madrid-champions-league-group-stage-959255",
+        "https://betalzer.com/match/1635706-psv-eindhoven-vs-atletico-madrid/",
+        "https://www.uefa.com/uefachampionsleague/news/02ac-223fe667cad3-596597a381b6-1000--champions-league-predicted-line-ups-matchday-6-team-news-/",
+        "https://www.uefa.com/uefachampionsleague/news/02a9-218880e7a2aa-96adf63aa534-1000--who-is-the-referee-which-officials-are-in-charge-of-the-uefa/",
+        "https://www.uefa.com/uefachampionsleague/news/02ac-2239f7c406c6-21d2b427ccbd-1000--champions-league-matchday-6-key-stats-and-what-to-look-o/",
+        "https://tipsaudit.com/match/22953/psv-eindhoven-vs-atletico-madrid-2026-12-09"
       ],
       "findings": {
         "form": {
@@ -2683,12 +4111,161 @@
             "ag": 0
           }
         ],
-        "prices": {},
-        "quote_update": "\\*\\** Odds are pre-match odds and they are accurate at last update 09.12.2026 00:04. They may vary at this moment."
+        "prices": {
+          "bet365": {
+            "3+": 1.5
+          },
+          "pinnacle": {
+            "3+": 1.48
+          },
+          "betano": {
+            "3+": 1.44
+          }
+        },
+        "quote_update": "\\*\\** Odds are pre-match odds and they are accurate at last update 09.12.2026 00:04. They may vary at this moment.",
+        "summary": {
+          "home": {
+            "n": 5,
+            "gf": 16,
+            "ga": 9,
+            "over": 5,
+            "gg": 4
+          },
+          "away": {
+            "n": 5,
+            "gf": 14,
+            "ga": 10,
+            "over": 4,
+            "gg": 3
+          },
+          "homeVenue": {
+            "n": 4,
+            "gf": 13,
+            "ga": 3,
+            "over": 3,
+            "gg": 2
+          },
+          "awayVenue": {
+            "n": 5,
+            "gf": 10,
+            "ga": 5,
+            "over": 3,
+            "gg": 3
+          }
+        },
+        "absences": {
+          "home": [
+            {
+              "player": "Mauro Júnior",
+              "status": "povreda"
+            },
+            {
+              "player": "Mijnans",
+              "status": "povreda"
+            },
+            {
+              "player": "Ouaissa",
+              "status": "povreda"
+            }
+          ],
+          "away": [
+            {
+              "player": "Ademola Lookman",
+              "status": "povreda"
+            },
+            {
+              "player": "Alexander Sørloth",
+              "status": "povreda"
+            }
+          ]
+        },
+        "referee": "Umut Meler",
+        "context": "PSV 5/5 posljednjih preko 2.5, Atletico 4/5, od toga ekstremnih 5:6; oba bez napadačkih opcija, Atletico bez Lookmana i Sørlotha. Stari H2H uključuje niske rezultate.",
+        "model": {
+          "external": [
+            1.8,
+            1.6
+          ],
+          "external_split_estimated": false,
+          "form": [
+            2.6,
+            2.3
+          ],
+          "venue": [
+            2.125,
+            1.375
+          ],
+          "adjustments": [
+            0.99,
+            0.94
+          ],
+          "lambda": [
+            1.9725750000000002,
+            1.6144499999999997
+          ]
+        }
       },
       "open_items": [
         "FairXG current match forecast not confirmed",
-        "Actual historical xG and full referee statistics missing"
+        "Actual historical xG and full referee statistics missing",
+        "Uncalibrated heuristic; projected lineups; not all actual historical xG and referee stats confirmed. PSV named prices partial; Rayo excluded."
+      ],
+      "markets": [
+        {
+          "market": "1",
+          "p": 0.464069046502453,
+          "prices": [
+            {
+              "book": null,
+              "odd": 2.15,
+              "source": "https://betalzer.com/match/1635706-psv-eindhoven-vs-atletico-madrid/",
+              "odds_type": "model_fair"
+            }
+          ]
+        },
+        {
+          "market": "X",
+          "p": 0.21648168261182388,
+          "prices": []
+        },
+        {
+          "market": "2",
+          "p": 0.31944927088519526,
+          "prices": []
+        },
+        {
+          "market": "3+",
+          "p": 0.6949492046543398,
+          "prices": [
+            {
+              "book": "bet365",
+              "odd": 1.5,
+              "source": "https://tipsaudit.com/match/22953/psv-eindhoven-vs-atletico-madrid-2026-12-09"
+            },
+            {
+              "book": "pinnacle",
+              "odd": 1.48,
+              "source": "https://betalzer.com/match/1635706-psv-eindhoven-vs-atletico-madrid/"
+            },
+            {
+              "book": "betano",
+              "odd": 1.44,
+              "source": "https://betalzer.com/match/1635706-psv-eindhoven-vs-atletico-madrid/"
+            }
+          ]
+        },
+        {
+          "market": "GG",
+          "p": 0.6895822505542167,
+          "prices": [
+            {
+              "book": null,
+              "odd": 1.45,
+              "source": "https://betalzer.com/match/1635706-psv-eindhoven-vs-atletico-madrid/",
+              "odds_type": "model_fair"
+            }
+          ]
+        }
       ]
     },
     "tipsterarea:959256": {
@@ -2700,7 +4277,11 @@
       "start_utc": "2026-12-09T20:00:00Z",
       "status": "partial",
       "sources": [
-        "https://tipsterarea.com/match/stuttgart-lille-champions-league-group-stage-959256"
+        "https://tipsterarea.com/match/stuttgart-lille-champions-league-group-stage-959256",
+        "https://betalzer.com/match/1635740-vfb-stuttgart-vs-lille/",
+        "https://www.uefa.com/uefachampionsleague/news/02ac-223fe667cad3-596597a381b6-1000--champions-league-predicted-line-ups-matchday-6-team-news-/",
+        "https://www.uefa.com/uefachampionsleague/news/02a9-218880e7a2aa-96adf63aa534-1000--who-is-the-referee-which-officials-are-in-charge-of-the-uefa/",
+        "https://www.uefa.com/uefachampionsleague/news/02ac-2239f7c406c6-21d2b427ccbd-1000--champions-league-matchday-6-key-stats-and-what-to-look-o/"
       ],
       "findings": {
         "form": {
@@ -2977,11 +4558,197 @@
             "noGG": 2.55
           }
         },
-        "quote_update": "*** Odds are pre-match odds and they are accurate at last update 09.12.2026 12:06. They may vary at this moment."
+        "quote_update": "*** Odds are pre-match odds and they are accurate at last update 09.12.2026 12:06. They may vary at this moment.",
+        "summary": {
+          "home": {
+            "n": 5,
+            "gf": 6,
+            "ga": 10,
+            "over": 3,
+            "gg": 3
+          },
+          "away": {
+            "n": 5,
+            "gf": 6,
+            "ga": 6,
+            "over": 3,
+            "gg": 4
+          },
+          "homeVenue": {
+            "n": 4,
+            "gf": 7,
+            "ga": 6,
+            "over": 3,
+            "gg": 3
+          },
+          "awayVenue": {
+            "n": 4,
+            "gf": 4,
+            "ga": 4,
+            "over": 2,
+            "gg": 3
+          }
+        },
+        "absences": {
+          "home": [
+            {
+              "player": "Chabot",
+              "status": "povreda"
+            },
+            {
+              "player": "Spalt",
+              "status": "povreda"
+            },
+            {
+              "player": "Jeltsch",
+              "status": "upitan"
+            },
+            {
+              "player": "Mittelstädt",
+              "status": "upitan"
+            }
+          ],
+          "away": [
+            {
+              "player": "Nianzou",
+              "status": "povreda"
+            },
+            {
+              "player": "Tiago Santos",
+              "status": "povreda"
+            }
+          ]
+        },
+        "referee": "Donatas Rumšas",
+        "context": "Stuttgart i Lille nekoliko važnih defanzivnih izostanaka; Lille u gostima promjenljiv, oba kluba imaju motiv za bodove.",
+        "model": {
+          "external": [
+            1.7,
+            1.5
+          ],
+          "external_split_estimated": false,
+          "form": [
+            1.2,
+            1.6
+          ],
+          "venue": [
+            1.375,
+            1.25
+          ],
+          "adjustments": [
+            1.02,
+            1.02
+          ],
+          "lambda": [
+            1.5988499999999999,
+            1.5249
+          ]
+        }
       },
       "open_items": [
         "FairXG current match forecast not confirmed",
-        "Actual historical xG and full referee statistics missing"
+        "Actual historical xG and full referee statistics missing",
+        "Uncalibrated heuristic; projected lineups; not all actual historical xG and referee stats confirmed. PSV named prices partial; Rayo excluded."
+      ],
+      "markets": [
+        {
+          "market": "1",
+          "p": 0.397310238248536,
+          "prices": [
+            {
+              "book": "1xbet",
+              "odd": 2.01,
+              "source": "https://tipsterarea.com/match/stuttgart-lille-champions-league-group-stage-959256"
+            },
+            {
+              "book": "bet-at-home",
+              "odd": 2,
+              "source": "https://tipsterarea.com/match/stuttgart-lille-champions-league-group-stage-959256"
+            },
+            {
+              "book": "betfair",
+              "odd": 2,
+              "source": "https://tipsterarea.com/match/stuttgart-lille-champions-league-group-stage-959256"
+            },
+            {
+              "book": "bwin",
+              "odd": 1.9,
+              "source": "https://tipsterarea.com/match/stuttgart-lille-champions-league-group-stage-959256"
+            },
+            {
+              "book": "unibet",
+              "odd": 1.9,
+              "source": "https://tipsterarea.com/match/stuttgart-lille-champions-league-group-stage-959256"
+            }
+          ]
+        },
+        {
+          "market": "X",
+          "p": 0.2373133052289332,
+          "prices": []
+        },
+        {
+          "market": "2",
+          "p": 0.3653764565225114,
+          "prices": []
+        },
+        {
+          "market": "3+",
+          "p": 0.6039561100015578,
+          "prices": [
+            {
+              "book": "1xbet",
+              "odd": 1.49,
+              "source": "https://tipsterarea.com/match/stuttgart-lille-champions-league-group-stage-959256"
+            },
+            {
+              "book": "betfair",
+              "odd": 1.4,
+              "source": "https://tipsterarea.com/match/stuttgart-lille-champions-league-group-stage-959256"
+            },
+            {
+              "book": "bwin",
+              "odd": 1.46,
+              "source": "https://tipsterarea.com/match/stuttgart-lille-champions-league-group-stage-959256"
+            },
+            {
+              "book": "unibet",
+              "odd": 1.5,
+              "source": "https://tipsterarea.com/match/stuttgart-lille-champions-league-group-stage-959256"
+            }
+          ]
+        },
+        {
+          "market": "GG",
+          "p": 0.6242202365257832,
+          "prices": [
+            {
+              "book": "1xbet",
+              "odd": 1.43,
+              "source": "https://tipsterarea.com/match/stuttgart-lille-champions-league-group-stage-959256"
+            },
+            {
+              "book": "bet-at-home",
+              "odd": 1.4,
+              "source": "https://tipsterarea.com/match/stuttgart-lille-champions-league-group-stage-959256"
+            },
+            {
+              "book": "betfair",
+              "odd": 1.44,
+              "source": "https://tipsterarea.com/match/stuttgart-lille-champions-league-group-stage-959256"
+            },
+            {
+              "book": "bwin",
+              "odd": 1.44,
+              "source": "https://tipsterarea.com/match/stuttgart-lille-champions-league-group-stage-959256"
+            },
+            {
+              "book": "unibet",
+              "odd": 1.48,
+              "source": "https://tipsterarea.com/match/stuttgart-lille-champions-league-group-stage-959256"
+            }
+          ]
+        }
       ]
     },
     "tipsterarea:959257": {
@@ -2991,9 +4758,11 @@
       "away": "Athletic Bilbao",
       "league": "esp.1",
       "start_utc": "2026-12-09T19:00:00Z",
-      "status": "partial",
+      "status": "ineligible",
       "sources": [
-        "https://tipsterarea.com/match/rayo-vallecano-athletic-bilbao-primera-division-spain-959257"
+        "https://tipsterarea.com/match/rayo-vallecano-athletic-bilbao-primera-division-spain-959257",
+        "https://as.com/futbol/sin-yuri-berchiche-al-vacio-de-vallecas-f202612-n/",
+        "https://fairxg.com/sport/football/match/vallecano-vs-ath-bilbao"
       ],
       "findings": {
         "form": {
@@ -3323,11 +5092,40 @@
             "noGG": 2
           }
         },
-        "quote_update": "*** Odds are pre-match odds and they are accurate at last update 09.12.2026 12:06. They may vary at this moment."
+        "quote_update": "*** Odds are pre-match odds and they are accurate at last update 09.12.2026 12:06. They may vary at this moment.",
+        "summary": {
+          "home": {
+            "n": 5,
+            "gf": 7,
+            "ga": 7,
+            "over": 2,
+            "gg": 2
+          },
+          "away": {
+            "n": 5,
+            "gf": 8,
+            "ga": 6,
+            "over": 1,
+            "gg": 3
+          },
+          "homeVenue": {
+            "n": 4,
+            "gf": 5,
+            "ga": 5,
+            "over": 3,
+            "gg": 1
+          },
+          "awayVenue": {
+            "n": 5,
+            "gf": 14,
+            "ga": 8,
+            "over": 3,
+            "gg": 4
+          }
+        }
       },
       "open_items": [
-        "FairXG current match forecast not confirmed",
-        "Actual historical xG and full referee statistics missing"
+        "Resumption of suspended match from minute 24; not a fresh regular 90-minute fixture."
       ]
     }
   },
@@ -3360,5 +5158,58 @@
   "lease": {
     "id": "manual-dec9-2026-12-09T13:06:42.158Z",
     "expires_at_utc": "2026-12-09T13:36:42.158Z"
+  },
+  "manual_model": {
+    "method": "70% dated Betalzer expected-goals forecast, 20% recent form, 10% venue form, capped raw rates and disclosed lineup adjustments, independent Poisson. For Slovan and Dortmund split estimated from published total and direction, not attributed as source xG. Not calibrated.",
+    "counts": {
+      "B": 526,
+      "A": 2237
+    },
+    "A": {
+      "x": {
+        "i": 2,
+        "n": "Arsenal – Real Madrid",
+        "k": "GG",
+        "p": 0.642664073446529,
+        "book": "betfair",
+        "odd": 1.62,
+        "source": "https://tipsterarea.com/match/arsenal-real-madrid-champions-league-group-stage-959250"
+      },
+      "y": {
+        "i": 5,
+        "n": "Lens – Bodo Glimt",
+        "k": "3+",
+        "p": 0.6641040886411523,
+        "book": "1xbet",
+        "odd": 1.43,
+        "source": "https://tipsterarea.com/match/lens-bodo-glimt-champions-league-group-stage-959253"
+      },
+      "odd": 2.3166,
+      "p": 0.4267958387986177,
+      "ev": -0.011284759839122138
+    },
+    "B": {
+      "x": {
+        "i": 3,
+        "n": "Borussia Dortmund – Inter",
+        "k": "3+",
+        "p": 0.6933388286462566,
+        "book": "1xbet",
+        "odd": 1.48,
+        "source": "https://tipsterarea.com/match/borussia-dortmund-inter-champions-league-group-stage-959251"
+      },
+      "y": {
+        "i": 7,
+        "n": "PSV Eindhoven – Atletico Madrid",
+        "k": "3+",
+        "p": 0.6949492046543398,
+        "book": "bet365",
+        "odd": 1.5,
+        "source": "https://tipsaudit.com/match/22953/psv-eindhoven-vs-atletico-madrid-2026-12-09"
+      },
+      "odd": 2.2199999999999998,
+      "p": 0.48183526752368766,
+      "ev": 0.0696742939025865
+    }
   }
 }
