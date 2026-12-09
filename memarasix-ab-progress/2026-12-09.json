@@ -1,8 +1,8 @@
 {
   "date": "2026-12-09",
-  "updated_at_utc": "2026-12-09T13:09:23.140Z",
-  "phase": "manual_approval_submitted",
-  "next_step": "Verify standard publisher, live mapping and public deployment",
+  "updated_at_utc": "2026-12-09T13:10:14.986Z",
+  "phase": "published",
+  "next_step": "Verify any remaining live mappings and public deployment; normal settlement",
   "league_coverage": {
     "eng.1": {
       "count": 0,
@@ -5148,16 +5148,20 @@
     }
   ],
   "publication": {
-    "A": {
-      "status": "approval_submitted"
-    },
     "B": {
-      "status": "approval_submitted"
+      "status": "published",
+      "stake": 7.29,
+      "combined_odds": 2.22,
+      "public_data_verified": false,
+      "live_mapped": 1
+    },
+    "A": {
+      "status": "published",
+      "stake": 18.94,
+      "combined_odds": 2.3166,
+      "public_data_verified": false,
+      "live_mapped": 2
     }
-  },
-  "lease": {
-    "id": "manual-dec9-2026-12-09T13:06:42.158Z",
-    "expires_at_utc": "2026-12-09T13:39:23.140Z"
   },
   "manual_model": {
     "method": "70% dated Betalzer expected-goals forecast, 20% recent form, 10% venue form, capped raw rates and disclosed lineup adjustments, independent Poisson. For Slovan and Dortmund split estimated from published total and direction, not attributed as source xG. Not calibrated.",
