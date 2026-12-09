@@ -4,10 +4,10 @@
   "publication_type": "independent_ai_fairxg_direct_github_publisher",
   "bank_before": 308.63,
   "daily_stake": 26.23,
-  "bank_after": 282.4,
+  "bank_after": 326.28,
   "bank_after_stakes": 282.4,
-  "provisional": true,
-  "settled": false,
+  "provisional": false,
+  "settled": true,
   "odds_verified": false,
   "tickets": [
     {
@@ -205,7 +205,9 @@
                 "https://tipsterarea.com/match/borussia-dortmund-inter-champions-league-group-stage-959251"
               ]
             ]
-          }
+          },
+          "result_status": "pogođen",
+          "final_score": "2:1"
         },
         {
           "fixture_id": "2026-12-09-psv-eindhoven-atletico-madrid",
@@ -377,13 +379,16 @@
                 "https://tipsaudit.com/match/22953/psv-eindhoven-vs-atletico-madrid-2026-12-09"
               ]
             ]
-          }
+          },
+          "result_status": "promašen",
+          "final_score": "1:1"
         }
       ],
       "label": "GOLOVI 3+",
       "stake": 7.29,
-      "status": "objavljen",
-      "payout": 0
+      "status": "izgubljen",
+      "payout": 0.0,
+      "settled_at_utc": "2026-12-09T22:54:21.777200+00:00"
     },
     {
       "id": "A",
@@ -560,7 +565,9 @@
                 "https://tipsterarea.com/match/arsenal-real-madrid-champions-league-group-stage-959250"
               ]
             ]
-          }
+          },
+          "result_status": "pogođen",
+          "final_score": "2:4"
         },
         {
           "fixture_id": "2026-12-09-lens-bodo-glimt",
@@ -727,17 +734,20 @@
                 "https://tipsterarea.com/match/lens-bodo-glimt-champions-league-group-stage-959253"
               ]
             ]
-          }
+          },
+          "result_status": "pogođen",
+          "final_score": "4:0"
         }
       ],
       "label": "FIXEVI",
       "stake": 18.94,
-      "status": "objavljen",
-      "payout": 0
+      "status": "dobitan",
+      "payout": 43.88,
+      "settled_at_utc": "2026-12-09T22:54:21.777200+00:00"
     }
   ],
-  "total_payout": 0.0,
-  "net_change": null,
+  "total_payout": 43.88,
+  "net_change": 17.65,
   "analysis_status": "MemaraSix A/B · nezavisna analiza fudbalske ponude",
   "selection_method": "MemaraSix A/B · FairXG i alternativni izvori",
   "published_at_utc": "2026-12-09T13:09:40.412519+00:00",

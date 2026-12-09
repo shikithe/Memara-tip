@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "updated_at_utc": "2026-12-09T16:50:55.092584+00:00",
+  "updated_at_utc": "2026-12-09T22:54:21.777200+00:00",
   "source": "espn-public-unofficial",
   "errors_count": 0,
   "matches": [
@@ -9,52 +9,60 @@
       "index": 0,
       "home": "Borussia Dortmund",
       "away": "Inter",
-      "state": "scheduled",
+      "state": "final",
       "fixture_id": "2026-12-09-borussia-dortmund-inter",
       "source": "espn-public-unofficial",
       "event_id": "401915368",
       "league": "uefa.champions",
       "minute": null,
-      "observed_at_utc": "2026-12-09T16:50:55.092584+00:00"
+      "observed_at_utc": "2026-12-09T22:54:21.777200+00:00",
+      "score": "2:1",
+      "result_status": "pogođen"
     },
     {
       "ticket": "B",
       "index": 1,
       "home": "PSV Eindhoven",
       "away": "Atletico Madrid",
-      "state": "scheduled",
+      "state": "final",
       "fixture_id": "2026-12-09-psv-eindhoven-atletico-madrid",
       "source": "espn-public-unofficial",
       "event_id": "401915366",
       "league": "uefa.champions",
       "minute": null,
-      "observed_at_utc": "2026-12-09T16:50:55.092584+00:00"
+      "observed_at_utc": "2026-12-09T22:54:21.777200+00:00",
+      "score": "1:1",
+      "result_status": "promašen"
     },
     {
       "ticket": "A",
       "index": 0,
       "home": "Arsenal",
       "away": "Real Madrid",
-      "state": "scheduled",
+      "state": "final",
       "fixture_id": "2026-12-09-arsenal-real-madrid",
       "source": "espn-public-unofficial",
       "event_id": "401915367",
       "league": "uefa.champions",
       "minute": null,
-      "observed_at_utc": "2026-12-09T16:50:55.092584+00:00"
+      "observed_at_utc": "2026-12-09T22:54:21.777200+00:00",
+      "score": "2:4",
+      "result_status": "pogođen"
     },
     {
       "ticket": "A",
       "index": 1,
       "home": "Lens",
       "away": "Bodo Glimt",
-      "state": "scheduled",
+      "state": "final",
       "fixture_id": "2026-12-09-lens-bodo-glimt",
       "source": "espn-public-unofficial",
       "event_id": "401915370",
       "league": "uefa.champions",
       "minute": null,
-      "observed_at_utc": "2026-12-09T16:50:55.092584+00:00"
+      "observed_at_utc": "2026-12-09T22:54:21.777200+00:00",
+      "score": "4:0",
+      "result_status": "pogođen"
     }
   ],
   "bank_unchanged": true
