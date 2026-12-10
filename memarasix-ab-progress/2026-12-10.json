@@ -1,8 +1,8 @@
 {
   "date": "2026-12-10",
-  "updated_at_utc": "2026-12-10T16:44:21.863Z",
-  "phase": "manual_partial_selection",
-  "next_step": "Verify lease and submit standard publisher approval with date-scoped override",
+  "updated_at_utc": "2026-12-10T16:44:56.868Z",
+  "phase": "manual_approval_submitted",
+  "next_step": "Verify publisher, live mapping and public deployment",
   "league_coverage": {
     "eng.1": {
       "count": 0,
@@ -1811,14 +1811,14 @@
   ],
   "lease": {
     "id": "manual-dec10-2026-12-10T16:44:21.863Z",
-    "expires_at_utc": "2026-12-10T17:14:21.863Z"
+    "expires_at_utc": "2026-12-10T17:14:56.868Z"
   },
   "publication": {
     "A": {
-      "status": "pending"
+      "status": "approval_submitted"
     },
     "B": {
-      "status": "pending"
+      "status": "approval_submitted"
     }
   },
   "limitations": "35 remaining matches screened with Football Edge Lab probabilities; detailed research restricted to selected and several alternative fixtures. Batch extraction failed. No claim of full master prompt or exhaustive quote combinations. FairXG primary for selected legs; manual judgment with corroborating models. B Sociedad/Salzburg 1.30*1.54=2.002; A NEC/Leverkusen 1.48*1.36=2.0128. No repeated fixtures."
