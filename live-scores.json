@@ -1,6 +1,6 @@
 {
   "date": "2026-12-10",
-  "updated_at_utc": "2026-12-10T18:20:02.431185+00:00",
+  "updated_at_utc": "2026-12-10T20:15:20.193774+00:00",
   "source": "espn-public-unofficial",
   "errors_count": 0,
   "matches": [
@@ -9,40 +9,43 @@
       "index": 0,
       "home": "Real Sociedad",
       "away": "Torreense",
-      "state": "scheduled",
+      "state": "live",
       "fixture_id": "2026-12-10-real-sociedad-torreense",
       "source": "espn-public-unofficial",
       "event_id": "401915490",
       "league": "uefa.europa",
-      "minute": null,
-      "observed_at_utc": "2026-12-10T18:20:02.431185+00:00"
+      "minute": "14",
+      "observed_at_utc": "2026-12-10T20:15:20.193774+00:00",
+      "score": "0:0"
     },
     {
       "ticket": "B",
       "index": 1,
       "home": "Red Bull Salzburg",
       "away": "Sparta Prague",
-      "state": "scheduled",
+      "state": "live",
       "fixture_id": "2026-12-10-red-bull-salzburg-sparta-prague",
       "source": "espn-public-unofficial",
       "event_id": "401915489",
       "league": "uefa.europa",
-      "minute": null,
-      "observed_at_utc": "2026-12-10T18:20:02.431185+00:00"
+      "minute": "15",
+      "observed_at_utc": "2026-12-10T20:15:20.193774+00:00",
+      "score": "0:0"
     },
     {
       "ticket": "A",
       "index": 0,
       "home": "Ararat-Armenia",
       "away": "NEC Nijmegen",
-      "state": "live",
+      "state": "final",
       "fixture_id": "2026-12-10-ararat-armenia-nec-nijmegen",
       "source": "espn-public-unofficial",
       "event_id": "401915500",
       "league": "uefa.europa",
-      "minute": "35",
-      "observed_at_utc": "2026-12-10T18:20:02.431185+00:00",
-      "score": "1:1"
+      "minute": null,
+      "observed_at_utc": "2026-12-10T20:15:20.193774+00:00",
+      "score": "2:3",
+      "result_status": "pogođen"
     },
     {
       "ticket": "A",
@@ -55,7 +58,7 @@
       "event_id": "401915492",
       "league": "uefa.europa",
       "minute": null,
-      "observed_at_utc": "2026-12-10T18:20:02.431185+00:00"
+      "observed_at_utc": "2026-12-10T20:15:20.193774+00:00"
     }
   ],
   "bank_unchanged": true
