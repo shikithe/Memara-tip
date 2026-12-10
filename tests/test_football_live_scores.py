@@ -12,6 +12,13 @@ from sync_live_scores import extract, run
 
 
 class FootballLiveScoreTests(unittest.TestCase):
+    def test_salzburg_sparta_provider_aliases(self):
+        self.assertEqual(norm('Red Bull Salzburg'), norm('FC Salzburg'))
+        self.assertEqual(norm('RB Salzburg'), norm('Salzburg'))
+        self.assertEqual(norm('Sparta Praha'), norm('Sparta Prague'))
+        self.assertNotEqual(norm('Red Bull Salzburg'), norm('RB Leipzig'))
+        self.assertNotEqual(norm('Sparta Prague'), norm('Slavia Prague'))
+
     def test_inter_espn_provider_alias(self):
         self.assertEqual(norm('Inter'), norm('Internazionale'))
         self.assertEqual(norm('Inter Milan'), norm('Internazionale'))

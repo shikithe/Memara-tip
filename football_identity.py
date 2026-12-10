@@ -16,6 +16,8 @@ ALIASES = {
     "viking stavanger": "viking", "feyenoord rotterdam": "feyenoord",
     "sabah baku": "sabah",
     "internazionale": "inter", "inter milan": "inter",
+    "red bull salzburg": "salzburg", "rb salzburg": "salzburg",
+    "sparta praha": "sparta prague",
 }
 
 def norm(value):
