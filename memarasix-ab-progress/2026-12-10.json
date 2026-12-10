@@ -1,8 +1,8 @@
 {
   "date": "2026-12-10",
-  "updated_at_utc": "2026-12-10T16:44:56.868Z",
-  "phase": "manual_approval_submitted",
-  "next_step": "Verify publisher, live mapping and public deployment",
+  "updated_at_utc": "2026-12-10T16:47:05.979Z",
+  "phase": "published",
+  "next_step": "Normal score tracking and settlement; public JSON fetch unavailable in this session.",
   "league_coverage": {
     "eng.1": {
       "count": 0,
@@ -1809,17 +1809,31 @@
       "status": "partial"
     }
   ],
-  "lease": {
-    "id": "manual-dec10-2026-12-10T16:44:21.863Z",
-    "expires_at_utc": "2026-12-10T17:14:56.868Z"
-  },
   "publication": {
-    "A": {
-      "status": "approval_submitted"
-    },
     "B": {
-      "status": "approval_submitted"
+      "status": "published",
+      "stake": 7.7,
+      "combined_odds": 2.002,
+      "public_data_verified": false,
+      "live_mapped": 2
+    },
+    "A": {
+      "status": "published",
+      "stake": 20.02,
+      "combined_odds": 2.0128,
+      "public_data_verified": false,
+      "live_mapped": 2
     }
   },
-  "limitations": "35 remaining matches screened with Football Edge Lab probabilities; detailed research restricted to selected and several alternative fixtures. Batch extraction failed. No claim of full master prompt or exhaustive quote combinations. FairXG primary for selected legs; manual judgment with corroborating models. B Sociedad/Salzburg 1.30*1.54=2.002; A NEC/Leverkusen 1.48*1.36=2.0128. No repeated fixtures."
+  "limitations": "35 remaining matches screened with Football Edge Lab probabilities; detailed research restricted to selected and several alternative fixtures. Batch extraction failed. No claim of full master prompt or exhaustive quote combinations. FairXG primary for selected legs; manual judgment with corroborating models. B Sociedad/Salzburg 1.30*1.54=2.002; A NEC/Leverkusen 1.48*1.36=2.0128. No repeated fixtures.",
+  "manual_publication": {
+    "publisher_run": 48596655810,
+    "bank_before": 326.28,
+    "bank_after_stakes": 298.56,
+    "daily_stake": 27.72,
+    "reserve_c": 4.9,
+    "alias_fix": "4156fdcde0797b910d5448b1a2cae41a1dc7a654",
+    "mapped": 4,
+    "public_check": "Direct web JSON read failed; see Pages workflow status."
+  }
 }
