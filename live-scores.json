@@ -1,6 +1,6 @@
 {
   "date": "2026-12-10",
-  "updated_at_utc": "2026-12-10T20:15:20.193774+00:00",
+  "updated_at_utc": "2026-12-11T03:58:49.271723+00:00",
   "source": "espn-public-unofficial",
   "errors_count": 0,
   "matches": [
@@ -9,28 +9,30 @@
       "index": 0,
       "home": "Real Sociedad",
       "away": "Torreense",
-      "state": "live",
+      "state": "final",
       "fixture_id": "2026-12-10-real-sociedad-torreense",
       "source": "espn-public-unofficial",
       "event_id": "401915490",
       "league": "uefa.europa",
-      "minute": "14",
-      "observed_at_utc": "2026-12-10T20:15:20.193774+00:00",
-      "score": "0:0"
+      "minute": null,
+      "observed_at_utc": "2026-12-11T03:58:49.271723+00:00",
+      "score": "3:2",
+      "result_status": "pogođen"
     },
     {
       "ticket": "B",
       "index": 1,
       "home": "Red Bull Salzburg",
       "away": "Sparta Prague",
-      "state": "live",
+      "state": "final",
       "fixture_id": "2026-12-10-red-bull-salzburg-sparta-prague",
       "source": "espn-public-unofficial",
       "event_id": "401915489",
       "league": "uefa.europa",
-      "minute": "15",
-      "observed_at_utc": "2026-12-10T20:15:20.193774+00:00",
-      "score": "0:0"
+      "minute": null,
+      "observed_at_utc": "2026-12-11T03:58:49.271723+00:00",
+      "score": "1:0",
+      "result_status": "promašen"
     },
     {
       "ticket": "A",
@@ -43,7 +45,7 @@
       "event_id": "401915500",
       "league": "uefa.europa",
       "minute": null,
-      "observed_at_utc": "2026-12-10T20:15:20.193774+00:00",
+      "observed_at_utc": "2026-12-11T03:58:49.271723+00:00",
       "score": "2:3",
       "result_status": "pogođen"
     },
@@ -52,13 +54,15 @@
       "index": 1,
       "home": "Bayer Leverkusen",
       "away": "Besiktas",
-      "state": "scheduled",
+      "state": "final",
       "fixture_id": "2026-12-10-bayer-leverkusen-besiktas",
       "source": "espn-public-unofficial",
       "event_id": "401915492",
       "league": "uefa.europa",
       "minute": null,
-      "observed_at_utc": "2026-12-10T20:15:20.193774+00:00"
+      "observed_at_utc": "2026-12-11T03:58:49.271723+00:00",
+      "score": "4:0",
+      "result_status": "pogođen"
     }
   ],
   "bank_unchanged": true
