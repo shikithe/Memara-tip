@@ -4,13 +4,11 @@ on:
   push:
     branches: [main]
     paths:
-      - 'data.json'  # An approved A/B/C ticket must start score tracking immediately
+      - 'data.json'  # An approved A/B ticket must start score tracking immediately
       - '.github/workflows/memarasix-live-scores.yml'
       - 'sync_live_scores.py'
       - 'football_identity.py'
       - 'football_scores_livescore.py'
-      - 'nba_live_points.py'
-      - 'tests/test_nba_live_points.py'
       - 'index.html'
       - 'settle_virtual_tickets.py'
       - 'tests/test_virtual_settlement.py'
@@ -23,10 +21,6 @@ on:
     - cron: '*/5 * * * *'
     # Offset fallback if GitHub queues or drops primary scheduled checks
     - cron: '2-59/15 * * * *'
-    # Low-frequency after-game finalization backups (GitHub may drop burst schedules).
-    # 03:17-07:17 UTC covers completed US-night NBA games and guarantees a
-    # separate independent opportunity to settle before Sarajevo morning review.
-    - cron: '17 3-7 * * *'
 permissions:
   contents: write
 concurrency:
@@ -46,7 +40,6 @@ jobs:
           python -m unittest discover -s tests -p test_virtual_settlement.py -v
           python -m unittest discover -s tests -p test_football_live_scores.py -v
           python -m unittest discover -s tests -p test_live_tracking_contract.py -v
-          python -m unittest discover -s tests -p test_nba_live_points.py -v
           python -m unittest discover -s tests -p test_archive_handoff.py -v
       - name: Verify browser score and minute JavaScript parses
         run: |

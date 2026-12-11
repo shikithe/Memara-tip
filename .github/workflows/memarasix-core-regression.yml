@@ -34,17 +34,11 @@ jobs:
       - name: A/B approval publication and recovery tests
         run: |
           python -m unittest -v test_memarasix_espn_ab_publish test_check_ab_publication
-      - name: C isolated publication and NBA player-point validation
+      - name: Football live tracking, settlement and archival
         run: |
-          python -m unittest -v test_memarasix_nba_c_rule
-          python -m unittest discover -s tests -p 'test_nba_c_end_to_end_dry_run.py' -v
-          python -m unittest discover -s tests -p 'test_nba_c_rolling_window.py' -v
-      - name: Live tracking, settlement, archival and separate NBA system
-        run: |
-          for test in test_football_live_scores.py test_nba_live_points.py test_virtual_settlement.py test_archive_handoff.py test_live_tracking_contract.py test_nba_system_pipeline.py; do
+          for test in test_football_live_scores.py test_virtual_settlement.py test_archive_handoff.py test_live_tracking_contract.py; do
             python -m unittest discover -s tests -p "$test" -v || exit 1
           done
-          node --test tests/test_browser_nba_c_fallback.cjs
       - name: Ensure financial and public data are unchanged by the tests
         if: always()
         run: git diff --exit-code -- data.json archive.json live-scores.json nba-sistem.json memarasix-football-ai-approved.json memarasix-1455-approved.json

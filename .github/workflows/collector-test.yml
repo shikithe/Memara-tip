@@ -18,9 +18,6 @@ jobs:
       - name: Run football collector
         run: |
           python collector.py --date 2026-10-24 --sport football --output collector-output/football.json || true
-      - name: Run NBA collector
-        run: |
-          python collector.py --date 2026-10-24 --sport basketball --output collector-output/nba.json || true
       - name: Check EuroLeague games feed
         run: |
           python - <<'PY'
@@ -61,7 +58,7 @@ jobs:
         run: |
           python - <<'PY'
           import json
-          for name in ("football","nba","euroleague"):
+          for name in ("football","euroleague"):
               d=json.load(open(f"collector-output/{name}.json"))
               print(name, "status=", d.get("status"), "matches=", d.get("fixture_count",d.get("matches_utc_date")), "errors=", len(d.get("errors",[])))
               if "sources" in d:
