@@ -1,6 +1,6 @@
 {
   "date": "2026-12-11",
-  "updated_at_utc": "2026-12-11T15:38:46.248751+00:00",
+  "updated_at_utc": "2026-12-11T19:40:43.730573+00:00",
   "source": "espn-public-unofficial",
   "errors_count": 1,
   "matches": [
@@ -15,20 +15,22 @@
       "event_id": "401874775",
       "league": "ita.1",
       "minute": null,
-      "observed_at_utc": "2026-12-11T15:38:46.248751+00:00"
+      "observed_at_utc": "2026-12-11T19:40:43.730573+00:00"
     },
     {
       "ticket": "B",
       "index": 1,
       "home": "Wisla Plock",
       "away": "Rakow Czestochowa",
-      "state": "scheduled",
+      "state": "final",
       "fixture_id": "2026-12-11-wisla-plock-rakow-czestochowa-ekstraklasa-poland-959442",
       "source": "livescore-public",
       "event_id": "1795420",
       "league": "pol.1",
       "minute": null,
-      "observed_at_utc": "2026-12-11T15:38:46.248751+00:00"
+      "observed_at_utc": "2026-12-11T19:40:43.730573+00:00",
+      "score": "1:2",
+      "result_status": "pogođen"
     },
     {
       "ticket": "A",
@@ -41,7 +43,7 @@
       "event_id": "401878924",
       "league": "bel.1",
       "minute": null,
-      "observed_at_utc": "2026-12-11T15:38:46.248751+00:00"
+      "observed_at_utc": "2026-12-11T19:40:43.730573+00:00"
     },
     {
       "ticket": "A",
@@ -54,7 +56,7 @@
       "event_id": "401882773",
       "league": "esp.1",
       "minute": null,
-      "observed_at_utc": "2026-12-11T15:38:46.248751+00:00"
+      "observed_at_utc": "2026-12-11T19:40:43.730573+00:00"
     }
   ],
   "bank_unchanged": true
