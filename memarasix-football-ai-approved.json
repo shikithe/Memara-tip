@@ -1,95 +1,272 @@
 {
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "approval_source": "chatgpt_ai_analyst",
   "publication_allowed": true,
-  "approved_at_utc": "2026-12-10T16:44:56.868Z",
-  "publication_override": "user_requested_2026-12-10",
-  "source_fingerprint": "447e22e98590f5c29365541da44e9a7f6570e0ea",
-  "model": "manual_fairxg_corroborating_models_partial",
+  "approved_at_utc": "2026-12-11T15:36:24Z",
+  "publication_override": "user_requested_2026-12-11",
+  "source_fingerprint": "8c466d07e733dfe6554075267f27176c42740753",
+  "model": "manual_fairxg_form_adjustment_partial",
   "tickets": [
     {
       "id": "B",
-      "combined_odds": 2.002,
-      "joint_probability_pct_if_independent": 41.4,
-      "analysis": "Ručni virtuelni izbor iz 35 preostalih utakmica, početni pregled svih 35 i detaljni uži izbor. Grupno očitavanje nije uspjelo, dubinska analiza svih mečeva nije završena; nije dokazan globalni optimum. Radna zajednička procjena 41.4%, očekivana vrijednost -17.12%. Kvote javnog agregatora, ne direktno potvrđene. Jednokratni vremenski izuzetak po zahtjevu korisnika.",
+      "combined_odds": 2.4633000000000003,
+      "joint_probability_pct_if_independent": 34.8,
+      "analysis": "Virtuelni test iz devet potvrđenih današnjih mečeva. Pregled svih pet tržišta i poređenje valjanih kombinacija radnim procjenama. Dubinska obrada nije u cijelosti završena; konačni sastavi, sudija i cijene direktno kod kladionica nisu potvrđeni. Rizik je značajan, nema dokazane pozitivne očekivane vrijednosti. Jednokratni vremenski izuzetak po nalogu korisnika.",
       "matches": [
         {
-          "fixture_id": "2026-12-10-real-sociedad-torreense",
-          "home": "Real Sociedad",
-          "away": "Torreense",
-          "match": "Real Sociedad - Torreense",
-          "league": "uefa.europa",
-          "start_utc": "2026-12-10T20:00:00Z",
+          "fixture_id": "2026-12-11-udinese-frosinone-serie-a-italy-959411",
+          "home": "Udinese",
+          "away": "Frosinone",
+          "match": "Udinese - Frosinone",
+          "league": "ita.1",
+          "start_utc": "2026-12-11T19:45:00Z",
           "pick": "3+",
-          "odd": 1.3,
+          "odd": 1.53,
           "odds_type": "bookmaker",
           "bookmaker": "1xBet",
-          "source": "https://tipsterarea.com/match/real-sociedad-torreense-europa-league-group-stage-959358",
-          "quote_checked_at_utc": "2026-12-10T16:44:21.863Z",
-          "final_probability_pct": 69,
-          "fairxg_source": "https://fairxg.com/sport/football/match/sociedad-vs-torreense",
-          "fairxg_probability_pct": 64,
-          "analysis": "Sociedad svih pet posljednjih utakmica 3+, Torreense četiri od pet. Sociedad u pet domaćih 6:10, Torreense u tri dostupna gostovanja 1:4. H2H nema. FairXG 64% za 3+, Football Edge Lab 75%; radna procjena 69% nakon uvažavanja slabe forme i izostanaka. Sudija Aliyar Aghayev. Rizik: Sociedad pet poraza zaredom; Torreense dva dostupna gostovanja 0:0; domaćin mora stvarati većinu golova. FairXG stranica datirana, očitana iz prošlosedmičnog prikaza. TipsterArea navodi posljednje ažuriranje cijene 10.12.2026. 12:06; ponovo očitana javna stranica, nije direktno potvrđena kod kladionice.",
+          "source": "https://tipsterarea.com/match/udinese-frosinone-serie-a-italy-959411",
+          "quote_checked_at_utc": "2026-12-11T15:36:24Z",
+          "final_probability_pct": 60,
+          "fairxg_source": "https://fairxg.com/sport/football",
+          "fairxg_probability_pct": 62,
+          "analysis": "FairXG xG zbir 3,2; Udinese 4:12 i Frosinone 10:10 u zadnjih pet, oba po 3/5 preko 2,5. Udinese u četiri domaća 3:10; Frosinone u četiri gostovanja 5:13. Frosinone šesti, Udinese u donjem dijelu; odmor 5–6 dana. Prema BTFNews, Davis i Gueye te Kvernadze i Bîrligea ograničavaju napad; Zanoli/Bertola mogu oslabiti odbranu. Zbog toga procjena 60% umjesto 62%. Klupska potvrda nije dostupna. Rizici: Tri od pet H2H ispod, posljednji 2024; mala relevantnost; Napadački izostanci, sudija i konačni sastavi nepotvrđeni; Kvota zahtijeva 65,36%, procjena 60%. Kvote javnog agregatora ažurirane 11.12. u 12:01; ponovno očitane, ne direktno potvrđene kod kladionice. Radna subjektivna procjena, ne kalibrisani model.",
           "research_sources": [
-            "https://tipsterarea.com/matches/date-10-12-2026",
-            "https://www.livescore.mobi/football/2026-12-10/",
-            "https://footballedgelab.com/predictions/today",
-            "https://tipsterarea.com/match/real-sociedad-torreense-europa-league-group-stage-959358",
-            "https://fairxg.com/sport/football/match/sociedad-vs-torreense",
-            "https://dugout.starting11.com/predicted-lineups/uel-2026-27/gameweek-6",
-            "https://www.referee.observer/fixtures/uefa-europa-league"
+            "https://tipsterarea.com/match/udinese-frosinone-serie-a-italy-959411",
+            "https://fairxg.com/sport/football",
+            "https://leaguespy.com/match/wis-a-p-ock-rakow-czestochowa/DSrS1mCG",
+            "https://www.btfnews.com/blog,46824"
           ],
           "research": {
-            "summary": "Sociedad svih pet posljednjih utakmica 3+, Torreense četiri od pet. Sociedad u pet domaćih 6:10, Torreense u tri dostupna gostovanja 1:4. H2H nema. FairXG 64% za 3+, Football Edge Lab 75%; radna procjena 69% nakon uvažavanja slabe forme i izostanaka. Sudija Aliyar Aghayev.",
+            "summary": "FairXG xG zbir 3,2; Udinese 4:12 i Frosinone 10:10 u zadnjih pet, oba po 3/5 preko 2,5. Udinese u četiri domaća 3:10; Frosinone u četiri gostovanja 5:13. Frosinone šesti, Udinese u donjem dijelu; odmor 5–6 dana.",
             "pros": [
-              "FairXG očekivani golovi 2.4 : 0.9; radna procjena 69%.",
-              "Sociedad svih pet posljednjih utakmica 3+, Torreense četiri od pet. Sociedad u pet domaćih 6:10, Torreense u tri dostupna gostovanja 1:4. H2H nema. FairXG 64% za 3+, Football Edge Lab 75%; radna procjena 69% nakon uvažavanja slabe forme i izostanaka. Sudija Aliyar Aghayev."
+              "Obje ekipe 3/5 preko, Frosinone 3/4 gostovanja preko",
+              "Udinese gubi protiv snažnih protivnika i Frosinone ima dobar napad"
             ],
             "risks": [
-              "Sociedad pet poraza zaredom; Torreense dva dostupna gostovanja 0:0; domaćin mora stvarati većinu golova. FairXG stranica datirana, očitana iz prošlosedmičnog prikaza.",
-              "Nisu potvrđeni konačni sastavi, sva napredna statistika i svježa cijena direktno kod kladionice.",
-              "TipsterArea navodi posljednje ažuriranje cijene 10.12.2026. 12:06; ponovo očitana javna stranica, nije direktno potvrđena kod kladionice."
+              "Tri od pet H2H ispod, posljednji 2024; mala relevantnost",
+              "Napadački izostanci, sudija i konačni sastavi nepotvrđeni",
+              "Kvota zahtijeva 65,36%, procjena 60%"
             ],
-            "injuries": "Izostanci prema dostupnoj najavi Starting11, ne konačno potvrđeni sastavi. Sociedad pet poraza zaredom; Torreense dva dostupna gostovanja 0:0; domaćin mora stvarati većinu golova. FairXG stranica datirana, očitana iz prošlosedmičnog prikaza.",
-            "conclusion": "Virtuelni izbor 3+ po kvoti 1.30; radna procjena 69%.",
+            "injuries": "Prema BTFNews, Davis i Gueye te Kvernadze i Bîrligea ograničavaju napad; Zanoli/Bertola mogu oslabiti odbranu. Zbog toga procjena 60% umjesto 62%. Klupska potvrda nije dostupna.",
+            "conclusion": "Virtuelni test: 3+, kvota 1.53, procjena 60%.",
             "form": {
               "home": [
                 {
-                  "date": "2026-12-05",
-                  "opponent": "Villarreal",
-                  "competition": "La Liga",
+                  "date": "2026-12-06",
+                  "opponent": "Juventus",
+                  "competition": "Serie A",
                   "venue": "away",
-                  "gf": 1,
-                  "ga": 3
-                },
-                {
-                  "date": "2026-12-02",
-                  "opponent": "Real Madrid",
-                  "competition": "La Liga",
-                  "venue": "home",
                   "gf": 0,
                   "ga": 4
                 },
                 {
                   "date": "2026-11-29",
-                  "opponent": "Sevilla",
-                  "competition": "La Liga",
+                  "opponent": "Fiorentina",
+                  "competition": "Serie A",
                   "venue": "home",
-                  "gf": 2,
-                  "ga": 4
+                  "gf": 1,
+                  "ga": 0
                 },
                 {
-                  "date": "2026-11-26",
-                  "opponent": "Crystal Palace",
-                  "competition": "Europa League",
+                  "date": "2026-11-22",
+                  "opponent": "Bologna",
+                  "competition": "Serie A",
+                  "venue": "away",
+                  "gf": 1,
+                  "ga": 1
+                },
+                {
+                  "date": "2026-11-06",
+                  "opponent": "Venezia",
+                  "competition": "Serie A",
                   "venue": "away",
                   "gf": 1,
                   "ga": 2
                 },
                 {
+                  "date": "2026-10-31",
+                  "opponent": "Roma",
+                  "competition": "Serie A",
+                  "venue": "home",
+                  "gf": 2,
+                  "ga": 5
+                }
+              ],
+              "away": [
+                {
+                  "date": "2026-12-05",
+                  "opponent": "Inter",
+                  "competition": "Serie A",
+                  "venue": "home",
+                  "gf": 4,
+                  "ga": 4
+                },
+                {
+                  "date": "2026-11-28",
+                  "opponent": "Parma",
+                  "competition": "Serie A",
+                  "venue": "home",
+                  "gf": 3,
+                  "ga": 0
+                },
+                {
                   "date": "2026-11-22",
-                  "opponent": "Racing Santander",
-                  "competition": "La Liga",
+                  "opponent": "Milan",
+                  "competition": "Serie A",
+                  "venue": "away",
+                  "gf": 1,
+                  "ga": 5
+                },
+                {
+                  "date": "2026-11-07",
+                  "opponent": "Cagliari",
+                  "competition": "Serie A",
+                  "venue": "away",
+                  "gf": 0,
+                  "ga": 1
+                },
+                {
+                  "date": "2026-11-01",
+                  "opponent": "Torino",
+                  "competition": "Serie A",
+                  "venue": "home",
+                  "gf": 2,
+                  "ga": 0
+                }
+              ]
+            },
+            "absences": {
+              "home": [
+                {
+                  "player": "Idrissa Gueye",
+                  "status": "povreda (najava)"
+                },
+                {
+                  "player": "Keinan Davis",
+                  "status": "povreda (najava)"
+                },
+                {
+                  "player": "Jakub Piotrowski",
+                  "status": "povreda (najava)"
+                },
+                {
+                  "player": "Enzo Ebosse",
+                  "status": "upitan"
+                },
+                {
+                  "player": "Alessandro Zanoli",
+                  "status": "povreda (najava)"
+                },
+                {
+                  "player": "Nicolò Bertola",
+                  "status": "povreda (najava)"
+                }
+              ],
+              "away": [
+                {
+                  "player": "Giorgi Kvernadze",
+                  "status": "povreda (najava)"
+                },
+                {
+                  "player": "Daniel Bîrligea",
+                  "status": "povreda (najava)"
+                }
+              ]
+            },
+            "sources": [
+              [
+                "Forma i kvote",
+                "https://tipsterarea.com/match/udinese-frosinone-serie-a-italy-959411"
+              ],
+              [
+                "FairXG",
+                "https://fairxg.com/sport/football"
+              ],
+              [
+                "Nezavisni raspored / najave",
+                "https://leaguespy.com/match/wis-a-p-ock-rakow-czestochowa/DSrS1mCG"
+              ],
+              [
+                "Izostanci - BTFNews",
+                "https://www.btfnews.com/blog,46824"
+              ]
+            ]
+          }
+        },
+        {
+          "fixture_id": "2026-12-11-wisla-plock-rakow-czestochowa-ekstraklasa-poland-959442",
+          "home": "Wisla Plock",
+          "away": "Rakow Czestochowa",
+          "match": "Wisla Plock - Rakow Czestochowa",
+          "league": "pol.1",
+          "start_utc": "2026-12-11T17:00:00Z",
+          "pick": "3+",
+          "odd": 1.61,
+          "odds_type": "bookmaker",
+          "bookmaker": "1xBet",
+          "source": "https://tipsterarea.com/match/wisla-plock-rakow-czestochowa-ekstraklasa-poland-959442",
+          "quote_checked_at_utc": "2026-12-11T15:36:24Z",
+          "final_probability_pct": 58,
+          "fairxg_source": "https://fairxg.com/sport/football",
+          "fairxg_probability_pct": 52,
+          "analysis": "FairXG xG 2,7; Wisla 8:9 u L5 (3/5 preko), Rakow 11:6 u L5 uključujući prijateljski 0:0 (4/5 preko). LeagueSpy bez prijateljskog navodi pet takmičarskih utakmica 5/5 preko. H2H 5/5 preko, četiri zadnja 2:1 ili 1:2. Oba po 18 bodova, odmor četiri/pet dana. LeagueSpy: Wisla 2 odsutna i 1 upitan, Rakow 6 odsutnih i 3 upitna; identiteti iza pretplate, nisu izmišljeni. Sudija i konačni sastavi nepotvrđeni; smanjena težina H2H zbog starijih mečeva. Rizici: Wisla dvije posljednje domaće utakmice završile 1:0 i 0:1; LeagueSpy najavljuje snijeg i -2°C; brojni izostanci bez javnih imena; Kvota zahtijeva 62,11%, radna procjena 58%. Kvote javnog agregatora ažurirane 11.12. u 12:01; ponovno očitane, ne direktno potvrđene kod kladionice. Radna subjektivna procjena, ne kalibrisani model.",
+          "research_sources": [
+            "https://tipsterarea.com/match/wisla-plock-rakow-czestochowa-ekstraklasa-poland-959442",
+            "https://fairxg.com/sport/football",
+            "https://leaguespy.com/match/wis-a-p-ock-rakow-czestochowa/DSrS1mCG",
+            "https://www.btfnews.com/blog,46824"
+          ],
+          "research": {
+            "summary": "FairXG xG 2,7; Wisla 8:9 u L5 (3/5 preko), Rakow 11:6 u L5 uključujući prijateljski 0:0 (4/5 preko). LeagueSpy bez prijateljskog navodi pet takmičarskih utakmica 5/5 preko. H2H 5/5 preko, četiri zadnja 2:1 ili 1:2. Oba po 18 bodova, odmor četiri/pet dana.",
+            "pros": [
+              "Rakow napadački produktivan: četiri uzastopna takmičarska meča s tri ili više golova u zbiru, pet s prethodnim Legia mečom",
+              "Wisla tri posljednja gostovanja u L5 sa pet golova ukupno; nedavni H2H konzistentni"
+            ],
+            "risks": [
+              "Wisla dvije posljednje domaće utakmice završile 1:0 i 0:1",
+              "LeagueSpy najavljuje snijeg i -2°C; brojni izostanci bez javnih imena",
+              "Kvota zahtijeva 62,11%, radna procjena 58%"
+            ],
+            "injuries": "LeagueSpy: Wisla 2 odsutna i 1 upitan, Rakow 6 odsutnih i 3 upitna; identiteti iza pretplate, nisu izmišljeni. Sudija i konačni sastavi nepotvrđeni; smanjena težina H2H zbog starijih mečeva.",
+            "conclusion": "Virtuelni test: 3+, kvota 1.61, procjena 58%.",
+            "form": {
+              "home": [
+                {
+                  "date": "2026-12-07",
+                  "opponent": "Slask Wroclaw",
+                  "competition": "Ekstraklasa",
+                  "venue": "home",
+                  "gf": 1,
+                  "ga": 0
+                },
+                {
+                  "date": "2026-12-03",
+                  "opponent": "Gornik Leczna",
+                  "competition": "Polish Cup",
+                  "venue": "away",
+                  "gf": 3,
+                  "ga": 2
+                },
+                {
+                  "date": "2026-11-27",
+                  "opponent": "Gornik Zabrze",
+                  "competition": "Ekstraklasa",
+                  "venue": "away",
+                  "gf": 2,
+                  "ga": 3
+                },
+                {
+                  "date": "2026-11-22",
+                  "opponent": "Legia Warszawa",
+                  "competition": "Ekstraklasa",
+                  "venue": "home",
+                  "gf": 0,
+                  "ga": 1
+                },
+                {
+                  "date": "2026-11-06",
+                  "opponent": "Motor Lublin",
+                  "competition": "Ekstraklasa",
                   "venue": "away",
                   "gf": 2,
                   "ga": 3
@@ -98,299 +275,66 @@
               "away": [
                 {
                   "date": "2026-12-06",
-                  "opponent": "Sporting CP B",
-                  "competition": "Liga Portugal 2",
-                  "venue": "home",
-                  "gf": 3,
-                  "ga": 2
-                },
-                {
-                  "date": "2026-11-30",
-                  "opponent": "Academica Coimbra",
-                  "competition": "Liga Portugal 2",
+                  "opponent": "Radomiak Radom",
+                  "competition": "Ekstraklasa",
                   "venue": "away",
-                  "gf": 0,
+                  "gf": 5,
                   "ga": 0
                 },
                 {
-                  "date": "2026-11-26",
-                  "opponent": "Celtic",
-                  "competition": "Europa League",
+                  "date": "2026-12-02",
+                  "opponent": "Polonia Warszawa",
+                  "competition": "Polish Cup",
+                  "venue": "away",
+                  "gf": 2,
+                  "ga": 3
+                },
+                {
+                  "date": "2026-11-27",
+                  "opponent": "Piast Gliwice",
+                  "competition": "Ekstraklasa",
                   "venue": "home",
                   "gf": 1,
                   "ga": 2
                 },
                 {
                   "date": "2026-11-22",
-                  "opponent": "Benfica",
-                  "competition": "Portuguese Cup",
+                  "opponent": "Widzew Lodz",
+                  "competition": "Ekstraklasa",
                   "venue": "home",
-                  "gf": 1,
-                  "ga": 3
+                  "gf": 3,
+                  "ga": 1
                 },
                 {
-                  "date": "2026-11-09",
-                  "opponent": "Uniao Leiria",
-                  "competition": "Liga Portugal 2",
+                  "date": "2026-11-13",
+                  "opponent": "Lechia Gdansk",
+                  "competition": "Club Friendly",
                   "venue": "home",
-                  "gf": 2,
-                  "ga": 3
+                  "gf": 0,
+                  "ga": 0
                 }
               ]
             },
             "absences": {
-              "home": [
-                {
-                  "player": "Martín",
-                  "status": "suspenzija"
-                },
-                {
-                  "player": "Ander Barrenetxea",
-                  "status": "povreda"
-                },
-                {
-                  "player": "Álvaro Odriozola",
-                  "status": "povreda"
-                },
-                {
-                  "player": "Yangel Herrera",
-                  "status": "povreda"
-                }
-              ],
-              "away": [
-                {
-                  "player": "Nuha Jatta",
-                  "status": "odsutan"
-                },
-                {
-                  "player": "Adama Baradji",
-                  "status": "upitan"
-                }
-              ]
+              "home": [],
+              "away": []
             },
             "sources": [
               [
                 "Forma i kvote",
-                "https://tipsterarea.com/match/real-sociedad-torreense-europa-league-group-stage-959358"
+                "https://tipsterarea.com/match/wisla-plock-rakow-czestochowa-ekstraklasa-poland-959442"
               ],
               [
                 "FairXG",
-                "https://fairxg.com/sport/football/match/sociedad-vs-torreense"
+                "https://fairxg.com/sport/football"
               ],
               [
-                "Nezavisni model",
-                "https://footballedgelab.com/predictions/today"
+                "Nezavisni raspored / najave",
+                "https://leaguespy.com/match/wis-a-p-ock-rakow-czestochowa/DSrS1mCG"
               ],
               [
-                "Najava sastava",
-                "https://dugout.starting11.com/predicted-lineups/uel-2026-27/gameweek-6"
-              ],
-              [
-                "Sudija",
-                "https://www.referee.observer/fixtures/uefa-europa-league"
-              ]
-            ]
-          }
-        },
-        {
-          "fixture_id": "2026-12-10-red-bull-salzburg-sparta-prague",
-          "home": "Red Bull Salzburg",
-          "away": "Sparta Prague",
-          "match": "Red Bull Salzburg - Sparta Prague",
-          "league": "uefa.europa",
-          "start_utc": "2026-12-10T20:00:00Z",
-          "pick": "3+",
-          "odd": 1.54,
-          "odds_type": "bookmaker",
-          "bookmaker": "1xBet",
-          "source": "https://tipsterarea.com/match/red-bull-salzburg-sparta-prague-europa-league-group-stage-959354",
-          "quote_checked_at_utc": "2026-12-10T16:44:21.863Z",
-          "final_probability_pct": 60,
-          "fairxg_source": "https://fairxg.com/sport/football/match/salzburg-vs-sparta-prague",
-          "fairxg_probability_pct": 60,
-          "analysis": "Salzburg 13:6 u L5, dva puta 3+; Sparta 9:10 i četiri puta 3+. Salzburg u tri domaća 8:2; Sparta u četiri gostujuća 4:2. Tri H2H 3:0, 2:2, 2:1, dva prijateljska i stariji. FairXG 60%, Football Edge Lab 61%; izostanci ograničavaju procjenu na 60%. Sudija Edgars Maļcevs. Rizik: Sparta na samo jednom od četiri dostupna gostovanja ima 3+; Salzburg bez nekoliko igrača. Kvota zahtijeva 64,94%, više od procjene. TipsterArea navodi posljednje ažuriranje cijene 10.12.2026. 12:06; ponovo očitana javna stranica, nije direktno potvrđena kod kladionice.",
-          "research_sources": [
-            "https://tipsterarea.com/matches/date-10-12-2026",
-            "https://www.livescore.mobi/football/2026-12-10/",
-            "https://footballedgelab.com/predictions/today",
-            "https://tipsterarea.com/match/red-bull-salzburg-sparta-prague-europa-league-group-stage-959354",
-            "https://fairxg.com/sport/football/match/salzburg-vs-sparta-prague",
-            "https://dugout.starting11.com/predicted-lineups/uel-2026-27/gameweek-6",
-            "https://www.referee.observer/fixtures/uefa-europa-league"
-          ],
-          "research": {
-            "summary": "Salzburg 13:6 u L5, dva puta 3+; Sparta 9:10 i četiri puta 3+. Salzburg u tri domaća 8:2; Sparta u četiri gostujuća 4:2. Tri H2H 3:0, 2:2, 2:1, dva prijateljska i stariji. FairXG 60%, Football Edge Lab 61%; izostanci ograničavaju procjenu na 60%. Sudija Edgars Maļcevs.",
-            "pros": [
-              "FairXG očekivani golovi 1.9 : 1.2; radna procjena 60%.",
-              "Salzburg 13:6 u L5, dva puta 3+; Sparta 9:10 i četiri puta 3+. Salzburg u tri domaća 8:2; Sparta u četiri gostujuća 4:2. Tri H2H 3:0, 2:2, 2:1, dva prijateljska i stariji. FairXG 60%, Football Edge Lab 61%; izostanci ograničavaju procjenu na 60%. Sudija Edgars Maļcevs."
-            ],
-            "risks": [
-              "Sparta na samo jednom od četiri dostupna gostovanja ima 3+; Salzburg bez nekoliko igrača. Kvota zahtijeva 64,94%, više od procjene.",
-              "Nisu potvrđeni konačni sastavi, sva napredna statistika i svježa cijena direktno kod kladionice.",
-              "TipsterArea navodi posljednje ažuriranje cijene 10.12.2026. 12:06; ponovo očitana javna stranica, nije direktno potvrđena kod kladionice."
-            ],
-            "injuries": "Izostanci prema dostupnoj najavi Starting11, ne konačno potvrđeni sastavi. Sparta na samo jednom od četiri dostupna gostovanja ima 3+; Salzburg bez nekoliko igrača. Kvota zahtijeva 64,94%, više od procjene.",
-            "conclusion": "Virtuelni izbor 3+ po kvoti 1.54; radna procjena 60%.",
-            "form": {
-              "home": [
-                {
-                  "date": "2026-12-04",
-                  "opponent": "Rheindorf Altach",
-                  "competition": "Bundesliga Austrija",
-                  "venue": "away",
-                  "gf": 6,
-                  "ga": 1
-                },
-                {
-                  "date": "2026-11-29",
-                  "opponent": "LASK Linz",
-                  "competition": "Bundesliga Austrija",
-                  "venue": "home",
-                  "gf": 1,
-                  "ga": 1
-                },
-                {
-                  "date": "2026-11-26",
-                  "opponent": "Ararat-Armenia",
-                  "competition": "Europa League",
-                  "venue": "home",
-                  "gf": 2,
-                  "ga": 0
-                },
-                {
-                  "date": "2026-11-22",
-                  "opponent": "Austria Wien",
-                  "competition": "Bundesliga Austrija",
-                  "venue": "away",
-                  "gf": 0,
-                  "ga": 1
-                },
-                {
-                  "date": "2026-11-08",
-                  "opponent": "Sturm Graz",
-                  "competition": "Bundesliga Austrija",
-                  "venue": "away",
-                  "gf": 4,
-                  "ga": 3
-                }
-              ],
-              "away": [
-                {
-                  "date": "2026-12-05",
-                  "opponent": "Mlada Boleslav",
-                  "competition": "Czech 1. Liga",
-                  "venue": "home",
-                  "gf": 2,
-                  "ga": 2
-                },
-                {
-                  "date": "2026-11-29",
-                  "opponent": "Zlin",
-                  "competition": "Czech 1. Liga",
-                  "venue": "away",
-                  "gf": 3,
-                  "ga": 0
-                },
-                {
-                  "date": "2026-11-26",
-                  "opponent": "AZ Alkmaar",
-                  "competition": "Europa League",
-                  "venue": "home",
-                  "gf": 2,
-                  "ga": 4
-                },
-                {
-                  "date": "2026-11-22",
-                  "opponent": "Slovan Liberec",
-                  "competition": "Czech 1. Liga",
-                  "venue": "home",
-                  "gf": 1,
-                  "ga": 3
-                },
-                {
-                  "date": "2026-11-08",
-                  "opponent": "Viktoria Plzen",
-                  "competition": "Czech 1. Liga",
-                  "venue": "away",
-                  "gf": 1,
-                  "ga": 1
-                }
-              ]
-            },
-            "absences": {
-              "home": [
-                {
-                  "player": "Kitano",
-                  "status": "povreda"
-                },
-                {
-                  "player": "Mellberg",
-                  "status": "povreda"
-                },
-                {
-                  "player": "Tabaković",
-                  "status": "povreda"
-                },
-                {
-                  "player": "Boma",
-                  "status": "povreda"
-                },
-                {
-                  "player": "Jesper Lindstrøm",
-                  "status": "povreda"
-                },
-                {
-                  "player": "Schmid",
-                  "status": "povreda"
-                },
-                {
-                  "player": "Tim Drexler",
-                  "status": "povreda"
-                }
-              ],
-              "away": [
-                {
-                  "player": "Vitályos",
-                  "status": "povreda"
-                },
-                {
-                  "player": "Jakub Surovčík",
-                  "status": "povreda"
-                },
-                {
-                  "player": "Grimaldo",
-                  "status": "odsutan"
-                },
-                {
-                  "player": "Sochurek",
-                  "status": "operacija"
-                },
-                {
-                  "player": "Aririerisim",
-                  "status": "povreda"
-                }
-              ]
-            },
-            "sources": [
-              [
-                "Forma i kvote",
-                "https://tipsterarea.com/match/red-bull-salzburg-sparta-prague-europa-league-group-stage-959354"
-              ],
-              [
-                "FairXG",
-                "https://fairxg.com/sport/football/match/salzburg-vs-sparta-prague"
-              ],
-              [
-                "Nezavisni model",
-                "https://footballedgelab.com/predictions/today"
-              ],
-              [
-                "Najava sastava",
-                "https://dugout.starting11.com/predicted-lineups/uel-2026-27/gameweek-6"
-              ],
-              [
-                "Sudija",
-                "https://www.referee.observer/fixtures/uefa-europa-league"
+                "Izostanci - BTFNews",
+                "https://www.btfnews.com/blog,46824"
               ]
             ]
           }
@@ -399,388 +343,351 @@
     },
     {
       "id": "A",
-      "combined_odds": 2.0128,
-      "joint_probability_pct_if_independent": 46.9,
-      "analysis": "Ručni virtuelni izbor iz 35 preostalih utakmica, početni pregled svih 35 i detaljni uži izbor. Grupno očitavanje nije uspjelo, dubinska analiza svih mečeva nije završena; nije dokazan globalni optimum. Radna zajednička procjena 46.9%, očekivana vrijednost -5.60%. Kvote javnog agregatora, ne direktno potvrđene. Jednokratni vremenski izuzetak po zahtjevu korisnika.",
+      "combined_odds": 2.8000000000000003,
+      "joint_probability_pct_if_independent": 34.1,
+      "analysis": "Virtuelni test iz devet potvrđenih današnjih mečeva. Pregled svih pet tržišta i poređenje valjanih kombinacija radnim procjenama. Dubinska obrada nije u cijelosti završena; konačni sastavi, sudija i cijene direktno kod kladionica nisu potvrđeni. Rizik je značajan, nema dokazane pozitivne očekivane vrijednosti. Jednokratni vremenski izuzetak po nalogu korisnika.",
       "matches": [
         {
-          "fixture_id": "2026-12-10-ararat-armenia-nec-nijmegen",
-          "home": "Ararat-Armenia",
-          "away": "NEC Nijmegen",
-          "match": "Ararat-Armenia - NEC Nijmegen",
-          "league": "uefa.europa",
-          "start_utc": "2026-12-10T17:45:00Z",
-          "pick": "2",
-          "odd": 1.48,
+          "fixture_id": "2026-12-11-genk-oud-heverlee-leuven-pro-league-belgium-959419",
+          "home": "Genk",
+          "away": "Oud-Heverlee Leuven",
+          "match": "Genk - Oud-Heverlee Leuven",
+          "league": "bel.1",
+          "start_utc": "2026-12-11T19:45:00Z",
+          "pick": "1",
+          "odd": 1.6,
           "odds_type": "bookmaker",
           "bookmaker": "1xBet",
-          "source": "https://tipsterarea.com/match/ararat-armenia-nec-nijmegen-europa-league-group-stage-959343",
-          "quote_checked_at_utc": "2026-12-10T16:44:21.863Z",
-          "final_probability_pct": 70,
-          "fairxg_source": "https://fairxg.com/sport/football/match/ararat-armenia-vs-nijmegen",
-          "fairxg_probability_pct": 70,
-          "analysis": "Ararat 0 bodova i 4:16 u pet evropskih utakmica; NEC 10 bodova i 11:10. Posljednjih pet u svim takmičenjima Ararat 8:6, NEC 10:8. Ararat kod kuće 5:5 u četiri dostupna meča, NEC posljednja tri dostupna gostovanja 6:3. H2H nema. FairXG 70%, Football Edge Lab 76%, tržišni model GoalPulse 66%; procjena 70% zbog dugog putovanja i defanzivnih izostanaka. Sudija Ondřej Berka. Rizik: NEC putuje preko 3200 km, ima povrijeđene defanzivce; Ararat u domaćem prvenstvu stabilniji. FairXG datirani prikaz iz prošle sedmice. TipsterArea navodi posljednje ažuriranje cijene 10.12.2026. 12:06; ponovo očitana javna stranica, nije direktno potvrđena kod kladionice.",
+          "source": "https://tipsterarea.com/match/genk-oud-heverlee-leuven-pro-league-belgium-959419",
+          "quote_checked_at_utc": "2026-12-11T15:36:24Z",
+          "final_probability_pct": 62,
+          "fairxg_source": "https://fairxg.com/sport/football",
+          "fairxg_probability_pct": 62,
+          "analysis": "FairXG 62% domaća pobjeda, xG zbir 2,8. Genk 11:7 u L5, Leuven 8:5; Genk u pet domaćih 10:6 (3 pobjede), Leuven 2-1-1 u četiri gostovanja. Genk četiri pobjede i remi u posljednjih pet H2H, bez poraza. Odmor 6 i 5 dana. BTFNews najavljuje izostanak Nkube i Palaciosa kod Genka, Osifa i Verlindena kod Leuvena. Mogu uticati na dubinu i širinu sastava; konačni sastavi i sudija nepotvrđeni. Rizici: Leuven samo jedan poraz u zadnjih deset, pobjeda kod Antwerp u kupu; Genk izgubio dvije od pet domaćih uključujući prijateljske; Kvota zahtijeva 62,5%, blizu procjene. Kvote javnog agregatora ažurirane 11.12. u 12:01; ponovno očitane, ne direktno potvrđene kod kladionice. Radna subjektivna procjena, ne kalibrisani model.",
           "research_sources": [
-            "https://tipsterarea.com/matches/date-10-12-2026",
-            "https://www.livescore.mobi/football/2026-12-10/",
-            "https://footballedgelab.com/predictions/today",
-            "https://tipsterarea.com/match/ararat-armenia-nec-nijmegen-europa-league-group-stage-959343",
-            "https://fairxg.com/sport/football/match/ararat-armenia-vs-nijmegen",
-            "https://dugout.starting11.com/predicted-lineups/uel-2026-27/gameweek-6",
-            "https://www.referee.observer/fixtures/uefa-europa-league"
+            "https://tipsterarea.com/match/genk-oud-heverlee-leuven-pro-league-belgium-959419",
+            "https://fairxg.com/sport/football",
+            "https://leaguespy.com/match/wis-a-p-ock-rakow-czestochowa/DSrS1mCG",
+            "https://www.btfnews.com/blog,46824"
           ],
           "research": {
-            "summary": "Ararat 0 bodova i 4:16 u pet evropskih utakmica; NEC 10 bodova i 11:10. Posljednjih pet u svim takmičenjima Ararat 8:6, NEC 10:8. Ararat kod kuće 5:5 u četiri dostupna meča, NEC posljednja tri dostupna gostovanja 6:3. H2H nema. FairXG 70%, Football Edge Lab 76%, tržišni model GoalPulse 66%; procjena 70% zbog dugog putovanja i defanzivnih izostanaka. Sudija Ondřej Berka.",
+            "summary": "FairXG 62% domaća pobjeda, xG zbir 2,8. Genk 11:7 u L5, Leuven 8:5; Genk u pet domaćih 10:6 (3 pobjede), Leuven 2-1-1 u četiri gostovanja. Genk četiri pobjede i remi u posljednjih pet H2H, bez poraza. Odmor 6 i 5 dana.",
             "pros": [
-              "FairXG očekivani golovi 1 : 2.5; radna procjena 70%.",
-              "Ararat 0 bodova i 4:16 u pet evropskih utakmica; NEC 10 bodova i 11:10. Posljednjih pet u svim takmičenjima Ararat 8:6, NEC 10:8. Ararat kod kuće 5:5 u četiri dostupna meča, NEC posljednja tri dostupna gostovanja 6:3. H2H nema. FairXG 70%, Football Edge Lab 76%, tržišni model GoalPulse 66%; procjena 70% zbog dugog putovanja i defanzivnih izostanaka. Sudija Ondřej Berka."
+              "Genk 10 golova u tri zadnje utakmice",
+              "H2H 4/5 pobjeda Genka; domaći teren"
             ],
             "risks": [
-              "NEC putuje preko 3200 km, ima povrijeđene defanzivce; Ararat u domaćem prvenstvu stabilniji. FairXG datirani prikaz iz prošle sedmice.",
-              "Nisu potvrđeni konačni sastavi, sva napredna statistika i svježa cijena direktno kod kladionice.",
-              "TipsterArea navodi posljednje ažuriranje cijene 10.12.2026. 12:06; ponovo očitana javna stranica, nije direktno potvrđena kod kladionice."
+              "Leuven samo jedan poraz u zadnjih deset, pobjeda kod Antwerp u kupu",
+              "Genk izgubio dvije od pet domaćih uključujući prijateljske",
+              "Kvota zahtijeva 62,5%, blizu procjene"
             ],
-            "injuries": "Izostanci prema dostupnoj najavi Starting11, ne konačno potvrđeni sastavi. NEC putuje preko 3200 km, ima povrijeđene defanzivce; Ararat u domaćem prvenstvu stabilniji. FairXG datirani prikaz iz prošle sedmice.",
-            "conclusion": "Virtuelni izbor 2 po kvoti 1.48; radna procjena 70%.",
+            "injuries": "BTFNews najavljuje izostanak Nkube i Palaciosa kod Genka, Osifa i Verlindena kod Leuvena. Mogu uticati na dubinu i širinu sastava; konačni sastavi i sudija nepotvrđeni.",
+            "conclusion": "Virtuelni test: 1, kvota 1.6, procjena 62%.",
             "form": {
               "home": [
                 {
                   "date": "2026-12-05",
-                  "opponent": "Pyunik",
-                  "competition": "Premier League Armenija",
-                  "venue": "home",
-                  "gf": 0,
-                  "ga": 0
-                },
-                {
-                  "date": "2026-11-30",
-                  "opponent": "Sardarapat",
-                  "competition": "Premier League Armenija",
+                  "opponent": "K Beerschot VA",
+                  "competition": "Belgian Cup",
                   "venue": "away",
                   "gf": 4,
                   "ga": 0
                 },
                 {
-                  "date": "2026-11-26",
-                  "opponent": "Red Bull Salzburg",
-                  "competition": "Europa League",
+                  "date": "2026-11-29",
+                  "opponent": "Saint Truiden",
+                  "competition": "Pro League",
                   "venue": "away",
-                  "gf": 0,
-                  "ga": 2
-                },
-                {
-                  "date": "2026-11-20",
-                  "opponent": "Van",
-                  "competition": "Premier League Armenija",
-                  "venue": "away",
-                  "gf": 2,
-                  "ga": 1
-                },
-                {
-                  "date": "2026-11-05",
-                  "opponent": "Torreense",
-                  "competition": "Europa League",
-                  "venue": "away",
-                  "gf": 2,
+                  "gf": 3,
                   "ga": 3
-                }
-              ],
-              "away": [
+                },
                 {
-                  "date": "2026-12-05",
-                  "opponent": "Sparta Rotterdam",
-                  "competition": "Eredivisie",
-                  "venue": "away",
+                  "date": "2026-11-21",
+                  "opponent": "RAAL Louviere",
+                  "competition": "Pro League",
+                  "venue": "home",
                   "gf": 3,
                   "ga": 0
                 },
                 {
-                  "date": "2026-11-29",
-                  "opponent": "Twente",
-                  "competition": "Eredivisie",
-                  "venue": "home",
-                  "gf": 0,
-                  "ga": 1
-                },
-                {
-                  "date": "2026-11-26",
-                  "opponent": "Rennes",
-                  "competition": "Europa League",
-                  "venue": "home",
-                  "gf": 3,
-                  "ga": 1
-                },
-                {
-                  "date": "2026-11-21",
-                  "opponent": "PSV Eindhoven",
-                  "competition": "Eredivisie",
+                  "date": "2026-11-12",
+                  "opponent": "Eupen",
+                  "competition": "Club Friendly",
                   "venue": "home",
                   "gf": 1,
-                  "ga": 4
+                  "ga": 3
                 },
                 {
                   "date": "2026-11-08",
-                  "opponent": "FC Utrecht",
-                  "competition": "Eredivisie",
+                  "opponent": "Union Saint-Gilloise",
+                  "competition": "Pro League",
                   "venue": "away",
-                  "gf": 3,
-                  "ga": 2
-                }
-              ]
-            },
-            "absences": {
-              "home": [
-                {
-                  "player": "Ayongo",
-                  "status": "nije u rosteru"
-                },
-                {
-                  "player": "Ayvazyan",
-                  "status": "nije u rosteru"
-                }
-              ],
-              "away": [
-                {
-                  "player": "Bram Nuytinck",
-                  "status": "povreda"
-                },
-                {
-                  "player": "Perr Schuurs",
-                  "status": "povreda"
-                },
-                {
-                  "player": "Philippe Sandler",
-                  "status": "povreda"
-                },
-                {
-                  "player": "Storm",
-                  "status": "povreda"
-                },
-                {
-                  "player": "Thomas",
-                  "status": "odsutan"
-                }
-              ]
-            },
-            "sources": [
-              [
-                "Forma i kvote",
-                "https://tipsterarea.com/match/ararat-armenia-nec-nijmegen-europa-league-group-stage-959343"
-              ],
-              [
-                "FairXG",
-                "https://fairxg.com/sport/football/match/ararat-armenia-vs-nijmegen"
-              ],
-              [
-                "Nezavisni model",
-                "https://footballedgelab.com/predictions/today"
-              ],
-              [
-                "Najava sastava",
-                "https://dugout.starting11.com/predicted-lineups/uel-2026-27/gameweek-6"
-              ],
-              [
-                "Sudija",
-                "https://www.referee.observer/fixtures/uefa-europa-league"
-              ]
-            ]
-          }
-        },
-        {
-          "fixture_id": "2026-12-10-bayer-leverkusen-besiktas",
-          "home": "Bayer Leverkusen",
-          "away": "Besiktas",
-          "match": "Bayer Leverkusen - Besiktas",
-          "league": "uefa.europa",
-          "start_utc": "2026-12-10T20:00:00Z",
-          "pick": "3+",
-          "odd": 1.36,
-          "odds_type": "bookmaker",
-          "bookmaker": "1xBet",
-          "source": "https://tipsterarea.com/match/bayer-leverkusen-besiktas-europa-league-group-stage-959352",
-          "quote_checked_at_utc": "2026-12-10T16:44:21.863Z",
-          "final_probability_pct": 67,
-          "fairxg_source": "https://fairxg.com/sport/football/match/leverkusen-vs-besiktas",
-          "fairxg_probability_pct": 67,
-          "analysis": "Oba kluba po četiri od pet posljednjih utakmica 3+. Bayer 14:5, Beşiktaş 16:6. Bayer u pet dostupnih domaćih 12:9, Beşiktaş u četiri gostujuća 8:9. Bayer 12 bodova, Beşiktaş 10; evropska odbrana Bayera samo jedan primljeni gol u pet. H2H 2:1 iz 2006. bez relevantne težine. FairXG 67%, Football Edge Lab 65%, GoalPulse 68%; radna procjena 67%. Sudija Urs Schnyder. Rizik: Bayer vrlo čvrst u Evropi; izostanci napadača na obje strane. FairXG i drugi modeli izrazito se razilaze za 1X2, zato tržište golova. TipsterArea navodi posljednje ažuriranje cijene 10.12.2026. 12:06; ponovo očitana javna stranica, nije direktno potvrđena kod kladionice.",
-          "research_sources": [
-            "https://tipsterarea.com/matches/date-10-12-2026",
-            "https://www.livescore.mobi/football/2026-12-10/",
-            "https://footballedgelab.com/predictions/today",
-            "https://tipsterarea.com/match/bayer-leverkusen-besiktas-europa-league-group-stage-959352",
-            "https://fairxg.com/sport/football/match/leverkusen-vs-besiktas",
-            "https://dugout.starting11.com/predicted-lineups/uel-2026-27/gameweek-6",
-            "https://www.referee.observer/fixtures/uefa-europa-league"
-          ],
-          "research": {
-            "summary": "Oba kluba po četiri od pet posljednjih utakmica 3+. Bayer 14:5, Beşiktaş 16:6. Bayer u pet dostupnih domaćih 12:9, Beşiktaş u četiri gostujuća 8:9. Bayer 12 bodova, Beşiktaş 10; evropska odbrana Bayera samo jedan primljeni gol u pet. H2H 2:1 iz 2006. bez relevantne težine. FairXG 67%, Football Edge Lab 65%, GoalPulse 68%; radna procjena 67%. Sudija Urs Schnyder.",
-            "pros": [
-              "FairXG očekivani golovi 1.8 : 1.6; radna procjena 67%.",
-              "Oba kluba po četiri od pet posljednjih utakmica 3+. Bayer 14:5, Beşiktaş 16:6. Bayer u pet dostupnih domaćih 12:9, Beşiktaş u četiri gostujuća 8:9. Bayer 12 bodova, Beşiktaş 10; evropska odbrana Bayera samo jedan primljeni gol u pet. H2H 2:1 iz 2006. bez relevantne težine. FairXG 67%, Football Edge Lab 65%, GoalPulse 68%; radna procjena 67%. Sudija Urs Schnyder."
-            ],
-            "risks": [
-              "Bayer vrlo čvrst u Evropi; izostanci napadača na obje strane. FairXG i drugi modeli izrazito se razilaze za 1X2, zato tržište golova.",
-              "Nisu potvrđeni konačni sastavi, sva napredna statistika i svježa cijena direktno kod kladionice.",
-              "TipsterArea navodi posljednje ažuriranje cijene 10.12.2026. 12:06; ponovo očitana javna stranica, nije direktno potvrđena kod kladionice."
-            ],
-            "injuries": "Izostanci prema dostupnoj najavi Starting11, ne konačno potvrđeni sastavi. Bayer vrlo čvrst u Evropi; izostanci napadača na obje strane. FairXG i drugi modeli izrazito se razilaze za 1X2, zato tržište golova.",
-            "conclusion": "Virtuelni izbor 3+ po kvoti 1.36; radna procjena 67%.",
-            "form": {
-              "home": [
-                {
-                  "date": "2026-12-05",
-                  "opponent": "Borussia M'gladbach",
-                  "competition": "Bundesliga",
-                  "venue": "home",
-                  "gf": 3,
+                  "gf": 0,
                   "ga": 1
-                },
-                {
-                  "date": "2026-12-02",
-                  "opponent": "RB Leipzig",
-                  "competition": "DFB Pokal",
-                  "venue": "home",
-                  "gf": 3,
-                  "ga": 3
-                },
-                {
-                  "date": "2026-11-29",
-                  "opponent": "Borussia Dortmund",
-                  "competition": "Bundesliga",
-                  "venue": "away",
-                  "gf": 2,
-                  "ga": 1
-                },
-                {
-                  "date": "2026-11-26",
-                  "opponent": "Dinamo Zagreb",
-                  "competition": "Europa League",
-                  "venue": "away",
-                  "gf": 2,
-                  "ga": 0
-                },
-                {
-                  "date": "2026-11-21",
-                  "opponent": "Paderborn",
-                  "competition": "Bundesliga",
-                  "venue": "home",
-                  "gf": 4,
-                  "ga": 0
                 }
               ],
               "away": [
                 {
                   "date": "2026-12-06",
-                  "opponent": "Samsunspor",
-                  "competition": "Super Lig",
-                  "venue": "home",
-                  "gf": 6,
-                  "ga": 2
-                },
-                {
-                  "date": "2026-11-30",
-                  "opponent": "Galatasaray",
-                  "competition": "Super Lig",
-                  "venue": "home",
-                  "gf": 1,
-                  "ga": 1
-                },
-                {
-                  "date": "2026-11-26",
-                  "opponent": "Hapoel Beer Sheva",
-                  "competition": "Europa League",
-                  "venue": "home",
+                  "opponent": "Royal Antwerp",
+                  "competition": "Belgian Cup",
+                  "venue": "away",
                   "gf": 2,
                   "ga": 1
                 },
                 {
-                  "date": "2026-11-22",
-                  "opponent": "Konyaspor",
-                  "competition": "Super Lig",
-                  "venue": "away",
-                  "gf": 4,
+                  "date": "2026-11-27",
+                  "opponent": "Kortrijk",
+                  "competition": "Pro League",
+                  "venue": "home",
+                  "gf": 2,
                   "ga": 2
                 },
                 {
-                  "date": "2026-11-08",
-                  "opponent": "Genclerbirligi",
-                  "competition": "Super Lig",
+                  "date": "2026-11-22",
+                  "opponent": "Anderlecht",
+                  "competition": "Pro League",
+                  "venue": "away",
+                  "gf": 0,
+                  "ga": 1
+                },
+                {
+                  "date": "2026-11-07",
+                  "opponent": "Mechelen",
+                  "competition": "Pro League",
                   "venue": "home",
-                  "gf": 3,
+                  "gf": 2,
                   "ga": 0
+                },
+                {
+                  "date": "2026-11-01",
+                  "opponent": "Saint Truiden",
+                  "competition": "Pro League",
+                  "venue": "away",
+                  "gf": 2,
+                  "ga": 1
                 }
               ]
             },
             "absences": {
               "home": [
                 {
-                  "player": "Robert Andrich",
-                  "status": "povreda"
+                  "player": "Ken Nkuba",
+                  "status": "povreda (najava)"
                 },
                 {
-                  "player": "Eichhorn",
-                  "status": "bolest"
-                },
-                {
-                  "player": "Martin Terrier",
-                  "status": "povreda"
-                },
-                {
-                  "player": "Victor Boniface",
-                  "status": "nije u rosteru"
-                },
-                {
-                  "player": "Oermann",
-                  "status": "nije u rosteru"
-                },
-                {
-                  "player": "Diaby",
-                  "status": "upitan"
+                  "player": "Adrian Palacios",
+                  "status": "povreda (najava)"
                 }
               ],
               "away": [
                 {
-                  "player": "Emmanuel Agbadou",
-                  "status": "povreda"
+                  "player": "Manuel Osifo",
+                  "status": "povreda (najava)"
                 },
                 {
-                  "player": "Murillo",
-                  "status": "povreda"
-                },
-                {
-                  "player": "Dušan Vlahović",
-                  "status": "povreda"
-                },
-                {
-                  "player": "Milot Rashica",
-                  "status": "nije u rosteru"
-                },
-                {
-                  "player": "Keles",
-                  "status": "nije u rosteru"
+                  "player": "Thibaud Verlinden",
+                  "status": "povreda (najava)"
                 }
               ]
             },
             "sources": [
               [
                 "Forma i kvote",
-                "https://tipsterarea.com/match/bayer-leverkusen-besiktas-europa-league-group-stage-959352"
+                "https://tipsterarea.com/match/genk-oud-heverlee-leuven-pro-league-belgium-959419"
               ],
               [
                 "FairXG",
-                "https://fairxg.com/sport/football/match/leverkusen-vs-besiktas"
+                "https://fairxg.com/sport/football"
               ],
               [
-                "Nezavisni model",
-                "https://footballedgelab.com/predictions/today"
+                "Nezavisni raspored / najave",
+                "https://leaguespy.com/match/wis-a-p-ock-rakow-czestochowa/DSrS1mCG"
               ],
               [
-                "Najava sastava",
-                "https://dugout.starting11.com/predicted-lineups/uel-2026-27/gameweek-6"
+                "Izostanci - BTFNews",
+                "https://www.btfnews.com/blog,46824"
+              ]
+            ]
+          }
+        },
+        {
+          "fixture_id": "2026-12-11-elche-sevilla-primera-division-spain-959409",
+          "home": "Elche",
+          "away": "Sevilla",
+          "match": "Elche - Sevilla",
+          "league": "esp.1",
+          "start_utc": "2026-12-11T20:00:00Z",
+          "pick": "GG",
+          "odd": 1.75,
+          "odds_type": "bookmaker",
+          "bookmaker": "1xBet",
+          "source": "https://tipsterarea.com/match/elche-sevilla-primera-division-spain-959409",
+          "quote_checked_at_utc": "2026-12-11T15:36:24Z",
+          "final_probability_pct": 55,
+          "fairxg_source": "https://fairxg.com/sport/football",
+          "fairxg_probability_pct": 56,
+          "analysis": "FairXG GG 56%, zbir xG 2,7. Elche 6:10 u L5 (GG 3/5), Sevilla 12:7 (GG 4/5); Sevilla sva četiri posljednja gostovanja GG (9:12). Tri posljednja H2H oba daju gol, starija dva ne; odmor Elche 5, Sevilla 4 dana. BTFNews: Buonanotte suspendovan, Boayar i Santiago upitni. Sierra, Marcão, Carmona i Alfon González najavljeni van sastava Seville, Guridi upitan. Napadački izostanci umanjuju GG, odbrambeni ga podržavaju; ukupno mala negativna korekcija. Rizici: Elche tri od četiri posljednja domaća bez gola, samo 2:6 u tom uzorku; Sevilla napadački i odbrambeni izostanci; konačni sastav i sudija nepotvrđeni; Kvota zahtijeva 57,14%, procjena 55%. Kvote javnog agregatora ažurirane 11.12. u 12:01; ponovno očitane, ne direktno potvrđene kod kladionice. Radna subjektivna procjena, ne kalibrisani model.",
+          "research_sources": [
+            "https://tipsterarea.com/match/elche-sevilla-primera-division-spain-959409",
+            "https://fairxg.com/sport/football",
+            "https://leaguespy.com/match/wis-a-p-ock-rakow-czestochowa/DSrS1mCG",
+            "https://www.btfnews.com/blog,46824"
+          ],
+          "research": {
+            "summary": "FairXG GG 56%, zbir xG 2,7. Elche 6:10 u L5 (GG 3/5), Sevilla 12:7 (GG 4/5); Sevilla sva četiri posljednja gostovanja GG (9:12). Tri posljednja H2H oba daju gol, starija dva ne; odmor Elche 5, Sevilla 4 dana.",
+            "pros": [
+              "Sevilla na četiri od pet utakmica dala i primila gol",
+              "Tri posljednja H2H GG; Sevilla na sva četiri dostupna gostovanja primila gol"
+            ],
+            "risks": [
+              "Elche tri od četiri posljednja domaća bez gola, samo 2:6 u tom uzorku",
+              "Sevilla napadački i odbrambeni izostanci; konačni sastav i sudija nepotvrđeni",
+              "Kvota zahtijeva 57,14%, procjena 55%"
+            ],
+            "injuries": "BTFNews: Buonanotte suspendovan, Boayar i Santiago upitni. Sierra, Marcão, Carmona i Alfon González najavljeni van sastava Seville, Guridi upitan. Napadački izostanci umanjuju GG, odbrambeni ga podržavaju; ukupno mala negativna korekcija.",
+            "conclusion": "Virtuelni test: GG, kvota 1.75, procjena 55%.",
+            "form": {
+              "home": [
+                {
+                  "date": "2026-12-06",
+                  "opponent": "Osasuna",
+                  "competition": "La Liga",
+                  "venue": "away",
+                  "gf": 0,
+                  "ga": 2
+                },
+                {
+                  "date": "2026-12-01",
+                  "opponent": "Cartagena",
+                  "competition": "Copa del Rey",
+                  "venue": "away",
+                  "gf": 3,
+                  "ga": 3,
+                  "note": "Izvor navodi 3:3; ishod penala/produžetaka nije potvrđen."
+                },
+                {
+                  "date": "2026-11-28",
+                  "opponent": "Atletico Madrid",
+                  "competition": "La Liga",
+                  "venue": "home",
+                  "gf": 2,
+                  "ga": 3
+                },
+                {
+                  "date": "2026-11-23",
+                  "opponent": "Levante",
+                  "competition": "La Liga",
+                  "venue": "away",
+                  "gf": 1,
+                  "ga": 1
+                },
+                {
+                  "date": "2026-11-08",
+                  "opponent": "Real Betis",
+                  "competition": "La Liga",
+                  "venue": "home",
+                  "gf": 0,
+                  "ga": 2
+                }
+              ],
+              "away": [
+                {
+                  "date": "2026-12-07",
+                  "opponent": "Malaga",
+                  "competition": "La Liga",
+                  "venue": "home",
+                  "gf": 6,
+                  "ga": 1
+                },
+                {
+                  "date": "2026-11-29",
+                  "opponent": "Real Sociedad",
+                  "competition": "La Liga",
+                  "venue": "away",
+                  "gf": 4,
+                  "ga": 2
+                },
+                {
+                  "date": "2026-11-21",
+                  "opponent": "Real Betis",
+                  "competition": "La Liga",
+                  "venue": "home",
+                  "gf": 1,
+                  "ga": 1
+                },
+                {
+                  "date": "2026-11-06",
+                  "opponent": "Deportivo Alaves",
+                  "competition": "La Liga",
+                  "venue": "home",
+                  "gf": 0,
+                  "ga": 0
+                },
+                {
+                  "date": "2026-11-01",
+                  "opponent": "Getafe",
+                  "competition": "La Liga",
+                  "venue": "away",
+                  "gf": 1,
+                  "ga": 3
+                }
+              ]
+            },
+            "absences": {
+              "home": [
+                {
+                  "player": "Adam Boayar",
+                  "status": "upitan"
+                },
+                {
+                  "player": "Yago Santiago",
+                  "status": "upitan"
+                },
+                {
+                  "player": "Facundo Buonanotte",
+                  "status": "suspenzija (najava)"
+                }
+              ],
+              "away": [
+                {
+                  "player": "Miguel Sierra",
+                  "status": "povreda (najava)"
+                },
+                {
+                  "player": "Marcão",
+                  "status": "povreda (najava)"
+                },
+                {
+                  "player": "Jon Guridi",
+                  "status": "upitan"
+                },
+                {
+                  "player": "José Ángel Carmona",
+                  "status": "povreda (najava)"
+                },
+                {
+                  "player": "Alfon González",
+                  "status": "povreda (najava)"
+                }
+              ]
+            },
+            "sources": [
+              [
+                "Forma i kvote",
+                "https://tipsterarea.com/match/elche-sevilla-primera-division-spain-959409"
               ],
               [
-                "Sudija",
-                "https://www.referee.observer/fixtures/uefa-europa-league"
+                "FairXG",
+                "https://fairxg.com/sport/football"
+              ],
+              [
+                "Nezavisni raspored / najave",
+                "https://leaguespy.com/match/wis-a-p-ock-rakow-czestochowa/DSrS1mCG"
+              ],
+              [
+                "Izostanci - BTFNews",
+                "https://www.btfnews.com/blog,46824"
               ]
             ]
           }
