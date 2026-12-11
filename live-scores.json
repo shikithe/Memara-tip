@@ -1,8 +1,61 @@
 {
   "date": "2026-12-11",
-  "updated_at_utc": "2026-12-11T10:17:11.420027+00:00",
+  "updated_at_utc": "2026-12-11T15:38:46.248751+00:00",
   "source": "espn-public-unofficial",
-  "errors_count": 0,
-  "matches": [],
+  "errors_count": 1,
+  "matches": [
+    {
+      "ticket": "B",
+      "index": 0,
+      "home": "Udinese",
+      "away": "Frosinone",
+      "state": "scheduled",
+      "fixture_id": "2026-12-11-udinese-frosinone-serie-a-italy-959411",
+      "source": "espn-public-unofficial",
+      "event_id": "401874775",
+      "league": "ita.1",
+      "minute": null,
+      "observed_at_utc": "2026-12-11T15:38:46.248751+00:00"
+    },
+    {
+      "ticket": "B",
+      "index": 1,
+      "home": "Wisla Plock",
+      "away": "Rakow Czestochowa",
+      "state": "scheduled",
+      "fixture_id": "2026-12-11-wisla-plock-rakow-czestochowa-ekstraklasa-poland-959442",
+      "source": "livescore-public",
+      "event_id": "1795420",
+      "league": "pol.1",
+      "minute": null,
+      "observed_at_utc": "2026-12-11T15:38:46.248751+00:00"
+    },
+    {
+      "ticket": "A",
+      "index": 0,
+      "home": "Genk",
+      "away": "Oud-Heverlee Leuven",
+      "state": "scheduled",
+      "fixture_id": "2026-12-11-genk-oud-heverlee-leuven-pro-league-belgium-959419",
+      "source": "espn-public-unofficial",
+      "event_id": "401878924",
+      "league": "bel.1",
+      "minute": null,
+      "observed_at_utc": "2026-12-11T15:38:46.248751+00:00"
+    },
+    {
+      "ticket": "A",
+      "index": 1,
+      "home": "Elche",
+      "away": "Sevilla",
+      "state": "scheduled",
+      "fixture_id": "2026-12-11-elche-sevilla-primera-division-spain-959409",
+      "source": "espn-public-unofficial",
+      "event_id": "401882773",
+      "league": "esp.1",
+      "minute": null,
+      "observed_at_utc": "2026-12-11T15:38:46.248751+00:00"
+    }
+  ],
   "bank_unchanged": true
 }
