@@ -1,12 +1,8 @@
 {
   "date": "2026-12-11",
-  "updated_at_utc": "2026-12-11T15:36:24Z",
-  "phase": "approval_ready",
-  "next_step": "Predaja B i A, provjera izdavača",
-  "lease": {
-    "id": "manual-20261211-1535-ff82a",
-    "expires_at_utc": "2026-12-11T16:06:24Z"
-  },
+  "updated_at_utc": "2026-12-11T15:38:46.248751Z",
+  "phase": "published_partial_verification",
+  "next_step": "Provjeriti javni Pages prikaz, live minute nakon početka, konačni obračun; analiza dubinskih parametara ostaje djelimična.",
   "league_coverage": {
     "eng.1": {
       "tipsterarea_count": 0,
@@ -1263,8 +1259,26 @@
     }
   },
   "publication": {
-    "A": "prepared",
-    "B": "prepared"
+    "A": {
+      "status": "published",
+      "stake": 20.79,
+      "combined_odds": 2.8
+    },
+    "B": {
+      "status": "published",
+      "stake": 8,
+      "combined_odds": 2.4633
+    },
+    "bank_before": 338.86,
+    "bank_after_stakes": 310.07,
+    "daily_stake": 28.79,
+    "approval_commit": "e9f87dd9cee311492a26e114e18c49fb338f577b",
+    "workflow_run_id": 48815847845,
+    "workflow_status": "success",
+    "audit_status": "published",
+    "live_mapped": 4,
+    "live_errors_count": 1,
+    "public_pages": "not_verified_web_unavailable"
   },
   "scope": "11 Dec only, user-authorized manual time exception",
   "combinations": {
