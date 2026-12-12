@@ -1,8 +1,8 @@
 {
   "date": "2026-12-12",
   "updated_at_utc": "2026-12-12T15:36:19Z",
-  "phase": "research",
-  "next_step": "Dopuna nepočete ponude, kvote i forma",
+  "phase": "approval_ready_partial",
+  "next_step": "Odobri B zatim A, provjeri workflow i live",
   "lease": {
     "id": "manual-20261212-153619-7fa9",
     "expires_at_utc": "2026-12-12T16:06:19Z"
@@ -123,8 +123,19 @@
       "sources": [
         "https://tipsterarea.com/matches/date-12-12-2026"
       ],
-      "status": "pending",
-      "exclusion_reason": "Kickoff passed or 20 minutes or less at manual research start; interrupted fixture also excluded"
+      "status": "partial",
+      "exclusion_reason": "Kickoff passed or 20 minutes or less at manual research start; interrupted fixture also excluded",
+      "fairxg": {
+        "probabilities": {
+          "1": 31,
+          "2": 43,
+          "X": 26,
+          "3+": 49,
+          "GG": 54
+        },
+        "xg_total": 2.6,
+        "source": "https://fairxg.com/sport/football"
+      }
     },
     "eng-1-ipswich-newcastle": {
       "league": "eng.1",
@@ -134,8 +145,19 @@
       "sources": [
         "https://tipsterarea.com/matches/date-12-12-2026"
       ],
-      "status": "pending",
-      "exclusion_reason": "Kickoff passed or 20 minutes or less at manual research start; interrupted fixture also excluded"
+      "status": "partial",
+      "exclusion_reason": "Kickoff passed or 20 minutes or less at manual research start; interrupted fixture also excluded",
+      "fairxg": {
+        "probabilities": {
+          "1": 26,
+          "2": 49,
+          "X": 25,
+          "3+": 54,
+          "GG": 58
+        },
+        "xg_total": 2.9,
+        "source": "https://fairxg.com/sport/football"
+      }
     },
     "eng-1-liverpool-leeds": {
       "league": "eng.1",
@@ -145,8 +167,19 @@
       "sources": [
         "https://tipsterarea.com/matches/date-12-12-2026"
       ],
-      "status": "pending",
-      "exclusion_reason": "Kickoff passed or 20 minutes or less at manual research start; interrupted fixture also excluded"
+      "status": "partial",
+      "exclusion_reason": "Kickoff passed or 20 minutes or less at manual research start; interrupted fixture also excluded",
+      "fairxg": {
+        "probabilities": {
+          "1": 53,
+          "2": 22,
+          "X": 24,
+          "3+": 50,
+          "GG": 54
+        },
+        "xg_total": 2.7,
+        "source": "https://fairxg.com/sport/football"
+      }
     },
     "manchester-city-chelsea-premier-league-england-959517": {
       "league": "eng.1",
@@ -157,7 +190,228 @@
         "https://tipsterarea.com/matches/date-12-12-2026",
         "https://tipsterarea.com/match/manchester-city-chelsea-premier-league-england-959517"
       ],
-      "status": "pending"
+      "status": "partial",
+      "analysis": "FairXG xG zbir 3,1. City posljednjih pet 8:7, 3/5 preko; Chelsea 8:9, 4/5 preko. City kod kuće 1-3-1 u pet, Chelsea na četiri gostovanja 1-1-2. City igrao protiv Barcelone i Arsenala, Chelsea pobijedio Liverpool. H2H 2/5 preko, City 2. a Chelsea 7.; odmor 4 prema 7 dana. Sudija Sam Barrott prema Referee Observer. SportsMole najava: Pedro smanjuje napadačku dubinu, James/Hato/Anselmino slabe odbrambenu rotaciju; Kovačić upitan. Zvanične postave nisu potvrđene. Radna procjena 61%, subjektivna korekcija FairXG prema formi, H2H i odmoru. Kvote agregatora ažurirane u 12:05, nisu direktno potvrđene kod kladionice. H2H 2/5 preko; City dva puta ispod u posljednjih pet; Kvota 1,45 traži 68,97%; procjena 61%",
+      "markets": {
+        "1": {
+          "odd": 1.64,
+          "odds_type": "bookmaker",
+          "bookmaker": "1xBet",
+          "fairxg_pct": 62,
+          "independent_estimate_pct": 59,
+          "source": "https://tipsterarea.com/match/manchester-city-chelsea-premier-league-england-959517",
+          "quote_checked_at_utc": "2026-12-12T15:36:19Z",
+          "source_last_update": "12.12.2026 12:05",
+          "risk": "Subjektivna korekcija; konačne postave i kompletni xGA nepoznati"
+        },
+        "2": {
+          "odd": 5.28,
+          "odds_type": "bookmaker",
+          "bookmaker": "1xBet",
+          "fairxg_pct": 18,
+          "independent_estimate_pct": 19,
+          "source": "https://tipsterarea.com/match/manchester-city-chelsea-premier-league-england-959517",
+          "quote_checked_at_utc": "2026-12-12T15:36:19Z",
+          "source_last_update": "12.12.2026 12:05",
+          "risk": "Subjektivna korekcija; konačne postave i kompletni xGA nepoznati"
+        },
+        "X": {
+          "odd": 4.62,
+          "odds_type": "bookmaker",
+          "bookmaker": "1xBet",
+          "fairxg_pct": 20,
+          "independent_estimate_pct": 22,
+          "source": "https://tipsterarea.com/match/manchester-city-chelsea-premier-league-england-959517",
+          "quote_checked_at_utc": "2026-12-12T15:36:19Z",
+          "source_last_update": "12.12.2026 12:05",
+          "risk": "Subjektivna korekcija; konačne postave i kompletni xGA nepoznati"
+        },
+        "3+": {
+          "odd": 1.45,
+          "odds_type": "bookmaker",
+          "bookmaker": "1xBet",
+          "fairxg_pct": 60,
+          "independent_estimate_pct": 61,
+          "source": "https://tipsterarea.com/match/manchester-city-chelsea-premier-league-england-959517",
+          "quote_checked_at_utc": "2026-12-12T15:36:19Z",
+          "source_last_update": "12.12.2026 12:05",
+          "risk": "Subjektivna korekcija; konačne postave i kompletni xGA nepoznati"
+        },
+        "GG": {
+          "odd": 1.49,
+          "odds_type": "bookmaker",
+          "bookmaker": "1xBet",
+          "fairxg_pct": 59,
+          "independent_estimate_pct": 60,
+          "source": "https://tipsterarea.com/match/manchester-city-chelsea-premier-league-england-959517",
+          "quote_checked_at_utc": "2026-12-12T15:36:19Z",
+          "source_last_update": "12.12.2026 12:05",
+          "risk": "Subjektivna korekcija; konačne postave i kompletni xGA nepoznati"
+        }
+      },
+      "research": {
+        "summary": "FairXG xG zbir 3,1. City posljednjih pet 8:7, 3/5 preko; Chelsea 8:9, 4/5 preko. City kod kuće 1-3-1 u pet, Chelsea na četiri gostovanja 1-1-2. City igrao protiv Barcelone i Arsenala, Chelsea pobijedio Liverpool. H2H 2/5 preko, City 2. a Chelsea 7.; odmor 4 prema 7 dana. Sudija Sam Barrott prema Referee Observer.",
+        "pros": [
+          "Chelsea četiri od pet preko; sezonski 71% preko",
+          "City 27 golova u 14 ligaških utakmica"
+        ],
+        "risks": [
+          "H2H 2/5 preko; City dva puta ispod u posljednjih pet",
+          "Kvota 1,45 traži 68,97%; procjena 61%"
+        ],
+        "injuries": "SportsMole najava: Pedro smanjuje napadačku dubinu, James/Hato/Anselmino slabe odbrambenu rotaciju; Kovačić upitan. Zvanične postave nisu potvrđene.",
+        "conclusion": "Virtuelni izbor 3+, kvota 1.45, procjena 61%.",
+        "form": {
+          "home": [
+            {
+              "date": "2026-12-08",
+              "opponent": "Barcelona",
+              "venue": "away",
+              "gf": 1,
+              "ga": 2,
+              "competition": "UEFA Champions League"
+            },
+            {
+              "date": "2026-12-05",
+              "opponent": "Brentford",
+              "venue": "away",
+              "gf": 1,
+              "ga": 1,
+              "competition": "Premier League"
+            },
+            {
+              "date": "2026-12-02",
+              "opponent": "Leeds",
+              "venue": "home",
+              "gf": 2,
+              "ga": 0,
+              "competition": "Premier League"
+            },
+            {
+              "date": "2026-11-29",
+              "opponent": "Arsenal",
+              "venue": "away",
+              "gf": 2,
+              "ga": 2,
+              "competition": "Premier League"
+            },
+            {
+              "date": "2026-11-24",
+              "opponent": "Napoli",
+              "venue": "home",
+              "gf": 2,
+              "ga": 2,
+              "competition": "UEFA Champions League"
+            }
+          ],
+          "away": [
+            {
+              "date": "2026-12-05",
+              "opponent": "Liverpool",
+              "venue": "home",
+              "gf": 3,
+              "ga": 0,
+              "competition": "Premier League"
+            },
+            {
+              "date": "2026-12-02",
+              "opponent": "Crystal Palace",
+              "venue": "home",
+              "gf": 2,
+              "ga": 1,
+              "competition": "Premier League"
+            },
+            {
+              "date": "2026-11-27",
+              "opponent": "Nottingham Forest",
+              "venue": "away",
+              "gf": 2,
+              "ga": 3,
+              "competition": "Premier League"
+            },
+            {
+              "date": "2026-11-21",
+              "opponent": "Leeds",
+              "venue": "home",
+              "gf": 1,
+              "ga": 4,
+              "competition": "Premier League"
+            },
+            {
+              "date": "2026-11-08",
+              "opponent": "Sunderland",
+              "venue": "away",
+              "gf": 0,
+              "ga": 1,
+              "competition": "Premier League"
+            }
+          ]
+        },
+        "absences": {
+          "home": [
+            {
+              "player": "Mateo Kovačić",
+              "status": "upitan – mišić"
+            }
+          ],
+          "away": [
+            {
+              "player": "João Pedro",
+              "status": "povreda – butina"
+            },
+            {
+              "player": "Reece James",
+              "status": "povreda – koljeno"
+            },
+            {
+              "player": "Jorrel Hato",
+              "status": "povreda – leđa"
+            },
+            {
+              "player": "Aaron Anselmino",
+              "status": "povreda – butina"
+            }
+          ]
+        },
+        "sources": [
+          [
+            "Forma, H2H i 1xBet kvote",
+            "https://tipsterarea.com/match/manchester-city-chelsea-premier-league-england-959517"
+          ],
+          [
+            "FairXG",
+            "https://fairxg.com/sport/football"
+          ],
+          [
+            "Termin i najava",
+            "https://www.fotmob.com/en/matches/chelsea-vs-manchester-city/2d55kw"
+          ],
+          [
+            "Izostanci",
+            "https://www.sportsmole.co.uk/football/man-city/injury-news/team-news/man-city-vs-chelsea-injury-suspension-list-predicted-xis_610879.html"
+          ],
+          [
+            "Sudija",
+            "https://www.referee.observer/match/48111"
+          ]
+        ]
+      },
+      "open": [
+        "konačna postava",
+        "kompletna individualna xG/xGA i napredna statistika"
+      ],
+      "candidate": "3+",
+      "fairxg": {
+        "probabilities": {
+          "1": 62,
+          "2": 18,
+          "X": 20,
+          "3+": 60,
+          "GG": 59
+        },
+        "xg_total": 3.1,
+        "source": "https://fairxg.com/sport/football"
+      }
     },
     "fra-1-paris-saint-germain-paris-fc": {
       "league": "fra.1",
@@ -167,7 +421,19 @@
       "sources": [
         "https://tipsterarea.com/matches/date-12-12-2026"
       ],
-      "status": "pending"
+      "status": "partial",
+      "fairxg": {
+        "probabilities": {
+          "1": 69,
+          "2": 13,
+          "X": 17,
+          "3+": 57,
+          "GG": 56
+        },
+        "xg_total": 3,
+        "source": "https://fairxg.com/sport/football"
+      },
+      "exclusion_reason": "Nije dostignuta puna provjera forme, izostanaka i svih cijena u vanrednom ciklusu; nije rangiran kao jednako istražen kandidat."
     },
     "fra-1-angers-strasbourg": {
       "league": "fra.1",
@@ -177,7 +443,19 @@
       "sources": [
         "https://tipsterarea.com/matches/date-12-12-2026"
       ],
-      "status": "pending"
+      "status": "partial",
+      "fairxg": {
+        "probabilities": {
+          "1": 24,
+          "2": 52,
+          "X": 24,
+          "3+": 56,
+          "GG": 57
+        },
+        "xg_total": 3,
+        "source": "https://fairxg.com/sport/football"
+      },
+      "exclusion_reason": "Nije dostignuta puna provjera forme, izostanaka i svih cijena u vanrednom ciklusu; nije rangiran kao jednako istražen kandidat."
     },
     "fra-1-brest-troyes": {
       "league": "fra.1",
@@ -187,7 +465,19 @@
       "sources": [
         "https://tipsterarea.com/matches/date-12-12-2026"
       ],
-      "status": "pending"
+      "status": "partial",
+      "fairxg": {
+        "probabilities": {
+          "1": 56,
+          "2": 20,
+          "X": 24,
+          "3+": 53,
+          "GG": 54
+        },
+        "xg_total": 2.8,
+        "source": "https://fairxg.com/sport/football"
+      },
+      "exclusion_reason": "Nije dostignuta puna provjera forme, izostanaka i svih cijena u vanrednom ciklusu; nije rangiran kao jednako istražen kandidat."
     },
     "fra-1-le-havre-le-mans": {
       "league": "fra.1",
@@ -197,7 +487,19 @@
       "sources": [
         "https://tipsterarea.com/matches/date-12-12-2026"
       ],
-      "status": "pending"
+      "status": "partial",
+      "fairxg": {
+        "probabilities": {
+          "1": 34,
+          "2": 39,
+          "X": 27,
+          "3+": 49,
+          "GG": 54
+        },
+        "xg_total": 2.6,
+        "source": "https://fairxg.com/sport/football"
+      },
+      "exclusion_reason": "Nije dostignuta puna provjera forme, izostanaka i svih cijena u vanrednom ciklusu; nije rangiran kao jednako istražen kandidat."
     },
     "fra-1-nice-lens": {
       "league": "fra.1",
@@ -207,7 +509,19 @@
       "sources": [
         "https://tipsterarea.com/matches/date-12-12-2026"
       ],
-      "status": "pending"
+      "status": "partial",
+      "fairxg": {
+        "probabilities": {
+          "1": 41,
+          "2": 33,
+          "X": 25,
+          "3+": 56,
+          "GG": 59
+        },
+        "xg_total": 2.9,
+        "source": "https://fairxg.com/sport/football"
+      },
+      "exclusion_reason": "Nije dostignuta puna provjera forme, izostanaka i svih cijena u vanrednom ciklusu; nije rangiran kao jednako istražen kandidat."
     },
     "ger-1-borussia-dortmund-augsburg": {
       "league": "ger.1",
@@ -217,8 +531,19 @@
       "sources": [
         "https://tipsterarea.com/matches/date-12-12-2026"
       ],
-      "status": "pending",
-      "exclusion_reason": "Kickoff passed or 20 minutes or less at manual research start; interrupted fixture also excluded"
+      "status": "partial",
+      "exclusion_reason": "Kickoff passed or 20 minutes or less at manual research start; interrupted fixture also excluded",
+      "fairxg": {
+        "probabilities": {
+          "1": 65,
+          "2": 17,
+          "X": 18,
+          "3+": 60,
+          "GG": 61
+        },
+        "xg_total": 3.1,
+        "source": "https://fairxg.com/sport/football"
+      }
     },
     "ger-1-fc-koln-rb-leipzig": {
       "league": "ger.1",
@@ -228,8 +553,19 @@
       "sources": [
         "https://tipsterarea.com/matches/date-12-12-2026"
       ],
-      "status": "pending",
-      "exclusion_reason": "Kickoff passed or 20 minutes or less at manual research start; interrupted fixture also excluded"
+      "status": "partial",
+      "exclusion_reason": "Kickoff passed or 20 minutes or less at manual research start; interrupted fixture also excluded",
+      "fairxg": {
+        "probabilities": {
+          "1": 26,
+          "2": 52,
+          "X": 22,
+          "3+": 63,
+          "GG": 65
+        },
+        "xg_total": 3.2,
+        "source": "https://fairxg.com/sport/football"
+      }
     },
     "ger-1-paderborn-elversberg": {
       "league": "ger.1",
@@ -239,8 +575,19 @@
       "sources": [
         "https://tipsterarea.com/matches/date-12-12-2026"
       ],
-      "status": "pending",
-      "exclusion_reason": "Kickoff passed or 20 minutes or less at manual research start; interrupted fixture also excluded"
+      "status": "partial",
+      "exclusion_reason": "Kickoff passed or 20 minutes or less at manual research start; interrupted fixture also excluded",
+      "fairxg": {
+        "probabilities": {
+          "1": 42,
+          "2": 34,
+          "X": 24,
+          "3+": 56,
+          "GG": 59
+        },
+        "xg_total": 3,
+        "source": "https://fairxg.com/sport/football"
+      }
     },
     "ger-1-stuttgart-union-berlin": {
       "league": "ger.1",
@@ -250,8 +597,19 @@
       "sources": [
         "https://tipsterarea.com/matches/date-12-12-2026"
       ],
-      "status": "pending",
-      "exclusion_reason": "Kickoff passed or 20 minutes or less at manual research start; interrupted fixture also excluded"
+      "status": "partial",
+      "exclusion_reason": "Kickoff passed or 20 minutes or less at manual research start; interrupted fixture also excluded",
+      "fairxg": {
+        "probabilities": {
+          "1": 71,
+          "2": 12,
+          "X": 16,
+          "3+": 65,
+          "GG": 60
+        },
+        "xg_total": 3.3,
+        "source": "https://fairxg.com/sport/football"
+      }
     },
     "borussia-m-gladbach-eintracht-frankfurt-bundesliga-germany-959526": {
       "league": "ger.1",
@@ -262,7 +620,19 @@
         "https://tipsterarea.com/matches/date-12-12-2026",
         "https://tipsterarea.com/match/borussia-m-gladbach-eintracht-frankfurt-bundesliga-germany-959526"
       ],
-      "status": "pending"
+      "status": "partial",
+      "fairxg": {
+        "probabilities": {
+          "1": 32,
+          "2": 44,
+          "X": 23,
+          "3+": 66,
+          "GG": 67
+        },
+        "xg_total": 3.4,
+        "source": "https://fairxg.com/sport/football"
+      },
+      "exclusion_reason": "Nije dostignuta puna provjera forme, izostanaka i svih cijena u vanrednom ciklusu; nije rangiran kao jednako istražen kandidat."
     },
     "ita-1-cagliari-venezia": {
       "league": "ita.1",
@@ -272,8 +642,19 @@
       "sources": [
         "https://tipsterarea.com/matches/date-12-12-2026"
       ],
-      "status": "pending",
-      "exclusion_reason": "Kickoff passed or 20 minutes or less at manual research start; interrupted fixture also excluded"
+      "status": "partial",
+      "exclusion_reason": "Kickoff passed or 20 minutes or less at manual research start; interrupted fixture also excluded",
+      "fairxg": {
+        "probabilities": {
+          "1": 37,
+          "2": 34,
+          "X": 29,
+          "3+": 50,
+          "GG": 54
+        },
+        "xg_total": 2.7,
+        "source": "https://fairxg.com/sport/football"
+      }
     },
     "ita-1-lecce-sassuolo": {
       "league": "ita.1",
@@ -283,7 +664,19 @@
       "sources": [
         "https://tipsterarea.com/matches/date-12-12-2026"
       ],
-      "status": "pending"
+      "status": "partial",
+      "fairxg": {
+        "probabilities": {
+          "1": 37,
+          "2": 36,
+          "X": 27,
+          "3+": 54,
+          "GG": 55
+        },
+        "xg_total": 2.8,
+        "source": "https://fairxg.com/sport/football"
+      },
+      "exclusion_reason": "Nije dostignuta puna provjera forme, izostanaka i svih cijena u vanrednom ciklusu; nije rangiran kao jednako istražen kandidat."
     },
     "como-bologna-serie-a-italy-959529": {
       "league": "ita.1",
@@ -294,7 +687,19 @@
         "https://tipsterarea.com/matches/date-12-12-2026",
         "https://tipsterarea.com/match/como-bologna-serie-a-italy-959529"
       ],
-      "status": "pending"
+      "status": "partial",
+      "fairxg": {
+        "probabilities": {
+          "1": 62,
+          "2": 15,
+          "X": 22,
+          "3+": 47,
+          "GG": 49
+        },
+        "xg_total": 2.6,
+        "source": "https://fairxg.com/sport/football"
+      },
+      "exclusion_reason": "Nije dostignuta puna provjera forme, izostanaka i svih cijena u vanrednom ciklusu; nije rangiran kao jednako istražen kandidat."
     },
     "esp-1-levante-deportivo-alaves": {
       "league": "esp.1",
@@ -304,8 +709,19 @@
       "sources": [
         "https://tipsterarea.com/matches/date-12-12-2026"
       ],
-      "status": "pending",
-      "exclusion_reason": "Kickoff passed or 20 minutes or less at manual research start; interrupted fixture also excluded"
+      "status": "partial",
+      "exclusion_reason": "Kickoff passed or 20 minutes or less at manual research start; interrupted fixture also excluded",
+      "fairxg": {
+        "probabilities": {
+          "1": 36,
+          "2": 36,
+          "X": 28,
+          "3+": 51,
+          "GG": 55
+        },
+        "xg_total": 2.7,
+        "source": "https://fairxg.com/sport/football"
+      }
     },
     "esp-1-villarreal-rayo-vallecano": {
       "league": "esp.1",
@@ -315,8 +731,19 @@
       "sources": [
         "https://tipsterarea.com/matches/date-12-12-2026"
       ],
-      "status": "pending",
-      "exclusion_reason": "Kickoff passed or 20 minutes or less at manual research start; interrupted fixture also excluded"
+      "status": "partial",
+      "exclusion_reason": "Kickoff passed or 20 minutes or less at manual research start; interrupted fixture also excluded",
+      "fairxg": {
+        "probabilities": {
+          "1": 60,
+          "2": 18,
+          "X": 21,
+          "3+": 57,
+          "GG": 57
+        },
+        "xg_total": 3,
+        "source": "https://fairxg.com/sport/football"
+      }
     },
     "esp-1-malaga-barcelona": {
       "league": "esp.1",
@@ -326,7 +753,19 @@
       "sources": [
         "https://tipsterarea.com/matches/date-12-12-2026"
       ],
-      "status": "pending"
+      "status": "partial",
+      "fairxg": {
+        "probabilities": {
+          "1": 4,
+          "2": 88,
+          "X": 7,
+          "3+": 80,
+          "GG": 55
+        },
+        "xg_total": 4.3,
+        "source": "https://fairxg.com/sport/football"
+      },
+      "exclusion_reason": "Nije dostignuta puna provjera forme, izostanaka i svih cijena u vanrednom ciklusu; nije rangiran kao jednako istražen kandidat."
     },
     "real-betis-racing-santander-primera-division-spain-959521": {
       "league": "esp.1",
@@ -337,7 +776,252 @@
         "https://tipsterarea.com/matches/date-12-12-2026",
         "https://tipsterarea.com/match/real-betis-racing-santander-primera-division-spain-959521"
       ],
-      "status": "pending"
+      "status": "partial",
+      "analysis": "FairXG 70% domaća pobjeda, xG 3,6. Betis 3-1-1, 11:7; Racing 3-0-2, 10:9 bez čiste mreže; gostujući uzorak TipsterArea 2-0-3. Betis četvrti sa 30 bodova, Racing deseti sa 20; Betis tri dana odmora naspram sedam. Stariji H2H (2018. i ranije) mala težina. Pobjeda nad Atleticom snažan signal, ali defanziva primila pet. Antony i Ceballos prema AS izvan stroja, Fornals, Natan i Lo Celso prema FotMob; Racingu povrede odbrane i napada. Pablo Ramón klupski potvrđen preko Cadena SER. Sastavi i sudija nisu nezavisno potvrđeni. Radna procjena 65%, subjektivna korekcija FairXG prema formi, H2H i odmoru. Kvote agregatora ažurirane u 12:05, nisu direktno potvrđene kod kladionice. Betis brojne povrede i kraći odmor; Kvota 1,50 traži 66,67%; procjena 65%",
+      "markets": {
+        "1": {
+          "odd": 1.5,
+          "odds_type": "bookmaker",
+          "bookmaker": "1xBet",
+          "fairxg_pct": 70,
+          "independent_estimate_pct": 65,
+          "source": "https://tipsterarea.com/match/real-betis-racing-santander-primera-division-spain-959521",
+          "quote_checked_at_utc": "2026-12-12T15:36:19Z",
+          "source_last_update": "12.12.2026 12:05",
+          "risk": "Subjektivna korekcija; konačne postave i kompletni xGA nepoznati"
+        },
+        "2": {
+          "odd": 6.26,
+          "odds_type": "bookmaker",
+          "bookmaker": "1xBet",
+          "fairxg_pct": 14,
+          "independent_estimate_pct": 16,
+          "source": "https://tipsterarea.com/match/real-betis-racing-santander-primera-division-spain-959521",
+          "quote_checked_at_utc": "2026-12-12T15:36:19Z",
+          "source_last_update": "12.12.2026 12:05",
+          "risk": "Subjektivna korekcija; konačne postave i kompletni xGA nepoznati"
+        },
+        "X": {
+          "odd": 5.29,
+          "odds_type": "bookmaker",
+          "bookmaker": "1xBet",
+          "fairxg_pct": 16,
+          "independent_estimate_pct": 19,
+          "source": "https://tipsterarea.com/match/real-betis-racing-santander-primera-division-spain-959521",
+          "quote_checked_at_utc": "2026-12-12T15:36:19Z",
+          "source_last_update": "12.12.2026 12:05",
+          "risk": "Subjektivna korekcija; konačne postave i kompletni xGA nepoznati"
+        },
+        "3+": {
+          "odd": 1.3,
+          "odds_type": "bookmaker",
+          "bookmaker": "1xBet",
+          "fairxg_pct": 70,
+          "independent_estimate_pct": 66,
+          "source": "https://tipsterarea.com/match/real-betis-racing-santander-primera-division-spain-959521",
+          "quote_checked_at_utc": "2026-12-12T15:36:19Z",
+          "source_last_update": "12.12.2026 12:05",
+          "risk": "Subjektivna korekcija; konačne postave i kompletni xGA nepoznati"
+        },
+        "GG": {
+          "odd": 1.39,
+          "odds_type": "bookmaker",
+          "bookmaker": "1xBet",
+          "fairxg_pct": 64,
+          "independent_estimate_pct": 62,
+          "source": "https://tipsterarea.com/match/real-betis-racing-santander-primera-division-spain-959521",
+          "quote_checked_at_utc": "2026-12-12T15:36:19Z",
+          "source_last_update": "12.12.2026 12:05",
+          "risk": "Subjektivna korekcija; konačne postave i kompletni xGA nepoznati"
+        }
+      },
+      "research": {
+        "summary": "FairXG 70% domaća pobjeda, xG 3,6. Betis 3-1-1, 11:7; Racing 3-0-2, 10:9 bez čiste mreže; gostujući uzorak TipsterArea 2-0-3. Betis četvrti sa 30 bodova, Racing deseti sa 20; Betis tri dana odmora naspram sedam. Stariji H2H (2018. i ranije) mala težina. Pobjeda nad Atleticom snažan signal, ali defanziva primila pet.",
+        "pros": [
+          "Prednost domaćeg terena i kvaliteta",
+          "Racing prima gol u svih pet"
+        ],
+        "risks": [
+          "Betis brojne povrede i kraći odmor",
+          "Kvota 1,50 traži 66,67%; procjena 65%"
+        ],
+        "injuries": "Antony i Ceballos prema AS izvan stroja, Fornals, Natan i Lo Celso prema FotMob; Racingu povrede odbrane i napada. Pablo Ramón klupski potvrđen preko Cadena SER. Sastavi i sudija nisu nezavisno potvrđeni.",
+        "conclusion": "Virtuelni izbor 1, kvota 1.5, procjena 65%.",
+        "form": {
+          "home": [
+            {
+              "date": "2026-12-09",
+              "opponent": "Como",
+              "venue": "home",
+              "gf": 0,
+              "ga": 0,
+              "competition": "UEFA Champions League"
+            },
+            {
+              "date": "2026-12-06",
+              "opponent": "Atletico Madrid",
+              "venue": "away",
+              "gf": 6,
+              "ga": 5,
+              "competition": "La Liga"
+            },
+            {
+              "date": "2026-12-01",
+              "opponent": "Extremadura",
+              "venue": "away",
+              "gf": 3,
+              "ga": 1,
+              "competition": "Copa del Rey"
+            },
+            {
+              "date": "2026-11-28",
+              "opponent": "Rayo Vallecano",
+              "venue": "home",
+              "gf": 0,
+              "ga": 1,
+              "competition": "La Liga"
+            },
+            {
+              "date": "2026-11-24",
+              "opponent": "Slovan Bratislava",
+              "venue": "away",
+              "gf": 2,
+              "ga": 0,
+              "competition": "UEFA Champions League"
+            }
+          ],
+          "away": [
+            {
+              "date": "2026-12-05",
+              "opponent": "Deportivo La Coruña",
+              "venue": "home",
+              "gf": 1,
+              "ga": 2,
+              "competition": "La Liga"
+            },
+            {
+              "date": "2026-12-01",
+              "opponent": "Reus FC Reddis",
+              "venue": "away",
+              "gf": 1,
+              "ga": 3,
+              "competition": "Copa del Rey"
+            },
+            {
+              "date": "2026-11-27",
+              "opponent": "Levante",
+              "venue": "away",
+              "gf": 3,
+              "ga": 1,
+              "competition": "La Liga"
+            },
+            {
+              "date": "2026-11-22",
+              "opponent": "Real Sociedad",
+              "venue": "home",
+              "gf": 3,
+              "ga": 2,
+              "competition": "La Liga"
+            },
+            {
+              "date": "2026-11-07",
+              "opponent": "Malaga",
+              "venue": "away",
+              "gf": 2,
+              "ga": 1,
+              "competition": "La Liga"
+            }
+          ]
+        },
+        "absences": {
+          "home": [
+            {
+              "player": "Antony",
+              "status": "povreda"
+            },
+            {
+              "player": "Dani Ceballos",
+              "status": "povreda"
+            },
+            {
+              "player": "Pablo Fornals",
+              "status": "povreda"
+            },
+            {
+              "player": "Natan",
+              "status": "mišić"
+            },
+            {
+              "player": "Giovani Lo Celso",
+              "status": "koljeno"
+            }
+          ],
+          "away": [
+            {
+              "player": "Álvaro Mantilla",
+              "status": "ACL"
+            },
+            {
+              "player": "Pablo Ramón",
+              "status": "mišić – potvrda kluba prenesena u medijima"
+            },
+            {
+              "player": "Maguette Gueye",
+              "status": "povreda"
+            },
+            {
+              "player": "Andrés Martín",
+              "status": "povreda"
+            },
+            {
+              "player": "Pablo García",
+              "status": "zadnja loža"
+            }
+          ]
+        },
+        "sources": [
+          [
+            "Forma, H2H i 1xBet kvote",
+            "https://tipsterarea.com/match/real-betis-racing-santander-primera-division-spain-959521"
+          ],
+          [
+            "FairXG",
+            "https://fairxg.com/sport/football"
+          ],
+          [
+            "Termin i izostanci",
+            "https://www.fotmob.com/matches/real-betis-vs-racing-santander/2h3euu"
+          ],
+          [
+            "Betis povrede",
+            "https://as.com/futbol/primera/antony-y-ceballos-bajas-hasta-2027-f202612-n/"
+          ],
+          [
+            "Racing klupska potvrda",
+            "https://cadenaser.com/cantabria/2026/12/09/el-racing-confirma-la-rotura-de-fibras-de-pablo-ramon-radio-santander/"
+          ],
+          [
+            "Racing sastav i kup",
+            "https://www.comuniate.com/equipos/14/racing-de-santander-alineacion"
+          ]
+        ]
+      },
+      "open": [
+        "konačna postava",
+        "kompletna individualna xG/xGA i napredna statistika"
+      ],
+      "candidate": "1",
+      "fairxg": {
+        "probabilities": {
+          "1": 70,
+          "2": 14,
+          "X": 16,
+          "3+": 70,
+          "GG": 64
+        },
+        "xg_total": 3.6,
+        "source": "https://fairxg.com/sport/football"
+      }
     },
     "bel-1-kortrijk-lommel": {
       "league": "bel.1",
@@ -347,8 +1031,19 @@
       "sources": [
         "https://tipsterarea.com/matches/date-12-12-2026"
       ],
-      "status": "pending",
-      "exclusion_reason": "Kickoff passed or 20 minutes or less at manual research start; interrupted fixture also excluded"
+      "status": "partial",
+      "exclusion_reason": "Kickoff passed or 20 minutes or less at manual research start; interrupted fixture also excluded",
+      "fairxg": {
+        "probabilities": {
+          "1": 45,
+          "2": 30,
+          "X": 25,
+          "3+": 49,
+          "GG": 54
+        },
+        "xg_total": 2.6,
+        "source": "https://fairxg.com/sport/football"
+      }
     },
     "bel-1-raal-la-louviere-royal-antwerp": {
       "league": "bel.1",
@@ -358,7 +1053,19 @@
       "sources": [
         "https://tipsterarea.com/matches/date-12-12-2026"
       ],
-      "status": "pending"
+      "status": "partial",
+      "fairxg": {
+        "probabilities": {
+          "1": 41,
+          "2": 32,
+          "X": 27,
+          "3+": 54,
+          "GG": 58
+        },
+        "xg_total": 2.8,
+        "source": "https://fairxg.com/sport/football"
+      },
+      "exclusion_reason": "Nije dostignuta puna provjera forme, izostanaka i svih cijena u vanrednom ciklusu; nije rangiran kao jednako istražen kandidat."
     },
     "bel-1-sk-beveren-cercle-brugge": {
       "league": "bel.1",
@@ -368,7 +1075,19 @@
       "sources": [
         "https://tipsterarea.com/matches/date-12-12-2026"
       ],
-      "status": "pending"
+      "status": "partial",
+      "fairxg": {
+        "probabilities": {
+          "1": 41,
+          "2": 33,
+          "X": 26,
+          "3+": 56,
+          "GG": 59
+        },
+        "xg_total": 2.9,
+        "source": "https://fairxg.com/sport/football"
+      },
+      "exclusion_reason": "Nije dostignuta puna provjera forme, izostanaka i svih cijena u vanrednom ciklusu; nije rangiran kao jednako istražen kandidat."
     },
     "bel-1-zulte-waregem-standard-liege": {
       "league": "bel.1",
@@ -378,7 +1097,19 @@
       "sources": [
         "https://tipsterarea.com/matches/date-12-12-2026"
       ],
-      "status": "pending"
+      "status": "partial",
+      "fairxg": {
+        "probabilities": {
+          "1": 37,
+          "2": 37,
+          "X": 26,
+          "3+": 53,
+          "GG": 57
+        },
+        "xg_total": 2.8,
+        "source": "https://fairxg.com/sport/football"
+      },
+      "exclusion_reason": "Nije dostignuta puna provjera forme, izostanaka i svih cijena u vanrednom ciklusu; nije rangiran kao jednako istražen kandidat."
     },
     "ned-1-fc-utrecht-fortuna-sittard": {
       "league": "ned.1",
@@ -388,8 +1119,19 @@
       "sources": [
         "https://tipsterarea.com/matches/date-12-12-2026"
       ],
-      "status": "pending",
-      "exclusion_reason": "Kickoff passed or 20 minutes or less at manual research start; interrupted fixture also excluded"
+      "status": "partial",
+      "exclusion_reason": "Kickoff passed or 20 minutes or less at manual research start; interrupted fixture also excluded",
+      "fairxg": {
+        "probabilities": {
+          "1": 58,
+          "2": 20,
+          "X": 22,
+          "3+": 62,
+          "GG": 64
+        },
+        "xg_total": 3.2,
+        "source": "https://fairxg.com/sport/football"
+      }
     },
     "heerenveen-go-ahead-eagles-eredivisie-netherlands-959536": {
       "league": "ned.1",
@@ -400,7 +1142,232 @@
         "https://tipsterarea.com/matches/date-12-12-2026",
         "https://tipsterarea.com/match/heerenveen-go-ahead-eagles-eredivisie-netherlands-959536"
       ],
-      "status": "pending"
+      "status": "partial",
+      "analysis": "FairXG xG 3,5. Heerenveen 15:6, 5/5 preko, Go Ahead 7:7, 3/5 preko. Gost u pet gostovanja 1-1-3; H2H 2/5 preko. Heerenveen je četvrti, u kupu protiv slabijeg De Treffers 35 šuteva, 15 u okvir; pobjeda nad Feyenoordom 5:3 jači signal. Oba šest dana odmora, sudija Serdar Gözübüyük, oko 5°C po FotMob. Najave FotMob/SportsMole: izostanci gostiju ograničavaju defanzivnu rotaciju, status Jamesa različit u izvorima. Konačna postava nepotvrđena. Radna procjena 69%, subjektivna korekcija FairXG prema formi, H2H i odmoru. Kvote agregatora ažurirane u 12:05, nisu direktno potvrđene kod kladionice. Kup protiv nižeg ranga precjenjuje napadačku formu; H2H 2/5 preko; 1,39 traži 71,94%",
+      "markets": {
+        "1": {
+          "odd": 1.66,
+          "odds_type": "bookmaker",
+          "bookmaker": "1xBet",
+          "fairxg_pct": 58,
+          "independent_estimate_pct": 60,
+          "source": "https://tipsterarea.com/match/heerenveen-go-ahead-eagles-eredivisie-netherlands-959536",
+          "quote_checked_at_utc": "2026-12-12T15:36:19Z",
+          "source_last_update": "12.12.2026 12:05",
+          "risk": "Subjektivna korekcija; konačne postave i kompletni xGA nepoznati"
+        },
+        "2": {
+          "odd": 4.74,
+          "odds_type": "bookmaker",
+          "bookmaker": "1xBet",
+          "fairxg_pct": 21,
+          "independent_estimate_pct": 20,
+          "source": "https://tipsterarea.com/match/heerenveen-go-ahead-eagles-eredivisie-netherlands-959536",
+          "quote_checked_at_utc": "2026-12-12T15:36:19Z",
+          "source_last_update": "12.12.2026 12:05",
+          "risk": "Subjektivna korekcija; konačne postave i kompletni xGA nepoznati"
+        },
+        "X": {
+          "odd": 4.38,
+          "odds_type": "bookmaker",
+          "bookmaker": "1xBet",
+          "fairxg_pct": 21,
+          "independent_estimate_pct": 20,
+          "source": "https://tipsterarea.com/match/heerenveen-go-ahead-eagles-eredivisie-netherlands-959536",
+          "quote_checked_at_utc": "2026-12-12T15:36:19Z",
+          "source_last_update": "12.12.2026 12:05",
+          "risk": "Subjektivna korekcija; konačne postave i kompletni xGA nepoznati"
+        },
+        "3+": {
+          "odd": 1.39,
+          "odds_type": "bookmaker",
+          "bookmaker": "1xBet",
+          "fairxg_pct": 68,
+          "independent_estimate_pct": 69,
+          "source": "https://tipsterarea.com/match/heerenveen-go-ahead-eagles-eredivisie-netherlands-959536",
+          "quote_checked_at_utc": "2026-12-12T15:36:19Z",
+          "source_last_update": "12.12.2026 12:05",
+          "risk": "Subjektivna korekcija; konačne postave i kompletni xGA nepoznati"
+        },
+        "GG": {
+          "odd": 1.42,
+          "odds_type": "bookmaker",
+          "bookmaker": "1xBet",
+          "fairxg_pct": 64,
+          "independent_estimate_pct": 64,
+          "source": "https://tipsterarea.com/match/heerenveen-go-ahead-eagles-eredivisie-netherlands-959536",
+          "quote_checked_at_utc": "2026-12-12T15:36:19Z",
+          "source_last_update": "12.12.2026 12:05",
+          "risk": "Subjektivna korekcija; konačne postave i kompletni xGA nepoznati"
+        }
+      },
+      "research": {
+        "summary": "FairXG xG 3,5. Heerenveen 15:6, 5/5 preko, Go Ahead 7:7, 3/5 preko. Gost u pet gostovanja 1-1-3; H2H 2/5 preko. Heerenveen je četvrti, u kupu protiv slabijeg De Treffers 35 šuteva, 15 u okvir; pobjeda nad Feyenoordom 5:3 jači signal. Oba šest dana odmora, sudija Serdar Gözübüyük, oko 5°C po FotMob.",
+        "pros": [
+          "Visok xG i forma domaćina",
+          "Gost primio četiri kod PSV"
+        ],
+        "risks": [
+          "Kup protiv nižeg ranga precjenjuje napadačku formu",
+          "H2H 2/5 preko; 1,39 traži 71,94%"
+        ],
+        "injuries": "Najave FotMob/SportsMole: izostanci gostiju ograničavaju defanzivnu rotaciju, status Jamesa različit u izvorima. Konačna postava nepotvrđena.",
+        "conclusion": "Virtuelni izbor 3+, kvota 1.39, procjena 69%.",
+        "form": {
+          "home": [
+            {
+              "date": "2026-12-06",
+              "opponent": "Cambuur",
+              "venue": "home",
+              "gf": 2,
+              "ga": 1,
+              "competition": "Eredivisie"
+            },
+            {
+              "date": "2026-12-02",
+              "opponent": "De Treffers",
+              "venue": "home",
+              "gf": 3,
+              "ga": 0,
+              "competition": "KNVB Cup"
+            },
+            {
+              "date": "2026-11-29",
+              "opponent": "Fortuna Sittard",
+              "venue": "away",
+              "gf": 2,
+              "ga": 1,
+              "competition": "Eredivisie"
+            },
+            {
+              "date": "2026-11-21",
+              "opponent": "Groningen",
+              "venue": "away",
+              "gf": 3,
+              "ga": 1,
+              "competition": "Eredivisie"
+            },
+            {
+              "date": "2026-11-08",
+              "opponent": "Feyenoord",
+              "venue": "home",
+              "gf": 5,
+              "ga": 3,
+              "competition": "Eredivisie"
+            }
+          ],
+          "away": [
+            {
+              "date": "2026-12-06",
+              "opponent": "Twente",
+              "venue": "home",
+              "gf": 3,
+              "ga": 2,
+              "competition": "Eredivisie"
+            },
+            {
+              "date": "2026-12-01",
+              "opponent": "TOP Oss",
+              "venue": "home",
+              "gf": 3,
+              "ga": 0,
+              "competition": "KNVB Cup"
+            },
+            {
+              "date": "2026-11-28",
+              "opponent": "PSV",
+              "venue": "away",
+              "gf": 0,
+              "ga": 4,
+              "competition": "Eredivisie"
+            },
+            {
+              "date": "2026-11-22",
+              "opponent": "Fortuna Sittard",
+              "venue": "home",
+              "gf": 0,
+              "ga": 1,
+              "competition": "Eredivisie"
+            },
+            {
+              "date": "2026-11-07",
+              "opponent": "Excelsior",
+              "venue": "away",
+              "gf": 1,
+              "ga": 0,
+              "competition": "Eredivisie"
+            }
+          ]
+        },
+        "absences": {
+          "home": [
+            {
+              "player": "Maas Willemsen",
+              "status": "povreda"
+            }
+          ],
+          "away": [
+            {
+              "player": "Dean James",
+              "status": "upitan / FotMob navodi odsutan"
+            },
+            {
+              "player": "Richonell Margaret",
+              "status": "povreda"
+            },
+            {
+              "player": "Pim Saathof",
+              "status": "ACL"
+            },
+            {
+              "player": "Nick Marsman",
+              "status": "povreda"
+            },
+            {
+              "player": "Melle Meulensteen",
+              "status": "upitan"
+            }
+          ]
+        },
+        "sources": [
+          [
+            "Forma, H2H i 1xBet kvote",
+            "https://tipsterarea.com/match/heerenveen-go-ahead-eagles-eredivisie-netherlands-959536"
+          ],
+          [
+            "FairXG",
+            "https://fairxg.com/sport/football"
+          ],
+          [
+            "Termin i izostanci",
+            "https://www.fotmob.com/nl/matches/go-ahead-eagles-vs-sc-heerenveen/2an5vs"
+          ],
+          [
+            "Najava",
+            "https://www.sportsmole.co.uk/football/heerenveen/preview/heerenveen-vs-go-ahead-eagles-prediction-team-news-lineups_610866.html"
+          ],
+          [
+            "Kup statistika",
+            "https://www.fotmob.com/nl/matches/sc-heerenveen-vs-de-treffers/8mjshhn"
+          ]
+        ]
+      },
+      "open": [
+        "konačna postava",
+        "kompletna individualna xG/xGA i napredna statistika"
+      ],
+      "candidate": "3+",
+      "fairxg": {
+        "probabilities": {
+          "1": 58,
+          "2": 21,
+          "X": 21,
+          "3+": 68,
+          "GG": 64
+        },
+        "xg_total": 3.5,
+        "source": "https://fairxg.com/sport/football"
+      }
     },
     "ned-1-pec-zwolle-excelsior": {
       "league": "ned.1",
@@ -410,7 +1377,19 @@
       "sources": [
         "https://tipsterarea.com/matches/date-12-12-2026"
       ],
-      "status": "pending"
+      "status": "partial",
+      "fairxg": {
+        "probabilities": {
+          "1": 41,
+          "2": 33,
+          "X": 26,
+          "3+": 56,
+          "GG": 59
+        },
+        "xg_total": 2.9,
+        "source": "https://fairxg.com/sport/football"
+      },
+      "exclusion_reason": "Nije dostignuta puna provjera forme, izostanaka i svih cijena u vanrednom ciklusu; nije rangiran kao jednako istražen kandidat."
     },
     "pol-1-wieczysta-krakow-radomiak-radom": {
       "league": "pol.1",
@@ -420,8 +1399,19 @@
       "sources": [
         "https://tipsterarea.com/matches/date-12-12-2026"
       ],
-      "status": "pending",
-      "exclusion_reason": "Kickoff passed or 20 minutes or less at manual research start; interrupted fixture also excluded"
+      "status": "partial",
+      "exclusion_reason": "Kickoff passed or 20 minutes or less at manual research start; interrupted fixture also excluded",
+      "fairxg": {
+        "probabilities": {
+          "1": 53,
+          "2": 24,
+          "X": 23,
+          "3+": 60,
+          "GG": 61
+        },
+        "xg_total": 3.1,
+        "source": "https://fairxg.com/sport/football"
+      }
     },
     "pol-1-motor-lublin-widzew-lodz": {
       "league": "pol.1",
@@ -431,7 +1421,19 @@
       "sources": [
         "https://tipsterarea.com/matches/date-12-12-2026"
       ],
-      "status": "pending"
+      "status": "partial",
+      "fairxg": {
+        "probabilities": {
+          "1": 47,
+          "2": 28,
+          "X": 25,
+          "3+": 56,
+          "GG": 59
+        },
+        "xg_total": 2.9,
+        "source": "https://fairxg.com/sport/football"
+      },
+      "exclusion_reason": "Nije dostignuta puna provjera forme, izostanaka i svih cijena u vanrednom ciklusu; nije rangiran kao jednako istražen kandidat."
     },
     "pol-1-slask-wroclaw-gornik-zabrze": {
       "league": "pol.1",
@@ -441,7 +1443,19 @@
       "sources": [
         "https://tipsterarea.com/matches/date-12-12-2026"
       ],
-      "status": "pending"
+      "status": "partial",
+      "fairxg": {
+        "probabilities": {
+          "1": 20,
+          "2": 57,
+          "X": 23,
+          "3+": 50,
+          "GG": 51
+        },
+        "xg_total": 2.7,
+        "source": "https://fairxg.com/sport/football"
+      },
+      "exclusion_reason": "Nije dostignuta puna provjera forme, izostanaka i svih cijena u vanrednom ciklusu; nije rangiran kao jednako istražen kandidat."
     },
     "por-1-estoril-praia-santa-clara": {
       "league": "por.1",
@@ -451,8 +1465,19 @@
       "sources": [
         "https://tipsterarea.com/matches/date-12-12-2026"
       ],
-      "status": "pending",
-      "exclusion_reason": "Kickoff passed or 20 minutes or less at manual research start; interrupted fixture also excluded"
+      "status": "partial",
+      "exclusion_reason": "Kickoff passed or 20 minutes or less at manual research start; interrupted fixture also excluded",
+      "fairxg": {
+        "probabilities": {
+          "1": 33,
+          "2": 38,
+          "X": 29,
+          "3+": 44,
+          "GG": 49
+        },
+        "xg_total": 2.4,
+        "source": "https://fairxg.com/sport/football"
+      }
     },
     "por-1-maritimo-rio-ave": {
       "league": "por.1",
@@ -462,7 +1487,19 @@
       "sources": [
         "https://tipsterarea.com/matches/date-12-12-2026"
       ],
-      "status": "pending"
+      "status": "partial",
+      "fairxg": {
+        "probabilities": {
+          "1": 46,
+          "2": 26,
+          "X": 27,
+          "3+": 52,
+          "GG": 56
+        },
+        "xg_total": 2.8,
+        "source": "https://fairxg.com/sport/football"
+      },
+      "exclusion_reason": "Nije dostignuta puna provjera forme, izostanaka i svih cijena u vanrednom ciklusu; nije rangiran kao jednako istražen kandidat."
     },
     "gil-vicente-sporting-cp-primeira-liga-portugal-959576": {
       "league": "por.1",
@@ -473,7 +1510,224 @@
         "https://tipsterarea.com/matches/date-12-12-2026",
         "https://tipsterarea.com/match/gil-vicente-sporting-cp-primeira-liga-portugal-959576"
       ],
-      "status": "pending"
+      "status": "partial",
+      "analysis": "FairXG gost 59%, xG 2,5. Gil Vicente 9:4 u pet, Sporting 9:6; domaći uzorak Gil 2-2-1, gostujući Sporting 2-1-1. Sporting H2H 3 pobjede 2 remija u pet, treći prema šestom; 4 dana odmora prema 6. FotMob: Miguel Nogueira, 9°C, Luis Suárez 9 golova uz 5,97 xG, Gil Vicente opasan kod kuće. FotMob navodi Quaresmu suspendovanog, Nuno Santos i Ioannidis povrijeđene; Gil bez Tchaptcheta i Gilberta. Izostanci Sportinga umanjuju napadačku i defanzivnu dubinu; službene postave nisu potvrđene. Radna procjena 58%, subjektivna korekcija FairXG prema formi, H2H i odmoru. Kvote agregatora ažurirane u 12:05, nisu direktno potvrđene kod kladionice. Gil Vicente u dobroj formi i odmorniji; Sporting 0:2 kod Porta i izostanci; neizvjesna postava",
+      "markets": {
+        "1": {
+          "odd": 4.52,
+          "odds_type": "bookmaker",
+          "bookmaker": "1xBet",
+          "fairxg_pct": 19,
+          "independent_estimate_pct": 20,
+          "source": "https://tipsterarea.com/match/gil-vicente-sporting-cp-primeira-liga-portugal-959576",
+          "quote_checked_at_utc": "2026-12-12T15:36:19Z",
+          "source_last_update": "12.12.2026 12:05",
+          "risk": "Subjektivna korekcija; konačne postave i kompletni xGA nepoznati"
+        },
+        "2": {
+          "odd": 1.82,
+          "odds_type": "bookmaker",
+          "bookmaker": "1xBet",
+          "fairxg_pct": 59,
+          "independent_estimate_pct": 58,
+          "source": "https://tipsterarea.com/match/gil-vicente-sporting-cp-primeira-liga-portugal-959576",
+          "quote_checked_at_utc": "2026-12-12T15:36:19Z",
+          "source_last_update": "12.12.2026 12:05",
+          "risk": "Subjektivna korekcija; konačne postave i kompletni xGA nepoznati"
+        },
+        "X": {
+          "odd": 3.86,
+          "odds_type": "bookmaker",
+          "bookmaker": "1xBet",
+          "fairxg_pct": 23,
+          "independent_estimate_pct": 22,
+          "source": "https://tipsterarea.com/match/gil-vicente-sporting-cp-primeira-liga-portugal-959576",
+          "quote_checked_at_utc": "2026-12-12T15:36:19Z",
+          "source_last_update": "12.12.2026 12:05",
+          "risk": "Subjektivna korekcija; konačne postave i kompletni xGA nepoznati"
+        },
+        "3+": {
+          "odd": 1.94,
+          "odds_type": "bookmaker",
+          "bookmaker": "1xBet",
+          "fairxg_pct": 46,
+          "independent_estimate_pct": 48,
+          "source": "https://tipsterarea.com/match/gil-vicente-sporting-cp-primeira-liga-portugal-959576",
+          "quote_checked_at_utc": "2026-12-12T15:36:19Z",
+          "source_last_update": "12.12.2026 12:05",
+          "risk": "Subjektivna korekcija; konačne postave i kompletni xGA nepoznati"
+        },
+        "GG": {
+          "odd": 1.79,
+          "odds_type": "bookmaker",
+          "bookmaker": "1xBet",
+          "fairxg_pct": 51,
+          "independent_estimate_pct": 51,
+          "source": "https://tipsterarea.com/match/gil-vicente-sporting-cp-primeira-liga-portugal-959576",
+          "quote_checked_at_utc": "2026-12-12T15:36:19Z",
+          "source_last_update": "12.12.2026 12:05",
+          "risk": "Subjektivna korekcija; konačne postave i kompletni xGA nepoznati"
+        }
+      },
+      "research": {
+        "summary": "FairXG gost 59%, xG 2,5. Gil Vicente 9:4 u pet, Sporting 9:6; domaći uzorak Gil 2-2-1, gostujući Sporting 2-1-1. Sporting H2H 3 pobjede 2 remija u pet, treći prema šestom; 4 dana odmora prema 6. FotMob: Miguel Nogueira, 9°C, Luis Suárez 9 golova uz 5,97 xG, Gil Vicente opasan kod kuće.",
+        "pros": [
+          "Kvalitet Sportinga i H2H bez poraza",
+          "FairXG 59% iznad praga 54,95% za 1,82"
+        ],
+        "risks": [
+          "Gil Vicente u dobroj formi i odmorniji",
+          "Sporting 0:2 kod Porta i izostanci; neizvjesna postava"
+        ],
+        "injuries": "FotMob navodi Quaresmu suspendovanog, Nuno Santos i Ioannidis povrijeđene; Gil bez Tchaptcheta i Gilberta. Izostanci Sportinga umanjuju napadačku i defanzivnu dubinu; službene postave nisu potvrđene.",
+        "conclusion": "Virtuelni izbor 2, kvota 1.82, procjena 58%.",
+        "form": {
+          "home": [
+            {
+              "date": "2026-12-06",
+              "opponent": "Estrela Amadora",
+              "venue": "away",
+              "gf": 0,
+              "ga": 1,
+              "competition": "Primeira Liga"
+            },
+            {
+              "date": "2026-11-29",
+              "opponent": "Estoril",
+              "venue": "home",
+              "gf": 4,
+              "ga": 1,
+              "competition": "Primeira Liga"
+            },
+            {
+              "date": "2026-11-22",
+              "opponent": "Olhanense",
+              "venue": "home",
+              "gf": 3,
+              "ga": 1,
+              "competition": "Taça de Portugal"
+            },
+            {
+              "date": "2026-11-08",
+              "opponent": "Santa Clara",
+              "venue": "away",
+              "gf": 2,
+              "ga": 1,
+              "competition": "Primeira Liga"
+            },
+            {
+              "date": "2026-11-02",
+              "opponent": "Vitoria Guimaraes",
+              "venue": "home",
+              "gf": 0,
+              "ga": 0,
+              "competition": "Primeira Liga"
+            }
+          ],
+          "away": [
+            {
+              "date": "2026-12-08",
+              "opponent": "Roma",
+              "venue": "away",
+              "gf": 0,
+              "ga": 0,
+              "competition": "UEFA Champions League"
+            },
+            {
+              "date": "2026-12-04",
+              "opponent": "Maritimo",
+              "venue": "home",
+              "gf": 3,
+              "ga": 2,
+              "competition": "Primeira Liga"
+            },
+            {
+              "date": "2026-11-29",
+              "opponent": "Porto",
+              "venue": "away",
+              "gf": 0,
+              "ga": 2,
+              "competition": "Primeira Liga"
+            },
+            {
+              "date": "2026-11-25",
+              "opponent": "Manchester United",
+              "venue": "home",
+              "gf": 2,
+              "ga": 2,
+              "competition": "UEFA Champions League"
+            },
+            {
+              "date": "2026-11-21",
+              "opponent": "União Serra",
+              "venue": "home",
+              "gf": 4,
+              "ga": 0,
+              "competition": "Taça de Portugal"
+            }
+          ]
+        },
+        "absences": {
+          "home": [
+            {
+              "player": "Arthur Tchaptchet",
+              "status": "povreda"
+            },
+            {
+              "player": "Marvin Gilbert",
+              "status": "povreda"
+            }
+          ],
+          "away": [
+            {
+              "player": "Eduardo Quaresma",
+              "status": "suspenzija"
+            },
+            {
+              "player": "Nuno Santos",
+              "status": "povreda"
+            },
+            {
+              "player": "Fotis Ioannidis",
+              "status": "povreda"
+            }
+          ]
+        },
+        "sources": [
+          [
+            "Forma, H2H i 1xBet kvote",
+            "https://tipsterarea.com/match/gil-vicente-sporting-cp-primeira-liga-portugal-959576"
+          ],
+          [
+            "FairXG",
+            "https://fairxg.com/sport/football"
+          ],
+          [
+            "Termin, statistika i izostanci",
+            "https://www.fotmob.com/matches/gil-vicente-vs-sporting-cp/35kuc6"
+          ],
+          [
+            "Kup",
+            "https://www.fotmob.com/matches/sporting-cp-vs-uniao-serra/8zxv8gd"
+          ]
+        ]
+      },
+      "open": [
+        "konačna postava",
+        "kompletna individualna xG/xGA i napredna statistika"
+      ],
+      "candidate": "2",
+      "fairxg": {
+        "probabilities": {
+          "1": 19,
+          "2": 59,
+          "X": 23,
+          "3+": 46,
+          "GG": 51
+        },
+        "xg_total": 2.5,
+        "source": "https://fairxg.com/sport/football"
+      }
     },
     "svk-1-as-trencin-zemplin-michalovce": {
       "league": "svk.1",
@@ -483,8 +1737,8 @@
       "sources": [
         "https://tipsterarea.com/matches/date-12-12-2026"
       ],
-      "status": "pending",
-      "exclusion_reason": "Kickoff passed or 20 minutes or less at manual research start; interrupted fixture also excluded"
+      "status": "partial",
+      "exclusion_reason": "Kickoff passed or 20 minutes or less at manual research start; interrupted fixture also excluded FairXG ne pokriva slovačku ligu, alternativni model nije dovršen."
     },
     "svk-1-mfk-skalica-kfc-komarno": {
       "league": "svk.1",
@@ -494,8 +1748,8 @@
       "sources": [
         "https://tipsterarea.com/matches/date-12-12-2026"
       ],
-      "status": "pending",
-      "exclusion_reason": "Kickoff passed or 20 minutes or less at manual research start; interrupted fixture also excluded"
+      "status": "partial",
+      "exclusion_reason": "Kickoff passed or 20 minutes or less at manual research start; interrupted fixture also excluded FairXG ne pokriva slovačku ligu, alternativni model nije dovršen."
     },
     "svk-1-spartak-trnava-ruzomberok": {
       "league": "svk.1",
@@ -505,8 +1759,8 @@
       "sources": [
         "https://tipsterarea.com/matches/date-12-12-2026"
       ],
-      "status": "pending",
-      "exclusion_reason": "Kickoff passed or 20 minutes or less at manual research start; interrupted fixture also excluded"
+      "status": "partial",
+      "exclusion_reason": "Kickoff passed or 20 minutes or less at manual research start; interrupted fixture also excluded FairXG ne pokriva slovačku ligu, alternativni model nije dovršen."
     },
     "svk-1-zeleziarne-podbrezova-msk-zilina": {
       "league": "svk.1",
@@ -516,7 +1770,8 @@
       "sources": [
         "https://tipsterarea.com/matches/date-12-12-2026"
       ],
-      "status": "pending"
+      "status": "partial",
+      "exclusion_reason": "Nije dostignuta puna provjera forme, izostanaka i svih cijena u vanrednom ciklusu; nije rangiran kao jednako istražen kandidat. FairXG ne pokriva slovačku ligu, alternativni model nije dovršen."
     },
     "tur-1-erzurumspor-kasimpasa": {
       "league": "tur.1",
@@ -526,8 +1781,19 @@
       "sources": [
         "https://tipsterarea.com/matches/date-12-12-2026"
       ],
-      "status": "pending",
-      "exclusion_reason": "Kickoff passed or 20 minutes or less at manual research start; interrupted fixture also excluded"
+      "status": "partial",
+      "exclusion_reason": "Kickoff passed or 20 minutes or less at manual research start; interrupted fixture also excluded",
+      "fairxg": {
+        "probabilities": {
+          "1": 38,
+          "2": 34,
+          "X": 28,
+          "3+": 48,
+          "GG": 53
+        },
+        "xg_total": 2.6,
+        "source": "https://fairxg.com/sport/football"
+      }
     },
     "tur-1-alanyaspor-samsunspor": {
       "league": "tur.1",
@@ -537,8 +1803,19 @@
       "sources": [
         "https://tipsterarea.com/matches/date-12-12-2026"
       ],
-      "status": "pending",
-      "exclusion_reason": "Kickoff passed or 20 minutes or less at manual research start; interrupted fixture also excluded"
+      "status": "partial",
+      "exclusion_reason": "Kickoff passed or 20 minutes or less at manual research start; interrupted fixture also excluded",
+      "fairxg": {
+        "probabilities": {
+          "1": 41,
+          "2": 32,
+          "X": 27,
+          "3+": 51,
+          "GG": 54
+        },
+        "xg_total": 2.7,
+        "source": "https://fairxg.com/sport/football"
+      }
     },
     "tur-1-eyupspor-galatasaray": {
       "league": "tur.1",
@@ -548,13 +1825,25 @@
       "sources": [
         "https://tipsterarea.com/matches/date-12-12-2026"
       ],
-      "status": "pending"
+      "status": "partial",
+      "fairxg": {
+        "probabilities": {
+          "1": 5,
+          "2": 85,
+          "X": 10,
+          "3+": 63,
+          "GG": 54
+        },
+        "xg_total": 3.2,
+        "source": "https://fairxg.com/sport/football"
+      },
+      "exclusion_reason": "Nije dostignuta puna provjera forme, izostanaka i svih cijena u vanrednom ciklusu; nije rangiran kao jednako istražen kandidat."
     }
   },
   "groups": [
     {
       "id": 1,
-      "status": "pending",
+      "status": "partial",
       "fixture_ids": [
         "eng-1-fulham-brentford",
         "eng-1-ipswich-newcastle",
@@ -567,11 +1856,12 @@
         "fra-1-nice-lens",
         "ger-1-borussia-dortmund-augsburg",
         "ger-1-fc-koln-rb-leipzig"
-      ]
+      ],
+      "open": "Nisu svi mečevi dubinski obrađeni; vidjeti individualne razloge."
     },
     {
       "id": 2,
-      "status": "pending",
+      "status": "partial",
       "fixture_ids": [
         "ger-1-paderborn-elversberg",
         "ger-1-stuttgart-union-berlin",
@@ -584,11 +1874,12 @@
         "esp-1-malaga-barcelona",
         "real-betis-racing-santander-primera-division-spain-959521",
         "bel-1-kortrijk-lommel"
-      ]
+      ],
+      "open": "Nisu svi mečevi dubinski obrađeni; vidjeti individualne razloge."
     },
     {
       "id": 3,
-      "status": "pending",
+      "status": "partial",
       "fixture_ids": [
         "bel-1-raal-la-louviere-royal-antwerp",
         "bel-1-sk-beveren-cercle-brugge",
@@ -601,11 +1892,12 @@
         "pol-1-slask-wroclaw-gornik-zabrze",
         "por-1-estoril-praia-santa-clara",
         "por-1-maritimo-rio-ave"
-      ]
+      ],
+      "open": "Nisu svi mečevi dubinski obrađeni; vidjeti individualne razloge."
     },
     {
       "id": 4,
-      "status": "pending",
+      "status": "partial",
       "fixture_ids": [
         "gil-vicente-sporting-cp-primeira-liga-portugal-959576",
         "svk-1-as-trencin-zemplin-michalovce",
@@ -615,12 +1907,379 @@
         "tur-1-erzurumspor-kasimpasa",
         "tur-1-alanyaspor-samsunspor",
         "tur-1-eyupspor-galatasaray"
-      ]
+      ],
+      "open": "Nisu svi mečevi dubinski obrađeni; vidjeti individualne razloge."
     }
   ],
   "publication": {
-    "A": "not_published",
-    "B": "not_published"
+    "A": "prepared",
+    "B": "prepared"
   },
-  "scope": "12 December manual time exception; prior-day rollover recovered; no next-day matches after 09:00"
+  "scope": "12 December manual time exception; prior-day rollover recovered; no next-day matches after 09:00",
+  "selection_limitations": "41 inicijalni raspored, 37 FairXG zapisa, četiri dubinski obrađena kandidata, ne tvrdi se globalni optimum. Puna unija rasporeda i iscrpna nezavisna analiza nisu dovršene. C nije diran.",
+  "comparisons": {
+    "qualified_sample": [
+      {
+        "i": "heerenveen-go-ahead-eagles-eredivisie-netherlands-959536",
+        "j": "real-betis-racing-santander-primera-division-spain-959521",
+        "m": "3+",
+        "n": "1",
+        "odds": 2.085,
+        "joint": 44.85
+      },
+      {
+        "i": "manchester-city-chelsea-premier-league-england-959517",
+        "j": "heerenveen-go-ahead-eagles-eredivisie-netherlands-959536",
+        "m": "3+",
+        "n": "3+",
+        "odds": 2.0155,
+        "joint": 42.09
+      },
+      {
+        "i": "heerenveen-go-ahead-eagles-eredivisie-netherlands-959536",
+        "j": "real-betis-racing-santander-primera-division-spain-959521",
+        "m": "GG",
+        "n": "1",
+        "odds": 2.13,
+        "joint": 41.6
+      },
+      {
+        "i": "manchester-city-chelsea-premier-league-england-959517",
+        "j": "heerenveen-go-ahead-eagles-eredivisie-netherlands-959536",
+        "m": "GG",
+        "n": "3+",
+        "odds": 2.0711,
+        "joint": 41.4
+      },
+      {
+        "i": "manchester-city-chelsea-premier-league-england-959517",
+        "j": "heerenveen-go-ahead-eagles-eredivisie-netherlands-959536",
+        "m": "1",
+        "n": "3+",
+        "odds": 2.2796,
+        "joint": 40.71
+      },
+      {
+        "i": "heerenveen-go-ahead-eagles-eredivisie-netherlands-959536",
+        "j": "gil-vicente-sporting-cp-primeira-liga-portugal-959576",
+        "m": "3+",
+        "n": "2",
+        "odds": 2.5298,
+        "joint": 40.02
+      },
+      {
+        "i": "manchester-city-chelsea-premier-league-england-959517",
+        "j": "real-betis-racing-santander-primera-division-spain-959521",
+        "m": "3+",
+        "n": "1",
+        "odds": 2.175,
+        "joint": 39.65
+      },
+      {
+        "i": "heerenveen-go-ahead-eagles-eredivisie-netherlands-959536",
+        "j": "real-betis-racing-santander-primera-division-spain-959521",
+        "m": "1",
+        "n": "3+",
+        "odds": 2.158,
+        "joint": 39.6
+      },
+      {
+        "i": "manchester-city-chelsea-premier-league-england-959517",
+        "j": "heerenveen-go-ahead-eagles-eredivisie-netherlands-959536",
+        "m": "3+",
+        "n": "GG",
+        "odds": 2.0589999999999997,
+        "joint": 39.04
+      },
+      {
+        "i": "manchester-city-chelsea-premier-league-england-959517",
+        "j": "real-betis-racing-santander-primera-division-spain-959521",
+        "m": "GG",
+        "n": "1",
+        "odds": 2.235,
+        "joint": 39
+      },
+      {
+        "i": "heerenveen-go-ahead-eagles-eredivisie-netherlands-959536",
+        "j": "real-betis-racing-santander-primera-division-spain-959521",
+        "m": "1",
+        "n": "1",
+        "odds": 2.4899999999999998,
+        "joint": 39
+      },
+      {
+        "i": "manchester-city-chelsea-premier-league-england-959517",
+        "j": "real-betis-racing-santander-primera-division-spain-959521",
+        "m": "1",
+        "n": "3+",
+        "odds": 2.132,
+        "joint": 38.94
+      },
+      {
+        "i": "manchester-city-chelsea-premier-league-england-959517",
+        "j": "heerenveen-go-ahead-eagles-eredivisie-netherlands-959536",
+        "m": "GG",
+        "n": "GG",
+        "odds": 2.1157999999999997,
+        "joint": 38.4
+      },
+      {
+        "i": "manchester-city-chelsea-premier-league-england-959517",
+        "j": "real-betis-racing-santander-primera-division-spain-959521",
+        "m": "1",
+        "n": "1",
+        "odds": 2.46,
+        "joint": 38.35
+      },
+      {
+        "i": "real-betis-racing-santander-primera-division-spain-959521",
+        "j": "gil-vicente-sporting-cp-primeira-liga-portugal-959576",
+        "m": "3+",
+        "n": "2",
+        "odds": 2.366,
+        "joint": 38.28
+      },
+      {
+        "i": "manchester-city-chelsea-premier-league-england-959517",
+        "j": "real-betis-racing-santander-primera-division-spain-959521",
+        "m": "3+",
+        "n": "GG",
+        "odds": 2.0155,
+        "joint": 37.82
+      },
+      {
+        "i": "manchester-city-chelsea-premier-league-england-959517",
+        "j": "heerenveen-go-ahead-eagles-eredivisie-netherlands-959536",
+        "m": "1",
+        "n": "GG",
+        "odds": 2.3287999999999998,
+        "joint": 37.76
+      },
+      {
+        "i": "real-betis-racing-santander-primera-division-spain-959521",
+        "j": "gil-vicente-sporting-cp-primeira-liga-portugal-959576",
+        "m": "1",
+        "n": "2",
+        "odds": 2.73,
+        "joint": 37.7
+      },
+      {
+        "i": "manchester-city-chelsea-premier-league-england-959517",
+        "j": "real-betis-racing-santander-primera-division-spain-959521",
+        "m": "GG",
+        "n": "GG",
+        "odds": 2.0711,
+        "joint": 37.2
+      },
+      {
+        "i": "heerenveen-go-ahead-eagles-eredivisie-netherlands-959536",
+        "j": "real-betis-racing-santander-primera-division-spain-959521",
+        "m": "1",
+        "n": "GG",
+        "odds": 2.3074,
+        "joint": 37.2
+      },
+      {
+        "i": "heerenveen-go-ahead-eagles-eredivisie-netherlands-959536",
+        "j": "gil-vicente-sporting-cp-primeira-liga-portugal-959576",
+        "m": "GG",
+        "n": "2",
+        "odds": 2.5844,
+        "joint": 37.12
+      },
+      {
+        "i": "manchester-city-chelsea-premier-league-england-959517",
+        "j": "heerenveen-go-ahead-eagles-eredivisie-netherlands-959536",
+        "m": "3+",
+        "n": "1",
+        "odds": 2.407,
+        "joint": 36.6
+      },
+      {
+        "i": "manchester-city-chelsea-premier-league-england-959517",
+        "j": "real-betis-racing-santander-primera-division-spain-959521",
+        "m": "1",
+        "n": "GG",
+        "odds": 2.2796,
+        "joint": 36.58
+      },
+      {
+        "i": "manchester-city-chelsea-premier-league-england-959517",
+        "j": "heerenveen-go-ahead-eagles-eredivisie-netherlands-959536",
+        "m": "GG",
+        "n": "1",
+        "odds": 2.4734,
+        "joint": 36
+      },
+      {
+        "i": "real-betis-racing-santander-primera-division-spain-959521",
+        "j": "gil-vicente-sporting-cp-primeira-liga-portugal-959576",
+        "m": "GG",
+        "n": "2",
+        "odds": 2.5298,
+        "joint": 35.96
+      },
+      {
+        "i": "manchester-city-chelsea-premier-league-england-959517",
+        "j": "heerenveen-go-ahead-eagles-eredivisie-netherlands-959536",
+        "m": "1",
+        "n": "1",
+        "odds": 2.7223999999999995,
+        "joint": 35.4
+      },
+      {
+        "i": "manchester-city-chelsea-premier-league-england-959517",
+        "j": "gil-vicente-sporting-cp-primeira-liga-portugal-959576",
+        "m": "3+",
+        "n": "2",
+        "odds": 2.639,
+        "joint": 35.38
+      },
+      {
+        "i": "heerenveen-go-ahead-eagles-eredivisie-netherlands-959536",
+        "j": "gil-vicente-sporting-cp-primeira-liga-portugal-959576",
+        "m": "3+",
+        "n": "GG",
+        "odds": 2.4880999999999998,
+        "joint": 35.19
+      },
+      {
+        "i": "manchester-city-chelsea-premier-league-england-959517",
+        "j": "gil-vicente-sporting-cp-primeira-liga-portugal-959576",
+        "m": "GG",
+        "n": "2",
+        "odds": 2.7118,
+        "joint": 34.8
+      },
+      {
+        "i": "manchester-city-chelsea-premier-league-england-959517",
+        "j": "gil-vicente-sporting-cp-primeira-liga-portugal-959576",
+        "m": "1",
+        "n": "2",
+        "odds": 2.9848,
+        "joint": 34.22
+      },
+      {
+        "i": "real-betis-racing-santander-primera-division-spain-959521",
+        "j": "gil-vicente-sporting-cp-primeira-liga-portugal-959576",
+        "m": "3+",
+        "n": "GG",
+        "odds": 2.327,
+        "joint": 33.66
+      },
+      {
+        "i": "real-betis-racing-santander-primera-division-spain-959521",
+        "j": "gil-vicente-sporting-cp-primeira-liga-portugal-959576",
+        "m": "1",
+        "n": "GG",
+        "odds": 2.685,
+        "joint": 33.15
+      },
+      {
+        "i": "heerenveen-go-ahead-eagles-eredivisie-netherlands-959536",
+        "j": "gil-vicente-sporting-cp-primeira-liga-portugal-959576",
+        "m": "3+",
+        "n": "3+",
+        "odds": 2.6965999999999997,
+        "joint": 33.12
+      },
+      {
+        "i": "heerenveen-go-ahead-eagles-eredivisie-netherlands-959536",
+        "j": "gil-vicente-sporting-cp-primeira-liga-portugal-959576",
+        "m": "GG",
+        "n": "GG",
+        "odds": 2.5418,
+        "joint": 32.64
+      },
+      {
+        "i": "real-betis-racing-santander-primera-division-spain-959521",
+        "j": "gil-vicente-sporting-cp-primeira-liga-portugal-959576",
+        "m": "3+",
+        "n": "3+",
+        "odds": 2.522,
+        "joint": 31.68
+      },
+      {
+        "i": "real-betis-racing-santander-primera-division-spain-959521",
+        "j": "gil-vicente-sporting-cp-primeira-liga-portugal-959576",
+        "m": "GG",
+        "n": "GG",
+        "odds": 2.4880999999999998,
+        "joint": 31.62
+      },
+      {
+        "i": "real-betis-racing-santander-primera-division-spain-959521",
+        "j": "gil-vicente-sporting-cp-primeira-liga-portugal-959576",
+        "m": "1",
+        "n": "3+",
+        "odds": 2.91,
+        "joint": 31.2
+      },
+      {
+        "i": "manchester-city-chelsea-premier-league-england-959517",
+        "j": "gil-vicente-sporting-cp-primeira-liga-portugal-959576",
+        "m": "3+",
+        "n": "GG",
+        "odds": 2.5955,
+        "joint": 31.11
+      },
+      {
+        "i": "heerenveen-go-ahead-eagles-eredivisie-netherlands-959536",
+        "j": "gil-vicente-sporting-cp-primeira-liga-portugal-959576",
+        "m": "GG",
+        "n": "3+",
+        "odds": 2.7548,
+        "joint": 30.72
+      },
+      {
+        "i": "manchester-city-chelsea-premier-league-england-959517",
+        "j": "gil-vicente-sporting-cp-primeira-liga-portugal-959576",
+        "m": "GG",
+        "n": "GG",
+        "odds": 2.6671,
+        "joint": 30.6
+      },
+      {
+        "i": "heerenveen-go-ahead-eagles-eredivisie-netherlands-959536",
+        "j": "gil-vicente-sporting-cp-primeira-liga-portugal-959576",
+        "m": "1",
+        "n": "GG",
+        "odds": 2.9714,
+        "joint": 30.6
+      },
+      {
+        "i": "manchester-city-chelsea-premier-league-england-959517",
+        "j": "gil-vicente-sporting-cp-primeira-liga-portugal-959576",
+        "m": "1",
+        "n": "GG",
+        "odds": 2.9356,
+        "joint": 30.09
+      },
+      {
+        "i": "real-betis-racing-santander-primera-division-spain-959521",
+        "j": "gil-vicente-sporting-cp-primeira-liga-portugal-959576",
+        "m": "GG",
+        "n": "3+",
+        "odds": 2.6965999999999997,
+        "joint": 29.76
+      },
+      {
+        "i": "manchester-city-chelsea-premier-league-england-959517",
+        "j": "gil-vicente-sporting-cp-primeira-liga-portugal-959576",
+        "m": "3+",
+        "n": "3+",
+        "odds": 2.8129999999999997,
+        "joint": 29.28
+      },
+      {
+        "i": "manchester-city-chelsea-premier-league-england-959517",
+        "j": "gil-vicente-sporting-cp-primeira-liga-portugal-959576",
+        "m": "GG",
+        "n": "3+",
+        "odds": 2.8906,
+        "joint": 28.8
+      }
+    ],
+    "note": "Sve valjane kombinacije između četiri dovoljno obrađena kandidata; ne cijele dnevne ponude. B izabran prvo; A ostaju dva različita meča, 1 i 2 uz balans kvota; Betis 3+ + Sporting 2 ima blisku procjenu, 1 uzet zbog nižeg rizika golova uz izostanke i dužinu odmora."
+  }
 }
