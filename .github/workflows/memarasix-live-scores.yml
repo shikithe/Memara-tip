@@ -67,3 +67,5 @@ jobs:
             git pull --rebase origin main
             git push origin HEAD:main
           fi
+
+# 2026-12-12: recovery trigger for stale prior-day results; no settlement rule change.
