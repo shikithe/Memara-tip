@@ -1,6 +1,6 @@
 {
   "date": "2026-12-11",
-  "updated_at_utc": "2026-12-11T20:30:24.639769+00:00",
+  "updated_at_utc": "2026-12-12T15:35:42.823346+00:00",
   "source": "espn-public-unofficial",
   "errors_count": 1,
   "matches": [
@@ -9,14 +9,14 @@
       "index": 0,
       "home": "Udinese",
       "away": "Frosinone",
-      "state": "live",
+      "state": "final",
       "fixture_id": "2026-12-11-udinese-frosinone-serie-a-italy-959411",
       "source": "espn-public-unofficial",
       "event_id": "401874775",
       "league": "ita.1",
-      "minute": "43",
-      "observed_at_utc": "2026-12-11T20:30:24.639769+00:00",
-      "score": "1:2",
+      "minute": null,
+      "observed_at_utc": "2026-12-12T15:35:42.823346+00:00",
+      "score": "2:3",
       "result_status": "pogođen"
     },
     {
@@ -30,7 +30,7 @@
       "event_id": "1795420",
       "league": "pol.1",
       "minute": null,
-      "observed_at_utc": "2026-12-11T20:30:24.639769+00:00",
+      "observed_at_utc": "2026-12-12T15:35:42.823346+00:00",
       "score": "1:2",
       "result_status": "pogođen"
     },
@@ -39,28 +39,30 @@
       "index": 0,
       "home": "Genk",
       "away": "Oud-Heverlee Leuven",
-      "state": "live",
+      "state": "final",
       "fixture_id": "2026-12-11-genk-oud-heverlee-leuven-pro-league-belgium-959419",
       "source": "espn-public-unofficial",
       "event_id": "401878924",
       "league": "bel.1",
-      "minute": "44",
-      "observed_at_utc": "2026-12-11T20:30:24.639769+00:00",
-      "score": "0:0"
+      "minute": null,
+      "observed_at_utc": "2026-12-12T15:35:42.823346+00:00",
+      "score": "0:2",
+      "result_status": "promašen"
     },
     {
       "ticket": "A",
       "index": 1,
       "home": "Elche",
       "away": "Sevilla",
-      "state": "live",
+      "state": "final",
       "fixture_id": "2026-12-11-elche-sevilla-primera-division-spain-959409",
       "source": "espn-public-unofficial",
       "event_id": "401882773",
       "league": "esp.1",
-      "minute": "27",
-      "observed_at_utc": "2026-12-11T20:30:24.639769+00:00",
-      "score": "0:0"
+      "minute": null,
+      "observed_at_utc": "2026-12-12T15:35:42.823346+00:00",
+      "score": "0:0",
+      "result_status": "promašen"
     }
   ],
   "bank_unchanged": true
