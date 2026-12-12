@@ -1,340 +1,362 @@
 {
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "approval_source": "chatgpt_ai_analyst",
   "publication_allowed": true,
-  "approved_at_utc": "2026-12-11T15:36:24Z",
-  "publication_override": "user_requested_2026-12-11",
-  "source_fingerprint": "8c466d07e733dfe6554075267f27176c42740753",
-  "model": "manual_fairxg_form_adjustment_partial",
+  "approved_at_utc": "2026-12-12T15:36:19Z",
+  "publication_override": "user_requested_2026-12-12",
+  "source_fingerprint": "2026-12-12-manual-four-researched",
+  "model": "GPT-6.2",
   "tickets": [
     {
       "id": "B",
-      "combined_odds": 2.4633000000000003,
-      "joint_probability_pct_if_independent": 34.8,
-      "analysis": "Virtuelni test iz devet potvrđenih današnjih mečeva. Pregled svih pet tržišta i poređenje valjanih kombinacija radnim procjenama. Dubinska obrada nije u cijelosti završena; konačni sastavi, sudija i cijene direktno kod kladionica nisu potvrđeni. Rizik je značajan, nema dokazane pozitivne očekivane vrijednosti. Jednokratni vremenski izuzetak po nalogu korisnika.",
+      "combined_odds": 2.0155,
+      "joint_probability_pct_if_independent": 42.09,
+      "analysis": "Dva različita 3+ tržišta; visoka gol-forma i xG, korekcija za H2H i izostanke. Nema dokazane pozitivne očekivane vrijednosti. Djelimična obrada dnevne ponude. Jednokratni vremenski izuzetak.",
       "matches": [
         {
-          "fixture_id": "2026-12-11-udinese-frosinone-serie-a-italy-959411",
-          "home": "Udinese",
-          "away": "Frosinone",
-          "match": "Udinese - Frosinone",
-          "league": "ita.1",
-          "start_utc": "2026-12-11T19:45:00Z",
+          "fixture_id": "2026-12-12-manchester-city-chelsea-premier-league-england-959517",
+          "home": "Manchester City",
+          "away": "Chelsea",
+          "match": "Manchester City - Chelsea",
+          "league": "eng.1",
+          "start_utc": "2026-12-12T17:30:00Z",
           "pick": "3+",
-          "odd": 1.53,
+          "odd": 1.45,
           "odds_type": "bookmaker",
           "bookmaker": "1xBet",
-          "source": "https://tipsterarea.com/match/udinese-frosinone-serie-a-italy-959411",
-          "quote_checked_at_utc": "2026-12-11T15:36:24Z",
-          "final_probability_pct": 60,
+          "source": "https://tipsterarea.com/match/manchester-city-chelsea-premier-league-england-959517",
+          "quote_checked_at_utc": "2026-12-12T15:36:19Z",
+          "final_probability_pct": 61,
           "fairxg_source": "https://fairxg.com/sport/football",
-          "fairxg_probability_pct": 62,
-          "analysis": "FairXG xG zbir 3,2; Udinese 4:12 i Frosinone 10:10 u zadnjih pet, oba po 3/5 preko 2,5. Udinese u četiri domaća 3:10; Frosinone u četiri gostovanja 5:13. Frosinone šesti, Udinese u donjem dijelu; odmor 5–6 dana. Prema BTFNews, Davis i Gueye te Kvernadze i Bîrligea ograničavaju napad; Zanoli/Bertola mogu oslabiti odbranu. Zbog toga procjena 60% umjesto 62%. Klupska potvrda nije dostupna. Rizici: Tri od pet H2H ispod, posljednji 2024; mala relevantnost; Napadački izostanci, sudija i konačni sastavi nepotvrđeni; Kvota zahtijeva 65,36%, procjena 60%. Kvote javnog agregatora ažurirane 11.12. u 12:01; ponovno očitane, ne direktno potvrđene kod kladionice. Radna subjektivna procjena, ne kalibrisani model.",
+          "fairxg_probability_pct": 60,
+          "analysis": "FairXG xG zbir 3,1. City posljednjih pet 8:7, 3/5 preko; Chelsea 8:9, 4/5 preko. City kod kuće 1-3-1 u pet, Chelsea na četiri gostovanja 1-1-2. City igrao protiv Barcelone i Arsenala, Chelsea pobijedio Liverpool. H2H 2/5 preko, City 2. a Chelsea 7.; odmor 4 prema 7 dana. Sudija Sam Barrott prema Referee Observer. SportsMole najava: Pedro smanjuje napadačku dubinu, James/Hato/Anselmino slabe odbrambenu rotaciju; Kovačić upitan. Zvanične postave nisu potvrđene. Radna procjena 61%, subjektivna korekcija FairXG prema formi, H2H i odmoru. Kvote agregatora ažurirane u 12:05, nisu direktno potvrđene kod kladionice. H2H 2/5 preko; City dva puta ispod u posljednjih pet; Kvota 1,45 traži 68,97%; procjena 61%",
           "research_sources": [
-            "https://tipsterarea.com/match/udinese-frosinone-serie-a-italy-959411",
+            "https://tipsterarea.com/match/manchester-city-chelsea-premier-league-england-959517",
             "https://fairxg.com/sport/football",
-            "https://leaguespy.com/match/wis-a-p-ock-rakow-czestochowa/DSrS1mCG",
-            "https://www.btfnews.com/blog,46824"
+            "https://www.fotmob.com/en/matches/chelsea-vs-manchester-city/2d55kw",
+            "https://www.sportsmole.co.uk/football/man-city/injury-news/team-news/man-city-vs-chelsea-injury-suspension-list-predicted-xis_610879.html",
+            "https://www.referee.observer/match/48111"
           ],
           "research": {
-            "summary": "FairXG xG zbir 3,2; Udinese 4:12 i Frosinone 10:10 u zadnjih pet, oba po 3/5 preko 2,5. Udinese u četiri domaća 3:10; Frosinone u četiri gostovanja 5:13. Frosinone šesti, Udinese u donjem dijelu; odmor 5–6 dana.",
+            "summary": "FairXG xG zbir 3,1. City posljednjih pet 8:7, 3/5 preko; Chelsea 8:9, 4/5 preko. City kod kuće 1-3-1 u pet, Chelsea na četiri gostovanja 1-1-2. City igrao protiv Barcelone i Arsenala, Chelsea pobijedio Liverpool. H2H 2/5 preko, City 2. a Chelsea 7.; odmor 4 prema 7 dana. Sudija Sam Barrott prema Referee Observer.",
             "pros": [
-              "Obje ekipe 3/5 preko, Frosinone 3/4 gostovanja preko",
-              "Udinese gubi protiv snažnih protivnika i Frosinone ima dobar napad"
+              "Chelsea četiri od pet preko; sezonski 71% preko",
+              "City 27 golova u 14 ligaških utakmica"
             ],
             "risks": [
-              "Tri od pet H2H ispod, posljednji 2024; mala relevantnost",
-              "Napadački izostanci, sudija i konačni sastavi nepotvrđeni",
-              "Kvota zahtijeva 65,36%, procjena 60%"
+              "H2H 2/5 preko; City dva puta ispod u posljednjih pet",
+              "Kvota 1,45 traži 68,97%; procjena 61%"
             ],
-            "injuries": "Prema BTFNews, Davis i Gueye te Kvernadze i Bîrligea ograničavaju napad; Zanoli/Bertola mogu oslabiti odbranu. Zbog toga procjena 60% umjesto 62%. Klupska potvrda nije dostupna.",
-            "conclusion": "Virtuelni test: 3+, kvota 1.53, procjena 60%.",
+            "injuries": "SportsMole najava: Pedro smanjuje napadačku dubinu, James/Hato/Anselmino slabe odbrambenu rotaciju; Kovačić upitan. Zvanične postave nisu potvrđene.",
+            "conclusion": "Virtuelni izbor 3+, kvota 1.45, procjena 61%.",
             "form": {
               "home": [
                 {
-                  "date": "2026-12-06",
-                  "opponent": "Juventus",
-                  "competition": "Serie A",
+                  "date": "2026-12-08",
+                  "opponent": "Barcelona",
                   "venue": "away",
-                  "gf": 0,
-                  "ga": 4
+                  "gf": 1,
+                  "ga": 2,
+                  "competition": "UEFA Champions League"
+                },
+                {
+                  "date": "2026-12-05",
+                  "opponent": "Brentford",
+                  "venue": "away",
+                  "gf": 1,
+                  "ga": 1,
+                  "competition": "Premier League"
+                },
+                {
+                  "date": "2026-12-02",
+                  "opponent": "Leeds",
+                  "venue": "home",
+                  "gf": 2,
+                  "ga": 0,
+                  "competition": "Premier League"
                 },
                 {
                   "date": "2026-11-29",
-                  "opponent": "Fiorentina",
-                  "competition": "Serie A",
-                  "venue": "home",
-                  "gf": 1,
-                  "ga": 0
-                },
-                {
-                  "date": "2026-11-22",
-                  "opponent": "Bologna",
-                  "competition": "Serie A",
+                  "opponent": "Arsenal",
                   "venue": "away",
-                  "gf": 1,
-                  "ga": 1
+                  "gf": 2,
+                  "ga": 2,
+                  "competition": "Premier League"
                 },
                 {
-                  "date": "2026-11-06",
-                  "opponent": "Venezia",
-                  "competition": "Serie A",
-                  "venue": "away",
-                  "gf": 1,
-                  "ga": 2
-                },
-                {
-                  "date": "2026-10-31",
-                  "opponent": "Roma",
-                  "competition": "Serie A",
+                  "date": "2026-11-24",
+                  "opponent": "Napoli",
                   "venue": "home",
                   "gf": 2,
-                  "ga": 5
+                  "ga": 2,
+                  "competition": "UEFA Champions League"
                 }
               ],
               "away": [
                 {
                   "date": "2026-12-05",
-                  "opponent": "Inter",
-                  "competition": "Serie A",
-                  "venue": "home",
-                  "gf": 4,
-                  "ga": 4
-                },
-                {
-                  "date": "2026-11-28",
-                  "opponent": "Parma",
-                  "competition": "Serie A",
+                  "opponent": "Liverpool",
                   "venue": "home",
                   "gf": 3,
-                  "ga": 0
+                  "ga": 0,
+                  "competition": "Premier League"
                 },
                 {
-                  "date": "2026-11-22",
-                  "opponent": "Milan",
-                  "competition": "Serie A",
-                  "venue": "away",
-                  "gf": 1,
-                  "ga": 5
-                },
-                {
-                  "date": "2026-11-07",
-                  "opponent": "Cagliari",
-                  "competition": "Serie A",
-                  "venue": "away",
-                  "gf": 0,
-                  "ga": 1
-                },
-                {
-                  "date": "2026-11-01",
-                  "opponent": "Torino",
-                  "competition": "Serie A",
+                  "date": "2026-12-02",
+                  "opponent": "Crystal Palace",
                   "venue": "home",
                   "gf": 2,
-                  "ga": 0
+                  "ga": 1,
+                  "competition": "Premier League"
+                },
+                {
+                  "date": "2026-11-27",
+                  "opponent": "Nottingham Forest",
+                  "venue": "away",
+                  "gf": 2,
+                  "ga": 3,
+                  "competition": "Premier League"
+                },
+                {
+                  "date": "2026-11-21",
+                  "opponent": "Leeds",
+                  "venue": "home",
+                  "gf": 1,
+                  "ga": 4,
+                  "competition": "Premier League"
+                },
+                {
+                  "date": "2026-11-08",
+                  "opponent": "Sunderland",
+                  "venue": "away",
+                  "gf": 0,
+                  "ga": 1,
+                  "competition": "Premier League"
                 }
               ]
             },
             "absences": {
               "home": [
                 {
-                  "player": "Idrissa Gueye",
-                  "status": "povreda (najava)"
-                },
-                {
-                  "player": "Keinan Davis",
-                  "status": "povreda (najava)"
-                },
-                {
-                  "player": "Jakub Piotrowski",
-                  "status": "povreda (najava)"
-                },
-                {
-                  "player": "Enzo Ebosse",
-                  "status": "upitan"
-                },
-                {
-                  "player": "Alessandro Zanoli",
-                  "status": "povreda (najava)"
-                },
-                {
-                  "player": "Nicolò Bertola",
-                  "status": "povreda (najava)"
+                  "player": "Mateo Kovačić",
+                  "status": "upitan – mišić"
                 }
               ],
               "away": [
                 {
-                  "player": "Giorgi Kvernadze",
-                  "status": "povreda (najava)"
+                  "player": "João Pedro",
+                  "status": "povreda – butina"
                 },
                 {
-                  "player": "Daniel Bîrligea",
-                  "status": "povreda (najava)"
+                  "player": "Reece James",
+                  "status": "povreda – koljeno"
+                },
+                {
+                  "player": "Jorrel Hato",
+                  "status": "povreda – leđa"
+                },
+                {
+                  "player": "Aaron Anselmino",
+                  "status": "povreda – butina"
                 }
               ]
             },
             "sources": [
               [
-                "Forma i kvote",
-                "https://tipsterarea.com/match/udinese-frosinone-serie-a-italy-959411"
+                "Forma, H2H i 1xBet kvote",
+                "https://tipsterarea.com/match/manchester-city-chelsea-premier-league-england-959517"
               ],
               [
                 "FairXG",
                 "https://fairxg.com/sport/football"
               ],
               [
-                "Nezavisni raspored / najave",
-                "https://leaguespy.com/match/wis-a-p-ock-rakow-czestochowa/DSrS1mCG"
+                "Termin i najava",
+                "https://www.fotmob.com/en/matches/chelsea-vs-manchester-city/2d55kw"
               ],
               [
-                "Izostanci - BTFNews",
-                "https://www.btfnews.com/blog,46824"
+                "Izostanci",
+                "https://www.sportsmole.co.uk/football/man-city/injury-news/team-news/man-city-vs-chelsea-injury-suspension-list-predicted-xis_610879.html"
+              ],
+              [
+                "Sudija",
+                "https://www.referee.observer/match/48111"
               ]
             ]
           }
         },
         {
-          "fixture_id": "2026-12-11-wisla-plock-rakow-czestochowa-ekstraklasa-poland-959442",
-          "home": "Wisla Plock",
-          "away": "Rakow Czestochowa",
-          "match": "Wisla Plock - Rakow Czestochowa",
-          "league": "pol.1",
-          "start_utc": "2026-12-11T17:00:00Z",
+          "fixture_id": "2026-12-12-heerenveen-go-ahead-eagles-eredivisie-netherlands-959536",
+          "home": "Heerenveen",
+          "away": "Go Ahead Eagles",
+          "match": "Heerenveen - Go Ahead Eagles",
+          "league": "ned.1",
+          "start_utc": "2026-12-12T17:45:00Z",
           "pick": "3+",
-          "odd": 1.61,
+          "odd": 1.39,
           "odds_type": "bookmaker",
           "bookmaker": "1xBet",
-          "source": "https://tipsterarea.com/match/wisla-plock-rakow-czestochowa-ekstraklasa-poland-959442",
-          "quote_checked_at_utc": "2026-12-11T15:36:24Z",
-          "final_probability_pct": 58,
+          "source": "https://tipsterarea.com/match/heerenveen-go-ahead-eagles-eredivisie-netherlands-959536",
+          "quote_checked_at_utc": "2026-12-12T15:36:19Z",
+          "final_probability_pct": 69,
           "fairxg_source": "https://fairxg.com/sport/football",
-          "fairxg_probability_pct": 52,
-          "analysis": "FairXG xG 2,7; Wisla 8:9 u L5 (3/5 preko), Rakow 11:6 u L5 uključujući prijateljski 0:0 (4/5 preko). LeagueSpy bez prijateljskog navodi pet takmičarskih utakmica 5/5 preko. H2H 5/5 preko, četiri zadnja 2:1 ili 1:2. Oba po 18 bodova, odmor četiri/pet dana. LeagueSpy: Wisla 2 odsutna i 1 upitan, Rakow 6 odsutnih i 3 upitna; identiteti iza pretplate, nisu izmišljeni. Sudija i konačni sastavi nepotvrđeni; smanjena težina H2H zbog starijih mečeva. Rizici: Wisla dvije posljednje domaće utakmice završile 1:0 i 0:1; LeagueSpy najavljuje snijeg i -2°C; brojni izostanci bez javnih imena; Kvota zahtijeva 62,11%, radna procjena 58%. Kvote javnog agregatora ažurirane 11.12. u 12:01; ponovno očitane, ne direktno potvrđene kod kladionice. Radna subjektivna procjena, ne kalibrisani model.",
+          "fairxg_probability_pct": 68,
+          "analysis": "FairXG xG 3,5. Heerenveen 15:6, 5/5 preko, Go Ahead 7:7, 3/5 preko. Gost u pet gostovanja 1-1-3; H2H 2/5 preko. Heerenveen je četvrti, u kupu protiv slabijeg De Treffers 35 šuteva, 15 u okvir; pobjeda nad Feyenoordom 5:3 jači signal. Oba šest dana odmora, sudija Serdar Gözübüyük, oko 5°C po FotMob. Najave FotMob/SportsMole: izostanci gostiju ograničavaju defanzivnu rotaciju, status Jamesa različit u izvorima. Konačna postava nepotvrđena. Radna procjena 69%, subjektivna korekcija FairXG prema formi, H2H i odmoru. Kvote agregatora ažurirane u 12:05, nisu direktno potvrđene kod kladionice. Kup protiv nižeg ranga precjenjuje napadačku formu; H2H 2/5 preko; 1,39 traži 71,94%",
           "research_sources": [
-            "https://tipsterarea.com/match/wisla-plock-rakow-czestochowa-ekstraklasa-poland-959442",
+            "https://tipsterarea.com/match/heerenveen-go-ahead-eagles-eredivisie-netherlands-959536",
             "https://fairxg.com/sport/football",
-            "https://leaguespy.com/match/wis-a-p-ock-rakow-czestochowa/DSrS1mCG",
-            "https://www.btfnews.com/blog,46824"
+            "https://www.fotmob.com/nl/matches/go-ahead-eagles-vs-sc-heerenveen/2an5vs",
+            "https://www.sportsmole.co.uk/football/heerenveen/preview/heerenveen-vs-go-ahead-eagles-prediction-team-news-lineups_610866.html",
+            "https://www.fotmob.com/nl/matches/sc-heerenveen-vs-de-treffers/8mjshhn"
           ],
           "research": {
-            "summary": "FairXG xG 2,7; Wisla 8:9 u L5 (3/5 preko), Rakow 11:6 u L5 uključujući prijateljski 0:0 (4/5 preko). LeagueSpy bez prijateljskog navodi pet takmičarskih utakmica 5/5 preko. H2H 5/5 preko, četiri zadnja 2:1 ili 1:2. Oba po 18 bodova, odmor četiri/pet dana.",
+            "summary": "FairXG xG 3,5. Heerenveen 15:6, 5/5 preko, Go Ahead 7:7, 3/5 preko. Gost u pet gostovanja 1-1-3; H2H 2/5 preko. Heerenveen je četvrti, u kupu protiv slabijeg De Treffers 35 šuteva, 15 u okvir; pobjeda nad Feyenoordom 5:3 jači signal. Oba šest dana odmora, sudija Serdar Gözübüyük, oko 5°C po FotMob.",
             "pros": [
-              "Rakow napadački produktivan: četiri uzastopna takmičarska meča s tri ili više golova u zbiru, pet s prethodnim Legia mečom",
-              "Wisla tri posljednja gostovanja u L5 sa pet golova ukupno; nedavni H2H konzistentni"
+              "Visok xG i forma domaćina",
+              "Gost primio četiri kod PSV"
             ],
             "risks": [
-              "Wisla dvije posljednje domaće utakmice završile 1:0 i 0:1",
-              "LeagueSpy najavljuje snijeg i -2°C; brojni izostanci bez javnih imena",
-              "Kvota zahtijeva 62,11%, radna procjena 58%"
+              "Kup protiv nižeg ranga precjenjuje napadačku formu",
+              "H2H 2/5 preko; 1,39 traži 71,94%"
             ],
-            "injuries": "LeagueSpy: Wisla 2 odsutna i 1 upitan, Rakow 6 odsutnih i 3 upitna; identiteti iza pretplate, nisu izmišljeni. Sudija i konačni sastavi nepotvrđeni; smanjena težina H2H zbog starijih mečeva.",
-            "conclusion": "Virtuelni test: 3+, kvota 1.61, procjena 58%.",
+            "injuries": "Najave FotMob/SportsMole: izostanci gostiju ograničavaju defanzivnu rotaciju, status Jamesa različit u izvorima. Konačna postava nepotvrđena.",
+            "conclusion": "Virtuelni izbor 3+, kvota 1.39, procjena 69%.",
             "form": {
               "home": [
                 {
-                  "date": "2026-12-07",
-                  "opponent": "Slask Wroclaw",
-                  "competition": "Ekstraklasa",
+                  "date": "2026-12-06",
+                  "opponent": "Cambuur",
                   "venue": "home",
-                  "gf": 1,
-                  "ga": 0
+                  "gf": 2,
+                  "ga": 1,
+                  "competition": "Eredivisie"
                 },
                 {
-                  "date": "2026-12-03",
-                  "opponent": "Gornik Leczna",
-                  "competition": "Polish Cup",
+                  "date": "2026-12-02",
+                  "opponent": "De Treffers",
+                  "venue": "home",
+                  "gf": 3,
+                  "ga": 0,
+                  "competition": "KNVB Cup"
+                },
+                {
+                  "date": "2026-11-29",
+                  "opponent": "Fortuna Sittard",
+                  "venue": "away",
+                  "gf": 2,
+                  "ga": 1,
+                  "competition": "Eredivisie"
+                },
+                {
+                  "date": "2026-11-21",
+                  "opponent": "Groningen",
                   "venue": "away",
                   "gf": 3,
-                  "ga": 2
+                  "ga": 1,
+                  "competition": "Eredivisie"
                 },
                 {
-                  "date": "2026-11-27",
-                  "opponent": "Gornik Zabrze",
-                  "competition": "Ekstraklasa",
-                  "venue": "away",
-                  "gf": 2,
-                  "ga": 3
-                },
-                {
-                  "date": "2026-11-22",
-                  "opponent": "Legia Warszawa",
-                  "competition": "Ekstraklasa",
+                  "date": "2026-11-08",
+                  "opponent": "Feyenoord",
                   "venue": "home",
-                  "gf": 0,
-                  "ga": 1
-                },
-                {
-                  "date": "2026-11-06",
-                  "opponent": "Motor Lublin",
-                  "competition": "Ekstraklasa",
-                  "venue": "away",
-                  "gf": 2,
-                  "ga": 3
+                  "gf": 5,
+                  "ga": 3,
+                  "competition": "Eredivisie"
                 }
               ],
               "away": [
                 {
                   "date": "2026-12-06",
-                  "opponent": "Radomiak Radom",
-                  "competition": "Ekstraklasa",
-                  "venue": "away",
-                  "gf": 5,
-                  "ga": 0
-                },
-                {
-                  "date": "2026-12-02",
-                  "opponent": "Polonia Warszawa",
-                  "competition": "Polish Cup",
-                  "venue": "away",
-                  "gf": 2,
-                  "ga": 3
-                },
-                {
-                  "date": "2026-11-27",
-                  "opponent": "Piast Gliwice",
-                  "competition": "Ekstraklasa",
+                  "opponent": "Twente",
                   "venue": "home",
-                  "gf": 1,
-                  "ga": 2
+                  "gf": 3,
+                  "ga": 2,
+                  "competition": "Eredivisie"
+                },
+                {
+                  "date": "2026-12-01",
+                  "opponent": "TOP Oss",
+                  "venue": "home",
+                  "gf": 3,
+                  "ga": 0,
+                  "competition": "KNVB Cup"
+                },
+                {
+                  "date": "2026-11-28",
+                  "opponent": "PSV",
+                  "venue": "away",
+                  "gf": 0,
+                  "ga": 4,
+                  "competition": "Eredivisie"
                 },
                 {
                   "date": "2026-11-22",
-                  "opponent": "Widzew Lodz",
-                  "competition": "Ekstraklasa",
-                  "venue": "home",
-                  "gf": 3,
-                  "ga": 1
-                },
-                {
-                  "date": "2026-11-13",
-                  "opponent": "Lechia Gdansk",
-                  "competition": "Club Friendly",
+                  "opponent": "Fortuna Sittard",
                   "venue": "home",
                   "gf": 0,
-                  "ga": 0
+                  "ga": 1,
+                  "competition": "Eredivisie"
+                },
+                {
+                  "date": "2026-11-07",
+                  "opponent": "Excelsior",
+                  "venue": "away",
+                  "gf": 1,
+                  "ga": 0,
+                  "competition": "Eredivisie"
                 }
               ]
             },
             "absences": {
-              "home": [],
-              "away": []
+              "home": [
+                {
+                  "player": "Maas Willemsen",
+                  "status": "povreda"
+                }
+              ],
+              "away": [
+                {
+                  "player": "Dean James",
+                  "status": "upitan / FotMob navodi odsutan"
+                },
+                {
+                  "player": "Richonell Margaret",
+                  "status": "povreda"
+                },
+                {
+                  "player": "Pim Saathof",
+                  "status": "ACL"
+                },
+                {
+                  "player": "Nick Marsman",
+                  "status": "povreda"
+                },
+                {
+                  "player": "Melle Meulensteen",
+                  "status": "upitan"
+                }
+              ]
             },
             "sources": [
               [
-                "Forma i kvote",
-                "https://tipsterarea.com/match/wisla-plock-rakow-czestochowa-ekstraklasa-poland-959442"
+                "Forma, H2H i 1xBet kvote",
+                "https://tipsterarea.com/match/heerenveen-go-ahead-eagles-eredivisie-netherlands-959536"
               ],
               [
                 "FairXG",
                 "https://fairxg.com/sport/football"
               ],
               [
-                "Nezavisni raspored / najave",
-                "https://leaguespy.com/match/wis-a-p-ock-rakow-czestochowa/DSrS1mCG"
+                "Termin i izostanci",
+                "https://www.fotmob.com/nl/matches/go-ahead-eagles-vs-sc-heerenveen/2an5vs"
               ],
               [
-                "Izostanci - BTFNews",
-                "https://www.btfnews.com/blog,46824"
+                "Najava",
+                "https://www.sportsmole.co.uk/football/heerenveen/preview/heerenveen-vs-go-ahead-eagles-prediction-team-news-lineups_610866.html"
+              ],
+              [
+                "Kup statistika",
+                "https://www.fotmob.com/nl/matches/sc-heerenveen-vs-de-treffers/8mjshhn"
               ]
             ]
           }
@@ -343,351 +365,370 @@
     },
     {
       "id": "A",
-      "combined_odds": 2.8000000000000003,
-      "joint_probability_pct_if_independent": 34.1,
-      "analysis": "Virtuelni test iz devet potvrđenih današnjih mečeva. Pregled svih pet tržišta i poređenje valjanih kombinacija radnim procjenama. Dubinska obrada nije u cijelosti završena; konačni sastavi, sudija i cijene direktno kod kladionica nisu potvrđeni. Rizik je značajan, nema dokazane pozitivne očekivane vrijednosti. Jednokratni vremenski izuzetak po nalogu korisnika.",
+      "combined_odds": 2.73,
+      "joint_probability_pct_if_independent": 37.7,
+      "analysis": "Dva različita meča izvan B. Betis domaća prednost, Sporting kvalitet i H2H; povrede i odmor ograničavaju procjenu. Djelimično istraživanje, bez garancije vrijednosti.",
       "matches": [
         {
-          "fixture_id": "2026-12-11-genk-oud-heverlee-leuven-pro-league-belgium-959419",
-          "home": "Genk",
-          "away": "Oud-Heverlee Leuven",
-          "match": "Genk - Oud-Heverlee Leuven",
-          "league": "bel.1",
-          "start_utc": "2026-12-11T19:45:00Z",
+          "fixture_id": "2026-12-12-real-betis-racing-santander-primera-division-spain-959521",
+          "home": "Real Betis",
+          "away": "Racing Santander",
+          "match": "Real Betis - Racing Santander",
+          "league": "esp.1",
+          "start_utc": "2026-12-12T20:00:00Z",
           "pick": "1",
-          "odd": 1.6,
+          "odd": 1.5,
           "odds_type": "bookmaker",
           "bookmaker": "1xBet",
-          "source": "https://tipsterarea.com/match/genk-oud-heverlee-leuven-pro-league-belgium-959419",
-          "quote_checked_at_utc": "2026-12-11T15:36:24Z",
-          "final_probability_pct": 62,
+          "source": "https://tipsterarea.com/match/real-betis-racing-santander-primera-division-spain-959521",
+          "quote_checked_at_utc": "2026-12-12T15:36:19Z",
+          "final_probability_pct": 65,
           "fairxg_source": "https://fairxg.com/sport/football",
-          "fairxg_probability_pct": 62,
-          "analysis": "FairXG 62% domaća pobjeda, xG zbir 2,8. Genk 11:7 u L5, Leuven 8:5; Genk u pet domaćih 10:6 (3 pobjede), Leuven 2-1-1 u četiri gostovanja. Genk četiri pobjede i remi u posljednjih pet H2H, bez poraza. Odmor 6 i 5 dana. BTFNews najavljuje izostanak Nkube i Palaciosa kod Genka, Osifa i Verlindena kod Leuvena. Mogu uticati na dubinu i širinu sastava; konačni sastavi i sudija nepotvrđeni. Rizici: Leuven samo jedan poraz u zadnjih deset, pobjeda kod Antwerp u kupu; Genk izgubio dvije od pet domaćih uključujući prijateljske; Kvota zahtijeva 62,5%, blizu procjene. Kvote javnog agregatora ažurirane 11.12. u 12:01; ponovno očitane, ne direktno potvrđene kod kladionice. Radna subjektivna procjena, ne kalibrisani model.",
+          "fairxg_probability_pct": 70,
+          "analysis": "FairXG 70% domaća pobjeda, xG 3,6. Betis 3-1-1, 11:7; Racing 3-0-2, 10:9 bez čiste mreže; gostujući uzorak TipsterArea 2-0-3. Betis četvrti sa 30 bodova, Racing deseti sa 20; Betis tri dana odmora naspram sedam. Stariji H2H (2018. i ranije) mala težina. Pobjeda nad Atleticom snažan signal, ali defanziva primila pet. Antony i Ceballos prema AS izvan stroja, Fornals, Natan i Lo Celso prema FotMob; Racingu povrede odbrane i napada. Pablo Ramón klupski potvrđen preko Cadena SER. Sastavi i sudija nisu nezavisno potvrđeni. Radna procjena 65%, subjektivna korekcija FairXG prema formi, H2H i odmoru. Kvote agregatora ažurirane u 12:05, nisu direktno potvrđene kod kladionice. Betis brojne povrede i kraći odmor; Kvota 1,50 traži 66,67%; procjena 65%",
           "research_sources": [
-            "https://tipsterarea.com/match/genk-oud-heverlee-leuven-pro-league-belgium-959419",
+            "https://tipsterarea.com/match/real-betis-racing-santander-primera-division-spain-959521",
             "https://fairxg.com/sport/football",
-            "https://leaguespy.com/match/wis-a-p-ock-rakow-czestochowa/DSrS1mCG",
-            "https://www.btfnews.com/blog,46824"
+            "https://www.fotmob.com/matches/real-betis-vs-racing-santander/2h3euu",
+            "https://as.com/futbol/primera/antony-y-ceballos-bajas-hasta-2027-f202612-n/",
+            "https://cadenaser.com/cantabria/2026/12/09/el-racing-confirma-la-rotura-de-fibras-de-pablo-ramon-radio-santander/",
+            "https://www.comuniate.com/equipos/14/racing-de-santander-alineacion"
           ],
           "research": {
-            "summary": "FairXG 62% domaća pobjeda, xG zbir 2,8. Genk 11:7 u L5, Leuven 8:5; Genk u pet domaćih 10:6 (3 pobjede), Leuven 2-1-1 u četiri gostovanja. Genk četiri pobjede i remi u posljednjih pet H2H, bez poraza. Odmor 6 i 5 dana.",
+            "summary": "FairXG 70% domaća pobjeda, xG 3,6. Betis 3-1-1, 11:7; Racing 3-0-2, 10:9 bez čiste mreže; gostujući uzorak TipsterArea 2-0-3. Betis četvrti sa 30 bodova, Racing deseti sa 20; Betis tri dana odmora naspram sedam. Stariji H2H (2018. i ranije) mala težina. Pobjeda nad Atleticom snažan signal, ali defanziva primila pet.",
             "pros": [
-              "Genk 10 golova u tri zadnje utakmice",
-              "H2H 4/5 pobjeda Genka; domaći teren"
+              "Prednost domaćeg terena i kvaliteta",
+              "Racing prima gol u svih pet"
             ],
             "risks": [
-              "Leuven samo jedan poraz u zadnjih deset, pobjeda kod Antwerp u kupu",
-              "Genk izgubio dvije od pet domaćih uključujući prijateljske",
-              "Kvota zahtijeva 62,5%, blizu procjene"
+              "Betis brojne povrede i kraći odmor",
+              "Kvota 1,50 traži 66,67%; procjena 65%"
             ],
-            "injuries": "BTFNews najavljuje izostanak Nkube i Palaciosa kod Genka, Osifa i Verlindena kod Leuvena. Mogu uticati na dubinu i širinu sastava; konačni sastavi i sudija nepotvrđeni.",
-            "conclusion": "Virtuelni test: 1, kvota 1.6, procjena 62%.",
+            "injuries": "Antony i Ceballos prema AS izvan stroja, Fornals, Natan i Lo Celso prema FotMob; Racingu povrede odbrane i napada. Pablo Ramón klupski potvrđen preko Cadena SER. Sastavi i sudija nisu nezavisno potvrđeni.",
+            "conclusion": "Virtuelni izbor 1, kvota 1.5, procjena 65%.",
             "form": {
               "home": [
                 {
-                  "date": "2026-12-05",
-                  "opponent": "K Beerschot VA",
-                  "competition": "Belgian Cup",
-                  "venue": "away",
-                  "gf": 4,
-                  "ga": 0
-                },
-                {
-                  "date": "2026-11-29",
-                  "opponent": "Saint Truiden",
-                  "competition": "Pro League",
-                  "venue": "away",
-                  "gf": 3,
-                  "ga": 3
-                },
-                {
-                  "date": "2026-11-21",
-                  "opponent": "RAAL Louviere",
-                  "competition": "Pro League",
+                  "date": "2026-12-09",
+                  "opponent": "Como",
                   "venue": "home",
-                  "gf": 3,
-                  "ga": 0
-                },
-                {
-                  "date": "2026-11-12",
-                  "opponent": "Eupen",
-                  "competition": "Club Friendly",
-                  "venue": "home",
-                  "gf": 1,
-                  "ga": 3
-                },
-                {
-                  "date": "2026-11-08",
-                  "opponent": "Union Saint-Gilloise",
-                  "competition": "Pro League",
-                  "venue": "away",
                   "gf": 0,
-                  "ga": 1
+                  "ga": 0,
+                  "competition": "UEFA Champions League"
+                },
+                {
+                  "date": "2026-12-06",
+                  "opponent": "Atletico Madrid",
+                  "venue": "away",
+                  "gf": 6,
+                  "ga": 5,
+                  "competition": "La Liga"
+                },
+                {
+                  "date": "2026-12-01",
+                  "opponent": "Extremadura",
+                  "venue": "away",
+                  "gf": 3,
+                  "ga": 1,
+                  "competition": "Copa del Rey"
+                },
+                {
+                  "date": "2026-11-28",
+                  "opponent": "Rayo Vallecano",
+                  "venue": "home",
+                  "gf": 0,
+                  "ga": 1,
+                  "competition": "La Liga"
+                },
+                {
+                  "date": "2026-11-24",
+                  "opponent": "Slovan Bratislava",
+                  "venue": "away",
+                  "gf": 2,
+                  "ga": 0,
+                  "competition": "UEFA Champions League"
                 }
               ],
               "away": [
                 {
-                  "date": "2026-12-06",
-                  "opponent": "Royal Antwerp",
-                  "competition": "Belgian Cup",
+                  "date": "2026-12-05",
+                  "opponent": "Deportivo La Coruña",
+                  "venue": "home",
+                  "gf": 1,
+                  "ga": 2,
+                  "competition": "La Liga"
+                },
+                {
+                  "date": "2026-12-01",
+                  "opponent": "Reus FC Reddis",
                   "venue": "away",
-                  "gf": 2,
-                  "ga": 1
+                  "gf": 1,
+                  "ga": 3,
+                  "competition": "Copa del Rey"
                 },
                 {
                   "date": "2026-11-27",
-                  "opponent": "Kortrijk",
-                  "competition": "Pro League",
-                  "venue": "home",
-                  "gf": 2,
-                  "ga": 2
+                  "opponent": "Levante",
+                  "venue": "away",
+                  "gf": 3,
+                  "ga": 1,
+                  "competition": "La Liga"
                 },
                 {
                   "date": "2026-11-22",
-                  "opponent": "Anderlecht",
-                  "competition": "Pro League",
-                  "venue": "away",
-                  "gf": 0,
-                  "ga": 1
+                  "opponent": "Real Sociedad",
+                  "venue": "home",
+                  "gf": 3,
+                  "ga": 2,
+                  "competition": "La Liga"
                 },
                 {
                   "date": "2026-11-07",
-                  "opponent": "Mechelen",
-                  "competition": "Pro League",
-                  "venue": "home",
-                  "gf": 2,
-                  "ga": 0
-                },
-                {
-                  "date": "2026-11-01",
-                  "opponent": "Saint Truiden",
-                  "competition": "Pro League",
+                  "opponent": "Malaga",
                   "venue": "away",
                   "gf": 2,
-                  "ga": 1
+                  "ga": 1,
+                  "competition": "La Liga"
                 }
               ]
             },
             "absences": {
               "home": [
                 {
-                  "player": "Ken Nkuba",
-                  "status": "povreda (najava)"
+                  "player": "Antony",
+                  "status": "povreda"
                 },
                 {
-                  "player": "Adrian Palacios",
-                  "status": "povreda (najava)"
+                  "player": "Dani Ceballos",
+                  "status": "povreda"
+                },
+                {
+                  "player": "Pablo Fornals",
+                  "status": "povreda"
+                },
+                {
+                  "player": "Natan",
+                  "status": "mišić"
+                },
+                {
+                  "player": "Giovani Lo Celso",
+                  "status": "koljeno"
                 }
               ],
               "away": [
                 {
-                  "player": "Manuel Osifo",
-                  "status": "povreda (najava)"
+                  "player": "Álvaro Mantilla",
+                  "status": "ACL"
                 },
                 {
-                  "player": "Thibaud Verlinden",
-                  "status": "povreda (najava)"
+                  "player": "Pablo Ramón",
+                  "status": "mišić – potvrda kluba prenesena u medijima"
+                },
+                {
+                  "player": "Maguette Gueye",
+                  "status": "povreda"
+                },
+                {
+                  "player": "Andrés Martín",
+                  "status": "povreda"
+                },
+                {
+                  "player": "Pablo García",
+                  "status": "zadnja loža"
                 }
               ]
             },
             "sources": [
               [
-                "Forma i kvote",
-                "https://tipsterarea.com/match/genk-oud-heverlee-leuven-pro-league-belgium-959419"
+                "Forma, H2H i 1xBet kvote",
+                "https://tipsterarea.com/match/real-betis-racing-santander-primera-division-spain-959521"
               ],
               [
                 "FairXG",
                 "https://fairxg.com/sport/football"
               ],
               [
-                "Nezavisni raspored / najave",
-                "https://leaguespy.com/match/wis-a-p-ock-rakow-czestochowa/DSrS1mCG"
+                "Termin i izostanci",
+                "https://www.fotmob.com/matches/real-betis-vs-racing-santander/2h3euu"
               ],
               [
-                "Izostanci - BTFNews",
-                "https://www.btfnews.com/blog,46824"
+                "Betis povrede",
+                "https://as.com/futbol/primera/antony-y-ceballos-bajas-hasta-2027-f202612-n/"
+              ],
+              [
+                "Racing klupska potvrda",
+                "https://cadenaser.com/cantabria/2026/12/09/el-racing-confirma-la-rotura-de-fibras-de-pablo-ramon-radio-santander/"
+              ],
+              [
+                "Racing sastav i kup",
+                "https://www.comuniate.com/equipos/14/racing-de-santander-alineacion"
               ]
             ]
           }
         },
         {
-          "fixture_id": "2026-12-11-elche-sevilla-primera-division-spain-959409",
-          "home": "Elche",
-          "away": "Sevilla",
-          "match": "Elche - Sevilla",
-          "league": "esp.1",
-          "start_utc": "2026-12-11T20:00:00Z",
-          "pick": "GG",
-          "odd": 1.75,
+          "fixture_id": "2026-12-12-gil-vicente-sporting-cp-primeira-liga-portugal-959576",
+          "home": "Gil Vicente",
+          "away": "Sporting CP",
+          "match": "Gil Vicente - Sporting CP",
+          "league": "por.1",
+          "start_utc": "2026-12-12T20:30:00Z",
+          "pick": "2",
+          "odd": 1.82,
           "odds_type": "bookmaker",
           "bookmaker": "1xBet",
-          "source": "https://tipsterarea.com/match/elche-sevilla-primera-division-spain-959409",
-          "quote_checked_at_utc": "2026-12-11T15:36:24Z",
-          "final_probability_pct": 55,
+          "source": "https://tipsterarea.com/match/gil-vicente-sporting-cp-primeira-liga-portugal-959576",
+          "quote_checked_at_utc": "2026-12-12T15:36:19Z",
+          "final_probability_pct": 58,
           "fairxg_source": "https://fairxg.com/sport/football",
-          "fairxg_probability_pct": 56,
-          "analysis": "FairXG GG 56%, zbir xG 2,7. Elche 6:10 u L5 (GG 3/5), Sevilla 12:7 (GG 4/5); Sevilla sva četiri posljednja gostovanja GG (9:12). Tri posljednja H2H oba daju gol, starija dva ne; odmor Elche 5, Sevilla 4 dana. BTFNews: Buonanotte suspendovan, Boayar i Santiago upitni. Sierra, Marcão, Carmona i Alfon González najavljeni van sastava Seville, Guridi upitan. Napadački izostanci umanjuju GG, odbrambeni ga podržavaju; ukupno mala negativna korekcija. Rizici: Elche tri od četiri posljednja domaća bez gola, samo 2:6 u tom uzorku; Sevilla napadački i odbrambeni izostanci; konačni sastav i sudija nepotvrđeni; Kvota zahtijeva 57,14%, procjena 55%. Kvote javnog agregatora ažurirane 11.12. u 12:01; ponovno očitane, ne direktno potvrđene kod kladionice. Radna subjektivna procjena, ne kalibrisani model.",
+          "fairxg_probability_pct": 59,
+          "analysis": "FairXG gost 59%, xG 2,5. Gil Vicente 9:4 u pet, Sporting 9:6; domaći uzorak Gil 2-2-1, gostujući Sporting 2-1-1. Sporting H2H 3 pobjede 2 remija u pet, treći prema šestom; 4 dana odmora prema 6. FotMob: Miguel Nogueira, 9°C, Luis Suárez 9 golova uz 5,97 xG, Gil Vicente opasan kod kuće. FotMob navodi Quaresmu suspendovanog, Nuno Santos i Ioannidis povrijeđene; Gil bez Tchaptcheta i Gilberta. Izostanci Sportinga umanjuju napadačku i defanzivnu dubinu; službene postave nisu potvrđene. Radna procjena 58%, subjektivna korekcija FairXG prema formi, H2H i odmoru. Kvote agregatora ažurirane u 12:05, nisu direktno potvrđene kod kladionice. Gil Vicente u dobroj formi i odmorniji; Sporting 0:2 kod Porta i izostanci; neizvjesna postava",
           "research_sources": [
-            "https://tipsterarea.com/match/elche-sevilla-primera-division-spain-959409",
+            "https://tipsterarea.com/match/gil-vicente-sporting-cp-primeira-liga-portugal-959576",
             "https://fairxg.com/sport/football",
-            "https://leaguespy.com/match/wis-a-p-ock-rakow-czestochowa/DSrS1mCG",
-            "https://www.btfnews.com/blog,46824"
+            "https://www.fotmob.com/matches/gil-vicente-vs-sporting-cp/35kuc6",
+            "https://www.fotmob.com/matches/sporting-cp-vs-uniao-serra/8zxv8gd"
           ],
           "research": {
-            "summary": "FairXG GG 56%, zbir xG 2,7. Elche 6:10 u L5 (GG 3/5), Sevilla 12:7 (GG 4/5); Sevilla sva četiri posljednja gostovanja GG (9:12). Tri posljednja H2H oba daju gol, starija dva ne; odmor Elche 5, Sevilla 4 dana.",
+            "summary": "FairXG gost 59%, xG 2,5. Gil Vicente 9:4 u pet, Sporting 9:6; domaći uzorak Gil 2-2-1, gostujući Sporting 2-1-1. Sporting H2H 3 pobjede 2 remija u pet, treći prema šestom; 4 dana odmora prema 6. FotMob: Miguel Nogueira, 9°C, Luis Suárez 9 golova uz 5,97 xG, Gil Vicente opasan kod kuće.",
             "pros": [
-              "Sevilla na četiri od pet utakmica dala i primila gol",
-              "Tri posljednja H2H GG; Sevilla na sva četiri dostupna gostovanja primila gol"
+              "Kvalitet Sportinga i H2H bez poraza",
+              "FairXG 59% iznad praga 54,95% za 1,82"
             ],
             "risks": [
-              "Elche tri od četiri posljednja domaća bez gola, samo 2:6 u tom uzorku",
-              "Sevilla napadački i odbrambeni izostanci; konačni sastav i sudija nepotvrđeni",
-              "Kvota zahtijeva 57,14%, procjena 55%"
+              "Gil Vicente u dobroj formi i odmorniji",
+              "Sporting 0:2 kod Porta i izostanci; neizvjesna postava"
             ],
-            "injuries": "BTFNews: Buonanotte suspendovan, Boayar i Santiago upitni. Sierra, Marcão, Carmona i Alfon González najavljeni van sastava Seville, Guridi upitan. Napadački izostanci umanjuju GG, odbrambeni ga podržavaju; ukupno mala negativna korekcija.",
-            "conclusion": "Virtuelni test: GG, kvota 1.75, procjena 55%.",
+            "injuries": "FotMob navodi Quaresmu suspendovanog, Nuno Santos i Ioannidis povrijeđene; Gil bez Tchaptcheta i Gilberta. Izostanci Sportinga umanjuju napadačku i defanzivnu dubinu; službene postave nisu potvrđene.",
+            "conclusion": "Virtuelni izbor 2, kvota 1.82, procjena 58%.",
             "form": {
               "home": [
                 {
                   "date": "2026-12-06",
-                  "opponent": "Osasuna",
-                  "competition": "La Liga",
+                  "opponent": "Estrela Amadora",
                   "venue": "away",
                   "gf": 0,
-                  "ga": 2
+                  "ga": 1,
+                  "competition": "Primeira Liga"
                 },
                 {
-                  "date": "2026-12-01",
-                  "opponent": "Cartagena",
-                  "competition": "Copa del Rey",
-                  "venue": "away",
-                  "gf": 3,
-                  "ga": 3,
-                  "note": "Izvor navodi 3:3; ishod penala/produžetaka nije potvrđen."
-                },
-                {
-                  "date": "2026-11-28",
-                  "opponent": "Atletico Madrid",
-                  "competition": "La Liga",
+                  "date": "2026-11-29",
+                  "opponent": "Estoril",
                   "venue": "home",
-                  "gf": 2,
-                  "ga": 3
+                  "gf": 4,
+                  "ga": 1,
+                  "competition": "Primeira Liga"
                 },
                 {
-                  "date": "2026-11-23",
-                  "opponent": "Levante",
-                  "competition": "La Liga",
-                  "venue": "away",
-                  "gf": 1,
-                  "ga": 1
+                  "date": "2026-11-22",
+                  "opponent": "Olhanense",
+                  "venue": "home",
+                  "gf": 3,
+                  "ga": 1,
+                  "competition": "Taça de Portugal"
                 },
                 {
                   "date": "2026-11-08",
-                  "opponent": "Real Betis",
-                  "competition": "La Liga",
+                  "opponent": "Santa Clara",
+                  "venue": "away",
+                  "gf": 2,
+                  "ga": 1,
+                  "competition": "Primeira Liga"
+                },
+                {
+                  "date": "2026-11-02",
+                  "opponent": "Vitoria Guimaraes",
                   "venue": "home",
                   "gf": 0,
-                  "ga": 2
+                  "ga": 0,
+                  "competition": "Primeira Liga"
                 }
               ],
               "away": [
                 {
-                  "date": "2026-12-07",
-                  "opponent": "Malaga",
-                  "competition": "La Liga",
+                  "date": "2026-12-08",
+                  "opponent": "Roma",
+                  "venue": "away",
+                  "gf": 0,
+                  "ga": 0,
+                  "competition": "UEFA Champions League"
+                },
+                {
+                  "date": "2026-12-04",
+                  "opponent": "Maritimo",
                   "venue": "home",
-                  "gf": 6,
-                  "ga": 1
+                  "gf": 3,
+                  "ga": 2,
+                  "competition": "Primeira Liga"
                 },
                 {
                   "date": "2026-11-29",
-                  "opponent": "Real Sociedad",
-                  "competition": "La Liga",
+                  "opponent": "Porto",
                   "venue": "away",
-                  "gf": 4,
-                  "ga": 2
+                  "gf": 0,
+                  "ga": 2,
+                  "competition": "Primeira Liga"
+                },
+                {
+                  "date": "2026-11-25",
+                  "opponent": "Manchester United",
+                  "venue": "home",
+                  "gf": 2,
+                  "ga": 2,
+                  "competition": "UEFA Champions League"
                 },
                 {
                   "date": "2026-11-21",
-                  "opponent": "Real Betis",
-                  "competition": "La Liga",
+                  "opponent": "União Serra",
                   "venue": "home",
-                  "gf": 1,
-                  "ga": 1
-                },
-                {
-                  "date": "2026-11-06",
-                  "opponent": "Deportivo Alaves",
-                  "competition": "La Liga",
-                  "venue": "home",
-                  "gf": 0,
-                  "ga": 0
-                },
-                {
-                  "date": "2026-11-01",
-                  "opponent": "Getafe",
-                  "competition": "La Liga",
-                  "venue": "away",
-                  "gf": 1,
-                  "ga": 3
+                  "gf": 4,
+                  "ga": 0,
+                  "competition": "Taça de Portugal"
                 }
               ]
             },
             "absences": {
               "home": [
                 {
-                  "player": "Adam Boayar",
-                  "status": "upitan"
+                  "player": "Arthur Tchaptchet",
+                  "status": "povreda"
                 },
                 {
-                  "player": "Yago Santiago",
-                  "status": "upitan"
-                },
-                {
-                  "player": "Facundo Buonanotte",
-                  "status": "suspenzija (najava)"
+                  "player": "Marvin Gilbert",
+                  "status": "povreda"
                 }
               ],
               "away": [
                 {
-                  "player": "Miguel Sierra",
-                  "status": "povreda (najava)"
+                  "player": "Eduardo Quaresma",
+                  "status": "suspenzija"
                 },
                 {
-                  "player": "Marcão",
-                  "status": "povreda (najava)"
+                  "player": "Nuno Santos",
+                  "status": "povreda"
                 },
                 {
-                  "player": "Jon Guridi",
-                  "status": "upitan"
-                },
-                {
-                  "player": "José Ángel Carmona",
-                  "status": "povreda (najava)"
-                },
-                {
-                  "player": "Alfon González",
-                  "status": "povreda (najava)"
+                  "player": "Fotis Ioannidis",
+                  "status": "povreda"
                 }
               ]
             },
             "sources": [
               [
-                "Forma i kvote",
-                "https://tipsterarea.com/match/elche-sevilla-primera-division-spain-959409"
+                "Forma, H2H i 1xBet kvote",
+                "https://tipsterarea.com/match/gil-vicente-sporting-cp-primeira-liga-portugal-959576"
               ],
               [
                 "FairXG",
                 "https://fairxg.com/sport/football"
               ],
               [
-                "Nezavisni raspored / najave",
-                "https://leaguespy.com/match/wis-a-p-ock-rakow-czestochowa/DSrS1mCG"
+                "Termin, statistika i izostanci",
+                "https://www.fotmob.com/matches/gil-vicente-vs-sporting-cp/35kuc6"
               ],
               [
-                "Izostanci - BTFNews",
-                "https://www.btfnews.com/blog,46824"
+                "Kup",
+                "https://www.fotmob.com/matches/sporting-cp-vs-uniao-serra/8zxv8gd"
               ]
             ]
           }
