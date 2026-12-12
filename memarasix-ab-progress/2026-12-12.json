@@ -1,0 +1,626 @@
+{
+  "date": "2026-12-12",
+  "updated_at_utc": "2026-12-12T15:36:19Z",
+  "phase": "research",
+  "next_step": "Dopuna nepočete ponude, kvote i forma",
+  "lease": {
+    "id": "manual-20261212-153619-7fa9",
+    "expires_at_utc": "2026-12-12T16:06:19Z"
+  },
+  "league_coverage": {
+    "eng.1": {
+      "tipsterarea_count": 4,
+      "source": "https://tipsterarea.com/matches/date-12-12-2026",
+      "read_at_utc": "2026-12-12T15:36:19Z",
+      "livescore": "access error",
+      "status": "partial"
+    },
+    "esp.1": {
+      "tipsterarea_count": 4,
+      "source": "https://tipsterarea.com/matches/date-12-12-2026",
+      "read_at_utc": "2026-12-12T15:36:19Z",
+      "livescore": "access error",
+      "status": "partial"
+    },
+    "ger.1": {
+      "tipsterarea_count": 5,
+      "source": "https://tipsterarea.com/matches/date-12-12-2026",
+      "read_at_utc": "2026-12-12T15:36:19Z",
+      "livescore": "access error",
+      "status": "partial"
+    },
+    "ita.1": {
+      "tipsterarea_count": 3,
+      "source": "https://tipsterarea.com/matches/date-12-12-2026",
+      "read_at_utc": "2026-12-12T15:36:19Z",
+      "livescore": "access error",
+      "status": "partial"
+    },
+    "fra.1": {
+      "tipsterarea_count": 5,
+      "source": "https://tipsterarea.com/matches/date-12-12-2026",
+      "read_at_utc": "2026-12-12T15:36:19Z",
+      "livescore": "access error",
+      "status": "partial"
+    },
+    "por.1": {
+      "tipsterarea_count": 3,
+      "source": "https://tipsterarea.com/matches/date-12-12-2026",
+      "read_at_utc": "2026-12-12T15:36:19Z",
+      "livescore": "access error",
+      "status": "partial"
+    },
+    "ned.1": {
+      "tipsterarea_count": 3,
+      "source": "https://tipsterarea.com/matches/date-12-12-2026",
+      "read_at_utc": "2026-12-12T15:36:19Z",
+      "livescore": "access error",
+      "status": "partial"
+    },
+    "bel.1": {
+      "tipsterarea_count": 4,
+      "source": "https://tipsterarea.com/matches/date-12-12-2026",
+      "read_at_utc": "2026-12-12T15:36:19Z",
+      "livescore": "access error",
+      "status": "partial"
+    },
+    "pol.1": {
+      "tipsterarea_count": 3,
+      "source": "https://tipsterarea.com/matches/date-12-12-2026",
+      "read_at_utc": "2026-12-12T15:36:19Z",
+      "livescore": "access error",
+      "status": "partial"
+    },
+    "svk.1": {
+      "tipsterarea_count": 4,
+      "source": "https://tipsterarea.com/matches/date-12-12-2026",
+      "read_at_utc": "2026-12-12T15:36:19Z",
+      "livescore": "access error",
+      "status": "partial"
+    },
+    "srb.1": {
+      "tipsterarea_count": 0,
+      "source": "https://tipsterarea.com/matches/date-12-12-2026",
+      "read_at_utc": "2026-12-12T15:36:19Z",
+      "livescore": "access error",
+      "status": "partial"
+    },
+    "tur.1": {
+      "tipsterarea_count": 3,
+      "source": "https://tipsterarea.com/matches/date-12-12-2026",
+      "read_at_utc": "2026-12-12T15:36:19Z",
+      "livescore": "access error",
+      "status": "partial"
+    },
+    "uefa.champions": {
+      "tipsterarea_count": 0,
+      "source": "https://tipsterarea.com/matches/date-12-12-2026",
+      "read_at_utc": "2026-12-12T15:36:19Z",
+      "livescore": "access error",
+      "status": "partial"
+    },
+    "uefa.europa": {
+      "tipsterarea_count": 0,
+      "source": "https://tipsterarea.com/matches/date-12-12-2026",
+      "read_at_utc": "2026-12-12T15:36:19Z",
+      "livescore": "access error",
+      "status": "partial"
+    },
+    "uefa.europa.conf": {
+      "tipsterarea_count": 0,
+      "source": "https://tipsterarea.com/matches/date-12-12-2026",
+      "read_at_utc": "2026-12-12T15:36:19Z",
+      "livescore": "access error",
+      "status": "partial"
+    }
+  },
+  "fixtures": {
+    "eng-1-fulham-brentford": {
+      "league": "eng.1",
+      "home": "Fulham",
+      "away": "Brentford",
+      "start_utc": "2026-12-12T15:00:00Z",
+      "sources": [
+        "https://tipsterarea.com/matches/date-12-12-2026"
+      ],
+      "status": "pending",
+      "exclusion_reason": "Kickoff passed or 20 minutes or less at manual research start; interrupted fixture also excluded"
+    },
+    "eng-1-ipswich-newcastle": {
+      "league": "eng.1",
+      "home": "Ipswich",
+      "away": "Newcastle",
+      "start_utc": "2026-12-12T15:00:00Z",
+      "sources": [
+        "https://tipsterarea.com/matches/date-12-12-2026"
+      ],
+      "status": "pending",
+      "exclusion_reason": "Kickoff passed or 20 minutes or less at manual research start; interrupted fixture also excluded"
+    },
+    "eng-1-liverpool-leeds": {
+      "league": "eng.1",
+      "home": "Liverpool",
+      "away": "Leeds",
+      "start_utc": "2026-12-12T15:00:00Z",
+      "sources": [
+        "https://tipsterarea.com/matches/date-12-12-2026"
+      ],
+      "status": "pending",
+      "exclusion_reason": "Kickoff passed or 20 minutes or less at manual research start; interrupted fixture also excluded"
+    },
+    "manchester-city-chelsea-premier-league-england-959517": {
+      "league": "eng.1",
+      "home": "Manchester City",
+      "away": "Chelsea",
+      "start_utc": "2026-12-12T17:30:00Z",
+      "sources": [
+        "https://tipsterarea.com/matches/date-12-12-2026",
+        "https://tipsterarea.com/match/manchester-city-chelsea-premier-league-england-959517"
+      ],
+      "status": "pending"
+    },
+    "fra-1-paris-saint-germain-paris-fc": {
+      "league": "fra.1",
+      "home": "Paris Saint Germain",
+      "away": "Paris FC",
+      "start_utc": "2026-12-12T16:15:00Z",
+      "sources": [
+        "https://tipsterarea.com/matches/date-12-12-2026"
+      ],
+      "status": "pending"
+    },
+    "fra-1-angers-strasbourg": {
+      "league": "fra.1",
+      "home": "Angers",
+      "away": "Strasbourg",
+      "start_utc": "2026-12-12T19:45:00Z",
+      "sources": [
+        "https://tipsterarea.com/matches/date-12-12-2026"
+      ],
+      "status": "pending"
+    },
+    "fra-1-brest-troyes": {
+      "league": "fra.1",
+      "home": "Brest",
+      "away": "Troyes",
+      "start_utc": "2026-12-12T19:45:00Z",
+      "sources": [
+        "https://tipsterarea.com/matches/date-12-12-2026"
+      ],
+      "status": "pending"
+    },
+    "fra-1-le-havre-le-mans": {
+      "league": "fra.1",
+      "home": "Le Havre",
+      "away": "Le Mans",
+      "start_utc": "2026-12-12T19:45:00Z",
+      "sources": [
+        "https://tipsterarea.com/matches/date-12-12-2026"
+      ],
+      "status": "pending"
+    },
+    "fra-1-nice-lens": {
+      "league": "fra.1",
+      "home": "Nice",
+      "away": "Lens",
+      "start_utc": "2026-12-12T19:45:00Z",
+      "sources": [
+        "https://tipsterarea.com/matches/date-12-12-2026"
+      ],
+      "status": "pending"
+    },
+    "ger-1-borussia-dortmund-augsburg": {
+      "league": "ger.1",
+      "home": "Borussia Dortmund",
+      "away": "Augsburg",
+      "start_utc": "2026-12-12T14:30:00Z",
+      "sources": [
+        "https://tipsterarea.com/matches/date-12-12-2026"
+      ],
+      "status": "pending",
+      "exclusion_reason": "Kickoff passed or 20 minutes or less at manual research start; interrupted fixture also excluded"
+    },
+    "ger-1-fc-koln-rb-leipzig": {
+      "league": "ger.1",
+      "home": "FC Koln",
+      "away": "RB Leipzig",
+      "start_utc": "2026-12-12T14:30:00Z",
+      "sources": [
+        "https://tipsterarea.com/matches/date-12-12-2026"
+      ],
+      "status": "pending",
+      "exclusion_reason": "Kickoff passed or 20 minutes or less at manual research start; interrupted fixture also excluded"
+    },
+    "ger-1-paderborn-elversberg": {
+      "league": "ger.1",
+      "home": "Paderborn",
+      "away": "Elversberg",
+      "start_utc": "2026-12-12T14:30:00Z",
+      "sources": [
+        "https://tipsterarea.com/matches/date-12-12-2026"
+      ],
+      "status": "pending",
+      "exclusion_reason": "Kickoff passed or 20 minutes or less at manual research start; interrupted fixture also excluded"
+    },
+    "ger-1-stuttgart-union-berlin": {
+      "league": "ger.1",
+      "home": "Stuttgart",
+      "away": "Union Berlin",
+      "start_utc": "2026-12-12T14:30:00Z",
+      "sources": [
+        "https://tipsterarea.com/matches/date-12-12-2026"
+      ],
+      "status": "pending",
+      "exclusion_reason": "Kickoff passed or 20 minutes or less at manual research start; interrupted fixture also excluded"
+    },
+    "borussia-m-gladbach-eintracht-frankfurt-bundesliga-germany-959526": {
+      "league": "ger.1",
+      "home": "Borussia M'gladbach",
+      "away": "Eintracht Frankfurt",
+      "start_utc": "2026-12-12T17:30:00Z",
+      "sources": [
+        "https://tipsterarea.com/matches/date-12-12-2026",
+        "https://tipsterarea.com/match/borussia-m-gladbach-eintracht-frankfurt-bundesliga-germany-959526"
+      ],
+      "status": "pending"
+    },
+    "ita-1-cagliari-venezia": {
+      "league": "ita.1",
+      "home": "Cagliari",
+      "away": "Venezia",
+      "start_utc": "2026-12-12T14:00:00Z",
+      "sources": [
+        "https://tipsterarea.com/matches/date-12-12-2026"
+      ],
+      "status": "pending",
+      "exclusion_reason": "Kickoff passed or 20 minutes or less at manual research start; interrupted fixture also excluded"
+    },
+    "ita-1-lecce-sassuolo": {
+      "league": "ita.1",
+      "home": "Lecce",
+      "away": "Sassuolo",
+      "start_utc": "2026-12-12T17:00:00Z",
+      "sources": [
+        "https://tipsterarea.com/matches/date-12-12-2026"
+      ],
+      "status": "pending"
+    },
+    "como-bologna-serie-a-italy-959529": {
+      "league": "ita.1",
+      "home": "Como",
+      "away": "Bologna",
+      "start_utc": "2026-12-12T19:45:00Z",
+      "sources": [
+        "https://tipsterarea.com/matches/date-12-12-2026",
+        "https://tipsterarea.com/match/como-bologna-serie-a-italy-959529"
+      ],
+      "status": "pending"
+    },
+    "esp-1-levante-deportivo-alaves": {
+      "league": "esp.1",
+      "home": "Levante",
+      "away": "Deportivo Alaves",
+      "start_utc": "2026-12-12T13:00:00Z",
+      "sources": [
+        "https://tipsterarea.com/matches/date-12-12-2026"
+      ],
+      "status": "pending",
+      "exclusion_reason": "Kickoff passed or 20 minutes or less at manual research start; interrupted fixture also excluded"
+    },
+    "esp-1-villarreal-rayo-vallecano": {
+      "league": "esp.1",
+      "home": "Villarreal",
+      "away": "Rayo Vallecano",
+      "start_utc": "2026-12-12T15:15:00Z",
+      "sources": [
+        "https://tipsterarea.com/matches/date-12-12-2026"
+      ],
+      "status": "pending",
+      "exclusion_reason": "Kickoff passed or 20 minutes or less at manual research start; interrupted fixture also excluded"
+    },
+    "esp-1-malaga-barcelona": {
+      "league": "esp.1",
+      "home": "Malaga",
+      "away": "Barcelona",
+      "start_utc": "2026-12-12T17:30:00Z",
+      "sources": [
+        "https://tipsterarea.com/matches/date-12-12-2026"
+      ],
+      "status": "pending"
+    },
+    "real-betis-racing-santander-primera-division-spain-959521": {
+      "league": "esp.1",
+      "home": "Real Betis",
+      "away": "Racing Santander",
+      "start_utc": "2026-12-12T20:00:00Z",
+      "sources": [
+        "https://tipsterarea.com/matches/date-12-12-2026",
+        "https://tipsterarea.com/match/real-betis-racing-santander-primera-division-spain-959521"
+      ],
+      "status": "pending"
+    },
+    "bel-1-kortrijk-lommel": {
+      "league": "bel.1",
+      "home": "Kortrijk",
+      "away": "Lommel",
+      "start_utc": "2026-12-12T15:00:00Z",
+      "sources": [
+        "https://tipsterarea.com/matches/date-12-12-2026"
+      ],
+      "status": "pending",
+      "exclusion_reason": "Kickoff passed or 20 minutes or less at manual research start; interrupted fixture also excluded"
+    },
+    "bel-1-raal-la-louviere-royal-antwerp": {
+      "league": "bel.1",
+      "home": "RAAL La Louviere",
+      "away": "Royal Antwerp",
+      "start_utc": "2026-12-12T17:15:00Z",
+      "sources": [
+        "https://tipsterarea.com/matches/date-12-12-2026"
+      ],
+      "status": "pending"
+    },
+    "bel-1-sk-beveren-cercle-brugge": {
+      "league": "bel.1",
+      "home": "SK Beveren",
+      "away": "Cercle Brugge",
+      "start_utc": "2026-12-12T19:45:00Z",
+      "sources": [
+        "https://tipsterarea.com/matches/date-12-12-2026"
+      ],
+      "status": "pending"
+    },
+    "bel-1-zulte-waregem-standard-liege": {
+      "league": "bel.1",
+      "home": "Zulte Waregem",
+      "away": "Standard Liege",
+      "start_utc": "2026-12-12T19:45:00Z",
+      "sources": [
+        "https://tipsterarea.com/matches/date-12-12-2026"
+      ],
+      "status": "pending"
+    },
+    "ned-1-fc-utrecht-fortuna-sittard": {
+      "league": "ned.1",
+      "home": "FC Utrecht",
+      "away": "Fortuna Sittard",
+      "start_utc": "2026-12-12T15:30:00Z",
+      "sources": [
+        "https://tipsterarea.com/matches/date-12-12-2026"
+      ],
+      "status": "pending",
+      "exclusion_reason": "Kickoff passed or 20 minutes or less at manual research start; interrupted fixture also excluded"
+    },
+    "heerenveen-go-ahead-eagles-eredivisie-netherlands-959536": {
+      "league": "ned.1",
+      "home": "Heerenveen",
+      "away": "Go Ahead Eagles",
+      "start_utc": "2026-12-12T17:45:00Z",
+      "sources": [
+        "https://tipsterarea.com/matches/date-12-12-2026",
+        "https://tipsterarea.com/match/heerenveen-go-ahead-eagles-eredivisie-netherlands-959536"
+      ],
+      "status": "pending"
+    },
+    "ned-1-pec-zwolle-excelsior": {
+      "league": "ned.1",
+      "home": "PEC Zwolle",
+      "away": "Excelsior",
+      "start_utc": "2026-12-12T20:00:00Z",
+      "sources": [
+        "https://tipsterarea.com/matches/date-12-12-2026"
+      ],
+      "status": "pending"
+    },
+    "pol-1-wieczysta-krakow-radomiak-radom": {
+      "league": "pol.1",
+      "home": "Wieczysta Krakow",
+      "away": "Radomiak Radom",
+      "start_utc": "2026-12-12T13:45:00Z",
+      "sources": [
+        "https://tipsterarea.com/matches/date-12-12-2026"
+      ],
+      "status": "pending",
+      "exclusion_reason": "Kickoff passed or 20 minutes or less at manual research start; interrupted fixture also excluded"
+    },
+    "pol-1-motor-lublin-widzew-lodz": {
+      "league": "pol.1",
+      "home": "Motor Lublin",
+      "away": "Widzew Lodz",
+      "start_utc": "2026-12-12T16:30:00Z",
+      "sources": [
+        "https://tipsterarea.com/matches/date-12-12-2026"
+      ],
+      "status": "pending"
+    },
+    "pol-1-slask-wroclaw-gornik-zabrze": {
+      "league": "pol.1",
+      "home": "Slask Wroclaw",
+      "away": "Gornik Zabrze",
+      "start_utc": "2026-12-12T19:15:00Z",
+      "sources": [
+        "https://tipsterarea.com/matches/date-12-12-2026"
+      ],
+      "status": "pending"
+    },
+    "por-1-estoril-praia-santa-clara": {
+      "league": "por.1",
+      "home": "Estoril Praia",
+      "away": "Santa Clara",
+      "start_utc": "2026-12-12T15:30:00Z",
+      "sources": [
+        "https://tipsterarea.com/matches/date-12-12-2026"
+      ],
+      "status": "pending",
+      "exclusion_reason": "Kickoff passed or 20 minutes or less at manual research start; interrupted fixture also excluded"
+    },
+    "por-1-maritimo-rio-ave": {
+      "league": "por.1",
+      "home": "Maritimo",
+      "away": "Rio Ave",
+      "start_utc": "2026-12-12T18:00:00Z",
+      "sources": [
+        "https://tipsterarea.com/matches/date-12-12-2026"
+      ],
+      "status": "pending"
+    },
+    "gil-vicente-sporting-cp-primeira-liga-portugal-959576": {
+      "league": "por.1",
+      "home": "Gil Vicente",
+      "away": "Sporting CP",
+      "start_utc": "2026-12-12T20:30:00Z",
+      "sources": [
+        "https://tipsterarea.com/matches/date-12-12-2026",
+        "https://tipsterarea.com/match/gil-vicente-sporting-cp-primeira-liga-portugal-959576"
+      ],
+      "status": "pending"
+    },
+    "svk-1-as-trencin-zemplin-michalovce": {
+      "league": "svk.1",
+      "home": "AS Trencin",
+      "away": "Zemplin Michalovce",
+      "start_utc": "2026-12-12T14:30:00Z",
+      "sources": [
+        "https://tipsterarea.com/matches/date-12-12-2026"
+      ],
+      "status": "pending",
+      "exclusion_reason": "Kickoff passed or 20 minutes or less at manual research start; interrupted fixture also excluded"
+    },
+    "svk-1-mfk-skalica-kfc-komarno": {
+      "league": "svk.1",
+      "home": "MFK Skalica",
+      "away": "KFC Komarno",
+      "start_utc": "2026-12-12T14:30:00Z",
+      "sources": [
+        "https://tipsterarea.com/matches/date-12-12-2026"
+      ],
+      "status": "pending",
+      "exclusion_reason": "Kickoff passed or 20 minutes or less at manual research start; interrupted fixture also excluded"
+    },
+    "svk-1-spartak-trnava-ruzomberok": {
+      "league": "svk.1",
+      "home": "Spartak Trnava",
+      "away": "Ruzomberok",
+      "start_utc": "2026-12-12T14:30:00Z",
+      "sources": [
+        "https://tipsterarea.com/matches/date-12-12-2026"
+      ],
+      "status": "pending",
+      "exclusion_reason": "Kickoff passed or 20 minutes or less at manual research start; interrupted fixture also excluded"
+    },
+    "svk-1-zeleziarne-podbrezova-msk-zilina": {
+      "league": "svk.1",
+      "home": "Zeleziarne Podbrezova",
+      "away": "MSK Zilina",
+      "start_utc": "2026-12-12T17:00:00Z",
+      "sources": [
+        "https://tipsterarea.com/matches/date-12-12-2026"
+      ],
+      "status": "pending"
+    },
+    "tur-1-erzurumspor-kasimpasa": {
+      "league": "tur.1",
+      "home": "Erzurumspor",
+      "away": "Kasimpasa",
+      "start_utc": "2026-12-12T10:30:00Z",
+      "sources": [
+        "https://tipsterarea.com/matches/date-12-12-2026"
+      ],
+      "status": "pending",
+      "exclusion_reason": "Kickoff passed or 20 minutes or less at manual research start; interrupted fixture also excluded"
+    },
+    "tur-1-alanyaspor-samsunspor": {
+      "league": "tur.1",
+      "home": "Alanyaspor",
+      "away": "Samsunspor",
+      "start_utc": "2026-12-12T13:00:00Z",
+      "sources": [
+        "https://tipsterarea.com/matches/date-12-12-2026"
+      ],
+      "status": "pending",
+      "exclusion_reason": "Kickoff passed or 20 minutes or less at manual research start; interrupted fixture also excluded"
+    },
+    "tur-1-eyupspor-galatasaray": {
+      "league": "tur.1",
+      "home": "Eyupspor",
+      "away": "Galatasaray",
+      "start_utc": "2026-12-12T16:00:00Z",
+      "sources": [
+        "https://tipsterarea.com/matches/date-12-12-2026"
+      ],
+      "status": "pending"
+    }
+  },
+  "groups": [
+    {
+      "id": 1,
+      "status": "pending",
+      "fixture_ids": [
+        "eng-1-fulham-brentford",
+        "eng-1-ipswich-newcastle",
+        "eng-1-liverpool-leeds",
+        "manchester-city-chelsea-premier-league-england-959517",
+        "fra-1-paris-saint-germain-paris-fc",
+        "fra-1-angers-strasbourg",
+        "fra-1-brest-troyes",
+        "fra-1-le-havre-le-mans",
+        "fra-1-nice-lens",
+        "ger-1-borussia-dortmund-augsburg",
+        "ger-1-fc-koln-rb-leipzig"
+      ]
+    },
+    {
+      "id": 2,
+      "status": "pending",
+      "fixture_ids": [
+        "ger-1-paderborn-elversberg",
+        "ger-1-stuttgart-union-berlin",
+        "borussia-m-gladbach-eintracht-frankfurt-bundesliga-germany-959526",
+        "ita-1-cagliari-venezia",
+        "ita-1-lecce-sassuolo",
+        "como-bologna-serie-a-italy-959529",
+        "esp-1-levante-deportivo-alaves",
+        "esp-1-villarreal-rayo-vallecano",
+        "esp-1-malaga-barcelona",
+        "real-betis-racing-santander-primera-division-spain-959521",
+        "bel-1-kortrijk-lommel"
+      ]
+    },
+    {
+      "id": 3,
+      "status": "pending",
+      "fixture_ids": [
+        "bel-1-raal-la-louviere-royal-antwerp",
+        "bel-1-sk-beveren-cercle-brugge",
+        "bel-1-zulte-waregem-standard-liege",
+        "ned-1-fc-utrecht-fortuna-sittard",
+        "heerenveen-go-ahead-eagles-eredivisie-netherlands-959536",
+        "ned-1-pec-zwolle-excelsior",
+        "pol-1-wieczysta-krakow-radomiak-radom",
+        "pol-1-motor-lublin-widzew-lodz",
+        "pol-1-slask-wroclaw-gornik-zabrze",
+        "por-1-estoril-praia-santa-clara",
+        "por-1-maritimo-rio-ave"
+      ]
+    },
+    {
+      "id": 4,
+      "status": "pending",
+      "fixture_ids": [
+        "gil-vicente-sporting-cp-primeira-liga-portugal-959576",
+        "svk-1-as-trencin-zemplin-michalovce",
+        "svk-1-mfk-skalica-kfc-komarno",
+        "svk-1-spartak-trnava-ruzomberok",
+        "svk-1-zeleziarne-podbrezova-msk-zilina",
+        "tur-1-erzurumspor-kasimpasa",
+        "tur-1-alanyaspor-samsunspor",
+        "tur-1-eyupspor-galatasaray"
+      ]
+    }
+  ],
+  "publication": {
+    "A": "not_published",
+    "B": "not_published"
+  },
+  "scope": "12 December manual time exception; prior-day rollover recovered; no next-day matches after 09:00"
+}
