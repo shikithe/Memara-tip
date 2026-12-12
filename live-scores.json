@@ -1,6 +1,6 @@
 {
   "date": "2026-12-12",
-  "updated_at_utc": "2026-12-12T15:42:25.033166+00:00",
+  "updated_at_utc": "2026-12-12T18:56:38.699397+00:00",
   "source": "espn-public-unofficial",
   "errors_count": 0,
   "matches": [
@@ -9,26 +9,29 @@
       "index": 0,
       "home": "Manchester City",
       "away": "Chelsea",
-      "state": "scheduled",
+      "state": "live",
       "fixture_id": "2026-12-12-manchester-city-chelsea-premier-league-england-959517",
       "source": "espn-public-unofficial",
       "event_id": "401878742",
       "league": "eng.1",
-      "minute": null,
-      "observed_at_utc": "2026-12-12T15:42:25.033166+00:00"
+      "minute": "64",
+      "observed_at_utc": "2026-12-12T18:56:38.699397+00:00",
+      "score": "2:1",
+      "result_status": "pogođen"
     },
     {
       "ticket": "B",
       "index": 1,
       "home": "Heerenveen",
       "away": "Go Ahead Eagles",
-      "state": "scheduled",
+      "state": "live",
       "fixture_id": "2026-12-12-heerenveen-go-ahead-eagles-eredivisie-netherlands-959536",
       "source": "espn-public-unofficial",
       "event_id": "401875513",
       "league": "ned.1",
-      "minute": null,
-      "observed_at_utc": "2026-12-12T15:42:25.033166+00:00"
+      "minute": "49",
+      "observed_at_utc": "2026-12-12T18:56:38.699397+00:00",
+      "score": "0:0"
     },
     {
       "ticket": "A",
@@ -41,7 +44,7 @@
       "event_id": "401882775",
       "league": "esp.1",
       "minute": null,
-      "observed_at_utc": "2026-12-12T15:42:25.033166+00:00"
+      "observed_at_utc": "2026-12-12T18:56:38.699397+00:00"
     },
     {
       "ticket": "A",
@@ -54,7 +57,7 @@
       "event_id": "401885372",
       "league": "por.1",
       "minute": null,
-      "observed_at_utc": "2026-12-12T15:42:25.033166+00:00"
+      "observed_at_utc": "2026-12-12T18:56:38.699397+00:00"
     }
   ],
   "bank_unchanged": true
