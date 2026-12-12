@@ -1,12 +1,8 @@
 {
   "date": "2026-12-12",
-  "updated_at_utc": "2026-12-12T15:36:19Z",
-  "phase": "approval_ready_partial",
-  "next_step": "Odobri B zatim A, provjeri workflow i live",
-  "lease": {
-    "id": "manual-20261212-153619-7fa9",
-    "expires_at_utc": "2026-12-12T16:06:19Z"
-  },
+  "updated_at_utc": "2026-12-12T15:42:13.983141+00:00",
+  "phase": "published_partial_verification",
+  "next_step": "Public rendering and future minute/final verification pending; do not republish.",
   "league_coverage": {
     "eng.1": {
       "tipsterarea_count": 4,
@@ -1912,8 +1908,31 @@
     }
   ],
   "publication": {
-    "A": "prepared",
-    "B": "prepared"
+    "A": {
+      "status": "published",
+      "stake": 20.24,
+      "odds": 2.73
+    },
+    "B": {
+      "status": "published",
+      "stake": 7.78,
+      "odds": 2.0155
+    },
+    "bank_before": 329.78,
+    "bank_after_stakes": 301.76,
+    "audit": {
+      "status": "published",
+      "tickets": [
+        "B",
+        "A"
+      ],
+      "daily_stake_added": 28.02,
+      "bank_after_stakes": 301.76,
+      "timestamp_utc": "2026-12-12T15:42:13.983141+00:00"
+    },
+    "live_verified": true,
+    "public_site_verified": false,
+    "public_site_error": "web access unavailable"
   },
   "scope": "12 December manual time exception; prior-day rollover recovered; no next-day matches after 09:00",
   "selection_limitations": "41 inicijalni raspored, 37 FairXG zapisa, četiri dubinski obrađena kandidata, ne tvrdi se globalni optimum. Puna unija rasporeda i iscrpna nezavisna analiza nisu dovršene. C nije diran.",
