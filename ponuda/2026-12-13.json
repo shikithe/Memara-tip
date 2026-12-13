@@ -1,0 +1,683 @@
+{
+  "date": "2026-12-13",
+  "timezone": "Europe/Sarajevo",
+  "status": "incomplete_unverified",
+  "analysis_ready": false,
+  "expected_count_prior_report": 42,
+  "markets": [
+    "1",
+    "X",
+    "2",
+    "1X",
+    "X2",
+    "3+",
+    "GG"
+  ],
+  "fixture_count": 13,
+  "notes": "Recovered from prior chat, not verified against live sources. Actual bookmaker odds unavailable. Do not use for publication. Conference League only 3+ and GG.",
+  "fixtures": [
+    {
+      "home": "PSV",
+      "away": "Telstar",
+      "league": "ned.1",
+      "start_utc": null,
+      "verification": "unverified_prior_chat",
+      "markets": {
+        "1": {
+          "fairxg_probability_pct": 88,
+          "fair_odds_calculated": 1.14,
+          "bookmaker_odds": null,
+          "probability_source": "prior_chat_reported_FairXG"
+        },
+        "2": {
+          "fairxg_probability_pct": 4,
+          "fair_odds_calculated": 25,
+          "bookmaker_odds": null,
+          "probability_source": "prior_chat_reported_FairXG"
+        },
+        "X": {
+          "fairxg_probability_pct": 8,
+          "fair_odds_calculated": 12.5,
+          "bookmaker_odds": null,
+          "probability_source": "prior_chat_reported_FairXG"
+        },
+        "1X": {
+          "fairxg_probability_pct": 96,
+          "fair_odds_calculated": 1.04,
+          "bookmaker_odds": null,
+          "probability_source": "derived_from_normalized_prior_1X2"
+        },
+        "X2": {
+          "fairxg_probability_pct": 12,
+          "fair_odds_calculated": 8.33,
+          "bookmaker_odds": null,
+          "probability_source": "derived_from_normalized_prior_1X2"
+        },
+        "3+": {
+          "fairxg_probability_pct": 79,
+          "fair_odds_calculated": 1.27,
+          "bookmaker_odds": null,
+          "probability_source": "prior_chat_reported_FairXG"
+        },
+        "GG": {
+          "fairxg_probability_pct": 62,
+          "fair_odds_calculated": 1.61,
+          "bookmaker_odds": null,
+          "probability_source": "prior_chat_reported_FairXG"
+        }
+      }
+    },
+    {
+      "home": "Club Brugge",
+      "away": "Westerlo",
+      "league": "bel.1",
+      "start_utc": null,
+      "verification": "unverified_prior_chat",
+      "markets": {
+        "1": {
+          "fairxg_probability_pct": 82,
+          "fair_odds_calculated": 1.22,
+          "bookmaker_odds": null,
+          "probability_source": "prior_chat_reported_FairXG"
+        },
+        "2": {
+          "fairxg_probability_pct": 8,
+          "fair_odds_calculated": 12.5,
+          "bookmaker_odds": null,
+          "probability_source": "prior_chat_reported_FairXG"
+        },
+        "X": {
+          "fairxg_probability_pct": 11,
+          "fair_odds_calculated": 9.09,
+          "bookmaker_odds": null,
+          "probability_source": "prior_chat_reported_FairXG"
+        },
+        "1X": {
+          "fairxg_probability_pct": 92.08,
+          "fair_odds_calculated": 1.09,
+          "bookmaker_odds": null,
+          "probability_source": "derived_from_normalized_prior_1X2"
+        },
+        "X2": {
+          "fairxg_probability_pct": 18.81,
+          "fair_odds_calculated": 5.32,
+          "bookmaker_odds": null,
+          "probability_source": "derived_from_normalized_prior_1X2"
+        },
+        "3+": {
+          "fairxg_probability_pct": 78,
+          "fair_odds_calculated": 1.28,
+          "bookmaker_odds": null,
+          "probability_source": "prior_chat_reported_FairXG"
+        },
+        "GG": {
+          "fairxg_probability_pct": 60,
+          "fair_odds_calculated": 1.67,
+          "bookmaker_odds": null,
+          "probability_source": "prior_chat_reported_FairXG"
+        }
+      }
+    },
+    {
+      "home": "Ajax",
+      "away": "Cambuur",
+      "league": "ned.1",
+      "start_utc": null,
+      "verification": "unverified_prior_chat",
+      "markets": {
+        "1": {
+          "fairxg_probability_pct": 73,
+          "fair_odds_calculated": 1.37,
+          "bookmaker_odds": null,
+          "probability_source": "prior_chat_reported_FairXG"
+        },
+        "2": {
+          "fairxg_probability_pct": 12,
+          "fair_odds_calculated": 8.33,
+          "bookmaker_odds": null,
+          "probability_source": "prior_chat_reported_FairXG"
+        },
+        "X": {
+          "fairxg_probability_pct": 15,
+          "fair_odds_calculated": 6.67,
+          "bookmaker_odds": null,
+          "probability_source": "prior_chat_reported_FairXG"
+        },
+        "1X": {
+          "fairxg_probability_pct": 88,
+          "fair_odds_calculated": 1.14,
+          "bookmaker_odds": null,
+          "probability_source": "derived_from_normalized_prior_1X2"
+        },
+        "X2": {
+          "fairxg_probability_pct": 27,
+          "fair_odds_calculated": 3.7,
+          "bookmaker_odds": null,
+          "probability_source": "derived_from_normalized_prior_1X2"
+        },
+        "3+": {
+          "fairxg_probability_pct": 71,
+          "fair_odds_calculated": 1.41,
+          "bookmaker_odds": null,
+          "probability_source": "prior_chat_reported_FairXG"
+        },
+        "GG": {
+          "fairxg_probability_pct": 60,
+          "fair_odds_calculated": 1.67,
+          "bookmaker_odds": null,
+          "probability_source": "prior_chat_reported_FairXG"
+        }
+      }
+    },
+    {
+      "home": "Inter",
+      "away": "Torino",
+      "league": "ita.1",
+      "start_utc": null,
+      "verification": "unverified_prior_chat",
+      "markets": {
+        "1": {
+          "fairxg_probability_pct": 80,
+          "fair_odds_calculated": 1.25,
+          "bookmaker_odds": null,
+          "probability_source": "prior_chat_reported_FairXG"
+        },
+        "2": {
+          "fairxg_probability_pct": 8,
+          "fair_odds_calculated": 12.5,
+          "bookmaker_odds": null,
+          "probability_source": "prior_chat_reported_FairXG"
+        },
+        "X": {
+          "fairxg_probability_pct": 12,
+          "fair_odds_calculated": 8.33,
+          "bookmaker_odds": null,
+          "probability_source": "prior_chat_reported_FairXG"
+        },
+        "1X": {
+          "fairxg_probability_pct": 92,
+          "fair_odds_calculated": 1.09,
+          "bookmaker_odds": null,
+          "probability_source": "derived_from_normalized_prior_1X2"
+        },
+        "X2": {
+          "fairxg_probability_pct": 20,
+          "fair_odds_calculated": 5,
+          "bookmaker_odds": null,
+          "probability_source": "derived_from_normalized_prior_1X2"
+        },
+        "3+": {
+          "fairxg_probability_pct": 67,
+          "fair_odds_calculated": 1.49,
+          "bookmaker_odds": null,
+          "probability_source": "prior_chat_reported_FairXG"
+        },
+        "GG": {
+          "fairxg_probability_pct": 54,
+          "fair_odds_calculated": 1.85,
+          "bookmaker_odds": null,
+          "probability_source": "prior_chat_reported_FairXG"
+        }
+      }
+    },
+    {
+      "home": "Groningen",
+      "away": "Feyenoord",
+      "league": "ned.1",
+      "start_utc": null,
+      "verification": "unverified_prior_chat",
+      "markets": {
+        "1": {
+          "fairxg_probability_pct": 28,
+          "fair_odds_calculated": 3.57,
+          "bookmaker_odds": null,
+          "probability_source": "prior_chat_reported_FairXG"
+        },
+        "2": {
+          "fairxg_probability_pct": 49,
+          "fair_odds_calculated": 2.04,
+          "bookmaker_odds": null,
+          "probability_source": "prior_chat_reported_FairXG"
+        },
+        "X": {
+          "fairxg_probability_pct": 23,
+          "fair_odds_calculated": 4.35,
+          "bookmaker_odds": null,
+          "probability_source": "prior_chat_reported_FairXG"
+        },
+        "1X": {
+          "fairxg_probability_pct": 51,
+          "fair_odds_calculated": 1.96,
+          "bookmaker_odds": null,
+          "probability_source": "derived_from_normalized_prior_1X2"
+        },
+        "X2": {
+          "fairxg_probability_pct": 72,
+          "fair_odds_calculated": 1.39,
+          "bookmaker_odds": null,
+          "probability_source": "derived_from_normalized_prior_1X2"
+        },
+        "3+": {
+          "fairxg_probability_pct": 66,
+          "fair_odds_calculated": 1.52,
+          "bookmaker_odds": null,
+          "probability_source": "prior_chat_reported_FairXG"
+        },
+        "GG": {
+          "fairxg_probability_pct": 67,
+          "fair_odds_calculated": 1.49,
+          "bookmaker_odds": null,
+          "probability_source": "prior_chat_reported_FairXG"
+        }
+      }
+    },
+    {
+      "home": "Arsenal",
+      "away": "Bournemouth",
+      "league": "eng.1",
+      "start_utc": null,
+      "verification": "unverified_prior_chat",
+      "markets": {
+        "1": {
+          "fairxg_probability_pct": null,
+          "fair_odds_calculated": null,
+          "bookmaker_odds": null,
+          "probability_source": null
+        },
+        "2": {
+          "fairxg_probability_pct": null,
+          "fair_odds_calculated": null,
+          "bookmaker_odds": null,
+          "probability_source": null
+        },
+        "X": {
+          "fairxg_probability_pct": null,
+          "fair_odds_calculated": null,
+          "bookmaker_odds": null,
+          "probability_source": null
+        },
+        "1X": {
+          "fairxg_probability_pct": null,
+          "fair_odds_calculated": null,
+          "bookmaker_odds": null,
+          "probability_source": null
+        },
+        "X2": {
+          "fairxg_probability_pct": null,
+          "fair_odds_calculated": null,
+          "bookmaker_odds": null,
+          "probability_source": null
+        },
+        "3+": {
+          "fairxg_probability_pct": null,
+          "fair_odds_calculated": null,
+          "bookmaker_odds": null,
+          "probability_source": null
+        },
+        "GG": {
+          "fairxg_probability_pct": null,
+          "fair_odds_calculated": null,
+          "bookmaker_odds": null,
+          "probability_source": null
+        }
+      }
+    },
+    {
+      "home": "Brighton",
+      "away": "Everton",
+      "league": "eng.1",
+      "start_utc": null,
+      "verification": "unverified_prior_chat",
+      "markets": {
+        "1": {
+          "fairxg_probability_pct": null,
+          "fair_odds_calculated": null,
+          "bookmaker_odds": null,
+          "probability_source": null
+        },
+        "2": {
+          "fairxg_probability_pct": null,
+          "fair_odds_calculated": null,
+          "bookmaker_odds": null,
+          "probability_source": null
+        },
+        "X": {
+          "fairxg_probability_pct": null,
+          "fair_odds_calculated": null,
+          "bookmaker_odds": null,
+          "probability_source": null
+        },
+        "1X": {
+          "fairxg_probability_pct": null,
+          "fair_odds_calculated": null,
+          "bookmaker_odds": null,
+          "probability_source": null
+        },
+        "X2": {
+          "fairxg_probability_pct": null,
+          "fair_odds_calculated": null,
+          "bookmaker_odds": null,
+          "probability_source": null
+        },
+        "3+": {
+          "fairxg_probability_pct": null,
+          "fair_odds_calculated": null,
+          "bookmaker_odds": null,
+          "probability_source": null
+        },
+        "GG": {
+          "fairxg_probability_pct": null,
+          "fair_odds_calculated": null,
+          "bookmaker_odds": null,
+          "probability_source": null
+        }
+      }
+    },
+    {
+      "home": "Sunderland",
+      "away": "Nottingham Forest",
+      "league": "eng.1",
+      "start_utc": null,
+      "verification": "unverified_prior_chat",
+      "markets": {
+        "1": {
+          "fairxg_probability_pct": null,
+          "fair_odds_calculated": null,
+          "bookmaker_odds": null,
+          "probability_source": null
+        },
+        "2": {
+          "fairxg_probability_pct": null,
+          "fair_odds_calculated": null,
+          "bookmaker_odds": null,
+          "probability_source": null
+        },
+        "X": {
+          "fairxg_probability_pct": null,
+          "fair_odds_calculated": null,
+          "bookmaker_odds": null,
+          "probability_source": null
+        },
+        "1X": {
+          "fairxg_probability_pct": null,
+          "fair_odds_calculated": null,
+          "bookmaker_odds": null,
+          "probability_source": null
+        },
+        "X2": {
+          "fairxg_probability_pct": null,
+          "fair_odds_calculated": null,
+          "bookmaker_odds": null,
+          "probability_source": null
+        },
+        "3+": {
+          "fairxg_probability_pct": null,
+          "fair_odds_calculated": null,
+          "bookmaker_odds": null,
+          "probability_source": null
+        },
+        "GG": {
+          "fairxg_probability_pct": null,
+          "fair_odds_calculated": null,
+          "bookmaker_odds": null,
+          "probability_source": null
+        }
+      }
+    },
+    {
+      "home": "Coventry",
+      "away": "Aston Villa",
+      "league": "eng.1",
+      "start_utc": null,
+      "verification": "unverified_prior_chat",
+      "markets": {
+        "1": {
+          "fairxg_probability_pct": null,
+          "fair_odds_calculated": null,
+          "bookmaker_odds": null,
+          "probability_source": null
+        },
+        "2": {
+          "fairxg_probability_pct": null,
+          "fair_odds_calculated": null,
+          "bookmaker_odds": null,
+          "probability_source": null
+        },
+        "X": {
+          "fairxg_probability_pct": null,
+          "fair_odds_calculated": null,
+          "bookmaker_odds": null,
+          "probability_source": null
+        },
+        "1X": {
+          "fairxg_probability_pct": null,
+          "fair_odds_calculated": null,
+          "bookmaker_odds": null,
+          "probability_source": null
+        },
+        "X2": {
+          "fairxg_probability_pct": null,
+          "fair_odds_calculated": null,
+          "bookmaker_odds": null,
+          "probability_source": null
+        },
+        "3+": {
+          "fairxg_probability_pct": null,
+          "fair_odds_calculated": null,
+          "bookmaker_odds": null,
+          "probability_source": null
+        },
+        "GG": {
+          "fairxg_probability_pct": null,
+          "fair_odds_calculated": null,
+          "bookmaker_odds": null,
+          "probability_source": null
+        }
+      }
+    },
+    {
+      "home": "Crystal Palace",
+      "away": "Manchester United",
+      "league": "eng.1",
+      "start_utc": null,
+      "verification": "unverified_prior_chat",
+      "markets": {
+        "1": {
+          "fairxg_probability_pct": null,
+          "fair_odds_calculated": null,
+          "bookmaker_odds": null,
+          "probability_source": null
+        },
+        "2": {
+          "fairxg_probability_pct": null,
+          "fair_odds_calculated": null,
+          "bookmaker_odds": null,
+          "probability_source": null
+        },
+        "X": {
+          "fairxg_probability_pct": null,
+          "fair_odds_calculated": null,
+          "bookmaker_odds": null,
+          "probability_source": null
+        },
+        "1X": {
+          "fairxg_probability_pct": null,
+          "fair_odds_calculated": null,
+          "bookmaker_odds": null,
+          "probability_source": null
+        },
+        "X2": {
+          "fairxg_probability_pct": null,
+          "fair_odds_calculated": null,
+          "bookmaker_odds": null,
+          "probability_source": null
+        },
+        "3+": {
+          "fairxg_probability_pct": null,
+          "fair_odds_calculated": null,
+          "bookmaker_odds": null,
+          "probability_source": null
+        },
+        "GG": {
+          "fairxg_probability_pct": null,
+          "fair_odds_calculated": null,
+          "bookmaker_odds": null,
+          "probability_source": null
+        }
+      }
+    },
+    {
+      "home": "Lazio",
+      "away": "Roma",
+      "league": "ita.1",
+      "start_utc": null,
+      "verification": "unverified_prior_chat",
+      "markets": {
+        "1": {
+          "fairxg_probability_pct": 27,
+          "fair_odds_calculated": 3.7,
+          "bookmaker_odds": null,
+          "probability_source": "prior_chat_reported_FairXG"
+        },
+        "2": {
+          "fairxg_probability_pct": 48,
+          "fair_odds_calculated": 2.08,
+          "bookmaker_odds": null,
+          "probability_source": "prior_chat_reported_FairXG"
+        },
+        "X": {
+          "fairxg_probability_pct": 25,
+          "fair_odds_calculated": 4,
+          "bookmaker_odds": null,
+          "probability_source": "prior_chat_reported_FairXG"
+        },
+        "1X": {
+          "fairxg_probability_pct": 52,
+          "fair_odds_calculated": 1.92,
+          "bookmaker_odds": null,
+          "probability_source": "derived_from_normalized_prior_1X2"
+        },
+        "X2": {
+          "fairxg_probability_pct": 73,
+          "fair_odds_calculated": 1.37,
+          "bookmaker_odds": null,
+          "probability_source": "derived_from_normalized_prior_1X2"
+        },
+        "3+": {
+          "fairxg_probability_pct": null,
+          "fair_odds_calculated": null,
+          "bookmaker_odds": null,
+          "probability_source": null
+        },
+        "GG": {
+          "fairxg_probability_pct": null,
+          "fair_odds_calculated": null,
+          "bookmaker_odds": null,
+          "probability_source": null
+        }
+      }
+    },
+    {
+      "home": "Parma",
+      "away": "Fiorentina",
+      "league": "ita.1",
+      "start_utc": null,
+      "verification": "unverified_prior_chat",
+      "markets": {
+        "1": {
+          "fairxg_probability_pct": null,
+          "fair_odds_calculated": null,
+          "bookmaker_odds": null,
+          "probability_source": null
+        },
+        "2": {
+          "fairxg_probability_pct": null,
+          "fair_odds_calculated": null,
+          "bookmaker_odds": null,
+          "probability_source": null
+        },
+        "X": {
+          "fairxg_probability_pct": null,
+          "fair_odds_calculated": null,
+          "bookmaker_odds": null,
+          "probability_source": null
+        },
+        "1X": {
+          "fairxg_probability_pct": null,
+          "fair_odds_calculated": null,
+          "bookmaker_odds": null,
+          "probability_source": null
+        },
+        "X2": {
+          "fairxg_probability_pct": null,
+          "fair_odds_calculated": null,
+          "bookmaker_odds": null,
+          "probability_source": null
+        },
+        "3+": {
+          "fairxg_probability_pct": null,
+          "fair_odds_calculated": null,
+          "bookmaker_odds": null,
+          "probability_source": null
+        },
+        "GG": {
+          "fairxg_probability_pct": null,
+          "fair_odds_calculated": null,
+          "bookmaker_odds": null,
+          "probability_source": null
+        }
+      }
+    },
+    {
+      "home": "Napoli",
+      "away": "Milan",
+      "league": "ita.1",
+      "start_utc": null,
+      "verification": "unverified_prior_chat",
+      "markets": {
+        "1": {
+          "fairxg_probability_pct": null,
+          "fair_odds_calculated": null,
+          "bookmaker_odds": null,
+          "probability_source": null
+        },
+        "2": {
+          "fairxg_probability_pct": null,
+          "fair_odds_calculated": null,
+          "bookmaker_odds": null,
+          "probability_source": null
+        },
+        "X": {
+          "fairxg_probability_pct": null,
+          "fair_odds_calculated": null,
+          "bookmaker_odds": null,
+          "probability_source": null
+        },
+        "1X": {
+          "fairxg_probability_pct": null,
+          "fair_odds_calculated": null,
+          "bookmaker_odds": null,
+          "probability_source": null
+        },
+        "X2": {
+          "fairxg_probability_pct": null,
+          "fair_odds_calculated": null,
+          "bookmaker_odds": null,
+          "probability_source": null
+        },
+        "3+": {
+          "fairxg_probability_pct": null,
+          "fair_odds_calculated": null,
+          "bookmaker_odds": null,
+          "probability_source": null
+        },
+        "GG": {
+          "fairxg_probability_pct": null,
+          "fair_odds_calculated": null,
+          "bookmaker_odds": null,
+          "probability_source": null
+        }
+      }
+    }
+  ]
+}
