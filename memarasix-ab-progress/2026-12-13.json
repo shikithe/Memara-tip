@@ -1,17 +1,25 @@
 {
   "date": "2026-12-13",
-  "updated_at_utc": "2026-12-13T15:47:08.626Z",
-  "phase": "source_discovery_partial",
-  "next_step": "Resolve independent schedule and tomorrow date; no approvals produced",
+  "updated_at_utc": "2026-12-13T15:56:44.028Z",
+  "phase": "manual_publication_bank_and_tracking_verified",
+  "next_step": "Confirm public GitHub Pages carries the same data, follow live results and archive after all results settle.",
   "league_coverage": {},
   "groups": [],
   "fixtures": {},
   "publication": {
     "A": {
-      "status": "not_published"
+      "status": "published",
+      "approval_commit": "1dfa1d5b3fd9ac10d762bea3e7efcd1a40564d40",
+      "publication_commit": "64adcb8725e6cab5119fc4aa2657b48259d4c24c",
+      "live_initial_commit": "29dcad826090fb186bb64270cd3b9c386b2f175e",
+      "combined_odds": 2.0276
     },
     "B": {
-      "status": "not_published"
+      "status": "published",
+      "approval_commit": "1dfa1d5b3fd9ac10d762bea3e7efcd1a40564d40",
+      "publication_commit": "64adcb8725e6cab5119fc4aa2657b48259d4c24c",
+      "live_initial_commit": "29dcad826090fb186bb64270cd3b9c386b2f175e",
+      "combined_odds": 2.3368
     }
   },
   "diagnostic": {
@@ -20,8 +28,19 @@
     "FairXG": "readable; data through 2026-12-11",
     "tomorrow_attempt": "TipsterArea date URL unavailable; correct route not yet verified"
   },
-  "lease": {
-    "id": "manual-ab-20261213-1797176828626",
-    "expires_at_utc": "2026-12-13T16:17:08.626Z"
+  "manual_publication": {
+    "recorded_at_utc": "2026-12-13T15:56:44.028Z",
+    "scope": "Ručna kasnopopodnevna selekcija; LiveScore, TipsterArea, ESPN i FairXG. Tržišta poređena za verifikovane preostale parove. Za dio ponude nema iste dubine i pokrivenosti; javne presjeke 1xBet, Ladbrokes i Unibet čuva pojedinačni zapis; cijene nisu potvrđene direktno u kladionici.",
+    "pipeline": "standard",
+    "live_source": "ESPN",
+    "verified_event_ids": [
+      "espn:football:ned.1:401875520",
+      "espn:football:fra.1:401876368",
+      "espn:football:eng.1:401879207",
+      "espn:football:ger.1:401884702"
+    ],
+    "bank_before": 317.44,
+    "bank_after_stakes": 290.47,
+    "next_archive": "after settlement and daily rollover"
   }
 }
