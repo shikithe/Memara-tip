@@ -1,6 +1,6 @@
 {
   "date": "2026-12-12",
-  "updated_at_utc": "2026-12-12T18:56:38.699397+00:00",
+  "updated_at_utc": "2026-12-13T02:20:08.637259+00:00",
   "source": "espn-public-unofficial",
   "errors_count": 0,
   "matches": [
@@ -9,14 +9,14 @@
       "index": 0,
       "home": "Manchester City",
       "away": "Chelsea",
-      "state": "live",
+      "state": "final",
       "fixture_id": "2026-12-12-manchester-city-chelsea-premier-league-england-959517",
       "source": "espn-public-unofficial",
       "event_id": "401878742",
       "league": "eng.1",
-      "minute": "64",
-      "observed_at_utc": "2026-12-12T18:56:38.699397+00:00",
-      "score": "2:1",
+      "minute": null,
+      "observed_at_utc": "2026-12-13T02:20:08.637259+00:00",
+      "score": "3:3",
       "result_status": "pogođen"
     },
     {
@@ -24,40 +24,45 @@
       "index": 1,
       "home": "Heerenveen",
       "away": "Go Ahead Eagles",
-      "state": "live",
+      "state": "final",
       "fixture_id": "2026-12-12-heerenveen-go-ahead-eagles-eredivisie-netherlands-959536",
       "source": "espn-public-unofficial",
       "event_id": "401875513",
       "league": "ned.1",
-      "minute": "49",
-      "observed_at_utc": "2026-12-12T18:56:38.699397+00:00",
-      "score": "0:0"
+      "minute": null,
+      "observed_at_utc": "2026-12-13T02:20:08.637259+00:00",
+      "score": "3:0",
+      "result_status": "pogođen"
     },
     {
       "ticket": "A",
       "index": 0,
       "home": "Real Betis",
       "away": "Racing Santander",
-      "state": "scheduled",
+      "state": "final",
       "fixture_id": "2026-12-12-real-betis-racing-santander-primera-division-spain-959521",
       "source": "espn-public-unofficial",
       "event_id": "401882775",
       "league": "esp.1",
       "minute": null,
-      "observed_at_utc": "2026-12-12T18:56:38.699397+00:00"
+      "observed_at_utc": "2026-12-13T02:20:08.637259+00:00",
+      "score": "1:1",
+      "result_status": "promašen"
     },
     {
       "ticket": "A",
       "index": 1,
       "home": "Gil Vicente",
       "away": "Sporting CP",
-      "state": "scheduled",
+      "state": "final",
       "fixture_id": "2026-12-12-gil-vicente-sporting-cp-primeira-liga-portugal-959576",
       "source": "espn-public-unofficial",
       "event_id": "401885372",
       "league": "por.1",
       "minute": null,
-      "observed_at_utc": "2026-12-12T18:56:38.699397+00:00"
+      "observed_at_utc": "2026-12-13T02:20:08.637259+00:00",
+      "score": "0:4",
+      "result_status": "pogođen"
     }
   ],
   "bank_unchanged": true
