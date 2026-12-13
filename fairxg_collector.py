@@ -88,7 +88,7 @@ def main():
             row["kickoff_error"]=str(exc)
     print("Verified kickoffs:",sum(bool(row["start_utc"]) for row in rows.values()),"/",len(rows))
     folder=pathlib.Path("ponuda");folder.mkdir(exist_ok=True)
-    path=folder/f"{day}.fairxg-candidate.json"
+    path=folder/f"{day}.json"
     data={"date":str(day),"source":URL,"fetched_at":now.isoformat(),"status":"incomplete_unverified","analysis_ready":False,"fixture_count":len(rows),"direct_over25_count":sum(row["markets"]["3+"]["fair_odds_source"]=="fairxg_direct_total_goals" for row in rows.values()),"kickoff_verified_count":sum(bool(row["start_utc"]) for row in rows.values()),"league_counts":{league:sum(row["league"]==league for row in rows.values()) for league in sorted(set(LEAGUES.values()))},"fixtures":list(rows.values()),"limitations":["Raw team labels; bookmaker prices not collected; unresolved kickoffs remain null","League coverage not independently verified"]}
     path.write_text(json.dumps(data,ensure_ascii=False,indent=2),encoding="utf-8")
     print(f"Saved {len(rows)} candidate rows to {path}")
