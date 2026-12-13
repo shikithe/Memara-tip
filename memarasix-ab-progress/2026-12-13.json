@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-13",
+  "updated_at_utc": "2026-12-13T11:53:36Z",
+  "phase": "source_discovery",
+  "next_step": "Reconcile LiveScore unavailable with independent schedule; complete both dates and league coverage",
+  "league_coverage": {},
+  "groups": [],
+  "fixtures": {},
+  "publication": {
+    "A": {
+      "status": "not_published"
+    },
+    "B": {
+      "status": "not_published"
+    }
+  },
+  "diagnostic": {
+    "LiveScore": "web access unavailable",
+    "TipsterArea": "readable",
+    "FairXG": "readable; data through 2026-12-11"
+  },
+  "lease": {
+    "id": "manual-diagnostic-20261213T115336Z-7f2c",
+    "expires_at_utc": "2026-12-13T12:23:36Z"
+  }
+}
