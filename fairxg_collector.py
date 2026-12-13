@@ -7,6 +7,16 @@ from requests.adapters import HTTPAdapter
 from urllib3.util.retry import Retry
 URL="https://fairxg.com/predictions/today/football"
 LEAGUES={"Premier League":"eng.1","La Liga":"esp.1","Bundesliga":"ger.1","Serie A":"ita.1","Ligue 1":"fra.1","Primeira Liga":"por.1","Eredivisie":"ned.1","Belgian Pro League":"bel.1","Pro League":"bel.1","Ekstraklasa":"pol.1","Slovak Super Liga":"svk.1","Serbian SuperLiga":"srb.1","Süper Lig":"tur.1","Champions League":"uefa.champions","Europa League":"uefa.europa","Conference League":"uefa.europa.conf"}
+def over25(soup):
+    text=" ".join(soup.stripped_strings)
+    section=re.search(r"\bTotal goals\b(.*?)\bBoth teams to score\b",text,re.I|re.S)
+    if not section: return None
+    m=re.search(r"\bOver\s*2\.5\s*(\d{1,3})\s*%\s*(\d+\.\d+)",section[1],re.I)
+    if not m: return None
+    p,odd=int(m[1]),float(m[2])
+    if not 0<p<=100 or odd<1: return None
+    return p,odd
+
 def kickoff(soup, day):
     # Only accept explicit timezone-aware timestamps; never guess the source timezone.
     candidates=[]
@@ -61,10 +71,16 @@ def main():
         rows[a["href"]]={"source_fixture":a["href"],"fixture_label_raw":label[:-len(league)].strip(),"league":LEAGUES[league],"date":str(day),"start_utc":None,"xg_total":float(match[10]),"markets":markets}
     if not rows: raise RuntimeError("No dated rows parsed; existing offer preserved")
     for row in rows.values():
+        row["markets"]["3+"]["fair_odds_source"]="calculated_from_rounded_fairxg_probability"
         try:
             detail=session.get(urljoin(URL,row["source_fixture"]),timeout=15)
             detail.raise_for_status()
-            start,source=kickoff(BeautifulSoup(detail.text,"html.parser"),day)
+            detail_soup=BeautifulSoup(detail.text,"html.parser")
+            direct=over25(detail_soup)
+            if direct:
+                prob,odd=direct
+                row["markets"]["3+"].update({"fairxg_probability_pct":prob,"fair_odds":odd,"fair_odds_source":"fairxg_direct_total_goals"})
+            start,source=kickoff(detail_soup,day)
             row["start_utc"]=start
             row["kickoff_source"]=source
             row["start_sarajevo"]=datetime.datetime.fromisoformat(start).astimezone(ZoneInfo("Europe/Sarajevo")).isoformat() if start else None
@@ -73,7 +89,7 @@ def main():
     print("Verified kickoffs:",sum(bool(row["start_utc"]) for row in rows.values()),"/",len(rows))
     folder=pathlib.Path("ponuda");folder.mkdir(exist_ok=True)
     path=folder/f"{day}.fairxg-candidate.json"
-    data={"date":str(day),"source":URL,"fetched_at":now.isoformat(),"status":"incomplete_unverified","analysis_ready":False,"fixture_count":len(rows),"kickoff_verified_count":sum(bool(row["start_utc"]) for row in rows.values()),"league_counts":{league:sum(row["league"]==league for row in rows.values()) for league in sorted(set(LEAGUES.values()))},"fixtures":list(rows.values()),"limitations":["Raw team labels; bookmaker prices not collected; unresolved kickoffs remain null","League coverage not independently verified"]}
+    data={"date":str(day),"source":URL,"fetched_at":now.isoformat(),"status":"incomplete_unverified","analysis_ready":False,"fixture_count":len(rows),"direct_over25_count":sum(row["markets"]["3+"]["fair_odds_source"]=="fairxg_direct_total_goals" for row in rows.values()),"kickoff_verified_count":sum(bool(row["start_utc"]) for row in rows.values()),"league_counts":{league:sum(row["league"]==league for row in rows.values()) for league in sorted(set(LEAGUES.values()))},"fixtures":list(rows.values()),"limitations":["Raw team labels; bookmaker prices not collected; unresolved kickoffs remain null","League coverage not independently verified"]}
     path.write_text(json.dumps(data,ensure_ascii=False,indent=2),encoding="utf-8")
     print(f"Saved {len(rows)} candidate rows to {path}")
 if __name__=="__main__": main()
