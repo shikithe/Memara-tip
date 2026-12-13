@@ -1,17 +1,36 @@
 {
   "date": "2026-12-13",
   "source": "https://fairxg.com/predictions/today/football",
-  "fetched_at": "2026-12-13T15:19:12.204699+01:00",
+  "fetched_at": "2026-12-13T15:30:08.304373+01:00",
   "status": "incomplete_unverified",
   "analysis_ready": false,
   "fixture_count": 46,
+  "direct_over25_count": 46,
+  "kickoff_verified_count": 46,
+  "league_counts": {
+    "bel.1": 4,
+    "eng.1": 5,
+    "esp.1": 4,
+    "fra.1": 3,
+    "ger.1": 9,
+    "ita.1": 4,
+    "ned.1": 5,
+    "pol.1": 3,
+    "por.1": 5,
+    "srb.1": 0,
+    "svk.1": 0,
+    "tur.1": 4,
+    "uefa.champions": 0,
+    "uefa.europa": 0,
+    "uefa.europa.conf": 0
+  },
   "fixtures": [
     {
       "source_fixture": "/sport/football/match/kocaelispor-vs-genclerbirligi",
       "fixture_label_raw": "KO Kocaelispor GE Genclerbirligi",
       "league": "tur.1",
       "date": "2026-12-13",
-      "start_utc": null,
+      "start_utc": "2026-12-13T10:30:00+00:00",
       "xg_total": 2.5,
       "markets": {
         "1": {
@@ -41,22 +60,25 @@
         },
         "3+": {
           "fairxg_probability_pct": 46,
-          "fair_odds": 2.174,
-          "bookmaker_odds": null
+          "fair_odds": 2.17,
+          "bookmaker_odds": null,
+          "fair_odds_source": "fairxg_direct_total_goals"
         },
         "GG": {
           "fairxg_probability_pct": 46,
           "fair_odds": 2.18,
           "bookmaker_odds": null
         }
-      }
+      },
+      "kickoff_source": "SportsEvent.startDate",
+      "start_sarajevo": "2026-12-13T11:30:00+01:00"
     },
     {
       "source_fixture": "/sport/football/match/goztep-vs-konyaspor",
       "fixture_label_raw": "GO Goztep KO Konyaspor",
       "league": "tur.1",
       "date": "2026-12-13",
-      "start_utc": null,
+      "start_utc": "2026-12-13T13:00:00+00:00",
       "xg_total": 2.8,
       "markets": {
         "1": {
@@ -86,22 +108,25 @@
         },
         "3+": {
           "fairxg_probability_pct": 52,
-          "fair_odds": 1.923,
-          "bookmaker_odds": null
+          "fair_odds": 1.92,
+          "bookmaker_odds": null,
+          "fair_odds_source": "fairxg_direct_total_goals"
         },
         "GG": {
           "fairxg_probability_pct": 52,
           "fair_odds": 1.92,
           "bookmaker_odds": null
         }
-      }
+      },
+      "kickoff_source": "SportsEvent.startDate",
+      "start_sarajevo": "2026-12-13T14:00:00+01:00"
     },
     {
       "source_fixture": "/sport/football/match/rizespor-vs-buyuksehyr",
       "fixture_label_raw": "RI Rizespor BU Buyuksehyr",
       "league": "tur.1",
       "date": "2026-12-13",
-      "start_utc": null,
+      "start_utc": "2026-12-13T13:00:00+00:00",
       "xg_total": 3.1,
       "markets": {
         "1": {
@@ -131,22 +156,25 @@
         },
         "3+": {
           "fairxg_probability_pct": 60,
-          "fair_odds": 1.667,
-          "bookmaker_odds": null
+          "fair_odds": 1.67,
+          "bookmaker_odds": null,
+          "fair_odds_source": "fairxg_direct_total_goals"
         },
         "GG": {
           "fairxg_probability_pct": 62,
           "fair_odds": 1.6,
           "bookmaker_odds": null
         }
-      }
+      },
+      "kickoff_source": "SportsEvent.startDate",
+      "start_sarajevo": "2026-12-13T14:00:00+01:00"
     },
     {
       "source_fixture": "/sport/football/match/fenerbahce-vs-trabzonspor",
       "fixture_label_raw": "Fenerbahce TR Trabzonspor",
       "league": "tur.1",
       "date": "2026-12-13",
-      "start_utc": null,
+      "start_utc": "2026-12-13T16:00:00+00:00",
       "xg_total": 3.4,
       "markets": {
         "1": {
@@ -176,22 +204,25 @@
         },
         "3+": {
           "fairxg_probability_pct": 66,
-          "fair_odds": 1.515,
-          "bookmaker_odds": null
+          "fair_odds": 1.52,
+          "bookmaker_odds": null,
+          "fair_odds_source": "fairxg_direct_total_goals"
         },
         "GG": {
           "fairxg_probability_pct": 64,
           "fair_odds": 1.56,
           "bookmaker_odds": null
         }
-      }
+      },
+      "kickoff_source": "SportsEvent.startDate",
+      "start_sarajevo": "2026-12-13T17:00:00+01:00"
     },
     {
       "source_fixture": "/sport/football/match/psv-eindhoven-vs-telstar",
       "fixture_label_raw": "PE PSV Eindhoven TE Telstar",
       "league": "ned.1",
       "date": "2026-12-13",
-      "start_utc": null,
+      "start_utc": "2026-12-13T11:15:00+00:00",
       "xg_total": 4.2,
       "markets": {
         "1": {
@@ -221,22 +252,25 @@
         },
         "3+": {
           "fairxg_probability_pct": 79,
-          "fair_odds": 1.266,
-          "bookmaker_odds": null
+          "fair_odds": 1.27,
+          "bookmaker_odds": null,
+          "fair_odds_source": "fairxg_direct_total_goals"
         },
         "GG": {
           "fairxg_probability_pct": 62,
           "fair_odds": 1.62,
           "bookmaker_odds": null
         }
-      }
+      },
+      "kickoff_source": "SportsEvent.startDate",
+      "start_sarajevo": "2026-12-13T12:15:00+01:00"
     },
     {
       "source_fixture": "/sport/football/match/groningen-vs-feyenoord",
       "fixture_label_raw": "GR Groningen FE Feyenoord",
       "league": "ned.1",
       "date": "2026-12-13",
-      "start_utc": null,
+      "start_utc": "2026-12-13T13:30:00+00:00",
       "xg_total": 3.4,
       "markets": {
         "1": {
@@ -266,22 +300,25 @@
         },
         "3+": {
           "fairxg_probability_pct": 66,
-          "fair_odds": 1.515,
-          "bookmaker_odds": null
+          "fair_odds": 1.52,
+          "bookmaker_odds": null,
+          "fair_odds_source": "fairxg_direct_total_goals"
         },
         "GG": {
           "fairxg_probability_pct": 67,
           "fair_odds": 1.49,
           "bookmaker_odds": null
         }
-      }
+      },
+      "kickoff_source": "SportsEvent.startDate",
+      "start_sarajevo": "2026-12-13T14:30:00+01:00"
     },
     {
       "source_fixture": "/sport/football/match/willem-ii-vs-den-haag",
       "fixture_label_raw": "WI Willem II DH Den Haag",
       "league": "ned.1",
       "date": "2026-12-13",
-      "start_utc": null,
+      "start_utc": "2026-12-13T13:30:00+00:00",
       "xg_total": 2.9,
       "markets": {
         "1": {
@@ -311,22 +348,25 @@
         },
         "3+": {
           "fairxg_probability_pct": 55,
-          "fair_odds": 1.818,
-          "bookmaker_odds": null
+          "fair_odds": 1.81,
+          "bookmaker_odds": null,
+          "fair_odds_source": "fairxg_direct_total_goals"
         },
         "GG": {
           "fairxg_probability_pct": 58,
           "fair_odds": 1.71,
           "bookmaker_odds": null
         }
-      }
+      },
+      "kickoff_source": "SportsEvent.startDate",
+      "start_sarajevo": "2026-12-13T14:30:00+01:00"
     },
     {
       "source_fixture": "/sport/football/match/az-alkmaar-vs-nijmegen",
       "fixture_label_raw": "AA AZ Alkmaar NI Nijmegen",
       "league": "ned.1",
       "date": "2026-12-13",
-      "start_utc": null,
+      "start_utc": "2026-12-13T15:45:00+00:00",
       "xg_total": 3.1,
       "markets": {
         "1": {
@@ -356,22 +396,25 @@
         },
         "3+": {
           "fairxg_probability_pct": 61,
-          "fair_odds": 1.639,
-          "bookmaker_odds": null
+          "fair_odds": 1.64,
+          "bookmaker_odds": null,
+          "fair_odds_source": "fairxg_direct_total_goals"
         },
         "GG": {
           "fairxg_probability_pct": 61,
           "fair_odds": 1.64,
           "bookmaker_odds": null
         }
-      }
+      },
+      "kickoff_source": "SportsEvent.startDate",
+      "start_sarajevo": "2026-12-13T16:45:00+01:00"
     },
     {
       "source_fixture": "/sport/football/match/ajax-vs-cambuur",
       "fixture_label_raw": "AJ Ajax CA Cambuur",
       "league": "ned.1",
       "date": "2026-12-13",
-      "start_utc": null,
+      "start_utc": "2026-12-13T19:00:00+00:00",
       "xg_total": 3.7,
       "markets": {
         "1": {
@@ -401,22 +444,25 @@
         },
         "3+": {
           "fairxg_probability_pct": 71,
-          "fair_odds": 1.408,
-          "bookmaker_odds": null
+          "fair_odds": 1.4,
+          "bookmaker_odds": null,
+          "fair_odds_source": "fairxg_direct_total_goals"
         },
         "GG": {
           "fairxg_probability_pct": 60,
           "fair_odds": 1.68,
           "bookmaker_odds": null
         }
-      }
+      },
+      "kickoff_source": "SportsEvent.startDate",
+      "start_sarajevo": "2026-12-13T20:00:00+01:00"
     },
     {
       "source_fixture": "/sport/football/match/korona-kielce-vs-jagiellonia",
       "fixture_label_raw": "KK Korona Kielce JA Jagiellonia",
       "league": "pol.1",
       "date": "2026-12-13",
-      "start_utc": null,
+      "start_utc": "2026-12-13T11:15:00+00:00",
       "xg_total": 2.5,
       "markets": {
         "1": {
@@ -446,22 +492,25 @@
         },
         "3+": {
           "fairxg_probability_pct": 46,
-          "fair_odds": 2.174,
-          "bookmaker_odds": null
+          "fair_odds": 2.18,
+          "bookmaker_odds": null,
+          "fair_odds_source": "fairxg_direct_total_goals"
         },
         "GG": {
           "fairxg_probability_pct": 51,
           "fair_odds": 1.96,
           "bookmaker_odds": null
         }
-      }
+      },
+      "kickoff_source": "SportsEvent.startDate",
+      "start_sarajevo": "2026-12-13T12:15:00+01:00"
     },
     {
       "source_fixture": "/sport/football/match/cracovia-vs-lech-poznan",
       "fixture_label_raw": "CR Cracovia LP Lech Poznan",
       "league": "pol.1",
       "date": "2026-12-13",
-      "start_utc": null,
+      "start_utc": "2026-12-13T13:45:00+00:00",
       "xg_total": 3.0,
       "markets": {
         "1": {
@@ -491,22 +540,25 @@
         },
         "3+": {
           "fairxg_probability_pct": 59,
-          "fair_odds": 1.695,
-          "bookmaker_odds": null
+          "fair_odds": 1.71,
+          "bookmaker_odds": null,
+          "fair_odds_source": "fairxg_direct_total_goals"
         },
         "GG": {
           "fairxg_probability_pct": 60,
           "fair_odds": 1.68,
           "bookmaker_odds": null
         }
-      }
+      },
+      "kickoff_source": "SportsEvent.startDate",
+      "start_sarajevo": "2026-12-13T14:45:00+01:00"
     },
     {
       "source_fixture": "/sport/football/match/gks-katowice-vs-wisla",
       "fixture_label_raw": "GK GKS Katowice WI Wisla",
       "league": "pol.1",
       "date": "2026-12-13",
-      "start_utc": null,
+      "start_utc": "2026-12-13T16:30:00+00:00",
       "xg_total": 2.8,
       "markets": {
         "1": {
@@ -536,22 +588,25 @@
         },
         "3+": {
           "fairxg_probability_pct": 54,
-          "fair_odds": 1.852,
-          "bookmaker_odds": null
+          "fair_odds": 1.87,
+          "bookmaker_odds": null,
+          "fair_odds_source": "fairxg_direct_total_goals"
         },
         "GG": {
           "fairxg_probability_pct": 54,
           "fair_odds": 1.87,
           "bookmaker_odds": null
         }
-      }
+      },
+      "kickoff_source": "SportsEvent.startDate",
+      "start_sarajevo": "2026-12-13T17:30:00+01:00"
     },
     {
       "source_fixture": "/sport/football/match/lazio-vs-roma",
       "fixture_label_raw": "LA Lazio RO Roma",
       "league": "ita.1",
       "date": "2026-12-13",
-      "start_utc": null,
+      "start_utc": "2026-12-13T11:30:00+00:00",
       "xg_total": 2.9,
       "markets": {
         "1": {
@@ -581,22 +636,25 @@
         },
         "3+": {
           "fairxg_probability_pct": 55,
-          "fair_odds": 1.818,
-          "bookmaker_odds": null
+          "fair_odds": 1.83,
+          "bookmaker_odds": null,
+          "fair_odds_source": "fairxg_direct_total_goals"
         },
         "GG": {
           "fairxg_probability_pct": 58,
           "fair_odds": 1.72,
           "bookmaker_odds": null
         }
-      }
+      },
+      "kickoff_source": "SportsEvent.startDate",
+      "start_sarajevo": "2026-12-13T12:30:00+01:00"
     },
     {
       "source_fixture": "/sport/football/match/inter-vs-torino",
       "fixture_label_raw": "IN Inter TO Torino",
       "league": "ita.1",
       "date": "2026-12-13",
-      "start_utc": null,
+      "start_utc": "2026-12-13T14:00:00+00:00",
       "xg_total": 3.5,
       "markets": {
         "1": {
@@ -626,22 +684,25 @@
         },
         "3+": {
           "fairxg_probability_pct": 67,
-          "fair_odds": 1.493,
-          "bookmaker_odds": null
+          "fair_odds": 1.48,
+          "bookmaker_odds": null,
+          "fair_odds_source": "fairxg_direct_total_goals"
         },
         "GG": {
           "fairxg_probability_pct": 54,
           "fair_odds": 1.85,
           "bookmaker_odds": null
         }
-      }
+      },
+      "kickoff_source": "SportsEvent.startDate",
+      "start_sarajevo": "2026-12-13T15:00:00+01:00"
     },
     {
       "source_fixture": "/sport/football/match/parma-vs-fiorentina",
       "fixture_label_raw": "PA Parma FI Fiorentina",
       "league": "ita.1",
       "date": "2026-12-13",
-      "start_utc": null,
+      "start_utc": "2026-12-13T17:00:00+00:00",
       "xg_total": 2.7,
       "markets": {
         "1": {
@@ -671,22 +732,25 @@
         },
         "3+": {
           "fairxg_probability_pct": 50,
-          "fair_odds": 2.0,
-          "bookmaker_odds": null
+          "fair_odds": 1.99,
+          "bookmaker_odds": null,
+          "fair_odds_source": "fairxg_direct_total_goals"
         },
         "GG": {
           "fairxg_probability_pct": 55,
           "fair_odds": 1.83,
           "bookmaker_odds": null
         }
-      }
+      },
+      "kickoff_source": "SportsEvent.startDate",
+      "start_sarajevo": "2026-12-13T18:00:00+01:00"
     },
     {
       "source_fixture": "/sport/football/match/napoli-vs-milan",
       "fixture_label_raw": "NA Napoli MI Milan",
       "league": "ita.1",
       "date": "2026-12-13",
-      "start_utc": null,
+      "start_utc": "2026-12-13T19:45:00+00:00",
       "xg_total": 2.6,
       "markets": {
         "1": {
@@ -716,22 +780,25 @@
         },
         "3+": {
           "fairxg_probability_pct": 49,
-          "fair_odds": 2.041,
-          "bookmaker_odds": null
+          "fair_odds": 2.04,
+          "bookmaker_odds": null,
+          "fair_odds_source": "fairxg_direct_total_goals"
         },
         "GG": {
           "fairxg_probability_pct": 53,
           "fair_odds": 1.88,
           "bookmaker_odds": null
         }
-      }
+      },
+      "kickoff_source": "SportsEvent.startDate",
+      "start_sarajevo": "2026-12-13T20:45:00+01:00"
     },
     {
       "source_fixture": "/sport/football/match/anderlecht-vs-charleroi",
       "fixture_label_raw": "AN Anderlecht CH Charleroi",
       "league": "bel.1",
       "date": "2026-12-13",
-      "start_utc": null,
+      "start_utc": "2026-12-13T12:30:00+00:00",
       "xg_total": 2.8,
       "markets": {
         "1": {
@@ -761,22 +828,25 @@
         },
         "3+": {
           "fairxg_probability_pct": 53,
-          "fair_odds": 1.887,
-          "bookmaker_odds": null
+          "fair_odds": 1.87,
+          "bookmaker_odds": null,
+          "fair_odds_source": "fairxg_direct_total_goals"
         },
         "GG": {
           "fairxg_probability_pct": 58,
           "fair_odds": 1.74,
           "bookmaker_odds": null
         }
-      }
+      },
+      "kickoff_source": "SportsEvent.startDate",
+      "start_sarajevo": "2026-12-13T13:30:00+01:00"
     },
     {
       "source_fixture": "/sport/football/match/club-brugge-vs-westerlo",
       "fixture_label_raw": "CB Club Brugge WE Westerlo",
       "league": "bel.1",
       "date": "2026-12-13",
-      "start_utc": null,
+      "start_utc": "2026-12-13T15:00:00+00:00",
       "xg_total": 4.1,
       "markets": {
         "1": {
@@ -806,22 +876,25 @@
         },
         "3+": {
           "fairxg_probability_pct": 78,
-          "fair_odds": 1.282,
-          "bookmaker_odds": null
+          "fair_odds": 1.29,
+          "bookmaker_odds": null,
+          "fair_odds_source": "fairxg_direct_total_goals"
         },
         "GG": {
           "fairxg_probability_pct": 60,
           "fair_odds": 1.67,
           "bookmaker_odds": null
         }
-      }
+      },
+      "kickoff_source": "SportsEvent.startDate",
+      "start_sarajevo": "2026-12-13T16:00:00+01:00"
     },
     {
       "source_fixture": "/sport/football/match/mechelen-vs-st-gilloise",
       "fixture_label_raw": "ME Mechelen SG St. Gilloise",
       "league": "bel.1",
       "date": "2026-12-13",
-      "start_utc": null,
+      "start_utc": "2026-12-13T17:30:00+00:00",
       "xg_total": 3.0,
       "markets": {
         "1": {
@@ -851,22 +924,25 @@
         },
         "3+": {
           "fairxg_probability_pct": 58,
-          "fair_odds": 1.724,
-          "bookmaker_odds": null
+          "fair_odds": 1.73,
+          "bookmaker_odds": null,
+          "fair_odds_source": "fairxg_direct_total_goals"
         },
         "GG": {
           "fairxg_probability_pct": 49,
           "fair_odds": 2.03,
           "bookmaker_odds": null
         }
-      }
+      },
+      "kickoff_source": "SportsEvent.startDate",
+      "start_sarajevo": "2026-12-13T18:30:00+01:00"
     },
     {
       "source_fixture": "/sport/football/match/gent-vs-st-truiden",
       "fixture_label_raw": "GE Gent ST St Truiden",
       "league": "bel.1",
       "date": "2026-12-13",
-      "start_utc": null,
+      "start_utc": "2026-12-13T18:15:00+00:00",
       "xg_total": 2.9,
       "markets": {
         "1": {
@@ -896,22 +972,25 @@
         },
         "3+": {
           "fairxg_probability_pct": 55,
-          "fair_odds": 1.818,
-          "bookmaker_odds": null
+          "fair_odds": 1.82,
+          "bookmaker_odds": null,
+          "fair_odds_source": "fairxg_direct_total_goals"
         },
         "GG": {
           "fairxg_probability_pct": 59,
           "fair_odds": 1.7,
           "bookmaker_odds": null
         }
-      }
+      },
+      "kickoff_source": "SportsEvent.startDate",
+      "start_sarajevo": "2026-12-13T19:15:00+01:00"
     },
     {
       "source_fixture": "/sport/football/match/bochum-vs-heidenheim",
       "fixture_label_raw": "BO Bochum HE Heidenheim 2.",
       "league": "ger.1",
       "date": "2026-12-13",
-      "start_utc": null,
+      "start_utc": "2026-12-13T12:30:00+00:00",
       "xg_total": 2.9,
       "markets": {
         "1": {
@@ -941,22 +1020,25 @@
         },
         "3+": {
           "fairxg_probability_pct": 56,
-          "fair_odds": 1.786,
-          "bookmaker_odds": null
+          "fair_odds": 1.78,
+          "bookmaker_odds": null,
+          "fair_odds_source": "fairxg_direct_total_goals"
         },
         "GG": {
           "fairxg_probability_pct": 59,
           "fair_odds": 1.69,
           "bookmaker_odds": null
         }
-      }
+      },
+      "kickoff_source": "SportsEvent.startDate",
+      "start_sarajevo": "2026-12-13T13:30:00+01:00"
     },
     {
       "source_fixture": "/sport/football/match/greuther-furth-vs-wolfsburg",
       "fixture_label_raw": "GF Greuther Furth WO Wolfsburg 2.",
       "league": "ger.1",
       "date": "2026-12-13",
-      "start_utc": null,
+      "start_utc": "2026-12-13T12:30:00+00:00",
       "xg_total": 3.1,
       "markets": {
         "1": {
@@ -986,22 +1068,25 @@
         },
         "3+": {
           "fairxg_probability_pct": 61,
-          "fair_odds": 1.639,
-          "bookmaker_odds": null
+          "fair_odds": 1.65,
+          "bookmaker_odds": null,
+          "fair_odds_source": "fairxg_direct_total_goals"
         },
         "GG": {
           "fairxg_probability_pct": 62,
           "fair_odds": 1.63,
           "bookmaker_odds": null
         }
-      }
+      },
+      "kickoff_source": "SportsEvent.startDate",
+      "start_sarajevo": "2026-12-13T13:30:00+01:00"
     },
     {
       "source_fixture": "/sport/football/match/osnabruck-vs-st-pauli",
       "fixture_label_raw": "OS Osnabruck SP St Pauli 2.",
       "league": "ger.1",
       "date": "2026-12-13",
-      "start_utc": null,
+      "start_utc": "2026-12-13T12:30:00+00:00",
       "xg_total": 2.7,
       "markets": {
         "1": {
@@ -1032,21 +1117,24 @@
         "3+": {
           "fairxg_probability_pct": 50,
           "fair_odds": 2.0,
-          "bookmaker_odds": null
+          "bookmaker_odds": null,
+          "fair_odds_source": "fairxg_direct_total_goals"
         },
         "GG": {
           "fairxg_probability_pct": 54,
           "fair_odds": 1.85,
           "bookmaker_odds": null
         }
-      }
+      },
+      "kickoff_source": "SportsEvent.startDate",
+      "start_sarajevo": "2026-12-13T13:30:00+01:00"
     },
     {
       "source_fixture": "/sport/football/match/ath-madrid-vs-valencia",
       "fixture_label_raw": "AM Ath Madrid Valencia",
       "league": "esp.1",
       "date": "2026-12-13",
-      "start_utc": null,
+      "start_utc": "2026-12-13T13:00:00+00:00",
       "xg_total": 3.0,
       "markets": {
         "1": {
@@ -1076,22 +1164,25 @@
         },
         "3+": {
           "fairxg_probability_pct": 58,
-          "fair_odds": 1.724,
-          "bookmaker_odds": null
+          "fair_odds": 1.72,
+          "bookmaker_odds": null,
+          "fair_odds_source": "fairxg_direct_total_goals"
         },
         "GG": {
           "fairxg_probability_pct": 50,
           "fair_odds": 1.98,
           "bookmaker_odds": null
         }
-      }
+      },
+      "kickoff_source": "SportsEvent.startDate",
+      "start_sarajevo": "2026-12-13T14:00:00+01:00"
     },
     {
       "source_fixture": "/sport/football/match/la-coruna-vs-ath-bilbao",
       "fixture_label_raw": "LC La Coruna AB Ath Bilbao",
       "league": "esp.1",
       "date": "2026-12-13",
-      "start_utc": null,
+      "start_utc": "2026-12-13T15:15:00+00:00",
       "xg_total": 2.6,
       "markets": {
         "1": {
@@ -1121,22 +1212,25 @@
         },
         "3+": {
           "fairxg_probability_pct": 49,
-          "fair_odds": 2.041,
-          "bookmaker_odds": null
+          "fair_odds": 2.05,
+          "bookmaker_odds": null,
+          "fair_odds_source": "fairxg_direct_total_goals"
         },
         "GG": {
           "fairxg_probability_pct": 53,
           "fair_odds": 1.87,
           "bookmaker_odds": null
         }
-      }
+      },
+      "kickoff_source": "SportsEvent.startDate",
+      "start_sarajevo": "2026-12-13T16:15:00+01:00"
     },
     {
       "source_fixture": "/sport/football/match/sociedad-vs-getafe",
       "fixture_label_raw": "SO Sociedad GE Getafe",
       "league": "esp.1",
       "date": "2026-12-13",
-      "start_utc": null,
+      "start_utc": "2026-12-13T17:30:00+00:00",
       "xg_total": 2.6,
       "markets": {
         "1": {
@@ -1166,22 +1260,25 @@
         },
         "3+": {
           "fairxg_probability_pct": 49,
-          "fair_odds": 2.041,
-          "bookmaker_odds": null
+          "fair_odds": 2.06,
+          "bookmaker_odds": null,
+          "fair_odds_source": "fairxg_direct_total_goals"
         },
         "GG": {
           "fairxg_probability_pct": 51,
           "fair_odds": 1.96,
           "bookmaker_odds": null
         }
-      }
+      },
+      "kickoff_source": "SportsEvent.startDate",
+      "start_sarajevo": "2026-12-13T18:30:00+01:00"
     },
     {
       "source_fixture": "/sport/football/match/real-madrid-vs-osasuna",
       "fixture_label_raw": "Real Madrid OS Osasuna",
       "league": "esp.1",
       "date": "2026-12-13",
-      "start_utc": null,
+      "start_utc": "2026-12-13T20:00:00+00:00",
       "xg_total": 3.3,
       "markets": {
         "1": {
@@ -1211,22 +1308,25 @@
         },
         "3+": {
           "fairxg_probability_pct": 65,
-          "fair_odds": 1.538,
-          "bookmaker_odds": null
+          "fair_odds": 1.54,
+          "bookmaker_odds": null,
+          "fair_odds_source": "fairxg_direct_total_goals"
         },
         "GG": {
           "fairxg_probability_pct": 51,
           "fair_odds": 1.96,
           "bookmaker_odds": null
         }
-      }
+      },
+      "kickoff_source": "SportsEvent.startDate",
+      "start_sarajevo": "2026-12-13T21:00:00+01:00"
     },
     {
       "source_fixture": "/sport/football/match/grazer-ak-vs-sturm-graz",
       "fixture_label_raw": "GA Grazer AK SG Sturm Graz Austrian",
       "league": "ger.1",
       "date": "2026-12-13",
-      "start_utc": null,
+      "start_utc": "2026-12-13T13:30:00+00:00",
       "xg_total": 2.9,
       "markets": {
         "1": {
@@ -1256,22 +1356,25 @@
         },
         "3+": {
           "fairxg_probability_pct": 56,
-          "fair_odds": 1.786,
-          "bookmaker_odds": null
+          "fair_odds": 1.79,
+          "bookmaker_odds": null,
+          "fair_odds_source": "fairxg_direct_total_goals"
         },
         "GG": {
           "fairxg_probability_pct": 56,
           "fair_odds": 1.79,
           "bookmaker_odds": null
         }
-      }
+      },
+      "kickoff_source": "SportsEvent.startDate",
+      "start_sarajevo": "2026-12-13T14:30:00+01:00"
     },
     {
       "source_fixture": "/sport/football/match/salzburg-vs-wolfsberger-ac",
       "fixture_label_raw": "SA Salzburg WA Wolfsberger AC Austrian",
       "league": "ger.1",
       "date": "2026-12-13",
-      "start_utc": null,
+      "start_utc": "2026-12-13T13:30:00+00:00",
       "xg_total": 4.5,
       "markets": {
         "1": {
@@ -1302,21 +1405,24 @@
         "3+": {
           "fairxg_probability_pct": 82,
           "fair_odds": 1.22,
-          "bookmaker_odds": null
+          "bookmaker_odds": null,
+          "fair_odds_source": "fairxg_direct_total_goals"
         },
         "GG": {
           "fairxg_probability_pct": 45,
           "fair_odds": 2.21,
           "bookmaker_odds": null
         }
-      }
+      },
+      "kickoff_source": "SportsEvent.startDate",
+      "start_sarajevo": "2026-12-13T14:30:00+01:00"
     },
     {
       "source_fixture": "/sport/football/match/lask-vs-austria-vienna",
       "fixture_label_raw": "LA LASK AV Austria Vienna Austrian",
       "league": "ger.1",
       "date": "2026-12-13",
-      "start_utc": null,
+      "start_utc": "2026-12-13T16:00:00+00:00",
       "xg_total": 3.5,
       "markets": {
         "1": {
@@ -1346,22 +1452,25 @@
         },
         "3+": {
           "fairxg_probability_pct": 68,
-          "fair_odds": 1.471,
-          "bookmaker_odds": null
+          "fair_odds": 1.47,
+          "bookmaker_odds": null,
+          "fair_odds_source": "fairxg_direct_total_goals"
         },
         "GG": {
           "fairxg_probability_pct": 52,
           "fair_odds": 1.92,
           "bookmaker_odds": null
         }
-      }
+      },
+      "kickoff_source": "SportsEvent.startDate",
+      "start_sarajevo": "2026-12-13T17:00:00+01:00"
     },
     {
       "source_fixture": "/sport/football/match/arsenal-vs-bournemouth",
       "fixture_label_raw": "AR Arsenal BO Bournemouth",
       "league": "eng.1",
       "date": "2026-12-13",
-      "start_utc": null,
+      "start_utc": "2026-12-13T14:00:00+00:00",
       "xg_total": 2.5,
       "markets": {
         "1": {
@@ -1391,22 +1500,25 @@
         },
         "3+": {
           "fairxg_probability_pct": 45,
-          "fair_odds": 2.222,
-          "bookmaker_odds": null
+          "fair_odds": 2.23,
+          "bookmaker_odds": null,
+          "fair_odds_source": "fairxg_direct_total_goals"
         },
         "GG": {
           "fairxg_probability_pct": 49,
           "fair_odds": 2.06,
           "bookmaker_odds": null
         }
-      }
+      },
+      "kickoff_source": "SportsEvent.startDate",
+      "start_sarajevo": "2026-12-13T15:00:00+01:00"
     },
     {
       "source_fixture": "/sport/football/match/brighton-vs-everton",
       "fixture_label_raw": "BR Brighton EV Everton",
       "league": "eng.1",
       "date": "2026-12-13",
-      "start_utc": null,
+      "start_utc": "2026-12-13T14:00:00+00:00",
       "xg_total": 2.7,
       "markets": {
         "1": {
@@ -1436,22 +1548,25 @@
         },
         "3+": {
           "fairxg_probability_pct": 52,
-          "fair_odds": 1.923,
-          "bookmaker_odds": null
+          "fair_odds": 1.94,
+          "bookmaker_odds": null,
+          "fair_odds_source": "fairxg_direct_total_goals"
         },
         "GG": {
           "fairxg_probability_pct": 50,
           "fair_odds": 2.01,
           "bookmaker_odds": null
         }
-      }
+      },
+      "kickoff_source": "SportsEvent.startDate",
+      "start_sarajevo": "2026-12-13T15:00:00+01:00"
     },
     {
       "source_fixture": "/sport/football/match/sunderland-vs-nott-m-forest",
       "fixture_label_raw": "SU Sunderland NF Nott'm Forest",
       "league": "eng.1",
       "date": "2026-12-13",
-      "start_utc": null,
+      "start_utc": "2026-12-13T14:00:00+00:00",
       "xg_total": 2.3,
       "markets": {
         "1": {
@@ -1481,22 +1596,25 @@
         },
         "3+": {
           "fairxg_probability_pct": 41,
-          "fair_odds": 2.439,
-          "bookmaker_odds": null
+          "fair_odds": 2.44,
+          "bookmaker_odds": null,
+          "fair_odds_source": "fairxg_direct_total_goals"
         },
         "GG": {
           "fairxg_probability_pct": 48,
           "fair_odds": 2.09,
           "bookmaker_odds": null
         }
-      }
+      },
+      "kickoff_source": "SportsEvent.startDate",
+      "start_sarajevo": "2026-12-13T15:00:00+01:00"
     },
     {
       "source_fixture": "/sport/football/match/coventry-vs-aston-villa",
       "fixture_label_raw": "CO Coventry AV Aston Villa",
       "league": "eng.1",
       "date": "2026-12-13",
-      "start_utc": null,
+      "start_utc": "2026-12-13T16:30:00+00:00",
       "xg_total": 2.9,
       "markets": {
         "1": {
@@ -1526,22 +1644,25 @@
         },
         "3+": {
           "fairxg_probability_pct": 55,
-          "fair_odds": 1.818,
-          "bookmaker_odds": null
+          "fair_odds": 1.81,
+          "bookmaker_odds": null,
+          "fair_odds_source": "fairxg_direct_total_goals"
         },
         "GG": {
           "fairxg_probability_pct": 59,
           "fair_odds": 1.7,
           "bookmaker_odds": null
         }
-      }
+      },
+      "kickoff_source": "SportsEvent.startDate",
+      "start_sarajevo": "2026-12-13T17:30:00+01:00"
     },
     {
       "source_fixture": "/sport/football/match/crystal-palace-vs-man-united",
       "fixture_label_raw": "CP Crystal Palace MU Man United",
       "league": "eng.1",
       "date": "2026-12-13",
-      "start_utc": null,
+      "start_utc": "2026-12-13T19:00:00+00:00",
       "xg_total": 3.1,
       "markets": {
         "1": {
@@ -1571,22 +1692,25 @@
         },
         "3+": {
           "fairxg_probability_pct": 61,
-          "fair_odds": 1.639,
-          "bookmaker_odds": null
+          "fair_odds": 1.65,
+          "bookmaker_odds": null,
+          "fair_odds_source": "fairxg_direct_total_goals"
         },
         "GG": {
           "fairxg_probability_pct": 63,
           "fair_odds": 1.6,
           "bookmaker_odds": null
         }
-      }
+      },
+      "kickoff_source": "SportsEvent.startDate",
+      "start_sarajevo": "2026-12-13T20:00:00+01:00"
     },
     {
       "source_fixture": "/sport/football/match/lorient-vs-lille",
       "fixture_label_raw": "LO Lorient LI Lille",
       "league": "fra.1",
       "date": "2026-12-13",
-      "start_utc": null,
+      "start_utc": "2026-12-13T14:00:00+00:00",
       "xg_total": 2.3,
       "markets": {
         "1": {
@@ -1616,22 +1740,25 @@
         },
         "3+": {
           "fairxg_probability_pct": 42,
-          "fair_odds": 2.381,
-          "bookmaker_odds": null
+          "fair_odds": 2.4,
+          "bookmaker_odds": null,
+          "fair_odds_source": "fairxg_direct_total_goals"
         },
         "GG": {
           "fairxg_probability_pct": 48,
           "fair_odds": 2.07,
           "bookmaker_odds": null
         }
-      }
+      },
+      "kickoff_source": "SportsEvent.startDate",
+      "start_sarajevo": "2026-12-13T15:00:00+01:00"
     },
     {
       "source_fixture": "/sport/football/match/rennes-vs-monaco",
       "fixture_label_raw": "RE Rennes Monaco",
       "league": "fra.1",
       "date": "2026-12-13",
-      "start_utc": null,
+      "start_utc": "2026-12-13T16:15:00+00:00",
       "xg_total": 3.2,
       "markets": {
         "1": {
@@ -1661,22 +1788,25 @@
         },
         "3+": {
           "fairxg_probability_pct": 63,
-          "fair_odds": 1.587,
-          "bookmaker_odds": null
+          "fair_odds": 1.59,
+          "bookmaker_odds": null,
+          "fair_odds_source": "fairxg_direct_total_goals"
         },
         "GG": {
           "fairxg_probability_pct": 64,
           "fair_odds": 1.56,
           "bookmaker_odds": null
         }
-      }
+      },
+      "kickoff_source": "SportsEvent.startDate",
+      "start_sarajevo": "2026-12-13T17:15:00+01:00"
     },
     {
       "source_fixture": "/sport/football/match/lyon-vs-marseille",
       "fixture_label_raw": "LY Lyon MA Marseille",
       "league": "fra.1",
       "date": "2026-12-13",
-      "start_utc": null,
+      "start_utc": "2026-12-13T19:45:00+00:00",
       "xg_total": 3.1,
       "markets": {
         "1": {
@@ -1706,22 +1836,25 @@
         },
         "3+": {
           "fairxg_probability_pct": 60,
-          "fair_odds": 1.667,
-          "bookmaker_odds": null
+          "fair_odds": 1.68,
+          "bookmaker_odds": null,
+          "fair_odds_source": "fairxg_direct_total_goals"
         },
         "GG": {
           "fairxg_probability_pct": 62,
           "fair_odds": 1.62,
           "bookmaker_odds": null
         }
-      }
+      },
+      "kickoff_source": "SportsEvent.startDate",
+      "start_sarajevo": "2026-12-13T20:45:00+01:00"
     },
     {
       "source_fixture": "/sport/football/match/mainz-vs-freiburg",
       "fixture_label_raw": "MA Mainz FR Freiburg",
       "league": "ger.1",
       "date": "2026-12-13",
-      "start_utc": null,
+      "start_utc": "2026-12-13T14:30:00+00:00",
       "xg_total": 2.8,
       "markets": {
         "1": {
@@ -1751,22 +1884,25 @@
         },
         "3+": {
           "fairxg_probability_pct": 54,
-          "fair_odds": 1.852,
-          "bookmaker_odds": null
+          "fair_odds": 1.87,
+          "bookmaker_odds": null,
+          "fair_odds_source": "fairxg_direct_total_goals"
         },
         "GG": {
           "fairxg_probability_pct": 58,
           "fair_odds": 1.73,
           "bookmaker_odds": null
         }
-      }
+      },
+      "kickoff_source": "SportsEvent.startDate",
+      "start_sarajevo": "2026-12-13T15:30:00+01:00"
     },
     {
       "source_fixture": "/sport/football/match/hoffenheim-vs-bayern-munich",
       "fixture_label_raw": "HO Hoffenheim Bayern Munich",
       "league": "ger.1",
       "date": "2026-12-13",
-      "start_utc": null,
+      "start_utc": "2026-12-13T16:30:00+00:00",
       "xg_total": 3.5,
       "markets": {
         "1": {
@@ -1796,22 +1932,25 @@
         },
         "3+": {
           "fairxg_probability_pct": 68,
-          "fair_odds": 1.471,
-          "bookmaker_odds": null
+          "fair_odds": 1.47,
+          "bookmaker_odds": null,
+          "fair_odds_source": "fairxg_direct_total_goals"
         },
         "GG": {
           "fairxg_probability_pct": 65,
           "fair_odds": 1.54,
           "bookmaker_odds": null
         }
-      }
+      },
+      "kickoff_source": "SportsEvent.startDate",
+      "start_sarajevo": "2026-12-13T17:30:00+01:00"
     },
     {
       "source_fixture": "/sport/football/match/werder-bremen-vs-leverkusen",
       "fixture_label_raw": "WB Werder Bremen LE Leverkusen",
       "league": "ger.1",
       "date": "2026-12-13",
-      "start_utc": null,
+      "start_utc": "2026-12-13T18:30:00+00:00",
       "xg_total": 3.3,
       "markets": {
         "1": {
@@ -1841,22 +1980,25 @@
         },
         "3+": {
           "fairxg_probability_pct": 64,
-          "fair_odds": 1.562,
-          "bookmaker_odds": null
+          "fair_odds": 1.57,
+          "bookmaker_odds": null,
+          "fair_odds_source": "fairxg_direct_total_goals"
         },
         "GG": {
           "fairxg_probability_pct": 65,
           "fair_odds": 1.53,
           "bookmaker_odds": null
         }
-      }
+      },
+      "kickoff_source": "SportsEvent.startDate",
+      "start_sarajevo": "2026-12-13T19:30:00+01:00"
     },
     {
       "source_fixture": "/sport/football/match/casa-pia-vs-nacional",
       "fixture_label_raw": "CP Casa Pia NA Nacional",
       "league": "por.1",
       "date": "2026-12-13",
-      "start_utc": null,
+      "start_utc": "2026-12-13T15:30:00+00:00",
       "xg_total": 2.5,
       "markets": {
         "1": {
@@ -1886,22 +2028,25 @@
         },
         "3+": {
           "fairxg_probability_pct": 46,
-          "fair_odds": 2.174,
-          "bookmaker_odds": null
+          "fair_odds": 2.17,
+          "bookmaker_odds": null,
+          "fair_odds_source": "fairxg_direct_total_goals"
         },
         "GG": {
           "fairxg_probability_pct": 52,
           "fair_odds": 1.93,
           "bookmaker_odds": null
         }
-      }
+      },
+      "kickoff_source": "SportsEvent.startDate",
+      "start_sarajevo": "2026-12-13T16:30:00+01:00"
     },
     {
       "source_fixture": "/sport/football/match/moreirense-vs-famalicao",
       "fixture_label_raw": "MO Moreirense FA Famalicao",
       "league": "por.1",
       "date": "2026-12-13",
-      "start_utc": null,
+      "start_utc": "2026-12-13T15:30:00+00:00",
       "xg_total": 2.4,
       "markets": {
         "1": {
@@ -1931,22 +2076,25 @@
         },
         "3+": {
           "fairxg_probability_pct": 43,
-          "fair_odds": 2.326,
-          "bookmaker_odds": null
+          "fair_odds": 2.34,
+          "bookmaker_odds": null,
+          "fair_odds_source": "fairxg_direct_total_goals"
         },
         "GG": {
           "fairxg_probability_pct": 49,
           "fair_odds": 2.04,
           "bookmaker_odds": null
         }
-      }
+      },
+      "kickoff_source": "SportsEvent.startDate",
+      "start_sarajevo": "2026-12-13T16:30:00+01:00"
     },
     {
       "source_fixture": "/sport/football/match/guimaraes-vs-alverca",
       "fixture_label_raw": "GU Guimaraes AL Alverca",
       "league": "por.1",
       "date": "2026-12-13",
-      "start_utc": null,
+      "start_utc": "2026-12-13T18:00:00+00:00",
       "xg_total": 2.5,
       "markets": {
         "1": {
@@ -1976,22 +2124,25 @@
         },
         "3+": {
           "fairxg_probability_pct": 44,
-          "fair_odds": 2.273,
-          "bookmaker_odds": null
+          "fair_odds": 2.25,
+          "bookmaker_odds": null,
+          "fair_odds_source": "fairxg_direct_total_goals"
         },
         "GG": {
           "fairxg_probability_pct": 49,
           "fair_odds": 2.03,
           "bookmaker_odds": null
         }
-      }
+      },
+      "kickoff_source": "SportsEvent.startDate",
+      "start_sarajevo": "2026-12-13T19:00:00+01:00"
     },
     {
       "source_fixture": "/sport/football/match/vitoria-vs-alverca",
       "fixture_label_raw": "VI Vitoria AL Alverca",
       "league": "por.1",
       "date": "2026-12-13",
-      "start_utc": null,
+      "start_utc": "2026-12-13T18:00:00+00:00",
       "xg_total": 2.8,
       "markets": {
         "1": {
@@ -2021,22 +2172,25 @@
         },
         "3+": {
           "fairxg_probability_pct": 54,
-          "fair_odds": 1.852,
-          "bookmaker_odds": null
+          "fair_odds": 1.86,
+          "bookmaker_odds": null,
+          "fair_odds_source": "fairxg_direct_total_goals"
         },
         "GG": {
           "fairxg_probability_pct": 51,
           "fair_odds": 1.97,
           "bookmaker_odds": null
         }
-      }
+      },
+      "kickoff_source": "SportsEvent.startDate",
+      "start_sarajevo": "2026-12-13T19:00:00+01:00"
     },
     {
       "source_fixture": "/sport/football/match/porto-vs-estrela",
       "fixture_label_raw": "PO Porto ES Estrela",
       "league": "por.1",
       "date": "2026-12-13",
-      "start_utc": null,
+      "start_utc": "2026-12-13T20:30:00+00:00",
       "xg_total": 3.0,
       "markets": {
         "1": {
@@ -2066,19 +2220,22 @@
         },
         "3+": {
           "fairxg_probability_pct": 58,
-          "fair_odds": 1.724,
-          "bookmaker_odds": null
+          "fair_odds": 1.73,
+          "bookmaker_odds": null,
+          "fair_odds_source": "fairxg_direct_total_goals"
         },
         "GG": {
           "fairxg_probability_pct": 43,
           "fair_odds": 2.3,
           "bookmaker_odds": null
         }
-      }
+      },
+      "kickoff_source": "SportsEvent.startDate",
+      "start_sarajevo": "2026-12-13T21:30:00+01:00"
     }
   ],
   "limitations": [
-    "Raw team labels; kickoff and bookmaker prices missing",
+    "Raw team labels; bookmaker prices not collected; unresolved kickoffs remain null",
     "League coverage not independently verified"
   ]
 }
