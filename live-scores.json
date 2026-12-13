@@ -1,6 +1,6 @@
 {
   "date": "2026-12-13",
-  "updated_at_utc": "2026-12-13T16:12:56.216523+00:00",
+  "updated_at_utc": "2026-12-13T23:27:29.334310+00:00",
   "source": "espn-public-unofficial",
   "errors_count": 0,
   "matches": [
@@ -9,52 +9,60 @@
       "index": 0,
       "home": "Ajax",
       "away": "Cambuur",
-      "state": "scheduled",
+      "state": "final",
       "fixture_id": "espn:football:ned.1:401875520",
       "source": "espn-public-unofficial",
       "event_id": "401875520",
       "league": "ned.1",
       "minute": null,
-      "observed_at_utc": "2026-12-13T16:12:56.216523+00:00"
+      "observed_at_utc": "2026-12-13T23:27:29.334310+00:00",
+      "score": "2:1",
+      "result_status": "pogođen"
     },
     {
       "ticket": "B",
       "index": 1,
       "home": "Lyon",
       "away": "Marseille",
-      "state": "scheduled",
+      "state": "final",
       "fixture_id": "espn:football:fra.1:401876368",
       "source": "espn-public-unofficial",
       "event_id": "401876368",
       "league": "fra.1",
       "minute": null,
-      "observed_at_utc": "2026-12-13T16:12:56.216523+00:00"
+      "observed_at_utc": "2026-12-13T23:27:29.334310+00:00",
+      "score": "1:2",
+      "result_status": "pogođen"
     },
     {
       "ticket": "A",
       "index": 0,
       "home": "Crystal Palace",
       "away": "Manchester United",
-      "state": "scheduled",
+      "state": "final",
       "fixture_id": "espn:football:eng.1:401879207",
       "source": "espn-public-unofficial",
       "event_id": "401879207",
       "league": "eng.1",
       "minute": null,
-      "observed_at_utc": "2026-12-13T16:12:56.216523+00:00"
+      "observed_at_utc": "2026-12-13T23:27:29.334310+00:00",
+      "score": "2:1",
+      "result_status": "pogođen"
     },
     {
       "ticket": "A",
       "index": 1,
       "home": "Werder Bremen",
       "away": "Bayer Leverkusen",
-      "state": "scheduled",
+      "state": "final",
       "fixture_id": "espn:football:ger.1:401884702",
       "source": "espn-public-unofficial",
       "event_id": "401884702",
       "league": "ger.1",
       "minute": null,
-      "observed_at_utc": "2026-12-13T16:12:56.216523+00:00"
+      "observed_at_utc": "2026-12-13T23:27:29.334310+00:00",
+      "score": "0:3",
+      "result_status": "promašen"
     }
   ],
   "bank_unchanged": true
