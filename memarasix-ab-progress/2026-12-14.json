@@ -1,8 +1,8 @@
 {
   "date": "2026-12-14",
-  "updated_at_utc": "2026-12-14T14:48:25.350Z",
-  "phase": "analysis_complete",
-  "next_step": "Predaj valjana A/B odobrenja izdavaču i potvrdi javnu objavu, uloge i live identitete.",
+  "updated_at_utc": "2026-12-14T14:50:07.189Z",
+  "phase": "verify_public_site",
+  "next_step": "Potvrdi da javni GitHub Pages prikazuje GitHub objavu i sva četiri mapirana meča.",
   "league_coverage": {
     "eng.1": {
       "matches": 1,
@@ -1950,10 +1950,24 @@
   },
   "publication": {
     "A": {
-      "status": "pending"
+      "status": "confirmed_in_github_data",
+      "combined_odds": 2.0735,
+      "stake": 18.9,
+      "approval_commit": "58378e60fb4774261850dcb0946b07c8c75ebb01",
+      "live_fixture_ids": [
+        "espn:football:ita.1:401874783",
+        "espn:football:por.1:401885368"
+      ]
     },
     "B": {
-      "status": "pending"
+      "status": "confirmed_in_github_data",
+      "combined_odds": 2.64,
+      "stake": 7.27,
+      "approval_commit": "58378e60fb4774261850dcb0946b07c8c75ebb01",
+      "live_fixture_ids": [
+        "espn:football:ita.1:401875032",
+        "espn:football:tur.1:401888228"
+      ]
     }
   },
   "lease": {
