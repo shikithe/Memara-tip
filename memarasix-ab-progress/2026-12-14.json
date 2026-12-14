@@ -1,8 +1,8 @@
 {
   "date": "2026-12-14",
-  "updated_at_utc": "2026-12-14T14:50:07.189Z",
-  "phase": "verify_public_site",
-  "next_step": "Potvrdi da javni GitHub Pages prikazuje GitHub objavu i sva četiri mapirana meča.",
+  "updated_at_utc": "2026-12-14T14:50:43.236Z",
+  "phase": "published_and_verified",
+  "next_step": "Automatsko praćenje prema postojećem rasporedu rezultata i arhiviranja.",
   "league_coverage": {
     "eng.1": {
       "matches": 1,
@@ -1950,29 +1950,27 @@
   },
   "publication": {
     "A": {
-      "status": "confirmed_in_github_data",
+      "status": "public_verified",
       "combined_odds": 2.0735,
       "stake": 18.9,
       "approval_commit": "58378e60fb4774261850dcb0946b07c8c75ebb01",
       "live_fixture_ids": [
         "espn:football:ita.1:401874783",
         "espn:football:por.1:401885368"
-      ]
+      ],
+      "verified_at_utc": "2026-12-14T14:50:43.236Z"
     },
     "B": {
-      "status": "confirmed_in_github_data",
+      "status": "public_verified",
       "combined_odds": 2.64,
       "stake": 7.27,
       "approval_commit": "58378e60fb4774261850dcb0946b07c8c75ebb01",
       "live_fixture_ids": [
         "espn:football:ita.1:401875032",
         "espn:football:tur.1:401888228"
-      ]
+      ],
+      "verified_at_utc": "2026-12-14T14:50:43.236Z"
     }
-  },
-  "lease": {
-    "id": "manual-2026-12-14-1797259410751-h6qqumtc",
-    "expires_at_utc": "2026-12-14T15:18:25.350Z"
   },
   "ranking": {
     "considered": {
@@ -2019,5 +2017,15 @@
       "commit_sha": "3f86b6ac5027c01304ee813b6854a5fff337c91a",
       "content_sha": "c5a70609a7d9a1915b031f7b41dd7bc3ded9c93e"
     }
-  ]
+  ],
+  "public_verification": {
+    "url": "https://shikithe.github.io/Memara-tip/data.json",
+    "live_url": "https://shikithe.github.io/Memara-tip/live-scores.json",
+    "bank_before": 307.97,
+    "total_stake": 26.17,
+    "bank_after_stakes": 281.8,
+    "reserved_c": 4.62,
+    "live_fixtures_confirmed": 4,
+    "late_override_commit": "fc71bf6d0b88d30a5dbfb4ce350638ef18d473c9"
+  }
 }
