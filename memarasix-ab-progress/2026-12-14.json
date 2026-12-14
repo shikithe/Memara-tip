@@ -1,8 +1,8 @@
 {
   "date": "2026-12-14",
-  "updated_at_utc": "2026-12-14T14:43:30.751Z",
-  "phase": "research",
-  "next_step": "Osvježi javne kvote, izostanke i procjene svih sedam mečeva, zatim uporedi dvopare.",
+  "updated_at_utc": "2026-12-14T14:48:25.350Z",
+  "phase": "analysis_complete",
+  "next_step": "Predaj valjana A/B odobrenja izdavaču i potvrdi javnu objavu, uloge i live identitete.",
   "league_coverage": {
     "eng.1": {
       "matches": 1,
@@ -152,7 +152,7 @@
         "livescore:football:pol.1:1795418",
         "espn:football:tur.1:401888228"
       ],
-      "status": "research"
+      "status": "complete"
     }
   ],
   "fixtures": {
@@ -164,9 +164,252 @@
       "start_utc": "2026-12-14T20:00:00Z",
       "sources": [
         "https://tipsterarea.com/matches/date-14-12-2026",
-        "https://www.livescore.mobi/football/2026-12-14/?tz=1"
+        "https://www.livescore.mobi/football/2026-12-14/?tz=1",
+        "https://tipsterarea.com/match/hull-city-tottenham-premier-league-england-960093",
+        "https://www.fotmob.com/matches/tottenham-hotspur-vs-hull-city/2gmdmi",
+        "https://fairxg.com/sport/football/match/hull-vs-tottenham",
+        "https://www.sportsmole.co.uk/football/spurs/injury-news/team-news/hull-vs-spurs-injury-suspension-list-predicted-xis_611080.html"
       ],
-      "status": "pending"
+      "status": "complete",
+      "updated_at_utc": "2026-12-14T14:48:25.350Z",
+      "findings": {
+        "forms": {
+          "home": [
+            {
+              "date": "2026-12-05",
+              "opponent": "Bournemouth",
+              "competition": "Premier League",
+              "venue": "away",
+              "gf": 2,
+              "ga": 0,
+              "statusReason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            {
+              "date": "2026-12-02",
+              "opponent": "Nottm Forest",
+              "competition": "Premier League",
+              "venue": "home",
+              "gf": 1,
+              "ga": 1,
+              "statusReason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            {
+              "date": "2026-11-29",
+              "opponent": "Crystal Palace",
+              "competition": "Premier League",
+              "venue": "away",
+              "gf": 3,
+              "ga": 2,
+              "statusReason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            {
+              "date": "2026-11-22",
+              "opponent": "Brighton",
+              "competition": "Premier League",
+              "venue": "home",
+              "gf": 2,
+              "ga": 0,
+              "statusReason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            {
+              "date": "2026-11-07",
+              "opponent": "Arsenal",
+              "competition": "Premier League",
+              "venue": "away",
+              "gf": 0,
+              "ga": 1,
+              "statusReason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            }
+          ],
+          "away": [
+            {
+              "date": "2026-12-06",
+              "opponent": "Arsenal",
+              "competition": "Premier League",
+              "venue": "home",
+              "gf": 1,
+              "ga": 1,
+              "statusReason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            {
+              "date": "2026-12-03",
+              "opponent": "Fulham",
+              "competition": "Premier League",
+              "venue": "home",
+              "gf": 1,
+              "ga": 1,
+              "statusReason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            {
+              "date": "2026-11-29",
+              "opponent": "Sunderland",
+              "competition": "Premier League",
+              "venue": "away",
+              "gf": 2,
+              "ga": 0,
+              "statusReason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            {
+              "date": "2026-11-21",
+              "opponent": "Ipswich",
+              "competition": "Premier League",
+              "venue": "home",
+              "gf": 2,
+              "ga": 0,
+              "statusReason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            {
+              "date": "2026-11-07",
+              "opponent": "Leeds",
+              "competition": "Premier League",
+              "venue": "away",
+              "gf": 0,
+              "ga": 1,
+              "statusReason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            }
+          ]
+        },
+        "venue": {
+          "home": [
+            2,
+            5,
+            0,
+            10,
+            6
+          ],
+          "away": [
+            2,
+            2,
+            2,
+            5,
+            5
+          ]
+        },
+        "inputs": {
+          "xg_xga": [
+            1.1,
+            1.46,
+            1.32,
+            1.07
+          ],
+          "venue_gf": [
+            1.4285714285714286,
+            0.8333333333333334
+          ],
+          "venue_ga": [
+            0.8571428571428571,
+            0.8333333333333334
+          ],
+          "last5_gf": [
+            1.6,
+            1.2
+          ],
+          "last5_ga": [
+            0.8,
+            0.6
+          ]
+        },
+        "probability_model_xg": [
+          1.143392857142857,
+          1.1892857142857143
+        ],
+        "notes": "McBurnie se vraća, dok izostanci Sávia i Xavija Simonsa sužavaju kreativne opcije Tottenhama."
+      },
+      "markets": {
+        "1": {
+          "odd": "4.32",
+          "fairxg_pct": 28,
+          "independent_pct": 34.81,
+          "market_pct": 22.78,
+          "estimate_pct": 31.07
+        },
+        "2": {
+          "odd": "1.95",
+          "fairxg_pct": 45,
+          "independent_pct": 37.07,
+          "market_pct": 50.47,
+          "estimate_pct": 41.43
+        },
+        "X": {
+          "odd": "3.68",
+          "fairxg_pct": 27,
+          "independent_pct": 28.12,
+          "market_pct": 26.74,
+          "estimate_pct": 27.51
+        },
+        "GG": {
+          "odd": "1.78",
+          "fairxg_pct": 53,
+          "independent_pct": 47.39,
+          "market_pct": 52.28,
+          "estimate_pct": 50.47
+        },
+        "3+": {
+          "odd": "2.01",
+          "fairxg_pct": 49,
+          "independent_pct": 41.26,
+          "market_pct": 48.98,
+          "estimate_pct": 45.52
+        }
+      },
+      "candidates": [
+        "2",
+        "GG",
+        "3+"
+      ],
+      "pending_items": [
+        "Službene postave još nisu objavljene."
+      ]
     },
     "espn:football:ita.1:401875032": {
       "fixture_id": "espn:football:ita.1:401875032",
@@ -176,9 +419,253 @@
       "start_utc": "2026-12-14T17:30:00Z",
       "sources": [
         "https://tipsterarea.com/matches/date-14-12-2026",
-        "https://www.livescore.mobi/football/2026-12-14/?tz=1"
+        "https://www.livescore.mobi/football/2026-12-14/?tz=1",
+        "https://tipsterarea.com/match/atalanta-genoa-serie-a-italy-960095",
+        "https://www.fotmob.com/matches/atalanta-vs-genoa/2wqssb",
+        "https://fairxg.com/sport/football/match/atalanta-vs-genoa",
+        "https://www.atalanta.it/news/i-convocati-per-atalanta-genoa-serie-a-enilive-2026-27-md15",
+        "https://www.buoncalcioatutti.it/2026/12/14/atalanta-genoa-la-lista-convocati-per-la-trasferta-di-bergamo/"
       ],
-      "status": "pending"
+      "status": "complete",
+      "updated_at_utc": "2026-12-14T14:48:25.350Z",
+      "findings": {
+        "forms": {
+          "home": [
+            {
+              "date": "2026-12-10",
+              "opponent": "Riga FC",
+              "competition": "Conference League",
+              "venue": "away",
+              "gf": 6,
+              "ga": 1,
+              "statusReason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            {
+              "date": "2026-12-06",
+              "opponent": "Lazio",
+              "competition": "Serie A",
+              "venue": "away",
+              "gf": 2,
+              "ga": 2,
+              "statusReason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            {
+              "date": "2026-11-30",
+              "opponent": "Lecce",
+              "competition": "Serie A",
+              "venue": "away",
+              "gf": 2,
+              "ga": 1,
+              "statusReason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            {
+              "date": "2026-11-26",
+              "opponent": "Borac Banja Luka",
+              "competition": "Conference League",
+              "venue": "away",
+              "gf": 3,
+              "ga": 2,
+              "statusReason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            {
+              "date": "2026-11-22",
+              "opponent": "Inter",
+              "competition": "Serie A",
+              "venue": "home",
+              "gf": 4,
+              "ga": 4,
+              "statusReason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            }
+          ],
+          "away": [
+            {
+              "date": "2026-12-06",
+              "opponent": "Torino",
+              "competition": "Serie A",
+              "venue": "home",
+              "gf": 2,
+              "ga": 2,
+              "statusReason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            {
+              "date": "2026-12-01",
+              "opponent": "Inter",
+              "competition": "Coppa Italia",
+              "venue": "away",
+              "gf": 0,
+              "ga": 1,
+              "statusReason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            {
+              "date": "2026-11-28",
+              "opponent": "Inter",
+              "competition": "Serie A",
+              "venue": "away",
+              "gf": 0,
+              "ga": 4,
+              "statusReason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            {
+              "date": "2026-11-22",
+              "opponent": "Sassuolo",
+              "competition": "Serie A",
+              "venue": "away",
+              "gf": 2,
+              "ga": 0,
+              "statusReason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            {
+              "date": "2026-11-08",
+              "opponent": "Milan",
+              "competition": "Serie A",
+              "venue": "home",
+              "gf": 1,
+              "ga": 2,
+              "statusReason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            }
+          ]
+        },
+        "venue": {
+          "home": [
+            3,
+            2,
+            2,
+            15,
+            15
+          ],
+          "away": [
+            2,
+            0,
+            4,
+            5,
+            10
+          ]
+        },
+        "inputs": {
+          "xg_xga": [
+            1.71,
+            1.84,
+            1,
+            1.38
+          ],
+          "venue_gf": [
+            2.142857142857143,
+            0.8333333333333334
+          ],
+          "venue_ga": [
+            2.142857142857143,
+            1.6666666666666667
+          ],
+          "last5_gf": [
+            3.4,
+            1
+          ],
+          "last5_ga": [
+            2,
+            1.8
+          ]
+        },
+        "probability_model_xg": [
+          1.7844642857142856,
+          1.528214285714286
+        ],
+        "notes": "Østigård nedostaje Genoi, a Atalanta je bez Carnesecchija i Hiena. Otoa i Baldanzi ponovo konkurišu."
+      },
+      "markets": {
+        "1": {
+          "odd": "1.87",
+          "fairxg_pct": 54,
+          "independent_pct": 43.98,
+          "market_pct": 52.62,
+          "estimate_pct": 49.49
+        },
+        "2": {
+          "odd": "4.38",
+          "fairxg_pct": 22,
+          "independent_pct": 33.23,
+          "market_pct": 22.47,
+          "estimate_pct": 27.05
+        },
+        "X": {
+          "odd": "3.95",
+          "fairxg_pct": 24,
+          "independent_pct": 22.79,
+          "market_pct": 24.91,
+          "estimate_pct": 23.45
+        },
+        "GG": {
+          "odd": "1.62",
+          "fairxg_pct": 55,
+          "independent_pct": 65.16,
+          "market_pct": 57.48,
+          "estimate_pct": 59.57
+        },
+        "3+": {
+          "odd": "1.76",
+          "fairxg_pct": 55,
+          "independent_pct": 64.31,
+          "market_pct": 56,
+          "estimate_pct": 59.19
+        }
+      },
+      "candidates": [
+        "1",
+        "GG",
+        "3+"
+      ],
+      "pending_items": [
+        "Službene postave još nisu objavljene."
+      ]
     },
     "espn:football:ita.1:401874783": {
       "fixture_id": "espn:football:ita.1:401874783",
@@ -188,9 +675,253 @@
       "start_utc": "2026-12-14T19:45:00Z",
       "sources": [
         "https://tipsterarea.com/matches/date-14-12-2026",
-        "https://www.livescore.mobi/football/2026-12-14/?tz=1"
+        "https://www.livescore.mobi/football/2026-12-14/?tz=1",
+        "https://tipsterarea.com/match/juventus-monza-serie-a-italy-960096",
+        "https://www.fotmob.com/matches/monza-vs-juventus/27yw8c",
+        "https://fairxg.com/sport/football/match/juventus-vs-monza",
+        "https://www.juventus.com/en/news/articles/serie-a-juventus-monza-squad-list",
+        "https://www.acmonza.com/en/news/juventus-monza-the-squad-13122026/"
       ],
-      "status": "pending"
+      "status": "complete",
+      "updated_at_utc": "2026-12-14T14:48:25.350Z",
+      "findings": {
+        "forms": {
+          "home": [
+            {
+              "date": "2026-12-10",
+              "opponent": "Hapoel Beer Sheva",
+              "competition": "Europa League",
+              "venue": "away",
+              "gf": 5,
+              "ga": 1,
+              "statusReason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            {
+              "date": "2026-12-06",
+              "opponent": "Udinese",
+              "competition": "Serie A",
+              "venue": "home",
+              "gf": 4,
+              "ga": 0,
+              "statusReason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            {
+              "date": "2026-12-03",
+              "opponent": "Sassuolo",
+              "competition": "Coppa Italia",
+              "venue": "home",
+              "gf": 2,
+              "ga": 1,
+              "statusReason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            {
+              "date": "2026-11-29",
+              "opponent": "Como",
+              "competition": "Serie A",
+              "venue": "away",
+              "gf": 0,
+              "ga": 3,
+              "statusReason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            {
+              "date": "2026-11-26",
+              "opponent": "Omonia Nicosia",
+              "competition": "Europa League",
+              "venue": "home",
+              "gf": 4,
+              "ga": 1,
+              "statusReason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            }
+          ],
+          "away": [
+            {
+              "date": "2026-12-05",
+              "opponent": "Como",
+              "competition": "Serie A",
+              "venue": "home",
+              "gf": 2,
+              "ga": 0,
+              "statusReason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            {
+              "date": "2026-11-29",
+              "opponent": "Roma",
+              "competition": "Serie A",
+              "venue": "away",
+              "gf": 0,
+              "ga": 4,
+              "statusReason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            {
+              "date": "2026-11-23",
+              "opponent": "Fiorentina",
+              "competition": "Serie A",
+              "venue": "home",
+              "gf": 3,
+              "ga": 0,
+              "statusReason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            {
+              "date": "2026-11-08",
+              "opponent": "Atalanta",
+              "competition": "Serie A",
+              "venue": "home",
+              "gf": 0,
+              "ga": 1,
+              "statusReason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            {
+              "date": "2026-10-31",
+              "opponent": "Bologna",
+              "competition": "Serie A",
+              "venue": "away",
+              "gf": 1,
+              "ga": 2,
+              "statusReason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            }
+          ]
+        },
+        "venue": {
+          "home": [
+            5,
+            1,
+            1,
+            15,
+            4
+          ],
+          "away": [
+            0,
+            1,
+            6,
+            8,
+            20
+          ]
+        },
+        "inputs": {
+          "xg_xga": [
+            1.4,
+            0.77,
+            1.53,
+            1.58
+          ],
+          "venue_gf": [
+            2.142857142857143,
+            1.1428571428571428
+          ],
+          "venue_ga": [
+            0.5714285714285714,
+            2.857142857142857
+          ],
+          "last5_gf": [
+            3,
+            1.2
+          ],
+          "last5_ga": [
+            1.2,
+            1.4
+          ]
+        },
+        "probability_model_xg": [
+          1.7525,
+          1.0710714285714285
+        ],
+        "notes": "Yıldız je na klupskoj listi iako je ranije vođen kao upitan. Monzina krilna rotacija je uža bez Ngongea."
+      },
+      "markets": {
+        "1": {
+          "odd": "1.43",
+          "fairxg_pct": 66,
+          "independent_pct": 53.34,
+          "market_pct": 68.76,
+          "estimate_pct": 60.3
+        },
+        "2": {
+          "odd": "8.30",
+          "fairxg_pct": 14,
+          "independent_pct": 23.12,
+          "market_pct": 11.85,
+          "estimate_pct": 18.1
+        },
+        "X": {
+          "odd": "5.07",
+          "fairxg_pct": 20,
+          "independent_pct": 23.55,
+          "market_pct": 19.39,
+          "estimate_pct": 21.6
+        },
+        "GG": {
+          "odd": "1.90",
+          "fairxg_pct": 53,
+          "independent_pct": 54.34,
+          "market_pct": 48.92,
+          "estimate_pct": 53.6
+        },
+        "3+": {
+          "odd": "1.77",
+          "fairxg_pct": 59,
+          "independent_pct": 53.61,
+          "market_pct": 55.75,
+          "estimate_pct": 56.58
+        }
+      },
+      "candidates": [
+        "1",
+        "GG",
+        "3+"
+      ],
+      "pending_items": [
+        "Službene postave još nisu objavljene."
+      ]
     },
     "espn:football:esp.1:401882772": {
       "fixture_id": "espn:football:esp.1:401882772",
@@ -200,9 +931,253 @@
       "start_utc": "2026-12-14T20:00:00Z",
       "sources": [
         "https://tipsterarea.com/matches/date-14-12-2026",
-        "https://www.livescore.mobi/football/2026-12-14/?tz=1"
+        "https://www.livescore.mobi/football/2026-12-14/?tz=1",
+        "https://tipsterarea.com/match/espanyol-celta-vigo-primera-division-spain-960094",
+        "https://www.fotmob.com/matches/espanyol-vs-celta-vigo/2tjj9s",
+        "https://fairxg.com/sport/football/match/espanol-vs-celta",
+        "https://rccelta.es/equipo/actualidad/convocatoria-celta-espanyol/"
       ],
-      "status": "pending"
+      "status": "complete",
+      "updated_at_utc": "2026-12-14T14:48:25.350Z",
+      "findings": {
+        "forms": {
+          "home": [
+            {
+              "date": "2026-12-04",
+              "opponent": "Deportivo Alavés",
+              "competition": "LaLiga",
+              "venue": "away",
+              "gf": 2,
+              "ga": 2,
+              "statusReason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            {
+              "date": "2026-11-30",
+              "opponent": "Getafe",
+              "competition": "LaLiga",
+              "venue": "home",
+              "gf": 0,
+              "ga": 0,
+              "statusReason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            {
+              "date": "2026-11-20",
+              "opponent": "Athletic Club",
+              "competition": "LaLiga",
+              "venue": "away",
+              "gf": 1,
+              "ga": 0,
+              "statusReason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            {
+              "date": "2026-11-07",
+              "opponent": "Deportivo A Coruña",
+              "competition": "LaLiga",
+              "venue": "home",
+              "gf": 0,
+              "ga": 0,
+              "statusReason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            {
+              "date": "2026-10-30",
+              "opponent": "Villarreal",
+              "competition": "LaLiga",
+              "venue": "away",
+              "gf": 1,
+              "ga": 0,
+              "statusReason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            }
+          ],
+          "away": [
+            {
+              "date": "2026-12-10",
+              "opponent": "Marseille",
+              "competition": "Europa League",
+              "venue": "away",
+              "gf": 1,
+              "ga": 1,
+              "statusReason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            {
+              "date": "2026-12-05",
+              "opponent": "Barcelona",
+              "competition": "LaLiga",
+              "venue": "away",
+              "gf": 1,
+              "ga": 4,
+              "statusReason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            {
+              "date": "2026-12-02",
+              "opponent": "Arosa SC",
+              "competition": "Copa del Rey",
+              "venue": "away",
+              "gf": 0,
+              "ga": 1,
+              "statusReason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            {
+              "date": "2026-11-29",
+              "opponent": "Villarreal",
+              "competition": "LaLiga",
+              "venue": "home",
+              "gf": 1,
+              "ga": 2,
+              "statusReason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            {
+              "date": "2026-11-26",
+              "opponent": "Bournemouth",
+              "competition": "Europa League",
+              "venue": "home",
+              "gf": 1,
+              "ga": 2,
+              "statusReason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            }
+          ]
+        },
+        "venue": {
+          "home": [
+            1,
+            3,
+            3,
+            6,
+            7
+          ],
+          "away": [
+            0,
+            4,
+            3,
+            3,
+            10
+          ]
+        },
+        "inputs": {
+          "xg_xga": [
+            1.01,
+            1.32,
+            1.16,
+            1.46
+          ],
+          "venue_gf": [
+            0.8571428571428571,
+            0.42857142857142855
+          ],
+          "venue_ga": [
+            1,
+            1.4285714285714286
+          ],
+          "last5_gf": [
+            0.8,
+            0.8
+          ],
+          "last5_ga": [
+            0.4,
+            2
+          ]
+        },
+        "probability_model_xg": [
+          1.1976785714285711,
+          1.0171428571428571
+        ],
+        "notes": "El Hilali je suspendovan. Celta je bez Aspasa, a nakon gostovanja u Marseilleu ima kraći odmor."
+      },
+      "markets": {
+        "1": {
+          "odd": "2.68",
+          "fairxg_pct": 38,
+          "independent_pct": 40.09,
+          "market_pct": 36.8,
+          "estimate_pct": 38.94
+        },
+        "2": {
+          "odd": "2.96",
+          "fairxg_pct": 34,
+          "independent_pct": 31.05,
+          "market_pct": 33.32,
+          "estimate_pct": 32.67
+        },
+        "X": {
+          "odd": "3.30",
+          "fairxg_pct": 28,
+          "independent_pct": 28.86,
+          "market_pct": 29.88,
+          "estimate_pct": 28.39
+        },
+        "GG": {
+          "odd": "1.79",
+          "fairxg_pct": 51,
+          "independent_pct": 44.57,
+          "market_pct": 52.01,
+          "estimate_pct": 48.1
+        },
+        "3+": {
+          "odd": "2.17",
+          "fairxg_pct": 46,
+          "independent_pct": 38.13,
+          "market_pct": 45.48,
+          "estimate_pct": 42.46
+        }
+      },
+      "candidates": [
+        "1",
+        "2",
+        "GG",
+        "3+"
+      ],
+      "pending_items": [
+        "Službene postave još nisu objavljene."
+      ]
     },
     "espn:football:por.1:401885368": {
       "fixture_id": "espn:football:por.1:401885368",
@@ -212,9 +1187,254 @@
       "start_utc": "2026-12-14T20:15:00Z",
       "sources": [
         "https://tipsterarea.com/matches/date-14-12-2026",
-        "https://www.livescore.mobi/football/2026-12-14/?tz=1"
+        "https://www.livescore.mobi/football/2026-12-14/?tz=1",
+        "https://tipsterarea.com/match/benfica-sc-braga-primeira-liga-portugal-960098",
+        "https://www.fotmob.com/matches/benfica-vs-braga/3bikba",
+        "https://fairxg.com/sport/football/match/benfica-vs-sp-braga",
+        "https://media.slbenfica.pt/en-us/agora/noticias/2026/12/13/futebol-marco-silva-antevisao-benfica-sc-braga-14-jornada-liga-betclic",
+        "https://www.zerozero.pt/noticias/benfica-x-sc-braga-antevisao-ausencias-e-onzes-provaveis/1286151",
+        "https://www.oddalerts.com/livescores/benfica-vs-sporting-braga/4245-9279"
       ],
-      "status": "pending"
+      "status": "complete",
+      "updated_at_utc": "2026-12-14T14:48:25.350Z",
+      "findings": {
+        "forms": {
+          "home": [
+            {
+              "date": "2026-12-10",
+              "opponent": "OFI Crete",
+              "competition": "Europa League",
+              "venue": "home",
+              "gf": 6,
+              "ga": 1,
+              "statusReason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            {
+              "date": "2026-12-05",
+              "opponent": "Nacional",
+              "competition": "Liga Portugal",
+              "venue": "away",
+              "gf": 4,
+              "ga": 0,
+              "statusReason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            {
+              "date": "2026-11-30",
+              "opponent": "Famalicão",
+              "competition": "Liga Portugal",
+              "venue": "home",
+              "gf": 4,
+              "ga": 0,
+              "statusReason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            {
+              "date": "2026-11-26",
+              "opponent": "Viktoria Plzeň",
+              "competition": "Europa League",
+              "venue": "away",
+              "gf": 0,
+              "ga": 4,
+              "statusReason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            {
+              "date": "2026-11-22",
+              "opponent": "Torreense",
+              "competition": "Taca de Portugal",
+              "venue": "away",
+              "gf": 3,
+              "ga": 1,
+              "statusReason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            }
+          ],
+          "away": [
+            {
+              "date": "2026-12-10",
+              "opponent": "Brann",
+              "competition": "Conference League",
+              "venue": "away",
+              "gf": 0,
+              "ga": 1,
+              "statusReason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            {
+              "date": "2026-12-05",
+              "opponent": "Arouca",
+              "competition": "Liga Portugal",
+              "venue": "home",
+              "gf": 3,
+              "ga": 2,
+              "statusReason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            {
+              "date": "2026-11-30",
+              "opponent": "Casa Pia AC",
+              "competition": "Liga Portugal",
+              "venue": "away",
+              "gf": 1,
+              "ga": 1,
+              "statusReason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            {
+              "date": "2026-11-26",
+              "opponent": "KuPS",
+              "competition": "Conference League",
+              "venue": "home",
+              "gf": 4,
+              "ga": 0,
+              "statusReason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            {
+              "date": "2026-11-21",
+              "opponent": "Vitória de Guimarães",
+              "competition": "Taca de Portugal",
+              "venue": "away",
+              "gf": 2,
+              "ga": 0,
+              "statusReason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            }
+          ]
+        },
+        "venue": {
+          "home": [
+            5,
+            1,
+            0,
+            14,
+            4
+          ],
+          "away": [
+            2,
+            3,
+            2,
+            7,
+            7
+          ]
+        },
+        "inputs": {
+          "xg_xga": [
+            2.05,
+            0.89,
+            1.61,
+            0.84
+          ],
+          "venue_gf": [
+            2.3333333333333335,
+            1
+          ],
+          "venue_ga": [
+            0.6666666666666666,
+            1
+          ],
+          "last5_gf": [
+            3.4,
+            2
+          ],
+          "last5_ga": [
+            1.2,
+            0.8
+          ]
+        },
+        "probability_model_xg": [
+          1.5137499999999997,
+          1.2225000000000001
+        ],
+        "notes": "Benfica je bez Araúja i Durána, a Braga bez Gabri Martíneza. Učinak Pavlidisa je glavni napadački oslonac domaćih."
+      },
+      "markets": {
+        "1": {
+          "odd": "1.45",
+          "fairxg_pct": 65,
+          "independent_pct": 44,
+          "market_pct": 66.76,
+          "estimate_pct": 55.55
+        },
+        "2": {
+          "odd": "6.79",
+          "fairxg_pct": 14,
+          "independent_pct": 30.7,
+          "market_pct": 14.26,
+          "estimate_pct": 21.51
+        },
+        "X": {
+          "odd": "5.10",
+          "fairxg_pct": 21,
+          "independent_pct": 25.31,
+          "market_pct": 18.98,
+          "estimate_pct": 22.94
+        },
+        "GG": {
+          "odd": "1.63",
+          "fairxg_pct": 51,
+          "independent_pct": 55.02,
+          "market_pct": 56.76,
+          "estimate_pct": 52.81
+        },
+        "3+": {
+          "odd": "1.48",
+          "fairxg_pct": 57,
+          "independent_pct": 51.52,
+          "market_pct": 63.73,
+          "estimate_pct": 54.53
+        }
+      },
+      "candidates": [
+        "1",
+        "GG",
+        "3+"
+      ],
+      "pending_items": [
+        "Službene postave još nisu objavljene."
+      ]
     },
     "livescore:football:pol.1:1795418": {
       "fixture_id": "livescore:football:pol.1:1795418",
@@ -224,9 +1444,252 @@
       "start_utc": "2026-12-14T18:00:00Z",
       "sources": [
         "https://tipsterarea.com/matches/date-14-12-2026",
-        "https://www.livescore.mobi/football/2026-12-14/?tz=1"
+        "https://www.livescore.mobi/football/2026-12-14/?tz=1",
+        "https://tipsterarea.com/match/piast-gliwice-zaglebie-lubin-ekstraklasa-poland-960112",
+        "https://www.fotmob.com/en-GB/matches/zagebie-lubin-vs-piast-gliwice/24onol",
+        "https://fairxg.com/sport/football/match/piast-gliwice-vs-zaglebie",
+        "https://ekstraklasa.org/?setlang=pl"
       ],
-      "status": "pending"
+      "status": "complete",
+      "updated_at_utc": "2026-12-14T14:48:25.350Z",
+      "findings": {
+        "forms": {
+          "home": [
+            {
+              "date": "2026-12-06",
+              "opponent": "Jagiellonia Białystok",
+              "competition": "Ekstraklasa",
+              "venue": "home",
+              "gf": 0,
+              "ga": 1,
+              "statusReason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            {
+              "date": "2026-11-27",
+              "opponent": "Raków Częstochowa",
+              "competition": "Ekstraklasa",
+              "venue": "away",
+              "gf": 2,
+              "ga": 1,
+              "statusReason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            {
+              "date": "2026-11-20",
+              "opponent": "Korona Kielce",
+              "competition": "Ekstraklasa",
+              "venue": "home",
+              "gf": 2,
+              "ga": 0,
+              "statusReason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            {
+              "date": "2026-11-07",
+              "opponent": "Śląsk Wrocław",
+              "competition": "Ekstraklasa",
+              "venue": "away",
+              "gf": 0,
+              "ga": 0,
+              "statusReason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            {
+              "date": "2026-10-31",
+              "opponent": "Wisła Płock",
+              "competition": "Ekstraklasa",
+              "venue": "away",
+              "gf": 2,
+              "ga": 2,
+              "statusReason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            }
+          ],
+          "away": [
+            {
+              "date": "2026-12-04",
+              "opponent": "Wisła Kraków",
+              "competition": "Ekstraklasa",
+              "venue": "home",
+              "gf": 1,
+              "ga": 0,
+              "statusReason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            {
+              "date": "2026-11-28",
+              "opponent": "Widzew Łódź",
+              "competition": "Ekstraklasa",
+              "venue": "away",
+              "gf": 0,
+              "ga": 2,
+              "statusReason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            {
+              "date": "2026-11-21",
+              "opponent": "Górnik Zabrze",
+              "competition": "Ekstraklasa",
+              "venue": "home",
+              "gf": 2,
+              "ga": 0,
+              "statusReason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            {
+              "date": "2026-11-08",
+              "opponent": "Lech Poznań",
+              "competition": "Ekstraklasa",
+              "venue": "away",
+              "gf": 2,
+              "ga": 2,
+              "statusReason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            {
+              "date": "2026-11-02",
+              "opponent": "Korona Kielce",
+              "competition": "Ekstraklasa",
+              "venue": "home",
+              "gf": 1,
+              "ga": 0,
+              "statusReason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            }
+          ]
+        },
+        "venue": {
+          "home": [
+            5,
+            1,
+            3,
+            19,
+            13
+          ],
+          "away": [
+            1,
+            4,
+            3,
+            10,
+            15
+          ]
+        },
+        "inputs": {
+          "xg_xga": [
+            1.44,
+            1.94,
+            1.36,
+            1.54
+          ],
+          "venue_gf": [
+            2.111111111111111,
+            1.25
+          ],
+          "venue_ga": [
+            1.4444444444444444,
+            1.875
+          ],
+          "last5_gf": [
+            1.2,
+            1.2
+          ],
+          "last5_ga": [
+            0.8,
+            0.8
+          ]
+        },
+        "probability_model_xg": [
+          1.5164583333333335,
+          1.4595833333333332
+        ],
+        "notes": "Sypek je suspendovan. Više gostujućih defanzivnih opcija je upitno, pa nemam dovoljno razloga za korekciju domaćih golova."
+      },
+      "markets": {
+        "1": {
+          "odd": "2.04",
+          "fairxg_pct": 45,
+          "independent_pct": 39.05,
+          "market_pct": 45.43,
+          "estimate_pct": 42.57
+        },
+        "2": {
+          "odd": "3.30",
+          "fairxg_pct": 26,
+          "independent_pct": 36.54,
+          "market_pct": 28.09,
+          "estimate_pct": 30.89
+        },
+        "X": {
+          "odd": "3.50",
+          "fairxg_pct": 28,
+          "independent_pct": 24.4,
+          "market_pct": 26.48,
+          "estimate_pct": 26.54
+        },
+        "GG": {
+          "odd": "1.65",
+          "fairxg_pct": 48,
+          "independent_pct": 59.92,
+          "market_pct": 56.12,
+          "estimate_pct": 53.36
+        },
+        "3+": {
+          "odd": "1.78",
+          "fairxg_pct": 42,
+          "independent_pct": 57.14,
+          "market_pct": 52.28,
+          "estimate_pct": 48.81
+        }
+      },
+      "candidates": [
+        "1",
+        "GG",
+        "3+"
+      ],
+      "pending_items": [
+        "Službene postave još nisu objavljene."
+      ]
     },
     "espn:football:tur.1:401888228": {
       "fixture_id": "espn:football:tur.1:401888228",
@@ -236,9 +1699,253 @@
       "start_utc": "2026-12-14T17:00:00Z",
       "sources": [
         "https://tipsterarea.com/matches/date-14-12-2026",
-        "https://www.livescore.mobi/football/2026-12-14/?tz=1"
+        "https://www.livescore.mobi/football/2026-12-14/?tz=1",
+        "https://tipsterarea.com/match/gaziantep-fk-besiktas-super-lig-turkiye-960097",
+        "https://www.fotmob.com/matches/gaziantep-fk-vs-besiktas/1om7pw",
+        "https://fairxg.com/sport/football/match/gaziantep-vs-besiktas",
+        "https://beinsports.com.tr/haber/besiktasin-gaziantep-fk-maci-kamp-kadrosu-belli-oldu-3-eksik-birden",
+        "https://xg-edge.com/super-lig/gaziantep-fk-vs-besiktas-2026-12-14?kvote=1"
       ],
-      "status": "pending"
+      "status": "complete",
+      "updated_at_utc": "2026-12-14T14:48:25.350Z",
+      "findings": {
+        "forms": {
+          "home": [
+            {
+              "date": "2026-12-05",
+              "opponent": "Konyaspor",
+              "competition": "Süper Lig",
+              "venue": "away",
+              "gf": 0,
+              "ga": 2,
+              "statusReason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            {
+              "date": "2026-12-01",
+              "opponent": "Aliağa",
+              "competition": "Cup Qualification",
+              "venue": "home",
+              "gf": 6,
+              "ga": 0,
+              "statusReason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            {
+              "date": "2026-11-28",
+              "opponent": "Amed Sportif",
+              "competition": "Süper Lig",
+              "venue": "home",
+              "gf": 1,
+              "ga": 2,
+              "statusReason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            {
+              "date": "2026-11-21",
+              "opponent": "Gençlerbirliği",
+              "competition": "Süper Lig",
+              "venue": "away",
+              "gf": 0,
+              "ga": 1,
+              "statusReason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            {
+              "date": "2026-11-06",
+              "opponent": "Kasımpaşa",
+              "competition": "Süper Lig",
+              "venue": "home",
+              "gf": 0,
+              "ga": 2,
+              "statusReason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            }
+          ],
+          "away": [
+            {
+              "date": "2026-12-10",
+              "opponent": "Leverkusen",
+              "competition": "Europa League",
+              "venue": "away",
+              "gf": 0,
+              "ga": 4,
+              "statusReason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            {
+              "date": "2026-12-06",
+              "opponent": "Samsunspor",
+              "competition": "Süper Lig",
+              "venue": "home",
+              "gf": 6,
+              "ga": 2,
+              "statusReason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            {
+              "date": "2026-11-30",
+              "opponent": "Galatasaray",
+              "competition": "Süper Lig",
+              "venue": "home",
+              "gf": 1,
+              "ga": 1,
+              "statusReason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            {
+              "date": "2026-11-26",
+              "opponent": "Hapoel Beer Sheva",
+              "competition": "Europa League",
+              "venue": "home",
+              "gf": 2,
+              "ga": 1,
+              "statusReason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            {
+              "date": "2026-11-22",
+              "opponent": "Konyaspor",
+              "competition": "Süper Lig",
+              "venue": "away",
+              "gf": 4,
+              "ga": 2,
+              "statusReason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            }
+          ]
+        },
+        "venue": {
+          "home": [
+            0,
+            2,
+            5,
+            4,
+            13
+          ],
+          "away": [
+            2,
+            1,
+            3,
+            10,
+            11
+          ]
+        },
+        "inputs": {
+          "xg_xga": [
+            1.16,
+            1.56,
+            2.03,
+            0.9
+          ],
+          "venue_gf": [
+            0.5714285714285714,
+            1.6666666666666667
+          ],
+          "venue_ga": [
+            1.8571428571428572,
+            1.8333333333333333
+          ],
+          "last5_gf": [
+            1.4,
+            2.6
+          ],
+          "last5_ga": [
+            1.4,
+            2
+          ]
+        },
+        "probability_model_xg": [
+          1.1528571428571428,
+          1.6505357142857142
+        ],
+        "notes": "Trossard je suspendovan, Ndidi i Agbadou su izvan kadra. Vlahović i Murillo su putovali, uz otvorenu minutažu."
+      },
+      "markets": {
+        "1": {
+          "odd": "5.68",
+          "fairxg_pct": 18,
+          "independent_pct": 26.64,
+          "market_pct": 17.06,
+          "estimate_pct": 21.99
+        },
+        "2": {
+          "odd": "1.55",
+          "fairxg_pct": 60,
+          "independent_pct": 48.97,
+          "market_pct": 62.5,
+          "estimate_pct": 55.37
+        },
+        "X": {
+          "odd": "4.74",
+          "fairxg_pct": 21,
+          "independent_pct": 24.39,
+          "market_pct": 20.44,
+          "estimate_pct": 22.64
+        },
+        "GG": {
+          "odd": "1.57",
+          "fairxg_pct": 58,
+          "independent_pct": 55.29,
+          "market_pct": 59.01,
+          "estimate_pct": 56.78
+        },
+        "3+": {
+          "odd": "1.50",
+          "fairxg_pct": 62,
+          "independent_pct": 53.14,
+          "market_pct": 62.78,
+          "estimate_pct": 58.01
+        }
+      },
+      "candidates": [
+        "2",
+        "GG",
+        "3+"
+      ],
+      "pending_items": [
+        "Službene postave još nisu objavljene."
+      ]
     }
   },
   "publication": {
@@ -251,6 +1958,52 @@
   },
   "lease": {
     "id": "manual-2026-12-14-1797259410751-h6qqumtc",
-    "expires_at_utc": "2026-12-14T15:13:30.751Z"
-  }
+    "expires_at_utc": "2026-12-14T15:18:25.350Z"
+  },
+  "ranking": {
+    "considered": {
+      "B": 8,
+      "A_all": 92
+    },
+    "selected": {
+      "B": {
+        "legs": [
+          [
+            "ata",
+            "3+"
+          ],
+          [
+            "gaz",
+            "3+"
+          ]
+        ],
+        "odds": "2.6400",
+        "joint_pct": 34.34
+      },
+      "A": {
+        "legs": [
+          [
+            "juv",
+            "1"
+          ],
+          [
+            "ben",
+            "1"
+          ]
+        ],
+        "odds": "2.0735",
+        "joint_pct": 33.5
+      }
+    }
+  },
+  "raw": [
+    {
+      "commit_sha": "f62ab087419d857d537d17a94ecd3d09e8d433b0",
+      "content_sha": "4629ce48adea72a9e04a01bba7619bf442c88490"
+    },
+    {
+      "commit_sha": "3f86b6ac5027c01304ee813b6854a5fff337c91a",
+      "content_sha": "c5a70609a7d9a1915b031f7b41dd7bc3ded9c93e"
+    }
+  ]
 }
