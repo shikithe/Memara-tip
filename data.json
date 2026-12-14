@@ -1,17 +1,844 @@
 {
   "date": "2026-12-14",
-  "published": "Čeka se današnja ponuda",
-  "publication_type": "awaiting_daily_publication",
+  "published": "14.12.2026. u 15:48 (Europe/Sarajevo)",
+  "publication_type": "independent_ai_fairxg_direct_github_publisher",
   "bank_before": 307.97,
-  "daily_stake": 0,
-  "bank_after": 307.97,
-  "bank_after_stakes": 307.97,
+  "daily_stake": 26.17,
+  "bank_after": 281.8,
+  "bank_after_stakes": 281.8,
   "provisional": false,
-  "settled": true,
+  "settled": false,
   "odds_verified": false,
-  "tickets": [],
+  "tickets": [
+    {
+      "id": "B",
+      "combined_odds": 2.64,
+      "joint_probability_pct_if_independent": 34.34,
+      "analysis": "Poređenje svih sedam utakmica i 8 valjanih kombinacija za B. B ima prednost prema pravilima, a A koristi dvije druge utakmice. Zajednička procjena je proizvod radnih pojedinačnih vjerovatnoća pod pretpostavkom nezavisnosti utakmica.",
+      "matches": [
+        {
+          "fixture_id": "espn:football:ita.1:401875032",
+          "home": "Atalanta",
+          "away": "Genoa",
+          "match": "Atalanta - Genoa",
+          "league": "ita.1",
+          "start_utc": "2026-12-14T17:30:00Z",
+          "pick": "3+",
+          "odd": 1.76,
+          "odds_type": "bookmaker",
+          "bookmaker": "1xBet",
+          "source": "https://tipsterarea.com/match/atalanta-genoa-serie-a-italy-960095",
+          "quote_checked_at_utc": "2026-12-14T14:47:58.391Z",
+          "quote_snapshot": "*** Odds are pre-match odds and they are accurate at last update 14.12.2026 12:05. They may vary at this moment.",
+          "final_probability_pct": 59.19,
+          "fairxg_source": "https://fairxg.com/sport/football/match/atalanta-vs-genoa",
+          "fairxg_probability_pct": 55,
+          "independent_probability_pct": 64.31,
+          "analysis": "Za tržište više od 2,5 golova radna procjena iznosi 59.19%. FairXG gol-model daje 55%, nezavisni Poisson 64.31%, a tržište bez marže 56%. Raspadori, Carnesecchi i Hien su izvan Atalantinog spiska. Østigård i Colombo nedostaju Genoi. Otoa i Baldanzi ponovo konkurišu. Gubitak igrača u zadnjoj liniji oba tima podržava nešto višu procjenu golova.",
+          "research_sources": [
+            "https://tipsterarea.com/match/atalanta-genoa-serie-a-italy-960095",
+            "https://www.fotmob.com/matches/atalanta-vs-genoa/2wqssb",
+            "https://fairxg.com/sport/football/match/atalanta-vs-genoa",
+            "https://www.espn.com/soccer/match/_/gameId/401875032",
+            "https://www.atalanta.it/news/i-convocati-per-atalanta-genoa-serie-a-enilive-2026-27-md15",
+            "https://www.buoncalcioatutti.it/2026/12/14/atalanta-genoa-la-lista-convocati-per-la-trasferta-di-bergamo/",
+            "https://raw.githubusercontent.com/shikithe/Memara-tip/iphone-downloads/analiza-utakmica.txt"
+          ],
+          "research": {
+            "summary": "Za tržište više od 2,5 golova radna procjena iznosi 59.19%. FairXG gol-model daje 55%, nezavisni Poisson 64.31%, a tržište bez marže 56%.",
+            "pros": [
+              "Domaći su u sedam ligaških utakmica kod kuće dali i primili po 15 golova.",
+              "Genoa ostaje bez Østigårda, a Atalanta bez prvog golmana Carnesecchija i stopera Hiena."
+            ],
+            "risks": [
+              "Genoa je odmorila osam dana i u gostima je dala pet golova u šest utakmica.",
+              "Genoa može usporiti meč dubokim blokom. Kessié i Kossounou su pozvani, što daje domaćinu više izbora."
+            ],
+            "injuries": "Raspadori, Carnesecchi i Hien su izvan Atalantinog spiska. Østigård i Colombo nedostaju Genoi. Otoa i Baldanzi ponovo konkurišu. Gubitak igrača u zadnjoj liniji oba tima podržava nešto višu procjenu golova.",
+            "conclusion": "više od 2,5 golova po decimalnoj kvoti 1.76. Izvor je javni predmeč presjek od 14.12. u 12:05, bez navedene vremenske zone. Službene početne postave još nisu objavljene pri provjeri.",
+            "form": {
+              "home": [
+                {
+                  "date": "2026-12-10",
+                  "opponent": "Riga FC",
+                  "competition": "Conference League",
+                  "venue": "away",
+                  "gf": 6,
+                  "ga": 1
+                },
+                {
+                  "date": "2026-12-06",
+                  "opponent": "Lazio",
+                  "competition": "Serie A",
+                  "venue": "away",
+                  "gf": 2,
+                  "ga": 2
+                },
+                {
+                  "date": "2026-11-30",
+                  "opponent": "Lecce",
+                  "competition": "Serie A",
+                  "venue": "away",
+                  "gf": 2,
+                  "ga": 1
+                },
+                {
+                  "date": "2026-11-26",
+                  "opponent": "Borac Banja Luka",
+                  "competition": "Conference League",
+                  "venue": "away",
+                  "gf": 3,
+                  "ga": 2
+                },
+                {
+                  "date": "2026-11-22",
+                  "opponent": "Inter",
+                  "competition": "Serie A",
+                  "venue": "home",
+                  "gf": 4,
+                  "ga": 4
+                }
+              ],
+              "away": [
+                {
+                  "date": "2026-12-06",
+                  "opponent": "Torino",
+                  "competition": "Serie A",
+                  "venue": "home",
+                  "gf": 2,
+                  "ga": 2
+                },
+                {
+                  "date": "2026-12-01",
+                  "opponent": "Inter",
+                  "competition": "Coppa Italia",
+                  "venue": "away",
+                  "gf": 0,
+                  "ga": 1
+                },
+                {
+                  "date": "2026-11-28",
+                  "opponent": "Inter",
+                  "competition": "Serie A",
+                  "venue": "away",
+                  "gf": 0,
+                  "ga": 4
+                },
+                {
+                  "date": "2026-11-22",
+                  "opponent": "Sassuolo",
+                  "competition": "Serie A",
+                  "venue": "away",
+                  "gf": 2,
+                  "ga": 0
+                },
+                {
+                  "date": "2026-11-08",
+                  "opponent": "Milan",
+                  "competition": "Serie A",
+                  "venue": "home",
+                  "gf": 1,
+                  "ga": 2
+                }
+              ]
+            },
+            "absences": {
+              "home": [
+                {
+                  "player": "Giacomo Raspadori",
+                  "status": "povreda"
+                },
+                {
+                  "player": "Marco Carnesecchi",
+                  "status": "povreda"
+                },
+                {
+                  "player": "Thomas Pompei",
+                  "status": "povreda"
+                },
+                {
+                  "player": "Isak Hien",
+                  "status": "povreda, izvan klupskog spiska"
+                }
+              ],
+              "away": [
+                {
+                  "player": "Leo Østigård",
+                  "status": "povreda"
+                },
+                {
+                  "player": "Lorenzo Colombo",
+                  "status": "povreda"
+                }
+              ]
+            },
+            "sources": [
+              [
+                "Predmeč kvota 1xBet preko TipsterArea",
+                "https://tipsterarea.com/match/atalanta-genoa-serie-a-italy-960095"
+              ],
+              [
+                "FotMob, forma i sastavi",
+                "https://www.fotmob.com/matches/atalanta-vs-genoa/2wqssb"
+              ],
+              [
+                "FairXG, model golova",
+                "https://fairxg.com/sport/football/match/atalanta-vs-genoa"
+              ],
+              [
+                "ESPN, termin i identitet",
+                "https://www.espn.com/soccer/match/_/gameId/401875032"
+              ],
+              [
+                "Predmeč timske vijesti ili statistika",
+                "https://www.atalanta.it/news/i-convocati-per-atalanta-genoa-serie-a-enilive-2026-27-md15"
+              ],
+              [
+                "Predmeč timske vijesti ili statistika",
+                "https://www.buoncalcioatutti.it/2026/12/14/atalanta-genoa-la-lista-convocati-per-la-trasferta-di-bergamo/"
+              ],
+              [
+                "GitHub, detaljne analize svih mečeva",
+                "https://raw.githubusercontent.com/shikithe/Memara-tip/iphone-downloads/analiza-utakmica.txt"
+              ]
+            ]
+          }
+        },
+        {
+          "fixture_id": "espn:football:tur.1:401888228",
+          "home": "Gaziantep FK",
+          "away": "Beşiktaş",
+          "match": "Gaziantep FK - Beşiktaş",
+          "league": "tur.1",
+          "start_utc": "2026-12-14T17:00:00Z",
+          "pick": "3+",
+          "odd": 1.5,
+          "odds_type": "bookmaker",
+          "bookmaker": "1xBet",
+          "source": "https://tipsterarea.com/match/gaziantep-fk-besiktas-super-lig-turkiye-960097",
+          "quote_checked_at_utc": "2026-12-14T14:47:58.391Z",
+          "quote_snapshot": "*** Odds are pre-match odds and they are accurate at last update 14.12.2026 12:05. They may vary at this moment.",
+          "final_probability_pct": 58.01,
+          "fairxg_source": "https://fairxg.com/sport/football/match/gaziantep-vs-besiktas",
+          "fairxg_probability_pct": 62,
+          "independent_probability_pct": 53.14,
+          "analysis": "Za tržište više od 2,5 golova radna procjena iznosi 58.01%. FairXG gol-model daje 62%, nezavisni Poisson 53.14%, a tržište bez marže 62.78%. Trossard je suspendovan. Ndidi, Agbadou i Bulut su izvan putne grupe. Vlahović i Murillo su u putnoj grupi, uz neizvjesnu minutažu. Kod Gaziantepa su Camara, Sylla i Stewart upitni. Ograničenja napada spuštaju procjenu u odnosu na FairXG.",
+          "research_sources": [
+            "https://tipsterarea.com/match/gaziantep-fk-besiktas-super-lig-turkiye-960097",
+            "https://www.fotmob.com/matches/gaziantep-fk-vs-besiktas/1om7pw",
+            "https://fairxg.com/sport/football/match/gaziantep-vs-besiktas",
+            "https://www.espn.com/soccer/match/_/gameId/401888228",
+            "https://beinsports.com.tr/haber/besiktasin-gaziantep-fk-maci-kamp-kadrosu-belli-oldu-3-eksik-birden",
+            "https://xg-edge.com/super-lig/gaziantep-fk-vs-besiktas-2026-12-14?kvote=1",
+            "https://raw.githubusercontent.com/shikithe/Memara-tip/iphone-downloads/analiza-utakmica.txt"
+          ],
+          "research": {
+            "summary": "Za tržište više od 2,5 golova radna procjena iznosi 58.01%. FairXG gol-model daje 62%, nezavisni Poisson 53.14%, a tržište bez marže 62.78%.",
+            "pros": [
+              "Beşiktaş je na 34 gola i 17,2 šuta po ligaškom meču u prosjeku, uz 2,03 sezonskog xG.",
+              "Gaziantep je primio 13 golova u sedam domaćih utakmica."
+            ],
+            "risks": [
+              "Trossard je suspendovan, a Vlahovićeva minutaža je upitna uprkos ulasku u putnu grupu.",
+              "Gaziantep je kod kuće dao samo četiri gola, a Beşiktaş gostuje poslije evropskog puta."
+            ],
+            "injuries": "Trossard je suspendovan. Ndidi, Agbadou i Bulut su izvan putne grupe. Vlahović i Murillo su u putnoj grupi, uz neizvjesnu minutažu. Kod Gaziantepa su Camara, Sylla i Stewart upitni. Ograničenja napada spuštaju procjenu u odnosu na FairXG.",
+            "conclusion": "više od 2,5 golova po decimalnoj kvoti 1.50. Izvor je javni predmeč presjek od 14.12. u 12:05, bez navedene vremenske zone. Službene početne postave još nisu objavljene pri provjeri.",
+            "form": {
+              "home": [
+                {
+                  "date": "2026-12-05",
+                  "opponent": "Konyaspor",
+                  "competition": "Süper Lig",
+                  "venue": "away",
+                  "gf": 0,
+                  "ga": 2
+                },
+                {
+                  "date": "2026-12-01",
+                  "opponent": "Aliağa",
+                  "competition": "Cup Qualification",
+                  "venue": "home",
+                  "gf": 6,
+                  "ga": 0
+                },
+                {
+                  "date": "2026-11-28",
+                  "opponent": "Amed Sportif",
+                  "competition": "Süper Lig",
+                  "venue": "home",
+                  "gf": 1,
+                  "ga": 2
+                },
+                {
+                  "date": "2026-11-21",
+                  "opponent": "Gençlerbirliği",
+                  "competition": "Süper Lig",
+                  "venue": "away",
+                  "gf": 0,
+                  "ga": 1
+                },
+                {
+                  "date": "2026-11-06",
+                  "opponent": "Kasımpaşa",
+                  "competition": "Süper Lig",
+                  "venue": "home",
+                  "gf": 0,
+                  "ga": 2
+                }
+              ],
+              "away": [
+                {
+                  "date": "2026-12-10",
+                  "opponent": "Leverkusen",
+                  "competition": "Europa League",
+                  "venue": "away",
+                  "gf": 0,
+                  "ga": 4
+                },
+                {
+                  "date": "2026-12-06",
+                  "opponent": "Samsunspor",
+                  "competition": "Süper Lig",
+                  "venue": "home",
+                  "gf": 6,
+                  "ga": 2
+                },
+                {
+                  "date": "2026-11-30",
+                  "opponent": "Galatasaray",
+                  "competition": "Süper Lig",
+                  "venue": "home",
+                  "gf": 1,
+                  "ga": 1
+                },
+                {
+                  "date": "2026-11-26",
+                  "opponent": "Hapoel Beer Sheva",
+                  "competition": "Europa League",
+                  "venue": "home",
+                  "gf": 2,
+                  "ga": 1
+                },
+                {
+                  "date": "2026-11-22",
+                  "opponent": "Konyaspor",
+                  "competition": "Süper Lig",
+                  "venue": "away",
+                  "gf": 4,
+                  "ga": 2
+                }
+              ]
+            },
+            "absences": {
+              "home": [
+                {
+                  "player": "Drissa Camara",
+                  "status": "upitan nastup"
+                },
+                {
+                  "player": "Abakar Sylla",
+                  "status": "upitan nastup"
+                },
+                {
+                  "player": "Trivante Stewart",
+                  "status": "upitan nastup"
+                },
+                {
+                  "player": "Fuat Bavuk",
+                  "status": "povreda"
+                }
+              ],
+              "away": [
+                {
+                  "player": "Taylan Bulut",
+                  "status": "bolest, van putne grupe"
+                },
+                {
+                  "player": "Wilfred Ndidi",
+                  "status": "povreda"
+                },
+                {
+                  "player": "Leandro Trossard",
+                  "status": "suspenzija"
+                },
+                {
+                  "player": "Emmanuel Agbadou",
+                  "status": "povreda"
+                },
+                {
+                  "player": "Dušan Vlahović",
+                  "status": "u putnom sastavu, minutaža upitna"
+                },
+                {
+                  "player": "Amir Murillo",
+                  "status": "u putnom sastavu, minutaža upitna"
+                }
+              ]
+            },
+            "sources": [
+              [
+                "Predmeč kvota 1xBet preko TipsterArea",
+                "https://tipsterarea.com/match/gaziantep-fk-besiktas-super-lig-turkiye-960097"
+              ],
+              [
+                "FotMob, forma i sastavi",
+                "https://www.fotmob.com/matches/gaziantep-fk-vs-besiktas/1om7pw"
+              ],
+              [
+                "FairXG, model golova",
+                "https://fairxg.com/sport/football/match/gaziantep-vs-besiktas"
+              ],
+              [
+                "ESPN, termin i identitet",
+                "https://www.espn.com/soccer/match/_/gameId/401888228"
+              ],
+              [
+                "Predmeč timske vijesti ili statistika",
+                "https://beinsports.com.tr/haber/besiktasin-gaziantep-fk-maci-kamp-kadrosu-belli-oldu-3-eksik-birden"
+              ],
+              [
+                "Predmeč timske vijesti ili statistika",
+                "https://xg-edge.com/super-lig/gaziantep-fk-vs-besiktas-2026-12-14?kvote=1"
+              ],
+              [
+                "GitHub, detaljne analize svih mečeva",
+                "https://raw.githubusercontent.com/shikithe/Memara-tip/iphone-downloads/analiza-utakmica.txt"
+              ]
+            ]
+          }
+        }
+      ],
+      "label": "GOLOVI 3+",
+      "stake": 7.27,
+      "status": "objavljen",
+      "payout": 0
+    },
+    {
+      "id": "A",
+      "combined_odds": 2.0735,
+      "joint_probability_pct_if_independent": 33.5,
+      "analysis": "Poređenje svih sedam utakmica i 8 valjanih kombinacija za B. B ima prednost prema pravilima, a A koristi dvije druge utakmice. Zajednička procjena je proizvod radnih pojedinačnih vjerovatnoća pod pretpostavkom nezavisnosti utakmica.",
+      "matches": [
+        {
+          "fixture_id": "espn:football:ita.1:401874783",
+          "home": "Juventus",
+          "away": "Monza",
+          "match": "Juventus - Monza",
+          "league": "ita.1",
+          "start_utc": "2026-12-14T19:45:00Z",
+          "pick": "1",
+          "odd": 1.43,
+          "odds_type": "bookmaker",
+          "bookmaker": "1xBet",
+          "source": "https://tipsterarea.com/match/juventus-monza-serie-a-italy-960096",
+          "quote_checked_at_utc": "2026-12-14T14:47:58.391Z",
+          "quote_snapshot": "*** Odds are pre-match odds and they are accurate at last update 14.12.2026 12:05. They may vary at this moment.",
+          "final_probability_pct": 60.3,
+          "fairxg_source": "https://fairxg.com/sport/football/match/juventus-vs-monza",
+          "fairxg_probability_pct": 66,
+          "independent_probability_pct": 53.34,
+          "analysis": "Za tržište pobjeda domaćina radna procjena iznosi 60.3%. FairXG gol-model daje 66%, nezavisni Poisson 53.34%, a tržište bez marže 68.76%. Locatelli, Thuram, Cabal i Grabara nedostaju. Kolo Muani je suspendovan. Yıldız je na službenom spisku i minutaža je otvorena. Monza nije pozvala Lucchesija, Birindellija ni Ngongea. Juventusov domaći učinak ostaje prednost uz rizik promjena u veznom redu.",
+          "research_sources": [
+            "https://tipsterarea.com/match/juventus-monza-serie-a-italy-960096",
+            "https://www.fotmob.com/matches/monza-vs-juventus/27yw8c",
+            "https://fairxg.com/sport/football/match/juventus-vs-monza",
+            "https://www.espn.com/soccer/match/_/gameId/401874783",
+            "https://www.juventus.com/en/news/articles/serie-a-juventus-monza-squad-list",
+            "https://www.acmonza.com/en/news/juventus-monza-the-squad-13122026/",
+            "https://raw.githubusercontent.com/shikithe/Memara-tip/iphone-downloads/analiza-utakmica.txt"
+          ],
+          "research": {
+            "summary": "Za tržište pobjeda domaćina radna procjena iznosi 60.3%. FairXG gol-model daje 66%, nezavisni Poisson 53.34%, a tržište bez marže 68.76%.",
+            "pros": [
+              "Juventus je kod kuće 5–1–1 uz golove 15:4. Monza nema gostujuću ligašku pobjedu i primila je 20 golova u sedam gostovanja.",
+              "Yıldız je na današnjem klupskom spisku, što čuva mogućnost njegovog nastupa."
+            ],
+            "risks": [
+              "Juventus se vraća s četvrtka u Evropi, dok Monza ima više odmora.",
+              "Izostanci Locatellija i Thurama opterećuju vezni red. Monza je u prethodnom kolu dobila Como 2:0."
+            ],
+            "injuries": "Locatelli, Thuram, Cabal i Grabara nedostaju. Kolo Muani je suspendovan. Yıldız je na službenom spisku i minutaža je otvorena. Monza nije pozvala Lucchesija, Birindellija ni Ngongea. Juventusov domaći učinak ostaje prednost uz rizik promjena u veznom redu.",
+            "conclusion": "pobjeda domaćina po decimalnoj kvoti 1.43. Izvor je javni predmeč presjek od 14.12. u 12:05, bez navedene vremenske zone. Službene početne postave još nisu objavljene pri provjeri.",
+            "form": {
+              "home": [
+                {
+                  "date": "2026-12-10",
+                  "opponent": "Hapoel Beer Sheva",
+                  "competition": "Europa League",
+                  "venue": "away",
+                  "gf": 5,
+                  "ga": 1
+                },
+                {
+                  "date": "2026-12-06",
+                  "opponent": "Udinese",
+                  "competition": "Serie A",
+                  "venue": "home",
+                  "gf": 4,
+                  "ga": 0
+                },
+                {
+                  "date": "2026-12-03",
+                  "opponent": "Sassuolo",
+                  "competition": "Coppa Italia",
+                  "venue": "home",
+                  "gf": 2,
+                  "ga": 1
+                },
+                {
+                  "date": "2026-11-29",
+                  "opponent": "Como",
+                  "competition": "Serie A",
+                  "venue": "away",
+                  "gf": 0,
+                  "ga": 3
+                },
+                {
+                  "date": "2026-11-26",
+                  "opponent": "Omonia Nicosia",
+                  "competition": "Europa League",
+                  "venue": "home",
+                  "gf": 4,
+                  "ga": 1
+                }
+              ],
+              "away": [
+                {
+                  "date": "2026-12-05",
+                  "opponent": "Como",
+                  "competition": "Serie A",
+                  "venue": "home",
+                  "gf": 2,
+                  "ga": 0
+                },
+                {
+                  "date": "2026-11-29",
+                  "opponent": "Roma",
+                  "competition": "Serie A",
+                  "venue": "away",
+                  "gf": 0,
+                  "ga": 4
+                },
+                {
+                  "date": "2026-11-23",
+                  "opponent": "Fiorentina",
+                  "competition": "Serie A",
+                  "venue": "home",
+                  "gf": 3,
+                  "ga": 0
+                },
+                {
+                  "date": "2026-11-08",
+                  "opponent": "Atalanta",
+                  "competition": "Serie A",
+                  "venue": "home",
+                  "gf": 0,
+                  "ga": 1
+                },
+                {
+                  "date": "2026-10-31",
+                  "opponent": "Bologna",
+                  "competition": "Serie A",
+                  "venue": "away",
+                  "gf": 1,
+                  "ga": 2
+                }
+              ]
+            },
+            "absences": {
+              "home": [
+                {
+                  "player": "Kamil Grabara",
+                  "status": "povreda"
+                },
+                {
+                  "player": "Juan Cabal",
+                  "status": "povreda"
+                },
+                {
+                  "player": "Khéphren Thuram-Ulien",
+                  "status": "povreda"
+                },
+                {
+                  "player": "Manuel Locatelli",
+                  "status": "povreda"
+                },
+                {
+                  "player": "Kenan Yıldız",
+                  "status": "pozvan, minutaža i početna postava nepotvrđene"
+                },
+                {
+                  "player": "Randal Kolo Muani",
+                  "status": "suspenzija"
+                }
+              ],
+              "away": [
+                {
+                  "player": "Lorenzo Lucchesi",
+                  "status": "povreda"
+                },
+                {
+                  "player": "Samuele Birindelli",
+                  "status": "povreda"
+                },
+                {
+                  "player": "Cyril Ngonge",
+                  "status": "povreda, izvan klupskog spiska"
+                }
+              ]
+            },
+            "sources": [
+              [
+                "Predmeč kvota 1xBet preko TipsterArea",
+                "https://tipsterarea.com/match/juventus-monza-serie-a-italy-960096"
+              ],
+              [
+                "FotMob, forma i sastavi",
+                "https://www.fotmob.com/matches/monza-vs-juventus/27yw8c"
+              ],
+              [
+                "FairXG, model golova",
+                "https://fairxg.com/sport/football/match/juventus-vs-monza"
+              ],
+              [
+                "ESPN, termin i identitet",
+                "https://www.espn.com/soccer/match/_/gameId/401874783"
+              ],
+              [
+                "Predmeč timske vijesti ili statistika",
+                "https://www.juventus.com/en/news/articles/serie-a-juventus-monza-squad-list"
+              ],
+              [
+                "Predmeč timske vijesti ili statistika",
+                "https://www.acmonza.com/en/news/juventus-monza-the-squad-13122026/"
+              ],
+              [
+                "GitHub, detaljne analize svih mečeva",
+                "https://raw.githubusercontent.com/shikithe/Memara-tip/iphone-downloads/analiza-utakmica.txt"
+              ]
+            ]
+          }
+        },
+        {
+          "fixture_id": "espn:football:por.1:401885368",
+          "home": "Benfica",
+          "away": "Braga",
+          "match": "Benfica - Braga",
+          "league": "por.1",
+          "start_utc": "2026-12-14T20:15:00Z",
+          "pick": "1",
+          "odd": 1.45,
+          "odds_type": "bookmaker",
+          "bookmaker": "1xBet",
+          "source": "https://tipsterarea.com/match/benfica-sc-braga-primeira-liga-portugal-960098",
+          "quote_checked_at_utc": "2026-12-14T14:47:58.391Z",
+          "quote_snapshot": "*** Odds are pre-match odds and they are accurate at last update 14.12.2026 12:05. They may vary at this moment.",
+          "final_probability_pct": 55.55,
+          "fairxg_source": "https://fairxg.com/sport/football/match/benfica-vs-sp-braga",
+          "fairxg_probability_pct": 65,
+          "independent_probability_pct": 44,
+          "analysis": "Za tržište pobjeda domaćina radna procjena iznosi 55.55%. FairXG gol-model daje 65%, nezavisni Poisson 44%, a tržište bez marže 66.76%. Araújo i Durán imaju disciplinsku kaznu. Barreiro je povrijeđen, a Bah i Lenglet ostaju upitni u dostupnim najavama. Gabri Martínez je suspendovan kod Brage, a Niakaté vodi se kao izostanak. Benfica i dalje ima Pavlidisa kao osnovu napada.",
+          "research_sources": [
+            "https://tipsterarea.com/match/benfica-sc-braga-primeira-liga-portugal-960098",
+            "https://www.fotmob.com/matches/benfica-vs-braga/3bikba",
+            "https://fairxg.com/sport/football/match/benfica-vs-sp-braga",
+            "https://www.espn.com/soccer/match/_/gameId/401885368",
+            "https://media.slbenfica.pt/en-us/agora/noticias/2026/12/13/futebol-marco-silva-antevisao-benfica-sc-braga-14-jornada-liga-betclic",
+            "https://www.zerozero.pt/noticias/benfica-x-sc-braga-antevisao-ausencias-e-onzes-provaveis/1286151",
+            "https://www.oddalerts.com/livescores/benfica-vs-sporting-braga/4245-9279",
+            "https://raw.githubusercontent.com/shikithe/Memara-tip/iphone-downloads/analiza-utakmica.txt"
+          ],
+          "research": {
+            "summary": "Za tržište pobjeda domaćina radna procjena iznosi 55.55%. FairXG gol-model daje 65%, nezavisni Poisson 44%, a tržište bez marže 66.76%.",
+            "pros": [
+              "Benfica kod kuće ima 5–1–0 i golove 14:4. Pavlidis je postigao 16 ligaških golova.",
+              "Obje ekipe igrale su Evropu u četvrtak, ali Braga se vraća s gostovanja u Bergenu."
+            ],
+            "risks": [
+              "Braga je u posljednja četiri takmičarska međusobna susreta neporažena.",
+              "Araújo nedostaje odbrani. Braga u gostima prima prosječno jedan gol po utakmici."
+            ],
+            "injuries": "Araújo i Durán imaju disciplinsku kaznu. Barreiro je povrijeđen, a Bah i Lenglet ostaju upitni u dostupnim najavama. Gabri Martínez je suspendovan kod Brage, a Niakaté vodi se kao izostanak. Benfica i dalje ima Pavlidisa kao osnovu napada.",
+            "conclusion": "pobjeda domaćina po decimalnoj kvoti 1.45. Izvor je javni predmeč presjek od 14.12. u 12:05, bez navedene vremenske zone. Službene početne postave još nisu objavljene pri provjeri.",
+            "form": {
+              "home": [
+                {
+                  "date": "2026-12-10",
+                  "opponent": "OFI Crete",
+                  "competition": "Europa League",
+                  "venue": "home",
+                  "gf": 6,
+                  "ga": 1
+                },
+                {
+                  "date": "2026-12-05",
+                  "opponent": "Nacional",
+                  "competition": "Liga Portugal",
+                  "venue": "away",
+                  "gf": 4,
+                  "ga": 0
+                },
+                {
+                  "date": "2026-11-30",
+                  "opponent": "Famalicão",
+                  "competition": "Liga Portugal",
+                  "venue": "home",
+                  "gf": 4,
+                  "ga": 0
+                },
+                {
+                  "date": "2026-11-26",
+                  "opponent": "Viktoria Plzeň",
+                  "competition": "Europa League",
+                  "venue": "away",
+                  "gf": 0,
+                  "ga": 4
+                },
+                {
+                  "date": "2026-11-22",
+                  "opponent": "Torreense",
+                  "competition": "Taca de Portugal",
+                  "venue": "away",
+                  "gf": 3,
+                  "ga": 1
+                }
+              ],
+              "away": [
+                {
+                  "date": "2026-12-10",
+                  "opponent": "Brann",
+                  "competition": "Conference League",
+                  "venue": "away",
+                  "gf": 0,
+                  "ga": 1
+                },
+                {
+                  "date": "2026-12-05",
+                  "opponent": "Arouca",
+                  "competition": "Liga Portugal",
+                  "venue": "home",
+                  "gf": 3,
+                  "ga": 2
+                },
+                {
+                  "date": "2026-11-30",
+                  "opponent": "Casa Pia AC",
+                  "competition": "Liga Portugal",
+                  "venue": "away",
+                  "gf": 1,
+                  "ga": 1
+                },
+                {
+                  "date": "2026-11-26",
+                  "opponent": "KuPS",
+                  "competition": "Conference League",
+                  "venue": "home",
+                  "gf": 4,
+                  "ga": 0
+                },
+                {
+                  "date": "2026-11-21",
+                  "opponent": "Vitória de Guimarães",
+                  "competition": "Taca de Portugal",
+                  "venue": "away",
+                  "gf": 2,
+                  "ga": 0
+                }
+              ]
+            },
+            "absences": {
+              "home": [
+                {
+                  "player": "Clément Lenglet",
+                  "status": "upitan nastup, izvori se razlikuju"
+                },
+                {
+                  "player": "Tomás Araújo",
+                  "status": "suspenzija"
+                },
+                {
+                  "player": "Leandro Barreiro",
+                  "status": "povreda"
+                },
+                {
+                  "player": "Jhon Durán",
+                  "status": "suspenzija i povreda"
+                },
+                {
+                  "player": "Alexander Bah",
+                  "status": "upitan nastup"
+                }
+              ],
+              "away": [
+                {
+                  "player": "Sikou Niakaté",
+                  "status": "povreda"
+                },
+                {
+                  "player": "Gabri Martínez",
+                  "status": "suspenzija"
+                }
+              ]
+            },
+            "sources": [
+              [
+                "Predmeč kvota 1xBet preko TipsterArea",
+                "https://tipsterarea.com/match/benfica-sc-braga-primeira-liga-portugal-960098"
+              ],
+              [
+                "FotMob, forma i sastavi",
+                "https://www.fotmob.com/matches/benfica-vs-braga/3bikba"
+              ],
+              [
+                "FairXG, model golova",
+                "https://fairxg.com/sport/football/match/benfica-vs-sp-braga"
+              ],
+              [
+                "ESPN, termin i identitet",
+                "https://www.espn.com/soccer/match/_/gameId/401885368"
+              ],
+              [
+                "Predmeč timske vijesti ili statistika",
+                "https://media.slbenfica.pt/en-us/agora/noticias/2026/12/13/futebol-marco-silva-antevisao-benfica-sc-braga-14-jornada-liga-betclic"
+              ],
+              [
+                "Predmeč timske vijesti ili statistika",
+                "https://www.zerozero.pt/noticias/benfica-x-sc-braga-antevisao-ausencias-e-onzes-provaveis/1286151"
+              ],
+              [
+                "Predmeč timske vijesti ili statistika",
+                "https://www.oddalerts.com/livescores/benfica-vs-sporting-braga/4245-9279"
+              ],
+              [
+                "GitHub, detaljne analize svih mečeva",
+                "https://raw.githubusercontent.com/shikithe/Memara-tip/iphone-downloads/analiza-utakmica.txt"
+              ]
+            ]
+          }
+        }
+      ],
+      "label": "FIXEVI",
+      "stake": 18.9,
+      "status": "objavljen",
+      "payout": 0
+    }
+  ],
   "total_payout": 0,
   "net_change": 0,
-  "analysis_status": "Prethodni tiket je u arhivi. Današnji tiketi još nisu objavljeni.",
-  "selection_method": "MemaraSix · nezavisna analiza"
+  "analysis_status": "MemaraSix A/B · nezavisna analiza fudbalske ponude",
+  "selection_method": "MemaraSix A/B · FairXG i alternativni izvori",
+  "published_at_utc": "2026-12-14T14:48:50.053222+00:00",
+  "daily_budget": 30.79,
+  "football_ab_budget": 26.17,
+  "reserved_nba_c_budget": 4.62,
+  "pending_ticket_statuses": {
+    "B": "objavljen",
+    "A": "objavljen"
+  },
+  "pending_ticket_reasons": {
+    "B": "",
+    "A": ""
+  },
+  "odds_verification_note": "Vrsta i izvor kvote navedeni su uz svaki virtuelni tip."
 }
