@@ -118,6 +118,44 @@ class ESPNABTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "publication window"):
             verify(altered, None, CURRENT, NOW + timedelta(hours=2, seconds=1))
 
+    def test_scheduled_publication_window_and_first_kickoff(self):
+        approval = copy.deepcopy(APPROVAL)
+        approval["publication_mode"] = "scheduled_1300"
+        scheduled_at = datetime(2026, 11, 21, 12, 0, tzinfo=timezone.utc)
+        first = approval["tickets"][0]["matches"][0]
+        first["start_utc"] = "2026-11-21T13:00:00Z"
+
+        with self.assertRaisesRegex(ValueError, "publication window"):
+            verify(approval, None, CURRENT, scheduled_at - timedelta(seconds=1))
+        for minutes in (0, 5, 15):
+            with self.subTest(minutes=minutes):
+                self.assertEqual(len(verify(approval, None, CURRENT,
+                                            scheduled_at + timedelta(minutes=minutes))), 2)
+        with self.assertRaisesRegex(ValueError, "publication window"):
+            verify(approval, None, CURRENT, scheduled_at + timedelta(minutes=15, seconds=1))
+
+        first["start_utc"] = "2026-11-21T12:59:00Z"
+        with self.assertRaisesRegex(ValueError, "at or after 14:00"):
+            verify(approval, None, CURRENT, scheduled_at)
+        first["start_utc"] = "2026-11-22T07:59:00Z"
+        with self.assertRaisesRegex(ValueError, "outside the daily"):
+            verify(approval, None, CURRENT, scheduled_at)
+
+    def test_scheduled_publication_uses_sarajevo_summer_time(self):
+        approval = copy.deepcopy(APPROVAL)
+        day = "2027-07-17"
+        approval.update(date=day, publication_mode="scheduled_1300",
+                        approved_at_utc=day + "T11:02:00Z")
+        for ticket in approval["tickets"]:
+            for match in ticket["matches"]:
+                match.update(start_utc=day + "T12:00:00Z",
+                             quote_checked_at_utc=day + "T10:45:00Z")
+        scheduled_run = datetime(2027, 7, 17, 11, 3, tzinfo=timezone.utc)
+        self.assertEqual(len(verify(approval, None, CURRENT, scheduled_run)), 2)
+        approval["tickets"][0]["matches"][0]["start_utc"] = day + "T11:59:00Z"
+        with self.assertRaisesRegex(ValueError, "at or after 14:00"):
+            verify(approval, None, CURRENT, scheduled_run)
+
     def test_old_approval_date_is_rejected(self):
         altered = copy.deepcopy(APPROVAL)
         altered["date"] = "2026-11-20"
