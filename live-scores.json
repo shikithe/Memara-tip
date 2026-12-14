@@ -1,8 +1,61 @@
 {
   "date": "2026-12-14",
-  "updated_at_utc": "2026-12-14T10:55:05.929659+00:00",
+  "updated_at_utc": "2026-12-14T14:49:01.572105+00:00",
   "source": "espn-public-unofficial",
   "errors_count": 0,
-  "matches": [],
+  "matches": [
+    {
+      "ticket": "B",
+      "index": 0,
+      "home": "Atalanta",
+      "away": "Genoa",
+      "state": "scheduled",
+      "fixture_id": "espn:football:ita.1:401875032",
+      "source": "espn-public-unofficial",
+      "event_id": "401875032",
+      "league": "ita.1",
+      "minute": null,
+      "observed_at_utc": "2026-12-14T14:49:01.572105+00:00"
+    },
+    {
+      "ticket": "B",
+      "index": 1,
+      "home": "Gaziantep FK",
+      "away": "Beşiktaş",
+      "state": "scheduled",
+      "fixture_id": "espn:football:tur.1:401888228",
+      "source": "espn-public-unofficial",
+      "event_id": "401888228",
+      "league": "tur.1",
+      "minute": null,
+      "observed_at_utc": "2026-12-14T14:49:01.572105+00:00"
+    },
+    {
+      "ticket": "A",
+      "index": 0,
+      "home": "Juventus",
+      "away": "Monza",
+      "state": "scheduled",
+      "fixture_id": "espn:football:ita.1:401874783",
+      "source": "espn-public-unofficial",
+      "event_id": "401874783",
+      "league": "ita.1",
+      "minute": null,
+      "observed_at_utc": "2026-12-14T14:49:01.572105+00:00"
+    },
+    {
+      "ticket": "A",
+      "index": 1,
+      "home": "Benfica",
+      "away": "Braga",
+      "state": "scheduled",
+      "fixture_id": "espn:football:por.1:401885368",
+      "source": "espn-public-unofficial",
+      "event_id": "401885368",
+      "league": "por.1",
+      "minute": null,
+      "observed_at_utc": "2026-12-14T14:49:01.572105+00:00"
+    }
+  ],
   "bank_unchanged": true
 }
