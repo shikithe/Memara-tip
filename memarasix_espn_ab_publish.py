@@ -69,9 +69,11 @@ def validate_leg(match, tid, now, approved_at, start, end):
         raise ValueError("invalid market for UEFA Conference League: only 3+ and GG")
     kickoff = utc(match.get("start_utc") or match.get("datetime"))
     if not start <= kickoff < end:
-        raise ValueError("kickoff outside the daily 09:00-to-09:00 offer")
+        raise ValueError("kickoff outside the daily offer")
     if kickoff <= max(now, approved_at) + timedelta(minutes=20):
         raise ValueError("kickoff must be more than 20 minutes away")
+    if kickoff < datetime.combine(start.date(), time(14), SAR):
+        raise ValueError("kickoff must be at or after 14:00 Europe/Sarajevo")
 
     price = number(match.get("odd"))
     if not Decimal(1) < price <= Decimal(3):
@@ -114,8 +116,13 @@ def verify(approval, feed, current, now):
     approved_at = utc(approval["approved_at_utc"])
     start = datetime.combine(local_date, time(9), SAR)
     end = datetime.combine(local_date + timedelta(days=1), time(9), SAR)
+    publication_start = start
     deadline = datetime.combine(local_date, time(13), SAR)
-    if today in {"2026-12-02", "2026-12-04", "2026-12-08", "2026-12-09", "2026-12-10", "2026-12-11", "2026-12-12", "2026-12-13", "2026-12-14"} and approval.get("publication_override") == f"user_requested_{today}":
+    if approval.get("publication_mode") == "scheduled_1300":
+        publication_start = deadline
+        deadline = publication_start + timedelta(minutes=15)
+        end = datetime.combine(local_date + timedelta(days=1), time.min, SAR)
+    elif today in {"2026-12-02", "2026-12-04", "2026-12-08", "2026-12-09", "2026-12-10", "2026-12-11", "2026-12-12", "2026-12-13", "2026-12-14"} and approval.get("publication_override") == f"user_requested_{today}":
         deadline = datetime.combine(local_date, time.max, SAR)
     if not start <= approved_at <= now or approved_at > deadline:
         raise ValueError("invalid approval timestamp")
@@ -138,8 +145,8 @@ def verify(approval, feed, current, now):
         seen.add(tid)
         if tid in ids:
             continue
-        if not start <= now <= deadline:
-            raise ValueError("publication window is 09:00–13:00 Europe/Sarajevo")
+        if not publication_start <= now <= deadline:
+            raise ValueError(f"publication window is {publication_start:%H:%M}–{deadline:%H:%M} Europe/Sarajevo")
         if not isinstance(ticket.get("matches"), list) or len(ticket["matches"]) != 2:
             raise ValueError("approved ticket must have exactly two matches")
         if not valid_text(ticket.get("analysis")):
