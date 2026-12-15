@@ -1,8 +1,8 @@
 {
   "date": "2026-12-15",
-  "updated_at_utc": "2026-12-15T12:00:37.117Z",
-  "phase": "offer_verified",
-  "next_step": "Potvrditi da za datum nema upisanih tiketa A/B i zatvoriti dnevnu evidenciju.",
+  "updated_at_utc": "2026-12-15T12:01:11Z",
+  "phase": "no_eligible_matches_verified",
+  "next_step": "Dnevna provjera završena.",
   "league_coverage": {
     "eng.1": {
       "matches": 0,
@@ -186,8 +186,18 @@
       "source": "https://tipsterarea.com/matches/date-15-12-2026"
     }
   ],
-  "lease": {
-    "id": "scheduled-1300-1797336037117-vf5ss4ks",
-    "expires_at_utc": "2026-12-15T12:30:37.117Z"
+  "public_verification": {
+    "url": "https://shikithe.github.io/Memara-tip/data.json",
+    "live_url": "https://shikithe.github.io/Memara-tip/live-scores.json",
+    "checked_at_utc": "2026-12-15T12:01:11Z",
+    "date": "2026-12-15",
+    "tickets_count": 0,
+    "live_matches_count": 0,
+    "bank_before": 300.99,
+    "bank_after_stakes": 300.99,
+    "daily_stake": 0,
+    "display_status": "Čeka se današnja ponuda",
+    "approved_file_date": "2026-12-14",
+    "publication_audit_timestamp_utc": "2026-12-14T14:48:50.055825+00:00"
   }
 }
