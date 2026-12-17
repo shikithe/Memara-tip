@@ -1,8 +1,8 @@
 {
   "date": "2026-12-17",
-  "updated_at_utc": "2026-12-17T16:56:38.621Z",
-  "phase": "manual_research_complete",
-  "next_step": "Provjeri i predaj ručno odobrenje kroz postojeći izdavač.",
+  "updated_at_utc": "2026-12-17T16:57:39.361253+00:00",
+  "phase": "github_published",
+  "next_step": "Potvrdi javnu objavu i mapiranje live praćenja.",
   "league_coverage": {
     "eng.1": {
       "fixtures": 0,
@@ -855,6 +855,53 @@
     "expires_at_utc": "2026-12-17T17:26:38.621Z"
   },
   "publication": {
-    "status": "preparing"
+    "status": "github_published_pages_pending",
+    "approval_commit": "cd67d776eb56f6976366bcf6ef29c2153175791e",
+    "publisher_run_id": 50107490822,
+    "data_blob_sha": "9a2bd03691c7ccfa341ff762ae9cfe87428613d2",
+    "published": "17.12.2026. u 17:57 (Europe/Sarajevo)",
+    "bank_before": 300.99,
+    "bank_after_stakes": 275.42,
+    "reserved_nba_c_budget": 4.52,
+    "tickets": [
+      {
+        "id": "B",
+        "stake": 7.1,
+        "odds": 2.0536,
+        "matches": [
+          {
+            "fixture_id": "espn:football:uefa.europa.conf:401915731",
+            "match": "Ajax – Getafe",
+            "pick": "3+",
+            "odd": 1.51
+          },
+          {
+            "fixture_id": "espn:football:uefa.europa.conf:401915626",
+            "match": "Atalanta – Mjällby",
+            "pick": "3+",
+            "odd": 1.36
+          }
+        ]
+      },
+      {
+        "id": "A",
+        "stake": 18.47,
+        "odds": 2.1,
+        "matches": [
+          {
+            "fixture_id": "espn:football:uefa.europa.conf:401915625",
+            "match": "Lugano – Sint-Truidense",
+            "pick": "GG",
+            "odd": 1.4
+          },
+          {
+            "fixture_id": "espn:football:uefa.europa.conf:401915617",
+            "match": "Pafos – Hearts",
+            "pick": "GG",
+            "odd": 1.5
+          }
+        ]
+      }
+    ]
   }
 }
