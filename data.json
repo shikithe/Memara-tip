@@ -4,10 +4,10 @@
   "publication_type": "independent_ai_fairxg_direct_github_publisher",
   "bank_before": 300.99,
   "daily_stake": 25.57,
-  "bank_after": 275.42,
+  "bank_after": 290.0,
   "bank_after_stakes": 275.42,
-  "provisional": true,
-  "settled": false,
+  "provisional": false,
+  "settled": true,
   "odds_verified": false,
   "tickets": [
     {
@@ -233,7 +233,9 @@
                 "https://english.ajax.nl/articles/ajax-prepare-for-clash-with-getafe"
               ]
             ]
-          }
+          },
+          "result_status": "pogođen",
+          "final_score": "1:2"
         },
         {
           "fixture_id": "espn:football:uefa.europa.conf:401915626",
@@ -416,13 +418,16 @@
                 "https://www.atalanta.it/news/i-convocati-per-atalanta-mjallby-uecl-2026-27-league-phase-md6"
               ]
             ]
-          }
+          },
+          "result_status": "pogođen",
+          "final_score": "4:0"
         }
       ],
       "label": "GOLOVI 3+",
       "stake": 7.1,
-      "status": "objavljen",
-      "payout": 0
+      "status": "dobitan",
+      "payout": 14.58,
+      "settled_at_utc": "2026-12-17T22:37:23.896169+00:00"
     },
     {
       "id": "A",
@@ -615,7 +620,9 @@
                 "https://fclugano.com/en/news/contro-il-sint-truidense-per-gli-ottavi"
               ]
             ]
-          }
+          },
+          "result_status": "promašen",
+          "final_score": "2:0"
         },
         {
           "fixture_id": "espn:football:uefa.europa.conf:401915617",
@@ -802,17 +809,20 @@
                 "https://www.heartsfc.co.uk/blogs/news/md-1-press-in-cyprus"
               ]
             ]
-          }
+          },
+          "result_status": "promašen",
+          "final_score": "0:2"
         }
       ],
       "label": "FIXEVI",
       "stake": 18.47,
-      "status": "objavljen",
-      "payout": 0
+      "status": "izgubljen",
+      "payout": 0.0,
+      "settled_at_utc": "2026-12-17T22:37:23.896169+00:00"
     }
   ],
-  "total_payout": 0.0,
-  "net_change": null,
+  "total_payout": 14.58,
+  "net_change": -10.99,
   "analysis_status": "MemaraSix A/B · nezavisna analiza fudbalske ponude",
   "selection_method": "MemaraSix A/B · FairXG i alternativni izvori",
   "published_at_utc": "2026-12-17T16:57:39.347616+00:00",
