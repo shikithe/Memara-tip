@@ -1,8 +1,8 @@
 {
   "date": "2026-12-17",
-  "updated_at_utc": "2026-12-17T16:57:39.361253+00:00",
-  "phase": "github_published",
-  "next_step": "Potvrdi javnu objavu i mapiranje live praćenja.",
+  "updated_at_utc": "2026-12-17T16:59:38.988476+00:00",
+  "phase": "verified_publication",
+  "next_step": "Praćenje i obračun kroz postojeći sistem.",
   "league_coverage": {
     "eng.1": {
       "fixtures": 0,
@@ -850,15 +850,11 @@
     "b": 135,
     "method": "19 mečeva, razmatrana sva dozvoljena tržišta. Kombinacije van 2,00–3,00, ponovljeni mečevi i tržišta van pravila isključeni."
   },
-  "lease": {
-    "id": "manual-20261217-1797526598621",
-    "expires_at_utc": "2026-12-17T17:26:38.621Z"
-  },
   "publication": {
-    "status": "github_published_pages_pending",
+    "status": "public_verified",
     "approval_commit": "cd67d776eb56f6976366bcf6ef29c2153175791e",
     "publisher_run_id": 50107490822,
-    "data_blob_sha": "9a2bd03691c7ccfa341ff762ae9cfe87428613d2",
+    "data_blob_sha": "cff5d3ba01d3c3ae5b06d8cf14c0b65f221e53aa",
     "published": "17.12.2026. u 17:57 (Europe/Sarajevo)",
     "bank_before": 300.99,
     "bank_after_stakes": 275.42,
@@ -902,6 +898,11 @@
           }
         ]
       }
-    ]
+    ],
+    "public_verified_at_utc": "2026-12-17T16:59:38.988476+00:00",
+    "live_scheduled": 4,
+    "live_blob_sha": "efb4bb4299fa9221eddcb728df12bba195841932",
+    "public_data_url": "https://shikithe.github.io/Memara-tip/data.json",
+    "public_live_url": "https://shikithe.github.io/Memara-tip/live-scores.json"
   }
 }
