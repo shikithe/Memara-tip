@@ -1,0 +1,860 @@
+{
+  "date": "2026-12-17",
+  "updated_at_utc": "2026-12-17T16:56:38.621Z",
+  "phase": "manual_research_complete",
+  "next_step": "Provjeri i predaj ručno odobrenje kroz postojeći izdavač.",
+  "league_coverage": {
+    "eng.1": {
+      "fixtures": 0,
+      "status": "verified",
+      "source": "https://raw.githubusercontent.com/shikithe/Memara-tip/a8dd8c708d9aac34103dd1ab9f88b4f00869e370/epl-ponuda.txt"
+    },
+    "ita.1": {
+      "fixtures": 0,
+      "status": "verified",
+      "source": "https://raw.githubusercontent.com/shikithe/Memara-tip/a8dd8c708d9aac34103dd1ab9f88b4f00869e370/epl-ponuda.txt"
+    },
+    "esp.1": {
+      "fixtures": 0,
+      "status": "verified",
+      "source": "https://raw.githubusercontent.com/shikithe/Memara-tip/a8dd8c708d9aac34103dd1ab9f88b4f00869e370/epl-ponuda.txt"
+    },
+    "ger.1": {
+      "fixtures": 0,
+      "status": "verified",
+      "source": "https://raw.githubusercontent.com/shikithe/Memara-tip/a8dd8c708d9aac34103dd1ab9f88b4f00869e370/epl-ponuda.txt"
+    },
+    "fra.1": {
+      "fixtures": 0,
+      "status": "verified",
+      "source": "https://raw.githubusercontent.com/shikithe/Memara-tip/a8dd8c708d9aac34103dd1ab9f88b4f00869e370/epl-ponuda.txt"
+    },
+    "por.1": {
+      "fixtures": 0,
+      "status": "verified",
+      "source": "https://raw.githubusercontent.com/shikithe/Memara-tip/a8dd8c708d9aac34103dd1ab9f88b4f00869e370/epl-ponuda.txt"
+    },
+    "ned.1": {
+      "fixtures": 0,
+      "status": "verified",
+      "source": "https://raw.githubusercontent.com/shikithe/Memara-tip/a8dd8c708d9aac34103dd1ab9f88b4f00869e370/epl-ponuda.txt"
+    },
+    "bel.1": {
+      "fixtures": 0,
+      "status": "verified",
+      "source": "https://raw.githubusercontent.com/shikithe/Memara-tip/a8dd8c708d9aac34103dd1ab9f88b4f00869e370/epl-ponuda.txt"
+    },
+    "pol.1": {
+      "fixtures": 1,
+      "status": "verified",
+      "source": "https://raw.githubusercontent.com/shikithe/Memara-tip/a8dd8c708d9aac34103dd1ab9f88b4f00869e370/epl-ponuda.txt"
+    },
+    "svk.1": {
+      "fixtures": 0,
+      "status": "verified",
+      "source": "https://raw.githubusercontent.com/shikithe/Memara-tip/a8dd8c708d9aac34103dd1ab9f88b4f00869e370/epl-ponuda.txt"
+    },
+    "srb.1": {
+      "fixtures": 0,
+      "status": "verified",
+      "source": "https://raw.githubusercontent.com/shikithe/Memara-tip/a8dd8c708d9aac34103dd1ab9f88b4f00869e370/epl-ponuda.txt"
+    },
+    "tur.1": {
+      "fixtures": 0,
+      "status": "verified",
+      "source": "https://raw.githubusercontent.com/shikithe/Memara-tip/a8dd8c708d9aac34103dd1ab9f88b4f00869e370/epl-ponuda.txt"
+    },
+    "uefa.champions": {
+      "fixtures": 0,
+      "status": "verified",
+      "source": "https://raw.githubusercontent.com/shikithe/Memara-tip/a8dd8c708d9aac34103dd1ab9f88b4f00869e370/epl-ponuda.txt"
+    },
+    "uefa.europa": {
+      "fixtures": 0,
+      "status": "verified",
+      "source": "https://raw.githubusercontent.com/shikithe/Memara-tip/a8dd8c708d9aac34103dd1ab9f88b4f00869e370/epl-ponuda.txt"
+    },
+    "uefa.europa.conf": {
+      "fixtures": 18,
+      "status": "verified",
+      "source": "https://raw.githubusercontent.com/shikithe/Memara-tip/a8dd8c708d9aac34103dd1ab9f88b4f00869e370/epl-ponuda.txt"
+    }
+  },
+  "groups": [
+    {
+      "ids": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16",
+        "17",
+        "18"
+      ],
+      "status": "complete"
+    }
+  ],
+  "fixtures": {
+    "0": {
+      "home": "Wisła Płock",
+      "away": "Lech Poznań",
+      "league": "pol.1",
+      "start_utc": "2026-12-17T19:00:00Z",
+      "sources": [
+        "https://tipsterarea.com/match/wisla-plock-lech-poznan-ekstraklasa-poland-960284"
+      ],
+      "status": "complete",
+      "candidates": [
+        {
+          "market": "GG",
+          "odds": 1.54,
+          "bookmaker": "1xBet",
+          "quote_source": "https://tipsterarea.com/match/wisla-plock-lech-poznan-ekstraklasa-poland-960284",
+          "quote_snapshot": "17.12.2026 12:04",
+          "independent_probability_pct": 59.8,
+          "external_probability_pct": 54,
+          "market_probability_pct": 60.1,
+          "final_probability_pct": 58.42
+        },
+        {
+          "market": "3+",
+          "odds": 1.57,
+          "bookmaker": "1xBet",
+          "quote_source": "https://tipsterarea.com/match/wisla-plock-lech-poznan-ekstraklasa-poland-960284",
+          "quote_snapshot": "17.12.2026 12:04",
+          "independent_probability_pct": 59.4,
+          "external_probability_pct": 59,
+          "market_probability_pct": 59.3,
+          "final_probability_pct": 59.28
+        },
+        {
+          "market": "1",
+          "odds": 3.83,
+          "bookmaker": "1xBet",
+          "quote_source": "https://tipsterarea.com/match/wisla-plock-lech-poznan-ekstraklasa-poland-960284",
+          "quote_snapshot": "17.12.2026 12:04",
+          "independent_probability_pct": 25.7,
+          "external_probability_pct": 24,
+          "market_probability_pct": 24.2,
+          "final_probability_pct": 24.9
+        },
+        {
+          "market": "X",
+          "odds": 3.8,
+          "bookmaker": "1xBet",
+          "quote_source": "https://tipsterarea.com/match/wisla-plock-lech-poznan-ekstraklasa-poland-960284",
+          "quote_snapshot": "17.12.2026 12:04",
+          "independent_probability_pct": 22.8,
+          "external_probability_pct": 23,
+          "market_probability_pct": 24.4,
+          "final_probability_pct": 23.25
+        },
+        {
+          "market": "2",
+          "odds": 1.8,
+          "bookmaker": "1xBet",
+          "quote_source": "https://tipsterarea.com/match/wisla-plock-lech-poznan-ekstraklasa-poland-960284",
+          "quote_snapshot": "17.12.2026 12:04",
+          "independent_probability_pct": 51.5,
+          "external_probability_pct": 53,
+          "market_probability_pct": 51.4,
+          "final_probability_pct": 51.85
+        }
+      ],
+      "open_items": [
+        "Konačne startne postave čekaju objavu."
+      ]
+    },
+    "1": {
+      "home": "Ajax",
+      "away": "Getafe",
+      "league": "uefa.europa.conf",
+      "start_utc": "2026-12-17T20:00:00Z",
+      "sources": [
+        "https://tipsterarea.com/match/ajax-amsterdam-getafe-europa-conference-league-group-stage-960259"
+      ],
+      "status": "complete",
+      "candidates": [
+        {
+          "market": "GG",
+          "odds": 1.67,
+          "bookmaker": "1xBet",
+          "quote_source": "https://tipsterarea.com/match/ajax-amsterdam-getafe-europa-conference-league-group-stage-960259",
+          "quote_snapshot": "17.12.2026 12:04",
+          "independent_probability_pct": 66.2,
+          "external_probability_pct": 54,
+          "market_probability_pct": 55.8,
+          "final_probability_pct": 60.55
+        },
+        {
+          "market": "3+",
+          "odds": 1.51,
+          "bookmaker": "1xBet",
+          "quote_source": "https://oddsfilter.com/event/1001636380-ajax-getafe",
+          "quote_snapshot": "Ponovo očitan predmeč prikaz. Ista 1xBet linija vidljiva i na TipsterArea. Tačan minut presjeka ovog tržišta nije naveden na OddsFilteru.",
+          "independent_probability_pct": 65.2,
+          "external_probability_pct": 55,
+          "market_probability_pct": 62.44,
+          "final_probability_pct": 61.96
+        }
+      ],
+      "open_items": [
+        "Konačne startne postave čekaju objavu."
+      ]
+    },
+    "2": {
+      "home": "Atalanta",
+      "away": "Mjällby",
+      "league": "uefa.europa.conf",
+      "start_utc": "2026-12-17T20:00:00Z",
+      "sources": [
+        "https://tipsterarea.com/match/atalanta-mjallby-europa-conference-league-group-stage-960260"
+      ],
+      "status": "complete",
+      "candidates": [
+        {
+          "market": "GG",
+          "odds": 1.86,
+          "bookmaker": "1xBet",
+          "quote_source": "https://tipsterarea.com/match/atalanta-mjallby-europa-conference-league-group-stage-960260",
+          "quote_snapshot": "17.12.2026 12:04",
+          "independent_probability_pct": 63.8,
+          "external_probability_pct": 48,
+          "market_probability_pct": 49.7,
+          "final_probability_pct": 56.33
+        },
+        {
+          "market": "3+",
+          "odds": 1.36,
+          "bookmaker": "Betano",
+          "quote_source": "https://www.betting-tips.co/match/football/atalanta-010563-vs-mjallby-018412/",
+          "quote_snapshot": "Datirani predmeč prikaz Betana, odvojeno od ranije 1xBet cijene. Vrijeme prikaza izvora bez potvrđene vremenske zone.",
+          "independent_probability_pct": 63.4,
+          "external_probability_pct": 55,
+          "market_probability_pct": 69.84,
+          "final_probability_pct": 62.91
+        }
+      ],
+      "open_items": [
+        "Konačne startne postave čekaju objavu."
+      ]
+    },
+    "3": {
+      "home": "Borac Banja Luka",
+      "away": "Riga FC",
+      "league": "uefa.europa.conf",
+      "start_utc": "2026-12-17T20:00:00Z",
+      "sources": [
+        "https://tipsterarea.com/match/borac-banja-luka-riga-fc-europa-conference-league-group-stage-960261"
+      ],
+      "status": "complete",
+      "candidates": [
+        {
+          "market": "GG",
+          "odds": 1.5,
+          "bookmaker": "1xBet",
+          "quote_source": "https://tipsterarea.com/match/borac-banja-luka-riga-fc-europa-conference-league-group-stage-960261",
+          "quote_snapshot": "17.12.2026 12:04",
+          "independent_probability_pct": 63.6,
+          "external_probability_pct": 37,
+          "market_probability_pct": 61.7,
+          "final_probability_pct": 56.47
+        },
+        {
+          "market": "3+",
+          "odds": 1.55,
+          "bookmaker": "1xBet",
+          "quote_source": "https://tipsterarea.com/match/borac-banja-luka-riga-fc-europa-conference-league-group-stage-960261",
+          "quote_snapshot": "17.12.2026 12:04",
+          "independent_probability_pct": 63.2,
+          "external_probability_pct": 40,
+          "market_probability_pct": 60.7,
+          "final_probability_pct": 56.78
+        }
+      ],
+      "open_items": [
+        "Konačne startne postave čekaju objavu."
+      ]
+    },
+    "4": {
+      "home": "Braga",
+      "away": "Egnatia",
+      "league": "uefa.europa.conf",
+      "start_utc": "2026-12-17T20:00:00Z",
+      "sources": [
+        "https://tipsterarea.com/match/sc-braga-egnatia-rrogozhine-europa-conference-league-group-stage-960275"
+      ],
+      "status": "complete",
+      "candidates": [
+        {
+          "market": "GG",
+          "odds": 2.05,
+          "bookmaker": "1xBet",
+          "quote_source": "https://tipsterarea.com/match/sc-braga-egnatia-rrogozhine-europa-conference-league-group-stage-960275",
+          "quote_snapshot": "17.12.2026 12:04",
+          "independent_probability_pct": 53.5,
+          "external_probability_pct": 62,
+          "market_probability_pct": 45.2,
+          "final_probability_pct": 53.55
+        },
+        {
+          "market": "3+",
+          "odds": 1.5,
+          "bookmaker": "1xBet",
+          "quote_source": "https://tipsterarea.com/match/sc-braga-egnatia-rrogozhine-europa-conference-league-group-stage-960275",
+          "quote_snapshot": "17.12.2026 12:04",
+          "independent_probability_pct": 50.4,
+          "external_probability_pct": 60,
+          "market_probability_pct": 62.8,
+          "final_probability_pct": 55.9
+        }
+      ],
+      "open_items": [
+        "Konačne startne postave čekaju objavu."
+      ]
+    },
+    "5": {
+      "home": "Crvena zvezda",
+      "away": "Trabzonspor",
+      "league": "uefa.europa.conf",
+      "start_utc": "2026-12-17T20:00:00Z",
+      "sources": [
+        "https://tipsterarea.com/match/crvena-zvezda-belgrade-trabzonspor-europa-conference-league-group-stage-960266"
+      ],
+      "status": "complete",
+      "candidates": [
+        {
+          "market": "GG",
+          "odds": 1.49,
+          "bookmaker": "1xBet",
+          "quote_source": "https://tipsterarea.com/match/crvena-zvezda-belgrade-trabzonspor-europa-conference-league-group-stage-960266",
+          "quote_snapshot": "17.12.2026 12:04",
+          "independent_probability_pct": 58.1,
+          "external_probability_pct": 54,
+          "market_probability_pct": 62.1,
+          "final_probability_pct": 58.07
+        },
+        {
+          "market": "3+",
+          "odds": 1.65,
+          "bookmaker": "1xBet",
+          "quote_source": "https://tipsterarea.com/match/crvena-zvezda-belgrade-trabzonspor-europa-conference-league-group-stage-960266",
+          "quote_snapshot": "17.12.2026 12:04",
+          "independent_probability_pct": 54.9,
+          "external_probability_pct": 51,
+          "market_probability_pct": 58.4,
+          "final_probability_pct": 54.8
+        }
+      ],
+      "open_items": [
+        "Konačne startne postave čekaju objavu."
+      ]
+    },
+    "6": {
+      "home": "CSKA Sofia",
+      "away": "Thun",
+      "league": "uefa.europa.conf",
+      "start_utc": "2026-12-17T20:00:00Z",
+      "sources": [
+        "https://tipsterarea.com/match/cska-sofia-thun-europa-conference-league-group-stage-960272"
+      ],
+      "status": "complete",
+      "candidates": [
+        {
+          "market": "GG",
+          "odds": 1.53,
+          "bookmaker": "1xBet",
+          "quote_source": "https://tipsterarea.com/match/cska-sofia-thun-europa-conference-league-group-stage-960272",
+          "quote_snapshot": "17.12.2026 12:04",
+          "independent_probability_pct": 58.1,
+          "external_probability_pct": 61,
+          "market_probability_pct": 60.6,
+          "final_probability_pct": 59.45
+        },
+        {
+          "market": "3+",
+          "odds": 1.53,
+          "bookmaker": "1xBet",
+          "quote_source": "https://tipsterarea.com/match/cska-sofia-thun-europa-conference-league-group-stage-960272",
+          "quote_snapshot": "17.12.2026 12:04",
+          "independent_probability_pct": 55.6,
+          "external_probability_pct": 60,
+          "market_probability_pct": 61.5,
+          "final_probability_pct": 58.17
+        }
+      ],
+      "open_items": [
+        "Konačne startne postave čekaju objavu."
+      ]
+    },
+    "7": {
+      "home": "Gent",
+      "away": "Brann",
+      "league": "uefa.europa.conf",
+      "start_utc": "2026-12-17T20:00:00Z",
+      "sources": [
+        "https://tipsterarea.com/match/kaa-gent-brann-bergen-europa-conference-league-group-stage-960268"
+      ],
+      "status": "complete",
+      "candidates": [
+        {
+          "market": "GG",
+          "odds": 1.5,
+          "bookmaker": "1xBet",
+          "quote_source": "https://tipsterarea.com/match/kaa-gent-brann-bergen-europa-conference-league-group-stage-960268",
+          "quote_snapshot": "17.12.2026 12:04",
+          "independent_probability_pct": 54.7,
+          "external_probability_pct": 62,
+          "market_probability_pct": 61.7,
+          "final_probability_pct": 58.28
+        },
+        {
+          "market": "3+",
+          "odds": 1.52,
+          "bookmaker": "1xBet",
+          "quote_source": "https://tipsterarea.com/match/kaa-gent-brann-bergen-europa-conference-league-group-stage-960268",
+          "quote_snapshot": "17.12.2026 12:04",
+          "independent_probability_pct": 50.6,
+          "external_probability_pct": 60,
+          "market_probability_pct": 61.9,
+          "final_probability_pct": 55.77
+        }
+      ],
+      "open_items": [
+        "Konačne startne postave čekaju objavu."
+      ]
+    },
+    "8": {
+      "home": "Inter d’Escaldes",
+      "away": "AGF Aarhus",
+      "league": "uefa.europa.conf",
+      "start_utc": "2026-12-17T20:00:00Z",
+      "sources": [
+        "https://tipsterarea.com/match/inter-club-d-escaldes-agf-aarhus-europa-conference-league-group-stage-960269"
+      ],
+      "status": "complete",
+      "candidates": [
+        {
+          "market": "GG",
+          "odds": 1.66,
+          "bookmaker": "1xBet",
+          "quote_source": "https://tipsterarea.com/match/inter-club-d-escaldes-agf-aarhus-europa-conference-league-group-stage-960269",
+          "quote_snapshot": "17.12.2026 12:04",
+          "independent_probability_pct": 59.6,
+          "external_probability_pct": 58,
+          "market_probability_pct": 55.7,
+          "final_probability_pct": 58.22
+        },
+        {
+          "market": "3+",
+          "odds": 1.61,
+          "bookmaker": "1xBet",
+          "quote_source": "https://tipsterarea.com/match/inter-club-d-escaldes-agf-aarhus-europa-conference-league-group-stage-960269",
+          "quote_snapshot": "17.12.2026 12:04",
+          "independent_probability_pct": 57.5,
+          "external_probability_pct": 60,
+          "market_probability_pct": 60,
+          "final_probability_pct": 58.75
+        }
+      ],
+      "open_items": [
+        "Konačne startne postave čekaju objavu."
+      ]
+    },
+    "9": {
+      "home": "Jablonec",
+      "away": "Iberia Tbilisi",
+      "league": "uefa.europa.conf",
+      "start_utc": "2026-12-17T20:00:00Z",
+      "sources": [
+        "https://tipsterarea.com/match/jablonec-iberia-1999-tbilisi-europa-conference-league-group-stage-960270"
+      ],
+      "status": "complete",
+      "candidates": [
+        {
+          "market": "GG",
+          "odds": 1.83,
+          "bookmaker": "1xBet",
+          "quote_source": "https://tipsterarea.com/match/jablonec-iberia-1999-tbilisi-europa-conference-league-group-stage-960270",
+          "quote_snapshot": "17.12.2026 12:04",
+          "independent_probability_pct": 50.1,
+          "external_probability_pct": 35,
+          "market_probability_pct": 50.5,
+          "final_probability_pct": 46.42
+        },
+        {
+          "market": "3+",
+          "odds": 1.69,
+          "bookmaker": "1xBet",
+          "quote_source": "https://tipsterarea.com/match/jablonec-iberia-1999-tbilisi-europa-conference-league-group-stage-960270",
+          "quote_snapshot": "17.12.2026 12:04",
+          "independent_probability_pct": 46.9,
+          "external_probability_pct": 27,
+          "market_probability_pct": 57,
+          "final_probability_pct": 44.45
+        }
+      ],
+      "open_items": [
+        "Konačne startne postave čekaju objavu."
+      ]
+    },
+    "10": {
+      "home": "Kauno Žalgiris",
+      "away": "Freiburg",
+      "league": "uefa.europa.conf",
+      "start_utc": "2026-12-17T20:00:00Z",
+      "sources": [
+        "https://tipsterarea.com/match/kauno-zalgiris-freiburg-europa-conference-league-group-stage-960267"
+      ],
+      "status": "complete",
+      "candidates": [
+        {
+          "market": "GG",
+          "odds": 2.35,
+          "bookmaker": "1xBet",
+          "quote_source": "https://tipsterarea.com/match/kauno-zalgiris-freiburg-europa-conference-league-group-stage-960267",
+          "quote_snapshot": "17.12.2026 12:04",
+          "independent_probability_pct": 55.1,
+          "external_probability_pct": 60,
+          "market_probability_pct": 39.4,
+          "final_probability_pct": 52.4
+        },
+        {
+          "market": "3+",
+          "odds": 1.7,
+          "bookmaker": "1xBet",
+          "quote_source": "https://tipsterarea.com/match/kauno-zalgiris-freiburg-europa-conference-league-group-stage-960267",
+          "quote_snapshot": "17.12.2026 12:04",
+          "independent_probability_pct": 52.6,
+          "external_probability_pct": 66,
+          "market_probability_pct": 56.9,
+          "final_probability_pct": 57.02
+        }
+      ],
+      "open_items": [
+        "Konačne startne postave čekaju objavu."
+      ]
+    },
+    "11": {
+      "home": "Lugano",
+      "away": "Sint-Truidense",
+      "league": "uefa.europa.conf",
+      "start_utc": "2026-12-17T20:00:00Z",
+      "sources": [
+        "https://tipsterarea.com/match/lugano-saint-truiden-europa-conference-league-group-stage-960271"
+      ],
+      "status": "complete",
+      "candidates": [
+        {
+          "market": "GG",
+          "odds": 1.4,
+          "bookmaker": "Fonbet",
+          "quote_source": "https://fonbet.com/sports/football/category/internationalclubs/113730/70795990",
+          "quote_snapshot": "Javna predmeč ponuda Fonbeta iz kontrolnog čitanja, bez prikazanog vremena presjeka.",
+          "independent_probability_pct": 57.8,
+          "external_probability_pct": 62,
+          "market_probability_pct": 67.06,
+          "final_probability_pct": 61.16
+        },
+        {
+          "market": "3+",
+          "odds": 1.51,
+          "bookmaker": "1xBet",
+          "quote_source": "https://tipsterarea.com/match/lugano-saint-truiden-europa-conference-league-group-stage-960271",
+          "quote_snapshot": "17.12.2026 12:04",
+          "independent_probability_pct": 55.4,
+          "external_probability_pct": 60,
+          "market_probability_pct": 62.3,
+          "final_probability_pct": 58.28
+        }
+      ],
+      "open_items": [
+        "Konačne startne postave čekaju objavu."
+      ]
+    },
+    "12": {
+      "home": "Midtjylland",
+      "away": "Hajduk Split",
+      "league": "uefa.europa.conf",
+      "start_utc": "2026-12-17T20:00:00Z",
+      "sources": [
+        "https://tipsterarea.com/match/fc-midtjylland-hajduk-split-europa-conference-league-group-stage-960263"
+      ],
+      "status": "complete",
+      "candidates": [
+        {
+          "market": "GG",
+          "odds": 1.77,
+          "bookmaker": "1xBet",
+          "quote_source": "https://tipsterarea.com/match/fc-midtjylland-hajduk-split-europa-conference-league-group-stage-960263",
+          "quote_snapshot": "17.12.2026 12:04",
+          "independent_probability_pct": 56.5,
+          "external_probability_pct": 52,
+          "market_probability_pct": 52.4,
+          "final_probability_pct": 54.35
+        },
+        {
+          "market": "3+",
+          "odds": 1.77,
+          "bookmaker": "1xBet",
+          "quote_source": "https://tipsterarea.com/match/fc-midtjylland-hajduk-split-europa-conference-league-group-stage-960263",
+          "quote_snapshot": "17.12.2026 12:04",
+          "independent_probability_pct": 56.8,
+          "external_probability_pct": 58,
+          "market_probability_pct": 54.6,
+          "final_probability_pct": 56.55
+        }
+      ],
+      "open_items": [
+        "Konačne startne postave čekaju objavu."
+      ]
+    },
+    "13": {
+      "home": "Monaco",
+      "away": "Lincoln Red Imps",
+      "league": "uefa.europa.conf",
+      "start_utc": "2026-12-17T20:00:00Z",
+      "sources": [
+        "https://tipsterarea.com/match/monaco-lincoln-red-imps-europa-conference-league-group-stage-960258"
+      ],
+      "status": "complete",
+      "candidates": [
+        {
+          "market": "GG",
+          "odds": 2.58,
+          "bookmaker": "1xBet",
+          "quote_source": "https://tipsterarea.com/match/monaco-lincoln-red-imps-europa-conference-league-group-stage-960258",
+          "quote_snapshot": "17.12.2026 12:04",
+          "independent_probability_pct": 42.7,
+          "external_probability_pct": 62,
+          "market_probability_pct": 35.8,
+          "final_probability_pct": 45.8
+        },
+        {
+          "market": "3+",
+          "odds": 1.16,
+          "bookmaker": "1xBet",
+          "quote_source": "https://tipsterarea.com/match/monaco-lincoln-red-imps-europa-conference-league-group-stage-960258",
+          "quote_snapshot": "17.12.2026 12:04",
+          "independent_probability_pct": 57.2,
+          "external_probability_pct": 62,
+          "market_probability_pct": 80.2,
+          "final_probability_pct": 64.15
+        }
+      ],
+      "open_items": [
+        "Konačne startne postave čekaju objavu."
+      ]
+    },
+    "14": {
+      "home": "Nordsjælland",
+      "away": "KuPS Kuopio",
+      "league": "uefa.europa.conf",
+      "start_utc": "2026-12-17T20:00:00Z",
+      "sources": [
+        "https://tipsterarea.com/match/fc-nordsjaelland-kups-kuopio-europa-conference-league-group-stage-960264"
+      ],
+      "status": "complete",
+      "candidates": [
+        {
+          "market": "GG",
+          "odds": 2.16,
+          "bookmaker": "1xBet",
+          "quote_source": "https://tipsterarea.com/match/fc-nordsjaelland-kups-kuopio-europa-conference-league-group-stage-960264",
+          "quote_snapshot": "17.12.2026 12:04",
+          "independent_probability_pct": 56.8,
+          "external_probability_pct": 52,
+          "market_probability_pct": 42.9,
+          "final_probability_pct": 52.12
+        },
+        {
+          "market": "3+",
+          "odds": 1.32,
+          "bookmaker": "1xBet",
+          "quote_source": "https://tipsterarea.com/match/fc-nordsjaelland-kups-kuopio-europa-conference-league-group-stage-960264",
+          "quote_snapshot": "17.12.2026 12:04",
+          "independent_probability_pct": 56.1,
+          "external_probability_pct": 48,
+          "market_probability_pct": 71.2,
+          "final_probability_pct": 57.85
+        }
+      ],
+      "open_items": [
+        "Konačne startne postave čekaju objavu."
+      ]
+    },
+    "15": {
+      "home": "Pafos",
+      "away": "Hearts",
+      "league": "uefa.europa.conf",
+      "start_utc": "2026-12-17T20:00:00Z",
+      "sources": [
+        "https://tipsterarea.com/match/pafos-fc-hearts-europa-conference-league-group-stage-960273"
+      ],
+      "status": "complete",
+      "candidates": [
+        {
+          "market": "GG",
+          "odds": 1.5,
+          "bookmaker": "Fonbet",
+          "quote_source": "https://fonbet.com/sports/football/category/internationalclubs/113730/70795970",
+          "quote_snapshot": "Javna predmeč ponuda Fonbeta iz kontrolnog čitanja, bez prikazanog vremena presjeka.",
+          "independent_probability_pct": 59.4,
+          "external_probability_pct": 58,
+          "market_probability_pct": 62.96,
+          "final_probability_pct": 59.94
+        },
+        {
+          "market": "3+",
+          "odds": 1.55,
+          "bookmaker": "1xBet",
+          "quote_source": "https://tipsterarea.com/match/pafos-fc-hearts-europa-conference-league-group-stage-960273",
+          "quote_snapshot": "17.12.2026 12:04",
+          "independent_probability_pct": 59,
+          "external_probability_pct": 58,
+          "market_probability_pct": 60.7,
+          "final_probability_pct": 59.17
+        }
+      ],
+      "open_items": [
+        "Konačne startne postave čekaju objavu."
+      ]
+    },
+    "16": {
+      "home": "Panathinaikos",
+      "away": "Brighton",
+      "league": "uefa.europa.conf",
+      "start_utc": "2026-12-17T20:00:00Z",
+      "sources": [
+        "https://tipsterarea.com/match/panathinaikos-brighton-europa-conference-league-group-stage-960274"
+      ],
+      "status": "complete",
+      "candidates": [
+        {
+          "market": "GG",
+          "odds": 1.69,
+          "bookmaker": "1xBet",
+          "quote_source": "https://tipsterarea.com/match/panathinaikos-brighton-europa-conference-league-group-stage-960274",
+          "quote_snapshot": "17.12.2026 12:04",
+          "independent_probability_pct": 58.8,
+          "external_probability_pct": 46,
+          "market_probability_pct": 55.1,
+          "final_probability_pct": 54.67
+        },
+        {
+          "market": "3+",
+          "odds": 1.86,
+          "bookmaker": "1xBet",
+          "quote_source": "https://tipsterarea.com/match/panathinaikos-brighton-europa-conference-league-group-stage-960274",
+          "quote_snapshot": "17.12.2026 12:04",
+          "independent_probability_pct": 55.9,
+          "external_probability_pct": 40,
+          "market_probability_pct": 52.4,
+          "final_probability_pct": 51.05
+        }
+      ],
+      "open_items": [
+        "Konačne startne postave čekaju objavu."
+      ]
+    },
+    "17": {
+      "home": "Twente",
+      "away": "Kairat Almaty",
+      "league": "uefa.europa.conf",
+      "start_utc": "2026-12-17T20:00:00Z",
+      "sources": [
+        "https://tipsterarea.com/match/twente-kairat-almaty-europa-conference-league-group-stage-960265"
+      ],
+      "status": "complete",
+      "candidates": [
+        {
+          "market": "GG",
+          "odds": 1.89,
+          "bookmaker": "1xBet",
+          "quote_source": "https://tipsterarea.com/match/twente-kairat-almaty-europa-conference-league-group-stage-960265",
+          "quote_snapshot": "17.12.2026 12:04",
+          "independent_probability_pct": 52.4,
+          "external_probability_pct": 47,
+          "market_probability_pct": 48.9,
+          "final_probability_pct": 50.18
+        },
+        {
+          "market": "3+",
+          "odds": 1.33,
+          "bookmaker": "1xBet",
+          "quote_source": "https://tipsterarea.com/match/twente-kairat-almaty-europa-conference-league-group-stage-960265",
+          "quote_snapshot": "17.12.2026 12:04",
+          "independent_probability_pct": 60.7,
+          "external_probability_pct": 40,
+          "market_probability_pct": 70.6,
+          "final_probability_pct": 58
+        }
+      ],
+      "open_items": [
+        "Konačne startne postave čekaju objavu."
+      ]
+    },
+    "18": {
+      "home": "Universitatea Craiova",
+      "away": "FC Copenhagen",
+      "league": "uefa.europa.conf",
+      "start_utc": "2026-12-17T20:00:00Z",
+      "sources": [
+        "https://tipsterarea.com/match/universitatea-craiova-fc-copenhagen-europa-conference-league-group-stage-960262"
+      ],
+      "status": "complete",
+      "candidates": [
+        {
+          "market": "GG",
+          "odds": 1.69,
+          "bookmaker": "1xBet",
+          "quote_source": "https://tipsterarea.com/match/universitatea-craiova-fc-copenhagen-europa-conference-league-group-stage-960262",
+          "quote_snapshot": "17.12.2026 12:04",
+          "independent_probability_pct": 50,
+          "external_probability_pct": 46,
+          "market_probability_pct": 54.8,
+          "final_probability_pct": 50.2
+        },
+        {
+          "market": "3+",
+          "odds": 1.96,
+          "bookmaker": "1xBet",
+          "quote_source": "https://tipsterarea.com/match/universitatea-craiova-fc-copenhagen-europa-conference-league-group-stage-960262",
+          "quote_snapshot": "17.12.2026 12:04",
+          "independent_probability_pct": 44.8,
+          "external_probability_pct": 48,
+          "market_probability_pct": 49.2,
+          "final_probability_pct": 46.7
+        }
+      ],
+      "open_items": [
+        "Konačne startne postave čekaju objavu."
+      ]
+    }
+  },
+  "comparison": {
+    "all_a": 471,
+    "after_b_a": 367,
+    "b": 135,
+    "method": "19 mečeva, razmatrana sva dozvoljena tržišta. Kombinacije van 2,00–3,00, ponovljeni mečevi i tržišta van pravila isključeni."
+  },
+  "lease": {
+    "id": "manual-20261217-1797526598621",
+    "expires_at_utc": "2026-12-17T17:26:38.621Z"
+  },
+  "publication": {
+    "status": "preparing"
+  }
+}
