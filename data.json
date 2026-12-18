@@ -1,17 +1,939 @@
 {
   "date": "2026-12-18",
-  "published": "Čeka se današnja ponuda",
-  "publication_type": "awaiting_daily_publication",
+  "published": "18.12.2026. u 13:01 (Europe/Sarajevo)",
+  "publication_type": "independent_ai_fairxg_direct_github_publisher",
   "bank_before": 290.0,
-  "daily_stake": 0,
-  "bank_after": 290.0,
-  "bank_after_stakes": 290.0,
+  "daily_stake": 24.65,
+  "bank_after": 265.35,
+  "bank_after_stakes": 265.35,
   "provisional": false,
-  "settled": true,
+  "settled": false,
   "odds_verified": false,
-  "tickets": [],
+  "tickets": [
+    {
+      "id": "B",
+      "label": "GOLOVI 3+",
+      "combined_odds": 2.176,
+      "joint_probability_pct_if_independent": 39.77,
+      "joint_independent_assessment_pct": 39.1,
+      "analysis": "B: Bayern München – Werder Bremen 3+ i Telstar – Willem II 3+. Kvota 2.1760; zajednička procjena 39.77% uz pretpostavku nezavisnosti. Nezavisne procjene prvog presjeka daju zajednički 39.10%.",
+      "matches": [
+        {
+          "fixture_id": "espn:football:ger.1:401884700",
+          "home": "Bayern Munich",
+          "away": "Werder Bremen",
+          "league": "ger.1",
+          "match": "Bayern München – Werder Bremen",
+          "sport": "football",
+          "start_utc": "2026-12-18T19:30:00Z",
+          "pick": "3+",
+          "odd": 1.28,
+          "odds_type": "bookmaker",
+          "bookmaker": "1xBet",
+          "source": "https://verdict.football/predictions/germany/bundesliga/bayern-munchen-vs-werder-bremen-2026-12-18/",
+          "quote_checked_at_utc": "2026-12-18T12:00:58+00:00",
+          "quote_snapshot": "1xBet na javnoj stranici; stranica ne pokazuje minut objave ove cijene. TipsterArea je ponovo očitan, ali i dalje prikazuje stariji presjek od 08:06 po BiH.",
+          "final_probability_pct": 67.55,
+          "independent_probability_pct": 64.1,
+          "market_probability_pct": 73.98,
+          "alternate_model_probability_pct": null,
+          "analysis": "3+: nezavisno 64.10%, FairXG gol-model 69.00%, tržište bez marže 73.98%; kombinovana procjena 67.55%. Kane i Musiala nedostaju, uz suspendovanog Kimmicha. Diaz ili Gnabry mogu preuzeti centralnu ulogu, uz Olisea, ali projekcija završnice je niža. Urbig je očekivana zamjena za Neuera. Friedlova suspenzija slabi odbranu Werdera, koji je i bez bolesnog Skellyja Alvera. Werder je imao tri ili više golova u četiri od pet nastupa. Bayern ima širinu i tranziciju, a Füllkrug može napasti prostor iza visoke linije. Bez Kanea i Musiale Bayern teže pretvara pritisak u golove. Werderov niži blok može usporiti ritam.",
+          "research": {
+            "summary": "Bayern München – Werder Bremen | 3+: nezavisno 64.10%, FairXG gol-model 69.00%, tržište bez marže 73.98%; kombinovana procjena 67.55%.",
+            "pros": "Werder je imao tri ili više golova u četiri od pet nastupa. Bayern ima širinu i tranziciju, a Füllkrug može napasti prostor iza visoke linije.",
+            "risks": "Bez Kanea i Musiale Bayern teže pretvara pritisak u golove. Werderov niži blok može usporiti ritam.",
+            "injuries": "Kane i Musiala nedostaju, uz suspendovanog Kimmicha. Diaz ili Gnabry mogu preuzeti centralnu ulogu, uz Olisea, ali projekcija završnice je niža. Urbig je očekivana zamjena za Neuera. Friedlova suspenzija slabi odbranu Werdera, koji je i bez bolesnog Skellyja Alvera.",
+            "conclusion": "3+: nezavisno 64.10%, FairXG gol-model 69.00%, tržište bez marže 73.98%; kombinovana procjena 67.55%. Sastavi su predviđeni, potvrda nije objavljena u času provjere.",
+            "sources": [
+              [
+                "Javna tabela 1xBet kvota",
+                "https://verdict.football/predictions/germany/bundesliga/bayern-munchen-vs-werder-bremen-2026-12-18/"
+              ],
+              [
+                "ESPN",
+                "https://www.espn.com/soccer/match/_/gameId/401884700"
+              ],
+              [
+                "FairXG",
+                "https://fairxg.com/sport/football/match/bayern-munich-vs-werder-bremen"
+              ],
+              [
+                "TipsterArea",
+                "https://tipsterarea.com/match/bayern-munchen-werder-bremen-bundesliga-germany-960322"
+              ],
+              [
+                "LiveScore",
+                "https://www.livescore.mobi/football/germany/bundesliga/bayern-munich-vs-werder-bremen/1812789/?tz=1"
+              ],
+              [
+                "FotMob",
+                "https://www.fotmob.com/matches/werder-bremen-vs-bayern-munchen/2u459n#5881262"
+              ],
+              [
+                "FotMob",
+                "https://www.fotmob.com/leagues/54"
+              ],
+              [
+                "FC Bayern",
+                "https://fcbayern.com/en/news/matchpreviews/2026/12/preview-bayern-vs.-werder-bremen-bundesliga-md14"
+              ],
+              [
+                "betalzer.com",
+                "https://betalzer.com/team/bayern-munchen/"
+              ],
+              [
+                "betalzer.com",
+                "https://betalzer.com/team/werder-bremen/"
+              ]
+            ],
+            "form": {
+              "home": [
+                {
+                  "date": "2026-12-13",
+                  "opponent": "Hoffenheim",
+                  "competition": "Bundesliga",
+                  "venue": "away",
+                  "gf": 1,
+                  "ga": 3
+                },
+                {
+                  "date": "2026-12-08",
+                  "opponent": "Slavia Prague",
+                  "competition": "UEFA Liga šampiona",
+                  "venue": "home",
+                  "gf": 3,
+                  "ga": 5
+                },
+                {
+                  "date": "2026-12-04",
+                  "opponent": "Paderborn",
+                  "competition": "Bundesliga",
+                  "venue": "home",
+                  "gf": 1,
+                  "ga": 0
+                },
+                {
+                  "date": "2026-12-01",
+                  "opponent": "Hertha Berlin",
+                  "competition": "DFB-Pokal",
+                  "venue": "home",
+                  "gf": 6,
+                  "ga": 1
+                },
+                {
+                  "date": "2026-11-28",
+                  "opponent": "Hamburger",
+                  "competition": "Bundesliga",
+                  "venue": "away",
+                  "gf": 0,
+                  "ga": 0
+                }
+              ],
+              "away": [
+                {
+                  "date": "2026-12-13",
+                  "opponent": "Bayer Leverkusen",
+                  "competition": "Bundesliga",
+                  "venue": "home",
+                  "gf": 0,
+                  "ga": 3
+                },
+                {
+                  "date": "2026-12-05",
+                  "opponent": "Eintracht Frankfurt",
+                  "competition": "Bundesliga",
+                  "venue": "away",
+                  "gf": 1,
+                  "ga": 2
+                },
+                {
+                  "date": "2026-11-27",
+                  "opponent": "Borussia M'gladbach",
+                  "competition": "Bundesliga",
+                  "venue": "home",
+                  "gf": 3,
+                  "ga": 3
+                },
+                {
+                  "date": "2026-11-22",
+                  "opponent": "Hamburger",
+                  "competition": "Bundesliga",
+                  "venue": "home",
+                  "gf": 4,
+                  "ga": 0
+                },
+                {
+                  "date": "2026-11-07",
+                  "opponent": "Stuttgart",
+                  "competition": "Bundesliga",
+                  "venue": "away",
+                  "gf": 0,
+                  "ga": 1
+                }
+              ]
+            },
+            "absences": {
+              "home": [
+                {
+                  "player": "Manuel Neuer",
+                  "status": "povreda prijavljena"
+                },
+                {
+                  "player": "Konrad Laimer",
+                  "status": "povreda prijavljena"
+                },
+                {
+                  "player": "Ismael Saibari",
+                  "status": "povreda prijavljena"
+                },
+                {
+                  "player": "Jamal Musiala",
+                  "status": "povreda prijavljena"
+                },
+                {
+                  "player": "Joshua Kimmich",
+                  "status": "suspenzija"
+                },
+                {
+                  "player": "Harry Kane",
+                  "status": "povreda prijavljena"
+                }
+              ],
+              "away": [
+                {
+                  "player": "Kenny Quetant",
+                  "status": "povreda prijavljena"
+                },
+                {
+                  "player": "Keke Topp",
+                  "status": "povreda prijavljena"
+                },
+                {
+                  "player": "Marco Friedl",
+                  "status": "suspenzija"
+                },
+                {
+                  "player": "Moussa N'Diaye",
+                  "status": "povreda prijavljena"
+                },
+                {
+                  "player": "Olivier Deman",
+                  "status": "povreda prijavljena"
+                },
+                {
+                  "player": "Jens Stage",
+                  "status": "povreda prijavljena"
+                },
+                {
+                  "player": "Youri Regeer",
+                  "status": "povreda prijavljena"
+                },
+                {
+                  "player": "Mitchell Weiser",
+                  "status": "povreda prijavljena"
+                },
+                {
+                  "player": "Salim Musah",
+                  "status": "povreda prijavljena"
+                },
+                {
+                  "player": "Skelly Alvero",
+                  "status": "bolest, klupska najava potvrđuje izostanak"
+                }
+              ]
+            }
+          },
+          "research_sources": [
+            "https://verdict.football/predictions/germany/bundesliga/bayern-munchen-vs-werder-bremen-2026-12-18/",
+            "https://www.espn.com/soccer/match/_/gameId/401884700",
+            "https://fairxg.com/sport/football/match/bayern-munich-vs-werder-bremen",
+            "https://tipsterarea.com/match/bayern-munchen-werder-bremen-bundesliga-germany-960322",
+            "https://www.livescore.mobi/football/germany/bundesliga/bayern-munich-vs-werder-bremen/1812789/?tz=1",
+            "https://www.fotmob.com/matches/werder-bremen-vs-bayern-munchen/2u459n#5881262",
+            "https://www.fotmob.com/leagues/54",
+            "https://fcbayern.com/en/news/matchpreviews/2026/12/preview-bayern-vs.-werder-bremen-bundesliga-md14",
+            "https://betalzer.com/team/bayern-munchen/",
+            "https://betalzer.com/team/werder-bremen/"
+          ],
+          "fairxg_source": "https://fairxg.com/sport/football/match/bayern-munich-vs-werder-bremen",
+          "fairxg_probability_pct": 69
+        },
+        {
+          "fixture_id": "espn:football:ned.1:401875503",
+          "home": "Telstar",
+          "away": "Willem II",
+          "league": "ned.1",
+          "match": "Telstar – Willem II",
+          "sport": "football",
+          "start_utc": "2026-12-18T19:00:00Z",
+          "pick": "3+",
+          "odd": 1.7,
+          "odds_type": "bookmaker",
+          "bookmaker": "1xBet",
+          "source": "https://verdict.football/predictions/netherlands/eredivisie/telstar-vs-willem-ii-2026-12-18/",
+          "quote_checked_at_utc": "2026-12-18T12:00:58+00:00",
+          "quote_snapshot": "1xBet na javnoj stranici; stranica ne pokazuje minut objave ove cijene. TipsterArea je ponovo očitan, ali i dalje prikazuje stariji presjek od 08:06 po BiH.",
+          "final_probability_pct": 58.88,
+          "independent_probability_pct": 61,
+          "market_probability_pct": 56.41,
+          "alternate_model_probability_pct": null,
+          "analysis": "3+: nezavisno 61.00%, FairXG gol-model 57.00%, tržište bez marže 56.41%; kombinovana procjena 58.88%. Caschili, Owusu i Demircan su prijavljeni povrijeđeni i sužavaju Telstarovu rotaciju. Delanghe je povrijeđen, a Didillon-Hödl, Hoogma i Lachkar nisu potvrđeni. Stanje golmana i centralne odbrane Willem II povećava neizvjesnost, dok izostanci domaćina ograničavaju završnicu. Telstarovi posljednji nastupi uključuju tri utakmice sa tri ili više golova. Hardeveld daje širinu, dok neizvjesna gostujuća odbrana može ostaviti prostor. Willem II ima 14 golova u 16 kola i u četiri posljednja meča nije prešao dva ukupna gola. Oprez obje ekipe pri remiju spušta projekciju tempa.",
+          "research": {
+            "summary": "Telstar – Willem II | 3+: nezavisno 61.00%, FairXG gol-model 57.00%, tržište bez marže 56.41%; kombinovana procjena 58.88%.",
+            "pros": "Telstarovi posljednji nastupi uključuju tri utakmice sa tri ili više golova. Hardeveld daje širinu, dok neizvjesna gostujuća odbrana može ostaviti prostor.",
+            "risks": "Willem II ima 14 golova u 16 kola i u četiri posljednja meča nije prešao dva ukupna gola. Oprez obje ekipe pri remiju spušta projekciju tempa.",
+            "injuries": "Caschili, Owusu i Demircan su prijavljeni povrijeđeni i sužavaju Telstarovu rotaciju. Delanghe je povrijeđen, a Didillon-Hödl, Hoogma i Lachkar nisu potvrđeni. Stanje golmana i centralne odbrane Willem II povećava neizvjesnost, dok izostanci domaćina ograničavaju završnicu.",
+            "conclusion": "3+: nezavisno 61.00%, FairXG gol-model 57.00%, tržište bez marže 56.41%; kombinovana procjena 58.88%. Sastavi su predviđeni, potvrda nije objavljena u času provjere.",
+            "sources": [
+              [
+                "Javna tabela 1xBet kvota",
+                "https://verdict.football/predictions/netherlands/eredivisie/telstar-vs-willem-ii-2026-12-18/"
+              ],
+              [
+                "ESPN",
+                "https://www.espn.com/soccer/match/_/gameId/401875503"
+              ],
+              [
+                "FairXG",
+                "https://fairxg.com/sport/football/match/telstar-vs-willem-ii"
+              ],
+              [
+                "TipsterArea",
+                "https://tipsterarea.com/match/telstar-velsen-willem-ii-tilburg-eredivisie-netherlands-960329"
+              ],
+              [
+                "LiveScore",
+                "https://www.livescore.mobi/football/holland/eredivisie/telstar-vs-willem-ii/1790299/?tz=1"
+              ],
+              [
+                "FotMob",
+                "https://www.fotmob.com/matches/telstar-vs-willem-ii/1ug1bb#5781846"
+              ],
+              [
+                "FotMob",
+                "https://www.fotmob.com/leagues/57"
+              ],
+              [
+                "Sports Mole",
+                "https://www.sportsmole.co.uk/football/telstar/preview/telstar-vs-willem-ii-prediction-team-news-lineups_611282.html"
+              ],
+              [
+                "opstellingvandaag.nl",
+                "https://opstellingvandaag.nl/eredivisie/telstar-willem-ii-18-12-2026/"
+              ],
+              [
+                "betalzer.com",
+                "https://betalzer.com/team/telstar/"
+              ],
+              [
+                "betalzer.com",
+                "https://betalzer.com/team/willem-ii/"
+              ],
+              [
+                "fcvideo.nl",
+                "https://fcvideo.nl/artikel/willem-ii-schakelt-excelsior-na-strafschoppen-uit-in-knvb-beker"
+              ]
+            ],
+            "form": {
+              "home": [
+                {
+                  "date": "2026-12-13",
+                  "opponent": "PSV Eindhoven",
+                  "competition": "Eredivisie",
+                  "venue": "away",
+                  "gf": 1,
+                  "ga": 4
+                },
+                {
+                  "date": "2026-12-04",
+                  "opponent": "FC Groningen",
+                  "competition": "Eredivisie",
+                  "venue": "home",
+                  "gf": 1,
+                  "ga": 1
+                },
+                {
+                  "date": "2026-11-28",
+                  "opponent": "Excelsior",
+                  "competition": "Eredivisie",
+                  "venue": "away",
+                  "gf": 0,
+                  "ga": 1
+                },
+                {
+                  "date": "2026-11-21",
+                  "opponent": "FC Zwolle",
+                  "competition": "Eredivisie",
+                  "venue": "home",
+                  "gf": 1,
+                  "ga": 3
+                },
+                {
+                  "date": "2026-11-07",
+                  "opponent": "Fortuna Sittard",
+                  "competition": "Eredivisie",
+                  "venue": "away",
+                  "gf": 2,
+                  "ga": 2
+                }
+              ],
+              "away": [
+                {
+                  "date": "2026-12-13",
+                  "opponent": "ADO Den Haag",
+                  "competition": "Eredivisie",
+                  "venue": "home",
+                  "gf": 0,
+                  "ga": 0
+                },
+                {
+                  "date": "2026-12-05",
+                  "opponent": "Feyenoord",
+                  "competition": "Eredivisie",
+                  "venue": "home",
+                  "gf": 1,
+                  "ga": 0
+                },
+                {
+                  "date": "2026-12-01",
+                  "opponent": "Excelsior",
+                  "competition": "KNVB Cup",
+                  "venue": "home",
+                  "gf": 1,
+                  "ga": 1,
+                  "note": "Nakon produžetaka 1:1. Willem II prošao na penale 11–10."
+                },
+                {
+                  "date": "2026-11-27",
+                  "opponent": "FC Groningen",
+                  "competition": "Eredivisie",
+                  "venue": "away",
+                  "gf": 1,
+                  "ga": 1
+                },
+                {
+                  "date": "2026-11-22",
+                  "opponent": "Twente",
+                  "competition": "Eredivisie",
+                  "venue": "away",
+                  "gf": 1,
+                  "ga": 2
+                }
+              ]
+            },
+            "absences": {
+              "home": [
+                {
+                  "player": "Gabi Caschili",
+                  "status": "povreda prijavljena"
+                },
+                {
+                  "player": "Tyrone Owusu",
+                  "status": "povreda prijavljena"
+                },
+                {
+                  "player": "Emirhan Demircan",
+                  "status": "povreda prijavljena"
+                },
+                {
+                  "player": "Jelani Seedorf",
+                  "status": "povreda prijavljena"
+                },
+                {
+                  "player": "Nökkvi Thorisson",
+                  "status": "povreda prijavljena"
+                }
+              ],
+              "away": [
+                {
+                  "player": "Maxime Delanghe",
+                  "status": "povreda prijavljena"
+                },
+                {
+                  "player": "Thomas Didillon-Hödl",
+                  "status": "upitan"
+                },
+                {
+                  "player": "Finn Stam",
+                  "status": "povreda prijavljena"
+                },
+                {
+                  "player": "Justin Hoogma",
+                  "status": "upitan"
+                },
+                {
+                  "player": "Amine Lachkar",
+                  "status": "upitan"
+                },
+                {
+                  "player": "Uriël van Aalst",
+                  "status": "povreda prijavljena"
+                }
+              ]
+            }
+          },
+          "research_sources": [
+            "https://verdict.football/predictions/netherlands/eredivisie/telstar-vs-willem-ii-2026-12-18/",
+            "https://www.espn.com/soccer/match/_/gameId/401875503",
+            "https://fairxg.com/sport/football/match/telstar-vs-willem-ii",
+            "https://tipsterarea.com/match/telstar-velsen-willem-ii-tilburg-eredivisie-netherlands-960329",
+            "https://www.livescore.mobi/football/holland/eredivisie/telstar-vs-willem-ii/1790299/?tz=1",
+            "https://www.fotmob.com/matches/telstar-vs-willem-ii/1ug1bb#5781846",
+            "https://www.fotmob.com/leagues/57",
+            "https://www.sportsmole.co.uk/football/telstar/preview/telstar-vs-willem-ii-prediction-team-news-lineups_611282.html",
+            "https://opstellingvandaag.nl/eredivisie/telstar-willem-ii-18-12-2026/",
+            "https://betalzer.com/team/telstar/",
+            "https://betalzer.com/team/willem-ii/",
+            "https://fcvideo.nl/artikel/willem-ii-schakelt-excelsior-na-strafschoppen-uit-in-knvb-beker"
+          ],
+          "fairxg_source": "https://fairxg.com/sport/football/match/telstar-vs-willem-ii",
+          "fairxg_probability_pct": 57
+        }
+      ],
+      "stake": 6.85,
+      "status": "objavljen",
+      "payout": 0
+    },
+    {
+      "id": "A",
+      "label": "FIXEVI",
+      "combined_odds": 2.0305,
+      "joint_probability_pct_if_independent": 39.42,
+      "joint_independent_assessment_pct": 39.94,
+      "analysis": "A: Frosinone – Lazio GG i Royal Antwerp – OH Leuven GG. Kvota 2.0305; zajednička procjena 39.42% uz pretpostavku nezavisnosti. Nezavisne procjene prvog presjeka daju zajednički 39.94%.",
+      "matches": [
+        {
+          "fixture_id": "espn:football:ita.1:401875016",
+          "home": "Frosinone",
+          "away": "Lazio",
+          "league": "ita.1",
+          "match": "Frosinone – Lazio",
+          "sport": "football",
+          "start_utc": "2026-12-18T17:30:00Z",
+          "pick": "GG",
+          "odd": 1.31,
+          "odds_type": "bookmaker",
+          "bookmaker": "1xBet",
+          "source": "https://verdict.football/predictions/italy/serie-a/frosinone-vs-lazio-2026-12-18/",
+          "quote_checked_at_utc": "2026-12-18T12:00:58+00:00",
+          "quote_snapshot": "1xBet na javnoj stranici; stranica ne pokazuje minut objave ove cijene. TipsterArea je ponovo očitan, ali i dalje prikazuje stariji presjek od 08:06 po BiH.",
+          "final_probability_pct": 64.89,
+          "independent_probability_pct": 63,
+          "market_probability_pct": 70.95,
+          "alternate_model_probability_pct": null,
+          "analysis": "GG: nezavisno 63.00%, FairXG gol-model 64.00%, tržište bez marže 70.95%; kombinovana procjena 64.89%. Monterisijeva suspenzija slabi pokrivanje zone ispred gola i pomaže Lazijevim ulascima. Bîrligeina povreda i neizvjesna minutaža Zaccagnija i Tavaresa ograničavaju projekciju realizacije na obje strane. Lazio nema ni Pedrazu ni Šutala. Frosinone je pogodio u četiri od pet mečeva. Lazio je pogodio u svih pet. Sky ukazuje na moguć prostor za Noslina iza promijenjene odbrane. Ako Frosinone ne nadomjesti Bîrligeinu završnicu ili Lazio skrati minutažu ključnim ofanzivcima, jedna ekipa može ostati bez gola.",
+          "research": {
+            "summary": "Frosinone – Lazio | GG: nezavisno 63.00%, FairXG gol-model 64.00%, tržište bez marže 70.95%; kombinovana procjena 64.89%.",
+            "pros": "Frosinone je pogodio u četiri od pet mečeva. Lazio je pogodio u svih pet. Sky ukazuje na moguć prostor za Noslina iza promijenjene odbrane.",
+            "risks": "Ako Frosinone ne nadomjesti Bîrligeinu završnicu ili Lazio skrati minutažu ključnim ofanzivcima, jedna ekipa može ostati bez gola.",
+            "injuries": "Monterisijeva suspenzija slabi pokrivanje zone ispred gola i pomaže Lazijevim ulascima. Bîrligeina povreda i neizvjesna minutaža Zaccagnija i Tavaresa ograničavaju projekciju realizacije na obje strane. Lazio nema ni Pedrazu ni Šutala.",
+            "conclusion": "GG: nezavisno 63.00%, FairXG gol-model 64.00%, tržište bez marže 70.95%; kombinovana procjena 64.89%. Sastavi su predviđeni, potvrda nije objavljena u času provjere.",
+            "sources": [
+              [
+                "Javna tabela 1xBet kvota",
+                "https://verdict.football/predictions/italy/serie-a/frosinone-vs-lazio-2026-12-18/"
+              ],
+              [
+                "ESPN",
+                "https://www.espn.com/soccer/match/_/gameId/401875016"
+              ],
+              [
+                "FairXG",
+                "https://fairxg.com/sport/football/match/frosinone-vs-lazio"
+              ],
+              [
+                "TipsterArea",
+                "https://tipsterarea.com/match/frosinone-lazio-serie-a-italy-960323"
+              ],
+              [
+                "LiveScore",
+                "https://www.livescore.mobi/football/italy/serie-a/frosinone-vs-lazio/1785468/?tz=1"
+              ],
+              [
+                "FotMob",
+                "https://www.fotmob.com/matches/lazio-vs-frosinone/2t636u#5749794"
+              ],
+              [
+                "FotMob",
+                "https://www.fotmob.com/leagues/55"
+              ],
+              [
+                "Sky Sport Italia",
+                "https://sport.sky.it/calcio/serie-a/2026/12/17/frosinone-lazio-probabili-formazioni-16-giornata"
+              ],
+              [
+                "legaseriea.it",
+                "https://www.legaseriea.it/serie-a/news/le-designazioni-arbitrali-della-16a"
+              ],
+              [
+                "betalzer.com",
+                "https://betalzer.com/team/frosinone/"
+              ],
+              [
+                "betalzer.com",
+                "https://betalzer.com/team/lazio/"
+              ]
+            ],
+            "form": {
+              "home": [
+                {
+                  "date": "2026-12-11",
+                  "opponent": "Udinese",
+                  "competition": "Serie A",
+                  "venue": "away",
+                  "gf": 3,
+                  "ga": 2
+                },
+                {
+                  "date": "2026-12-05",
+                  "opponent": "Inter",
+                  "competition": "Serie A",
+                  "venue": "home",
+                  "gf": 4,
+                  "ga": 4
+                },
+                {
+                  "date": "2026-11-28",
+                  "opponent": "Parma",
+                  "competition": "Serie A",
+                  "venue": "home",
+                  "gf": 3,
+                  "ga": 0
+                },
+                {
+                  "date": "2026-11-22",
+                  "opponent": "Milan",
+                  "competition": "Serie A",
+                  "venue": "away",
+                  "gf": 1,
+                  "ga": 5
+                },
+                {
+                  "date": "2026-11-07",
+                  "opponent": "Cagliari",
+                  "competition": "Serie A",
+                  "venue": "away",
+                  "gf": 0,
+                  "ga": 1
+                }
+              ],
+              "away": [
+                {
+                  "date": "2026-12-13",
+                  "opponent": "Roma",
+                  "competition": "Serie A",
+                  "venue": "home",
+                  "gf": 2,
+                  "ga": 1
+                },
+                {
+                  "date": "2026-12-06",
+                  "opponent": "Atalanta",
+                  "competition": "Serie A",
+                  "venue": "home",
+                  "gf": 2,
+                  "ga": 2
+                },
+                {
+                  "date": "2026-11-28",
+                  "opponent": "Torino",
+                  "competition": "Serie A",
+                  "venue": "away",
+                  "gf": 2,
+                  "ga": 1
+                },
+                {
+                  "date": "2026-11-21",
+                  "opponent": "Lecce",
+                  "competition": "Serie A",
+                  "venue": "home",
+                  "gf": 3,
+                  "ga": 0
+                },
+                {
+                  "date": "2026-11-08",
+                  "opponent": "Napoli",
+                  "competition": "Serie A",
+                  "venue": "away",
+                  "gf": 1,
+                  "ga": 1
+                }
+              ]
+            },
+            "absences": {
+              "home": [
+                {
+                  "player": "Daniel Bîrligea",
+                  "status": "povreda prijavljena"
+                },
+                {
+                  "player": "Ilario Monterisi",
+                  "status": "suspenzija"
+                }
+              ],
+              "away": [
+                {
+                  "player": "Alfonso Pedraza",
+                  "status": "povreda prijavljena"
+                },
+                {
+                  "player": "Josip Šutalo",
+                  "status": "povreda prijavljena"
+                }
+              ]
+            }
+          },
+          "research_sources": [
+            "https://verdict.football/predictions/italy/serie-a/frosinone-vs-lazio-2026-12-18/",
+            "https://www.espn.com/soccer/match/_/gameId/401875016",
+            "https://fairxg.com/sport/football/match/frosinone-vs-lazio",
+            "https://tipsterarea.com/match/frosinone-lazio-serie-a-italy-960323",
+            "https://www.livescore.mobi/football/italy/serie-a/frosinone-vs-lazio/1785468/?tz=1",
+            "https://www.fotmob.com/matches/lazio-vs-frosinone/2t636u#5749794",
+            "https://www.fotmob.com/leagues/55",
+            "https://sport.sky.it/calcio/serie-a/2026/12/17/frosinone-lazio-probabili-formazioni-16-giornata",
+            "https://www.legaseriea.it/serie-a/news/le-designazioni-arbitrali-della-16a",
+            "https://betalzer.com/team/frosinone/",
+            "https://betalzer.com/team/lazio/"
+          ],
+          "fairxg_source": "https://fairxg.com/sport/football/match/frosinone-vs-lazio",
+          "fairxg_probability_pct": 64
+        },
+        {
+          "fixture_id": "espn:football:bel.1:401878914",
+          "home": "Antwerp",
+          "away": "OH Leuven",
+          "league": "bel.1",
+          "match": "Royal Antwerp – OH Leuven",
+          "sport": "football",
+          "start_utc": "2026-12-18T19:45:00Z",
+          "pick": "GG",
+          "odd": 1.55,
+          "odds_type": "bookmaker",
+          "bookmaker": "1xBet",
+          "source": "https://ohmytip.com/prediction/antwerp-vs-oh-leuven-prediction-18-12-2026-1558707",
+          "quote_checked_at_utc": "2026-12-18T12:00:58+00:00",
+          "quote_snapshot": "1xBet na javnoj stranici; stranica ne pokazuje minut objave ove cijene. TipsterArea je ponovo očitan, ali i dalje prikazuje stariji presjek od 08:06 po BiH.",
+          "final_probability_pct": 60.75,
+          "independent_probability_pct": 63.4,
+          "market_probability_pct": 59.74,
+          "alternate_model_probability_pct": null,
+          "analysis": "GG: nezavisno 63.40%, FairXG gol-model 57.00%, tržište bez marže 59.74%; kombinovana procjena 60.75%. Gilu je potvrđena suspenzija, a Ogiwara je opcija za zamjenu. Somers je upitan, za Foulona se izvori razilaze. Antwerp zbog toga može slabije servisirati Freya, ali gubitak Gila može otvoriti prostor na strani Leuvena. Antwerp je dao i primio gol u četiri od pet nastupa. U kupu na istom stadionu završen je rezultat 1:2. Leuven je u tri od pet sačuvao svoju mrežu ili ostao bez gola. Neizvjesni bokovi Antwerpa mogu skratiti broj šansi.",
+          "research": {
+            "summary": "Royal Antwerp – OH Leuven | GG: nezavisno 63.40%, FairXG gol-model 57.00%, tržište bez marže 59.74%; kombinovana procjena 60.75%.",
+            "pros": "Antwerp je dao i primio gol u četiri od pet nastupa. U kupu na istom stadionu završen je rezultat 1:2.",
+            "risks": "Leuven je u tri od pet sačuvao svoju mrežu ili ostao bez gola. Neizvjesni bokovi Antwerpa mogu skratiti broj šansi.",
+            "injuries": "Gilu je potvrđena suspenzija, a Ogiwara je opcija za zamjenu. Somers je upitan, za Foulona se izvori razilaze. Antwerp zbog toga može slabije servisirati Freya, ali gubitak Gila može otvoriti prostor na strani Leuvena.",
+            "conclusion": "GG: nezavisno 63.40%, FairXG gol-model 57.00%, tržište bez marže 59.74%; kombinovana procjena 60.75%. Sastavi su predviđeni, potvrda nije objavljena u času provjere.",
+            "sources": [
+              [
+                "Javna tabela 1xBet kvota",
+                "https://ohmytip.com/prediction/antwerp-vs-oh-leuven-prediction-18-12-2026-1558707"
+              ],
+              [
+                "ESPN",
+                "https://www.espn.com/soccer/match/_/gameId/401878914"
+              ],
+              [
+                "FairXG",
+                "https://fairxg.com/sport/football/match/antwerp-vs-oud-heverlee-leuven"
+              ],
+              [
+                "TipsterArea",
+                "https://tipsterarea.com/match/royal-antwerp-oud-heverlee-leuven-pro-league-belgium-960337"
+              ],
+              [
+                "LiveScore",
+                "https://www.livescore.mobi/football/belgium/belgian-pro-league-2025/royal-antwerp-vs-oud-heverlee-leuven/1798186/?tz=1"
+              ],
+              [
+                "FotMob",
+                "https://www.fotmob.com/matches/oh-leuven-vs-royal-antwerp/156ovh#5811836"
+              ],
+              [
+                "FotMob",
+                "https://www.fotmob.com/leagues/40"
+              ],
+              [
+                "BTFNews",
+                "https://www.btfnews.com/preview,1812872,18th-December-Royal-Antwerp-Oh-Leuven"
+              ],
+              [
+                "proleague.be",
+                "https://www.proleague.be/wedstrijden/seizoen-2026-2027-jupiler-pro-league-15-royal-antwerp-fc-vs-oh-leuven-722"
+              ],
+              [
+                "betalzer.com",
+                "https://betalzer.com/team/oh-leuven/"
+              ],
+              [
+                "betalzer.com",
+                "https://betalzer.com/team/antwerp/"
+              ],
+              [
+                "kickoffscore.com",
+                "https://kickoffscore.com/match/antwerp-vs-oh-leuven/1558707"
+              ]
+            ],
+            "form": {
+              "home": [
+                {
+                  "date": "2026-12-12",
+                  "opponent": "RAAL Louviere",
+                  "competition": "Belgian Pro League",
+                  "venue": "away",
+                  "gf": 2,
+                  "ga": 2
+                },
+                {
+                  "date": "2026-12-06",
+                  "opponent": "Oud-Heverlee Leuven",
+                  "competition": "Kup Belgije",
+                  "venue": "home",
+                  "gf": 1,
+                  "ga": 2
+                },
+                {
+                  "date": "2026-11-29",
+                  "opponent": "Anderlecht",
+                  "competition": "Belgian Pro League",
+                  "venue": "home",
+                  "gf": 0,
+                  "ga": 1
+                },
+                {
+                  "date": "2026-11-21",
+                  "opponent": "Zulte Waregem",
+                  "competition": "Belgian Pro League",
+                  "venue": "away",
+                  "gf": 2,
+                  "ga": 2
+                },
+                {
+                  "date": "2026-11-07",
+                  "opponent": "Lommel",
+                  "competition": "Belgian Pro League",
+                  "venue": "home",
+                  "gf": 2,
+                  "ga": 2
+                }
+              ],
+              "away": [
+                {
+                  "date": "2026-12-11",
+                  "opponent": "Genk",
+                  "competition": "Belgian Pro League",
+                  "venue": "away",
+                  "gf": 2,
+                  "ga": 0
+                },
+                {
+                  "date": "2026-12-06",
+                  "opponent": "Royal Antwerp",
+                  "competition": "Kup Belgije",
+                  "venue": "away",
+                  "gf": 2,
+                  "ga": 1
+                },
+                {
+                  "date": "2026-11-27",
+                  "opponent": "Kortrijk",
+                  "competition": "Belgian Pro League",
+                  "venue": "home",
+                  "gf": 2,
+                  "ga": 2
+                },
+                {
+                  "date": "2026-11-22",
+                  "opponent": "Anderlecht",
+                  "competition": "Belgian Pro League",
+                  "venue": "away",
+                  "gf": 0,
+                  "ga": 1
+                },
+                {
+                  "date": "2026-11-07",
+                  "opponent": "Mechelen",
+                  "competition": "Belgian Pro League",
+                  "venue": "home",
+                  "gf": 2,
+                  "ga": 0
+                }
+              ]
+            },
+            "absences": {
+              "home": [
+                {
+                  "player": "Thibo Somers",
+                  "status": "upitan"
+                },
+                {
+                  "player": "Daam Foulon",
+                  "status": "nepotvrđeno, BTFNews navodi povredu"
+                }
+              ],
+              "away": [
+                {
+                  "player": "Óscar Gil",
+                  "status": "suspenzija"
+                },
+                {
+                  "player": "Viktor Damjanić",
+                  "status": "upitan"
+                },
+                {
+                  "player": "Henok Teklab",
+                  "status": "upitan"
+                },
+                {
+                  "player": "Manuel Osifo",
+                  "status": "upitan"
+                },
+                {
+                  "player": "Thibaud Verlinden",
+                  "status": "upitan"
+                }
+              ]
+            }
+          },
+          "research_sources": [
+            "https://ohmytip.com/prediction/antwerp-vs-oh-leuven-prediction-18-12-2026-1558707",
+            "https://www.espn.com/soccer/match/_/gameId/401878914",
+            "https://fairxg.com/sport/football/match/antwerp-vs-oud-heverlee-leuven",
+            "https://tipsterarea.com/match/royal-antwerp-oud-heverlee-leuven-pro-league-belgium-960337",
+            "https://www.livescore.mobi/football/belgium/belgian-pro-league-2025/royal-antwerp-vs-oud-heverlee-leuven/1798186/?tz=1",
+            "https://www.fotmob.com/matches/oh-leuven-vs-royal-antwerp/156ovh#5811836",
+            "https://www.fotmob.com/leagues/40",
+            "https://www.btfnews.com/preview,1812872,18th-December-Royal-Antwerp-Oh-Leuven",
+            "https://www.proleague.be/wedstrijden/seizoen-2026-2027-jupiler-pro-league-15-royal-antwerp-fc-vs-oh-leuven-722",
+            "https://betalzer.com/team/oh-leuven/",
+            "https://betalzer.com/team/antwerp/",
+            "https://kickoffscore.com/match/antwerp-vs-oh-leuven/1558707"
+          ],
+          "fairxg_source": "https://fairxg.com/sport/football/match/antwerp-vs-oud-heverlee-leuven",
+          "fairxg_probability_pct": 57
+        }
+      ],
+      "stake": 17.8,
+      "status": "objavljen",
+      "payout": 0
+    }
+  ],
   "total_payout": 0,
   "net_change": 0,
-  "analysis_status": "Prethodni tiket je u arhivi. Današnji tiketi još nisu objavljeni.",
-  "selection_method": "MemaraSix · nezavisna analiza"
+  "analysis_status": "MemaraSix A/B · nezavisna analiza fudbalske ponude",
+  "selection_method": "MemaraSix A/B · FairXG i alternativni izvori",
+  "published_at_utc": "2026-12-18T12:01:51.601064+00:00",
+  "daily_budget": 29.0,
+  "football_ab_budget": 24.65,
+  "reserved_nba_c_budget": 4.35,
+  "pending_ticket_statuses": {
+    "B": "objavljen",
+    "A": "objavljen"
+  },
+  "pending_ticket_reasons": {
+    "B": "",
+    "A": ""
+  },
+  "odds_verification_note": "Vrsta i izvor kvote navedeni su uz svaki virtuelni tip."
 }
