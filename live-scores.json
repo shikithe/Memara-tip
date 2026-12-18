@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "updated_at_utc": "2026-12-18T18:28:00.532056+00:00",
+  "updated_at_utc": "2026-12-18T22:17:05.996054+00:00",
   "source": "espn-public-unofficial",
   "errors_count": 0,
   "matches": [
@@ -9,54 +9,60 @@
       "index": 0,
       "home": "Bayern Munich",
       "away": "Werder Bremen",
-      "state": "scheduled",
+      "state": "final",
       "fixture_id": "espn:football:ger.1:401884700",
       "source": "espn-public-unofficial",
       "event_id": "401884700",
       "league": "ger.1",
       "minute": null,
-      "observed_at_utc": "2026-12-18T18:28:00.532056+00:00"
+      "observed_at_utc": "2026-12-18T22:17:05.996054+00:00",
+      "score": "2:0",
+      "result_status": "promašen"
     },
     {
       "ticket": "B",
       "index": 1,
       "home": "Telstar",
       "away": "Willem II",
-      "state": "scheduled",
+      "state": "final",
       "fixture_id": "espn:football:ned.1:401875503",
       "source": "espn-public-unofficial",
       "event_id": "401875503",
       "league": "ned.1",
       "minute": null,
-      "observed_at_utc": "2026-12-18T18:28:00.532056+00:00"
+      "observed_at_utc": "2026-12-18T22:17:05.996054+00:00",
+      "score": "2:0",
+      "result_status": "promašen"
     },
     {
       "ticket": "A",
       "index": 0,
       "home": "Frosinone",
       "away": "Lazio",
-      "state": "live",
+      "state": "final",
       "fixture_id": "espn:football:ita.1:401875016",
       "source": "espn-public-unofficial",
       "event_id": "401875016",
       "league": "ita.1",
-      "minute": "45+1",
-      "observed_at_utc": "2026-12-18T18:28:00.532056+00:00",
-      "score": "0:2",
-      "match_phase": "half_time"
+      "minute": null,
+      "observed_at_utc": "2026-12-18T22:17:05.996054+00:00",
+      "score": "2:6",
+      "result_status": "pogođen"
     },
     {
       "ticket": "A",
       "index": 1,
       "home": "Antwerp",
       "away": "OH Leuven",
-      "state": "scheduled",
+      "state": "final",
       "fixture_id": "espn:football:bel.1:401878914",
       "source": "espn-public-unofficial",
       "event_id": "401878914",
       "league": "bel.1",
       "minute": null,
-      "observed_at_utc": "2026-12-18T18:28:00.532056+00:00"
+      "observed_at_utc": "2026-12-18T22:17:05.996054+00:00",
+      "score": "1:0",
+      "result_status": "promašen"
     }
   ],
   "bank_unchanged": true
