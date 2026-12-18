@@ -1,8 +1,8 @@
 {
   "date": "2026-12-18",
-  "updated_at_utc": "2026-12-18T12:01:09Z",
-  "phase": "ready_for_publisher",
-  "next_step": "Predaja odobrenja od 13:00 i provjera GitHub izdavača, javnog sadržaja i rezultatskog mapiranja.",
+  "updated_at_utc": "2026-12-18T12:02:27Z",
+  "phase": "publisher_confirmed_pages_pending",
+  "next_step": "Provjeri Pages nakon osvježenja i mapiranje live-scores.json.",
   "groups": {
     "group_1": {
       "fixtures": [
@@ -19,10 +19,31 @@
   },
   "lease": {
     "id": "scheduled-20261218-1300-740fb951",
-    "expires_at_utc": "2026-12-18T12:31:09.000Z"
+    "expires_at_utc": "2026-12-18T12:32:27.000Z"
   },
   "publication": {
-    "status": "ready_for_approval"
+    "status": "published_on_GitHub_pending_Pages",
+    "approval_commit": "8397e49de969ce3ea0734c94a3c77f4eefca328f",
+    "workflow_run_id": 50290997673,
+    "data_blob_sha": "1191054ef8d301c85f91bae09cf8fbfdb1a67951",
+    "published_at_utc": "2026-12-18T12:01:51.601064+00:00",
+    "opening_bank": 290,
+    "total_ab_stakes": 24.65,
+    "bank_after_stakes": 265.35,
+    "reserve_c": 4.35,
+    "tickets": {
+      "A": {
+        "status": "published_on_GitHub",
+        "odds": 2.0305,
+        "stake": 17.8
+      },
+      "B": {
+        "status": "published_on_GitHub",
+        "odds": 2.176,
+        "stake": 6.85
+      }
+    },
+    "live_mapping_status": "ESPN preliminarno potvrđen za sva četiri meča; čeka se ažuriranje live-scores.json."
   },
   "league_coverage": {
     "ENGLESKA – PREMIER LEAGUE": {
