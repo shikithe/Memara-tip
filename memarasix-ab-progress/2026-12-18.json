@@ -1,17 +1,778 @@
 {
   "date": "2026-12-18",
-  "updated_at_utc": "2026-12-18T11:58:49Z",
-  "phase": "ranking",
-  "next_step": "Provjera izvora i izbor dvije kombinacije za zakazanu objavu u 13:00.",
+  "updated_at_utc": "2026-12-18T12:01:09Z",
+  "phase": "ready_for_publisher",
+  "next_step": "Predaja odobrenja od 13:00 i provjera GitHub izdavača, javnog sadržaja i rezultatskog mapiranja.",
   "groups": {
-    "daily_offer": 7,
-    "official_analyses": 7
+    "group_1": {
+      "fixtures": [
+        "espn:football:ita.1:401875016",
+        "espn:football:ita.1:401874996",
+        "espn:football:ger.1:401884700",
+        "espn:football:ned.1:401875503",
+        "espn:football:bel.1:401878914",
+        "espn:football:tur.1:401888363",
+        "espn:football:tur.1:401888219"
+      ],
+      "completed": 7
+    }
   },
   "lease": {
     "id": "scheduled-20261218-1300-740fb951",
-    "expires_at_utc": "2026-12-18T12:28:49.000Z"
+    "expires_at_utc": "2026-12-18T12:31:09.000Z"
   },
   "publication": {
-    "status": "checking"
+    "status": "ready_for_approval"
+  },
+  "league_coverage": {
+    "ENGLESKA – PREMIER LEAGUE": {
+      "count": 0,
+      "official_analyses": 0,
+      "checked_at": "2026-12-18 12:06:31 CET",
+      "schedule_sources": [
+        "https://www.livescore.mobi/football/2026-12-18/?tz=1",
+        "https://tipsterarea.com/matches/date-18-12-2026"
+      ]
+    },
+    "ITALIJA – SERIE A": {
+      "count": 2,
+      "official_analyses": 2,
+      "checked_at": "2026-12-18 12:06:31 CET",
+      "schedule_sources": [
+        "https://www.livescore.mobi/football/2026-12-18/?tz=1",
+        "https://tipsterarea.com/matches/date-18-12-2026"
+      ]
+    },
+    "ŠPANIJA – LA LIGA": {
+      "count": 0,
+      "official_analyses": 0,
+      "checked_at": "2026-12-18 12:06:31 CET",
+      "schedule_sources": [
+        "https://www.livescore.mobi/football/2026-12-18/?tz=1",
+        "https://tipsterarea.com/matches/date-18-12-2026"
+      ]
+    },
+    "NJEMAČKA – BUNDESLIGA": {
+      "count": 1,
+      "official_analyses": 1,
+      "checked_at": "2026-12-18 12:06:31 CET",
+      "schedule_sources": [
+        "https://www.livescore.mobi/football/2026-12-18/?tz=1",
+        "https://tipsterarea.com/matches/date-18-12-2026"
+      ]
+    },
+    "FRANCUSKA – LIGUE 1": {
+      "count": 0,
+      "official_analyses": 0,
+      "checked_at": "2026-12-18 12:06:31 CET",
+      "schedule_sources": [
+        "https://www.livescore.mobi/football/2026-12-18/?tz=1",
+        "https://tipsterarea.com/matches/date-18-12-2026"
+      ]
+    },
+    "PORTUGAL – PRIMEIRA LIGA": {
+      "count": 0,
+      "official_analyses": 0,
+      "checked_at": "2026-12-18 12:06:31 CET",
+      "schedule_sources": [
+        "https://www.livescore.mobi/football/2026-12-18/?tz=1",
+        "https://tipsterarea.com/matches/date-18-12-2026"
+      ]
+    },
+    "NIZOZEMSKA – EREDIVISIE": {
+      "count": 1,
+      "official_analyses": 1,
+      "checked_at": "2026-12-18 12:06:31 CET",
+      "schedule_sources": [
+        "https://www.livescore.mobi/football/2026-12-18/?tz=1",
+        "https://tipsterarea.com/matches/date-18-12-2026"
+      ]
+    },
+    "BELGIJA – PRO LEAGUE": {
+      "count": 1,
+      "official_analyses": 1,
+      "checked_at": "2026-12-18 12:06:31 CET",
+      "schedule_sources": [
+        "https://www.livescore.mobi/football/2026-12-18/?tz=1",
+        "https://tipsterarea.com/matches/date-18-12-2026"
+      ]
+    },
+    "POLJSKA – EKSTRAKLASA": {
+      "count": 0,
+      "official_analyses": 0,
+      "checked_at": "2026-12-18 12:06:31 CET",
+      "schedule_sources": [
+        "https://www.livescore.mobi/football/2026-12-18/?tz=1",
+        "https://tipsterarea.com/matches/date-18-12-2026"
+      ]
+    },
+    "SLOVAČKA – SUPER LIGA": {
+      "count": 0,
+      "official_analyses": 0,
+      "checked_at": "2026-12-18 12:06:31 CET",
+      "schedule_sources": [
+        "https://www.livescore.mobi/football/2026-12-18/?tz=1",
+        "https://tipsterarea.com/matches/date-18-12-2026"
+      ]
+    },
+    "SRBIJA – SUPERLIGA": {
+      "count": 0,
+      "official_analyses": 0,
+      "checked_at": "2026-12-18 12:06:31 CET",
+      "schedule_sources": [
+        "https://www.livescore.mobi/football/2026-12-18/?tz=1",
+        "https://tipsterarea.com/matches/date-18-12-2026"
+      ]
+    },
+    "TURSKA – SÜPER LIG": {
+      "count": 2,
+      "official_analyses": 2,
+      "checked_at": "2026-12-18 12:06:31 CET",
+      "schedule_sources": [
+        "https://www.livescore.mobi/football/2026-12-18/?tz=1",
+        "https://tipsterarea.com/matches/date-18-12-2026"
+      ]
+    },
+    "UEFA – LIGA ŠAMPIONA": {
+      "count": 0,
+      "official_analyses": 0,
+      "checked_at": "2026-12-18 12:06:31 CET",
+      "schedule_sources": [
+        "https://www.livescore.mobi/football/2026-12-18/?tz=1",
+        "https://tipsterarea.com/matches/date-18-12-2026"
+      ]
+    },
+    "UEFA – LIGA EVROPE": {
+      "count": 0,
+      "official_analyses": 0,
+      "checked_at": "2026-12-18 12:06:31 CET",
+      "schedule_sources": [
+        "https://www.livescore.mobi/football/2026-12-18/?tz=1",
+        "https://tipsterarea.com/matches/date-18-12-2026"
+      ]
+    },
+    "UEFA – KONFERENCIJSKA LIGA": {
+      "count": 0,
+      "official_analyses": 0,
+      "checked_at": "2026-12-18 12:06:31 CET",
+      "schedule_sources": [
+        "https://www.livescore.mobi/football/2026-12-18/?tz=1",
+        "https://tipsterarea.com/matches/date-18-12-2026"
+      ]
+    }
+  },
+  "fixtures": {
+    "espn:football:ita.1:401875016": {
+      "match": "Frosinone – Lazio",
+      "home": "Frosinone",
+      "away": "Lazio",
+      "league": "ita.1",
+      "start_utc": "2026-12-18T17:30:00Z",
+      "status": "complete",
+      "checked_at_utc": "2026-12-18T12:00:58+00:00",
+      "sources": [
+        "https://verdict.football/predictions/italy/serie-a/frosinone-vs-lazio-2026-12-18/",
+        "https://www.espn.com/soccer/match/_/gameId/401875016",
+        "https://fairxg.com/sport/football/match/frosinone-vs-lazio",
+        "https://tipsterarea.com/match/frosinone-lazio-serie-a-italy-960323",
+        "https://www.livescore.mobi/football/italy/serie-a/frosinone-vs-lazio/1785468/?tz=1",
+        "https://www.fotmob.com/matches/lazio-vs-frosinone/2t636u#5749794",
+        "https://www.fotmob.com/leagues/55",
+        "https://sport.sky.it/calcio/serie-a/2026/12/17/frosinone-lazio-probabili-formazioni-16-giornata",
+        "https://www.legaseriea.it/serie-a/news/le-designazioni-arbitrali-della-16a",
+        "https://betalzer.com/team/frosinone/",
+        "https://betalzer.com/team/lazio/"
+      ],
+      "findings": "Monterisijeva suspenzija slabi pokrivanje zone ispred gola i pomaže Lazijevim ulascima. Bîrligeina povreda i neizvjesna minutaža Zaccagnija i Tavaresa ograničavaju projekciju realizacije na obje strane. Lazio nema ni Pedrazu ni Šutala.",
+      "markets": {
+        "1": {
+          "market": "1",
+          "odd": 3.35,
+          "independent": 31.4,
+          "external": 39.39,
+          "external_kind": "FairXG gol-model",
+          "market_no_vig": 29.37,
+          "combined": 33.39
+        },
+        "2": {
+          "market": "2",
+          "odd": 2.12,
+          "independent": 45.5,
+          "external": 36.36,
+          "external_kind": "FairXG gol-model",
+          "market_no_vig": 46.4,
+          "combined": 42.94
+        },
+        "X": {
+          "market": "X",
+          "odd": 4.06,
+          "independent": 23.1,
+          "external": 24.24,
+          "external_kind": "FairXG gol-model",
+          "market_no_vig": 24.23,
+          "combined": 23.67
+        },
+        "GG": {
+          "market": "GG",
+          "odd": 1.31,
+          "independent": 63,
+          "external": 64,
+          "external_kind": "FairXG gol-model",
+          "market_no_vig": 70.95,
+          "combined": 64.89
+        },
+        "3+": {
+          "market": "3+",
+          "odd": 1.35,
+          "independent": 61.8,
+          "external": 62,
+          "external_kind": "FairXG gol-model",
+          "market_no_vig": 70.33,
+          "combined": 63.57
+        }
+      },
+      "candidates": [
+        "2",
+        "GG",
+        "3+"
+      ],
+      "open_items": [
+        "Potvrđene postave još nisu dostupne.",
+        "Minut objave na javnom prikazu 1xBet cijena nije prikazan.",
+        "A i B poređeni po kombinovanoj procjeni, svježini i kvalitetu dostupnih izvora."
+      ],
+      "exclusions": {
+        "1": "Pojedinačna kvota iznad 3,00, pa ni uz drugu kvotu iznad 1,00 nije moguć dozvoljen proizvod.",
+        "X": "Pojedinačna kvota iznad 3,00, pa ni uz drugu kvotu iznad 1,00 nije moguć dozvoljen proizvod."
+      }
+    },
+    "espn:football:ita.1:401874996": {
+      "match": "Lecce – Inter",
+      "home": "Lecce",
+      "away": "Internazionale",
+      "league": "ita.1",
+      "start_utc": "2026-12-18T19:45:00Z",
+      "status": "complete",
+      "checked_at_utc": "2026-12-18T12:00:58+00:00",
+      "sources": [
+        "https://verdict.football/predictions/italy/serie-a/lecce-vs-inter-2026-12-18/",
+        "https://www.espn.com/soccer/match/_/gameId/401874996",
+        "https://fairxg.com/sport/football/match/lecce-vs-inter",
+        "https://tipsterarea.com/match/lecce-inter-serie-a-italy-960324",
+        "https://www.livescore.mobi/football/italy/serie-a/lecce-vs-inter/1785470/?tz=1",
+        "https://www.fotmob.com/matches/inter-vs-lecce/2u5qhi#5749796",
+        "https://www.fotmob.com/leagues/55",
+        "https://www.inter.it/en/news/lecce-vs-inter-guide-serie-a-2026-27",
+        "https://www.eurosport.it/calcio/serie-a/2026-2027/lecce-inter-probabili-formazioni-statistiche-quando-e-dove-vederla_sto23365599/story.shtml",
+        "https://betalzer.com/team/lecce/",
+        "https://betalzer.com/team/inter/"
+      ],
+      "findings": "Bez Çalhanoğlua Inter ima manje kontrole drugog posjeda. Carlos Augusto, Diouf i Zieliński ostaju upitni po Eurosportu. Berisha i Gandelman nedostaju Lecceu, a upitni Ilić i Pierotti smanjuju izbor za vezu i kontru.",
+      "markets": {
+        "1": {
+          "market": "1",
+          "odd": 9.85,
+          "independent": 25.97,
+          "external": 17.82,
+          "external_kind": "FairXG gol-model",
+          "market_no_vig": 9.99,
+          "combined": 20.33
+        },
+        "2": {
+          "market": "2",
+          "odd": 1.33,
+          "independent": 51.45,
+          "external": 60.4,
+          "external_kind": "FairXG gol-model",
+          "market_no_vig": 73.98,
+          "combined": 58.64
+        },
+        "X": {
+          "market": "X",
+          "odd": 6.14,
+          "independent": 22.58,
+          "external": 21.78,
+          "external_kind": "FairXG gol-model",
+          "market_no_vig": 16.03,
+          "combined": 21.03
+        },
+        "GG": {
+          "market": "GG",
+          "odd": 1.72,
+          "independent": 60.8,
+          "external": 55,
+          "external_kind": "FairXG gol-model",
+          "market_no_vig": 54.01,
+          "combined": 57.7
+        },
+        "3+": {
+          "market": "3+",
+          "odd": 1.41,
+          "independent": 60.7,
+          "external": 58,
+          "external_kind": "FairXG gol-model",
+          "market_no_vig": 66.98,
+          "combined": 61.15
+        }
+      },
+      "candidates": [
+        "2",
+        "GG",
+        "3+"
+      ],
+      "open_items": [
+        "Potvrđene postave još nisu dostupne.",
+        "Minut objave na javnom prikazu 1xBet cijena nije prikazan.",
+        "A i B poređeni po kombinovanoj procjeni, svježini i kvalitetu dostupnih izvora."
+      ],
+      "exclusions": {
+        "1": "Pojedinačna kvota iznad 3,00, pa ni uz drugu kvotu iznad 1,00 nije moguć dozvoljen proizvod.",
+        "X": "Pojedinačna kvota iznad 3,00, pa ni uz drugu kvotu iznad 1,00 nije moguć dozvoljen proizvod."
+      }
+    },
+    "espn:football:ger.1:401884700": {
+      "match": "Bayern München – Werder Bremen",
+      "home": "Bayern Munich",
+      "away": "Werder Bremen",
+      "league": "ger.1",
+      "start_utc": "2026-12-18T19:30:00Z",
+      "status": "complete",
+      "checked_at_utc": "2026-12-18T12:00:58+00:00",
+      "sources": [
+        "https://verdict.football/predictions/germany/bundesliga/bayern-munchen-vs-werder-bremen-2026-12-18/",
+        "https://www.espn.com/soccer/match/_/gameId/401884700",
+        "https://fairxg.com/sport/football/match/bayern-munich-vs-werder-bremen",
+        "https://tipsterarea.com/match/bayern-munchen-werder-bremen-bundesliga-germany-960322",
+        "https://www.livescore.mobi/football/germany/bundesliga/bayern-munich-vs-werder-bremen/1812789/?tz=1",
+        "https://www.fotmob.com/matches/werder-bremen-vs-bayern-munchen/2u459n#5881262",
+        "https://www.fotmob.com/leagues/54",
+        "https://fcbayern.com/en/news/matchpreviews/2026/12/preview-bayern-vs.-werder-bremen-bundesliga-md14",
+        "https://betalzer.com/team/bayern-munchen/",
+        "https://betalzer.com/team/werder-bremen/"
+      ],
+      "findings": "Kane i Musiala nedostaju, uz suspendovanog Kimmicha. Diaz ili Gnabry mogu preuzeti centralnu ulogu, uz Olisea, ali projekcija završnice je niža. Urbig je očekivana zamjena za Neuera. Friedlova suspenzija slabi odbranu Werdera, koji je i bez bolesnog Skellyja Alvera.",
+      "markets": {
+        "1": {
+          "market": "1",
+          "odd": 1.37,
+          "independent": 46.7,
+          "external": 65.35,
+          "external_kind": "FairXG gol-model",
+          "market_no_vig": 71.76,
+          "combined": 57.31
+        },
+        "2": {
+          "market": "2",
+          "odd": 8.2,
+          "independent": 30.7,
+          "external": 15.84,
+          "external_kind": "FairXG gol-model",
+          "market_no_vig": 11.99,
+          "combined": 22.5
+        },
+        "X": {
+          "market": "X",
+          "odd": 6.05,
+          "independent": 22.6,
+          "external": 18.81,
+          "external_kind": "FairXG gol-model",
+          "market_no_vig": 16.25,
+          "combined": 20.19
+        },
+        "GG": {
+          "market": "GG",
+          "odd": 1.46,
+          "independent": 64.6,
+          "external": 62,
+          "external_kind": "FairXG gol-model",
+          "market_no_vig": 63.68,
+          "combined": 63.64
+        },
+        "3+": {
+          "market": "3+",
+          "odd": 1.28,
+          "independent": 64.1,
+          "external": 69,
+          "external_kind": "FairXG gol-model",
+          "market_no_vig": 73.98,
+          "combined": 67.55
+        }
+      },
+      "candidates": [
+        "1",
+        "GG",
+        "3+"
+      ],
+      "open_items": [
+        "Potvrđene postave još nisu dostupne.",
+        "Minut objave na javnom prikazu 1xBet cijena nije prikazan.",
+        "A i B poređeni po kombinovanoj procjeni, svježini i kvalitetu dostupnih izvora."
+      ],
+      "exclusions": {
+        "2": "Pojedinačna kvota iznad 3,00, pa ni uz drugu kvotu iznad 1,00 nije moguć dozvoljen proizvod.",
+        "X": "Pojedinačna kvota iznad 3,00, pa ni uz drugu kvotu iznad 1,00 nije moguć dozvoljen proizvod."
+      }
+    },
+    "espn:football:ned.1:401875503": {
+      "match": "Telstar – Willem II",
+      "home": "Telstar",
+      "away": "Willem II",
+      "league": "ned.1",
+      "start_utc": "2026-12-18T19:00:00Z",
+      "status": "complete",
+      "checked_at_utc": "2026-12-18T12:00:58+00:00",
+      "sources": [
+        "https://verdict.football/predictions/netherlands/eredivisie/telstar-vs-willem-ii-2026-12-18/",
+        "https://www.espn.com/soccer/match/_/gameId/401875503",
+        "https://fairxg.com/sport/football/match/telstar-vs-willem-ii",
+        "https://tipsterarea.com/match/telstar-velsen-willem-ii-tilburg-eredivisie-netherlands-960329",
+        "https://www.livescore.mobi/football/holland/eredivisie/telstar-vs-willem-ii/1790299/?tz=1",
+        "https://www.fotmob.com/matches/telstar-vs-willem-ii/1ug1bb#5781846",
+        "https://www.fotmob.com/leagues/57",
+        "https://www.sportsmole.co.uk/football/telstar/preview/telstar-vs-willem-ii-prediction-team-news-lineups_611282.html",
+        "https://opstellingvandaag.nl/eredivisie/telstar-willem-ii-18-12-2026/",
+        "https://betalzer.com/team/telstar/",
+        "https://betalzer.com/team/willem-ii/",
+        "https://fcvideo.nl/artikel/willem-ii-schakelt-excelsior-na-strafschoppen-uit-in-knvb-beker"
+      ],
+      "findings": "Caschili, Owusu i Demircan su prijavljeni povrijeđeni i sužavaju Telstarovu rotaciju. Delanghe je povrijeđen, a Didillon-Hödl, Hoogma i Lachkar nisu potvrđeni. Stanje golmana i centralne odbrane Willem II povećava neizvjesnost, dok izostanci domaćina ograničavaju završnicu.",
+      "markets": {
+        "1": {
+          "market": "1",
+          "odd": 1.78,
+          "independent": 47.65,
+          "external": 53,
+          "external_kind": "FairXG gol-model",
+          "market_no_vig": 53.88,
+          "combined": 50.5
+        },
+        "2": {
+          "market": "2",
+          "odd": 4.38,
+          "independent": 29.27,
+          "external": 23,
+          "external_kind": "FairXG gol-model",
+          "market_no_vig": 21.9,
+          "combined": 25.91
+        },
+        "X": {
+          "market": "X",
+          "odd": 3.96,
+          "independent": 23.08,
+          "external": 24,
+          "external_kind": "FairXG gol-model",
+          "market_no_vig": 24.22,
+          "combined": 23.58
+        },
+        "GG": {
+          "market": "GG",
+          "odd": 1.62,
+          "independent": 61.9,
+          "external": 57,
+          "external_kind": "FairXG gol-model",
+          "market_no_vig": 57.26,
+          "combined": 59.5
+        },
+        "3+": {
+          "market": "3+",
+          "odd": 1.7,
+          "independent": 61,
+          "external": 57,
+          "external_kind": "FairXG gol-model",
+          "market_no_vig": 56.41,
+          "combined": 58.88
+        }
+      },
+      "candidates": [
+        "1",
+        "GG",
+        "3+"
+      ],
+      "open_items": [
+        "Potvrđene postave još nisu dostupne.",
+        "Minut objave na javnom prikazu 1xBet cijena nije prikazan.",
+        "A i B poređeni po kombinovanoj procjeni, svježini i kvalitetu dostupnih izvora."
+      ],
+      "exclusions": {
+        "2": "Pojedinačna kvota iznad 3,00, pa ni uz drugu kvotu iznad 1,00 nije moguć dozvoljen proizvod.",
+        "X": "Pojedinačna kvota iznad 3,00, pa ni uz drugu kvotu iznad 1,00 nije moguć dozvoljen proizvod."
+      }
+    },
+    "espn:football:bel.1:401878914": {
+      "match": "Royal Antwerp – OH Leuven",
+      "home": "Antwerp",
+      "away": "OH Leuven",
+      "league": "bel.1",
+      "start_utc": "2026-12-18T19:45:00Z",
+      "status": "complete",
+      "checked_at_utc": "2026-12-18T12:00:58+00:00",
+      "sources": [
+        "https://ohmytip.com/prediction/antwerp-vs-oh-leuven-prediction-18-12-2026-1558707",
+        "https://www.espn.com/soccer/match/_/gameId/401878914",
+        "https://fairxg.com/sport/football/match/antwerp-vs-oud-heverlee-leuven",
+        "https://tipsterarea.com/match/royal-antwerp-oud-heverlee-leuven-pro-league-belgium-960337",
+        "https://www.livescore.mobi/football/belgium/belgian-pro-league-2025/royal-antwerp-vs-oud-heverlee-leuven/1798186/?tz=1",
+        "https://www.fotmob.com/matches/oh-leuven-vs-royal-antwerp/156ovh#5811836",
+        "https://www.fotmob.com/leagues/40",
+        "https://www.btfnews.com/preview,1812872,18th-December-Royal-Antwerp-Oh-Leuven",
+        "https://www.proleague.be/wedstrijden/seizoen-2026-2027-jupiler-pro-league-15-royal-antwerp-fc-vs-oh-leuven-722",
+        "https://betalzer.com/team/oh-leuven/",
+        "https://betalzer.com/team/antwerp/",
+        "https://kickoffscore.com/match/antwerp-vs-oh-leuven/1558707"
+      ],
+      "findings": "Gilu je potvrđena suspenzija, a Ogiwara je opcija za zamjenu. Somers je upitan, za Foulona se izvori razilaze. Antwerp zbog toga može slabije servisirati Freya, ali gubitak Gila može otvoriti prostor na strani Leuvena.",
+      "markets": {
+        "1": {
+          "market": "1",
+          "odd": 2.51,
+          "independent": 37.4,
+          "external": 36,
+          "external_kind": "FairXG gol-model",
+          "market_no_vig": 38.08,
+          "combined": 37.12
+        },
+        "2": {
+          "market": "2",
+          "odd": 2.68,
+          "independent": 39.1,
+          "external": 38,
+          "external_kind": "FairXG gol-model",
+          "market_no_vig": 35.66,
+          "combined": 38.08
+        },
+        "X": {
+          "market": "X",
+          "odd": 3.64,
+          "independent": 23.5,
+          "external": 26,
+          "external_kind": "FairXG gol-model",
+          "market_no_vig": 26.26,
+          "combined": 24.8
+        },
+        "GG": {
+          "market": "GG",
+          "odd": 1.55,
+          "independent": 63.4,
+          "external": 57,
+          "external_kind": "FairXG gol-model",
+          "market_no_vig": 59.74,
+          "combined": 60.75
+        },
+        "3+": {
+          "market": "3+",
+          "odd": 1.72,
+          "independent": 61.6,
+          "external": 53,
+          "external_kind": "FairXG gol-model",
+          "market_no_vig": 55.56,
+          "combined": 57.81
+        }
+      },
+      "candidates": [
+        "1",
+        "2",
+        "GG",
+        "3+"
+      ],
+      "open_items": [
+        "Potvrđene postave još nisu dostupne.",
+        "Minut objave na javnom prikazu 1xBet cijena nije prikazan.",
+        "A i B poređeni po kombinovanoj procjeni, svježini i kvalitetu dostupnih izvora."
+      ],
+      "exclusions": {
+        "1": "Nijedan par s drugim mečem nije dao zbirnu kvotu unutar opsega.",
+        "2": "Nijedan par s drugim mečem nije dao zbirnu kvotu unutar opsega.",
+        "X": "Pojedinačna kvota iznad 3,00, pa ni uz drugu kvotu iznad 1,00 nije moguć dozvoljen proizvod."
+      }
+    },
+    "espn:football:tur.1:401888363": {
+      "match": "Amed SK – Göztepe",
+      "home": "Amed SFK",
+      "away": "Goztepe",
+      "league": "tur.1",
+      "start_utc": "2026-12-18T17:00:00Z",
+      "status": "complete",
+      "checked_at_utc": "2026-12-18T12:00:58+00:00",
+      "sources": [
+        "https://verdict.football/predictions/turkey/super-lig/amed-vs-goztepe-2026-12-18/",
+        "https://www.espn.com/soccer/match/_/gameId/401888363",
+        "https://www.statabet.com/match/amedspor-vs-goztepe-12205682",
+        "https://tipsterarea.com/match/amed-sfk-goztepe-super-lig-turkiye-960333",
+        "https://www.livescore.mobi/football/turkey/super-lig/amed-sportif-vs-goztepe/1821083/?tz=1",
+        "https://www.fotmob.com/matches/goztepe-vs-amed-sportif/283t2hi#5904842",
+        "https://www.fotmob.com/leagues/71",
+        "https://fairxg.com/sport/football/match/amedspor-vs-goztep",
+        "https://www.sportsmole.co.uk/football/amed-sk/preview/amed-sk-vs-goztepe-sk-prediction-team-news-lineups_611290.html",
+        "https://www.tff.org/Default.aspx?hafta=16&macId=283585&pageId=198",
+        "https://pitchsidelab.com/football/turkey-super-lig/amed-vs-goztepe-2026-12-18/"
+      ],
+      "findings": "Ballet je suspendovan. Očekivani povratak Sabe i Soyalpa povećava Amedov izbor iza Orbana. Anjorin nedostaje, a upitni Miroshi i Bekiroğlu ograničavaju zadnje dodavanje Göztepea.",
+      "markets": {
+        "1": {
+          "market": "1",
+          "odd": 2.36,
+          "independent": 48.15,
+          "external": 42.57,
+          "external_kind": "Statabet",
+          "market_no_vig": 41.09,
+          "combined": 45.07
+        },
+        "2": {
+          "market": "2",
+          "odd": 3.02,
+          "independent": 27.77,
+          "external": 30.69,
+          "external_kind": "Statabet",
+          "market_no_vig": 32.11,
+          "combined": 29.52
+        },
+        "X": {
+          "market": "X",
+          "odd": 3.62,
+          "independent": 24.08,
+          "external": 26.73,
+          "external_kind": "Statabet",
+          "market_no_vig": 26.79,
+          "combined": 25.42
+        },
+        "GG": {
+          "market": "GG",
+          "odd": 1.64,
+          "independent": 57.3,
+          "external": 54,
+          "external_kind": "Statabet",
+          "market_no_vig": 56.5,
+          "combined": 56.15
+        },
+        "3+": {
+          "market": "3+",
+          "odd": 1.88,
+          "independent": 55.4,
+          "external": 51,
+          "external_kind": "Statabet",
+          "market_no_vig": 51.55,
+          "combined": 53.31
+        }
+      },
+      "candidates": [
+        "1",
+        "GG",
+        "3+"
+      ],
+      "open_items": [
+        "Potvrđene postave još nisu dostupne.",
+        "Minut objave na javnom prikazu 1xBet cijena nije prikazan.",
+        "FairXG ne potvrđuje datum, korišten Statabet.",
+        "A i B poređeni po kombinovanoj procjeni, svježini i kvalitetu dostupnih izvora."
+      ],
+      "exclusions": {
+        "1": "Nijedan par s drugim mečem nije dao zbirnu kvotu unutar opsega.",
+        "2": "Pojedinačna kvota iznad 3,00, pa ni uz drugu kvotu iznad 1,00 nije moguć dozvoljen proizvod.",
+        "X": "Pojedinačna kvota iznad 3,00, pa ni uz drugu kvotu iznad 1,00 nije moguć dozvoljen proizvod."
+      }
+    },
+    "espn:football:tur.1:401888219": {
+      "match": "Kasımpaşa – Fenerbahçe",
+      "home": "Kasimpasa",
+      "away": "Fenerbahce",
+      "league": "tur.1",
+      "start_utc": "2026-12-18T17:00:00Z",
+      "status": "complete",
+      "checked_at_utc": "2026-12-18T12:00:58+00:00",
+      "sources": [
+        "https://verdict.football/predictions/turkey/super-lig/kasimpasa-vs-fenerbahce-2026-12-18/",
+        "https://www.espn.com/soccer/match/_/gameId/401888219",
+        "https://fairxg.com/sport/football/match/kasimpasa-vs-fenerbahce",
+        "https://tipsterarea.com/match/kasimpasa-fenerbahce-super-lig-turkiye-960334",
+        "https://www.livescore.mobi/football/turkey/super-lig/kasmpaa-vs-fenerbahe/1821091/?tz=1",
+        "https://www.fotmob.com/matches/kasmpasa-vs-fenerbahce/1havxd#5904840",
+        "https://www.fotmob.com/leagues/71",
+        "https://www.sportsmole.co.uk/football/kasimpasa/preview/kasimpasa-vs-fenerbahce-prediction-team-news-lineups_611288.html",
+        "https://www.tff.org/Default.aspx?hafta=16&macId=283585&pageId=198",
+        "https://www.ensonhaber.com/kasimpasa-fenerbahce-muhtemel-11ler-14928-h1592187",
+        "https://betalzer.com/team/kasimpasa/",
+        "https://betalzer.com/team/fenerbahce/",
+        "https://www.legaseriea.it/serie-a/news/le-designazioni-arbitrali-della-16a"
+      ],
+      "findings": "Demirbay je suspendovan i Baldursson ili Mendes preuzimaju prva dodavanja. Lukaku i Asensio izostaju, dok Muriqi i Greenwood ostaju opcije za gosta.",
+      "markets": {
+        "1": {
+          "market": "1",
+          "odd": 6.3,
+          "independent": 28,
+          "external": 22.22,
+          "external_kind": "FairXG gol-model",
+          "market_no_vig": 15.38,
+          "combined": 23.74
+        },
+        "2": {
+          "market": "2",
+          "odd": 1.5,
+          "independent": 46.8,
+          "external": 54.55,
+          "external_kind": "FairXG gol-model",
+          "market_no_vig": 64.6,
+          "combined": 52.68
+        },
+        "X": {
+          "market": "X",
+          "odd": 4.84,
+          "independent": 25.2,
+          "external": 23.23,
+          "external_kind": "FairXG gol-model",
+          "market_no_vig": 20.02,
+          "combined": 23.57
+        },
+        "GG": {
+          "market": "GG",
+          "odd": 1.61,
+          "independent": 53.6,
+          "external": 59,
+          "external_kind": "FairXG gol-model",
+          "market_no_vig": 57.52,
+          "combined": 56
+        },
+        "3+": {
+          "market": "3+",
+          "odd": 1.5,
+          "independent": 50.4,
+          "external": 60,
+          "external_kind": "FairXG gol-model",
+          "market_no_vig": 62.78,
+          "combined": 55.76
+        }
+      },
+      "candidates": [
+        "2",
+        "GG",
+        "3+"
+      ],
+      "open_items": [
+        "Potvrđene postave još nisu dostupne.",
+        "Minut objave na javnom prikazu 1xBet cijena nije prikazan.",
+        "A i B poređeni po kombinovanoj procjeni, svježini i kvalitetu dostupnih izvora."
+      ],
+      "exclusions": {
+        "1": "Pojedinačna kvota iznad 3,00, pa ni uz drugu kvotu iznad 1,00 nije moguć dozvoljen proizvod.",
+        "X": "Pojedinačna kvota iznad 3,00, pa ni uz drugu kvotu iznad 1,00 nije moguć dozvoljen proizvod."
+      }
+    }
+  },
+  "comparison": {
+    "eligible_B": 15,
+    "eligible_A_before_B": 112,
+    "eligible_A_after_B": 48,
+    "compatible_A_B_pairs": 799,
+    "excluded_matches": [],
+    "excluded_for_A_after_B": [
+      "Bayern München – Werder Bremen",
+      "Telstar – Willem II"
+    ],
+    "pair_rules": "Različiti mečevi, proizvod 2,00–3,00 prije zaokruživanja. B isključivo 3+. Za A su isključeni termini već uzeti za B.",
+    "method": "Po tržištima 50% nezavisna procjena prvog zvaničnog presjeka, 30% FairXG gol-model (Statabet kada FairXG nije provjerljiv) i 20% tržište. Tržište: 1/kvota normalizovano zbirom recipročnih kvota istog tržišta, s obje strane GG i 3+. Proizvod procjena dva različita meča pretpostavlja nezavisnost. Ulazi za 1/X/2 normalizovani su kada se zaokruženi zbir razlikuje od 100%."
+  },
+  "inputs": {
+    "offer_commit": "969cbaa8872b55ef29133a46fd2dd1bbed740b2e",
+    "analysis_commit": "2794a266cbd608ba39f2b51aecfce33585b01364"
   }
 }
