@@ -1,8 +1,61 @@
 {
   "date": "2026-12-18",
-  "updated_at_utc": "2026-12-18T08:47:58.546379+00:00",
+  "updated_at_utc": "2026-12-18T12:02:07.589891+00:00",
   "source": "espn-public-unofficial",
   "errors_count": 0,
-  "matches": [],
+  "matches": [
+    {
+      "ticket": "B",
+      "index": 0,
+      "home": "Bayern Munich",
+      "away": "Werder Bremen",
+      "state": "scheduled",
+      "fixture_id": "espn:football:ger.1:401884700",
+      "source": "espn-public-unofficial",
+      "event_id": "401884700",
+      "league": "ger.1",
+      "minute": null,
+      "observed_at_utc": "2026-12-18T12:02:07.589891+00:00"
+    },
+    {
+      "ticket": "B",
+      "index": 1,
+      "home": "Telstar",
+      "away": "Willem II",
+      "state": "scheduled",
+      "fixture_id": "espn:football:ned.1:401875503",
+      "source": "espn-public-unofficial",
+      "event_id": "401875503",
+      "league": "ned.1",
+      "minute": null,
+      "observed_at_utc": "2026-12-18T12:02:07.589891+00:00"
+    },
+    {
+      "ticket": "A",
+      "index": 0,
+      "home": "Frosinone",
+      "away": "Lazio",
+      "state": "scheduled",
+      "fixture_id": "espn:football:ita.1:401875016",
+      "source": "espn-public-unofficial",
+      "event_id": "401875016",
+      "league": "ita.1",
+      "minute": null,
+      "observed_at_utc": "2026-12-18T12:02:07.589891+00:00"
+    },
+    {
+      "ticket": "A",
+      "index": 1,
+      "home": "Antwerp",
+      "away": "OH Leuven",
+      "state": "scheduled",
+      "fixture_id": "espn:football:bel.1:401878914",
+      "source": "espn-public-unofficial",
+      "event_id": "401878914",
+      "league": "bel.1",
+      "minute": null,
+      "observed_at_utc": "2026-12-18T12:02:07.589891+00:00"
+    }
+  ],
   "bank_unchanged": true
 }
