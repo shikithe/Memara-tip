@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "updated_at_utc": "2026-12-19T12:40:19.762390+00:00",
+  "updated_at_utc": "2026-12-19T14:40:11.288272+00:00",
   "source": "espn-public-unofficial",
   "errors_count": 0,
   "matches": [
@@ -15,7 +15,7 @@
       "event_id": "401882762",
       "league": "esp.1",
       "minute": null,
-      "observed_at_utc": "2026-12-19T12:40:19.762390+00:00"
+      "observed_at_utc": "2026-12-19T14:40:11.288272+00:00"
     },
     {
       "ticket": "B",
@@ -28,20 +28,21 @@
       "event_id": "401878913",
       "league": "bel.1",
       "minute": null,
-      "observed_at_utc": "2026-12-19T12:40:19.762390+00:00"
+      "observed_at_utc": "2026-12-19T14:40:11.288272+00:00"
     },
     {
       "ticket": "A",
       "index": 0,
       "home": "Bayer Leverkusen",
       "away": "Eintracht Frankfurt",
-      "state": "scheduled",
+      "state": "live",
       "fixture_id": "espn:football:ger.1:401884698",
       "source": "espn-public-unofficial",
       "event_id": "401884698",
       "league": "ger.1",
-      "minute": null,
-      "observed_at_utc": "2026-12-19T12:40:19.762390+00:00"
+      "minute": "10",
+      "observed_at_utc": "2026-12-19T14:40:11.288272+00:00",
+      "score": "0:0"
     },
     {
       "ticket": "A",
@@ -54,7 +55,7 @@
       "event_id": "401875510",
       "league": "ned.1",
       "minute": null,
-      "observed_at_utc": "2026-12-19T12:40:19.762390+00:00"
+      "observed_at_utc": "2026-12-19T14:40:11.288272+00:00"
     }
   ],
   "bank_unchanged": true
