@@ -2,7 +2,7 @@ DNEVNA ANALIZA UTAKMICA
 Datum: 2026-12-19
 Vrijeme: Europe/Sarajevo (CET)
 Provjera ponude: 2026-12-19 12:01:24 CET
-Stanje analize: 2026-12-19 12:09:26 CET
+Stanje analize: 2026-12-19 12:11:14 CET
 15 takmičenja | 29 utakmica | 29 zvaničnih analiza
 Bez objavljenog bloka: 0
 Commit ponude: 90f55acc1ab804e5096f7421e07f58730f2932eb
@@ -187,7 +187,8 @@ Utakmice 3 | Zvanične analize 3 | Otvorene 0
 1. Konyaspor – Eyupspor (11:30)
 Zvanična analiza | 1/X/2, GG, 3+
 Otvoreno: Konyaspor – neizvjesna spremnost: Ebrima Colley, Rayyan Baniya /
-ukupni šutevi (ligaški šutevi u okvir prikazani gdje dostupni).
+ukupni šutevi (ligaški šutevi u okvir prikazani gdje dostupni) / predmeč
+sezonski xG/xGA i šutevi; ispravljena tabela i preračun su u dopuni.
 2. İstanbul Başakşehir – Erzurumspor FK (14:00)
 Zvanična analiza | 1/X/2, GG, 3+
 Otvoreno: potvrđene startne postave / odvojeno predviđanje startnih 11 /
@@ -4994,6 +4995,24 @@ https://www.fotmob.com/teams/8622/fixtures
 https://www.fotmob.com/teams/8622/table
 https://www.fotmob.com/teams/4681/fixtures
 https://www.fotmob.com/teams/4681/table
+
+DOPUNA nakon provjere predmeč statistike | 2026-12-19 12:11:14 CET
+FotMob tabela u prvom presjeku uključuje aktivno 16. kolo za ovaj par.
+U tabeli prije početka Konyaspor je bio 14. sa 14 bodova, 15 mečeva
+i golovima 13:22. Eyüpspor je bio 18. sa 4 boda, 15 mečeva i 4:40.
+Konyaspor kući prije meča: 8 mečeva, 3P–1N–4I, golovi 8:11.
+Eyüpspor u gostima prije meča: 7 mečeva, 0P–1N–6I, golovi 1:20.
+Za nezavisnu predmeč procjenu koristi se ovaj preračun. Sezonski xG/xGA
+i šutevi iz prvog presjeka zabilježeni su uživo, pa su isključeni iz
+preračuna. FairXG projekcija i arhivske kvote ostaju iz ranijeg presjeka.
+Nezavisno 1/X/2 (ispravljeni predmeč): 64,5% / 20,9% / 14,7%.
+Nezavisno (ispravljeni predmeč): GG 47,8% | 3+ 52,5%.
+Poisson λ 1,97 / 0,81. Ulazi: ligaški golovi Konyaspora kod kuće i
+Eyüpspora u gostima (55/70 težine), te rezultati posljednjih pet
+takmičarskih mečeva (15/70). Trenutni rezultat je izostavljen.
+Izvori:
+https://tipsterarea.com/match/konyaspor-eyupspor-super-lig-turkiye-960475
+https://www.fotmob.com/matches/eyupspor-vs-konyaspor/1gov6a#5904844
 
 2. İstanbul Başakşehir – Erzurumspor FK
 14:00 po BiH | Başakşehir Fatih Terim Stadyumu
