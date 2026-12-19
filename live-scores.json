@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "updated_at_utc": "2026-12-19T21:52:03.480128+00:00",
+  "updated_at_utc": "2026-12-19T23:09:18.344409+00:00",
   "source": "espn-public-unofficial",
   "errors_count": 0,
   "matches": [
@@ -9,13 +9,13 @@
       "index": 0,
       "home": "Barcelona",
       "away": "Real Sociedad",
-      "state": "live",
+      "state": "final",
       "fixture_id": "espn:football:esp.1:401882762",
       "source": "espn-public-unofficial",
       "event_id": "401882762",
       "league": "esp.1",
-      "minute": "85",
-      "observed_at_utc": "2026-12-19T21:52:03.480128+00:00",
+      "minute": null,
+      "observed_at_utc": "2026-12-19T23:09:18.344409+00:00",
       "score": "3:0",
       "result_status": "pogođen"
     },
@@ -30,7 +30,7 @@
       "event_id": "401878913",
       "league": "bel.1",
       "minute": null,
-      "observed_at_utc": "2026-12-19T21:52:03.480128+00:00",
+      "observed_at_utc": "2026-12-19T23:09:18.344409+00:00",
       "score": "3:3",
       "result_status": "pogođen"
     },
@@ -45,7 +45,7 @@
       "event_id": "401884698",
       "league": "ger.1",
       "minute": null,
-      "observed_at_utc": "2026-12-19T21:52:03.480128+00:00",
+      "observed_at_utc": "2026-12-19T23:09:18.344409+00:00",
       "score": "4:1",
       "result_status": "pogođen"
     },
@@ -54,14 +54,15 @@
       "index": 1,
       "home": "FC Utrecht",
       "away": "Heerenveen",
-      "state": "live",
+      "state": "final",
       "fixture_id": "espn:football:ned.1:401875510",
       "source": "espn-public-unofficial",
       "event_id": "401875510",
       "league": "ned.1",
-      "minute": "90",
-      "observed_at_utc": "2026-12-19T21:52:03.480128+00:00",
-      "score": "0:0"
+      "minute": null,
+      "observed_at_utc": "2026-12-19T23:09:18.344409+00:00",
+      "score": "0:0",
+      "result_status": "promašen"
     }
   ],
   "bank_unchanged": true
