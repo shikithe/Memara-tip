@@ -1,6 +1,6 @@
 {
   "date": "2026-12-20",
-  "updated_at_utc": "2026-12-20T17:47:03.944048+00:00",
+  "updated_at_utc": "2026-12-20T19:54:24.511913+00:00",
   "source": "espn-public-unofficial",
   "errors_count": 0,
   "matches": [
@@ -15,7 +15,7 @@
       "event_id": "401884697",
       "league": "ger.1",
       "minute": null,
-      "observed_at_utc": "2026-12-20T17:47:03.944048+00:00",
+      "observed_at_utc": "2026-12-20T19:54:24.511913+00:00",
       "score": "2:1",
       "result_status": "pogođen"
     },
@@ -30,7 +30,7 @@
       "event_id": "401875504",
       "league": "ned.1",
       "minute": null,
-      "observed_at_utc": "2026-12-20T17:47:03.944048+00:00",
+      "observed_at_utc": "2026-12-20T19:54:24.511913+00:00",
       "score": "1:2",
       "result_status": "pogođen"
     },
@@ -39,26 +39,30 @@
       "index": 0,
       "home": "PSV Eindhoven",
       "away": "PEC Zwolle",
-      "state": "scheduled",
+      "state": "live",
       "fixture_id": "espn:football:ned.1:401875505",
       "source": "espn-public-unofficial",
       "event_id": "401875505",
       "league": "ned.1",
-      "minute": null,
-      "observed_at_utc": "2026-12-20T17:47:03.944048+00:00"
+      "minute": "45+2",
+      "observed_at_utc": "2026-12-20T19:54:24.511913+00:00",
+      "score": "0:0",
+      "match_phase": "half_time"
     },
     {
       "ticket": "A",
       "index": 1,
       "home": "KVC Westerlo",
       "away": "KAA Gent",
-      "state": "scheduled",
+      "state": "live",
       "fixture_id": "espn:football:bel.1:401878907",
       "source": "espn-public-unofficial",
       "event_id": "401878907",
       "league": "bel.1",
-      "minute": null,
-      "observed_at_utc": "2026-12-20T17:47:03.944048+00:00"
+      "minute": "80",
+      "observed_at_utc": "2026-12-20T19:54:24.511913+00:00",
+      "score": "3:0",
+      "result_status": "pogođen"
     }
   ],
   "bank_unchanged": true
