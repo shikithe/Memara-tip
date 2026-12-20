@@ -1,6 +1,6 @@
 {
   "date": "2026-12-20",
-  "updated_at_utc": "2026-12-20T16:01:29.568127+00:00",
+  "updated_at_utc": "2026-12-20T17:47:03.944048+00:00",
   "source": "espn-public-unofficial",
   "errors_count": 0,
   "matches": [
@@ -9,14 +9,15 @@
       "index": 0,
       "home": "SC Freiburg",
       "away": "VfB Stuttgart",
-      "state": "live",
+      "state": "final",
       "fixture_id": "espn:football:ger.1:401884697",
       "source": "espn-public-unofficial",
       "event_id": "401884697",
       "league": "ger.1",
-      "minute": "71",
-      "observed_at_utc": "2026-12-20T16:01:29.568127+00:00",
-      "score": "1:1"
+      "minute": null,
+      "observed_at_utc": "2026-12-20T17:47:03.944048+00:00",
+      "score": "2:1",
+      "result_status": "pogođen"
     },
     {
       "ticket": "B",
@@ -29,7 +30,7 @@
       "event_id": "401875504",
       "league": "ned.1",
       "minute": null,
-      "observed_at_utc": "2026-12-20T16:01:29.568127+00:00",
+      "observed_at_utc": "2026-12-20T17:47:03.944048+00:00",
       "score": "1:2",
       "result_status": "pogođen"
     },
@@ -44,7 +45,7 @@
       "event_id": "401875505",
       "league": "ned.1",
       "minute": null,
-      "observed_at_utc": "2026-12-20T16:01:29.568127+00:00"
+      "observed_at_utc": "2026-12-20T17:47:03.944048+00:00"
     },
     {
       "ticket": "A",
@@ -57,7 +58,7 @@
       "event_id": "401878907",
       "league": "bel.1",
       "minute": null,
-      "observed_at_utc": "2026-12-20T16:01:29.568127+00:00"
+      "observed_at_utc": "2026-12-20T17:47:03.944048+00:00"
     }
   ],
   "bank_unchanged": true

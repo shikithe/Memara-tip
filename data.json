@@ -4,7 +4,7 @@
   "publication_type": "independent_ai_fairxg_direct_github_publisher",
   "bank_before": 255.62,
   "daily_stake": 21.72,
-  "bank_after": 233.9,
+  "bank_after": 247.84,
   "bank_after_stakes": 233.9,
   "provisional": true,
   "settled": false,
@@ -238,7 +238,9 @@
             "https://www.fotmob.com/teams/10269/fixtures",
             "https://www.fotmob.com/teams/10269/table",
             "https://www.bundesliga.com/de/bundesliga/spieltag/2026-2027/14/sport-club-freiburg-vs-vfb-stuttgart/liveticker"
-          ]
+          ],
+          "result_status": "pogođen",
+          "final_score": "2:1"
         },
         {
           "fixture_id": "espn:football:ned.1:401875504",
@@ -483,8 +485,9 @@
         }
       ],
       "stake": 6.03,
-      "status": "objavljen",
-      "payout": 0
+      "status": "dobitan",
+      "payout": 13.94,
+      "settled_at_utc": "2026-12-20T17:47:03.944048+00:00"
     },
     {
       "id": "A",
@@ -961,7 +964,7 @@
       "payout": 0
     }
   ],
-  "total_payout": 0.0,
+  "total_payout": 13.94,
   "net_change": null,
   "analysis_status": "MemaraSix A/B · nezavisna analiza fudbalske ponude",
   "selection_method": "MemaraSix A/B · FairXG i alternativni izvori",
