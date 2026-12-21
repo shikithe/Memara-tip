@@ -1,17 +1,1031 @@
 {
   "date": "2026-12-21",
-  "updated_at_utc": "2026-12-21T12:03:37Z",
-  "phase": "ranking",
-  "next_step": "Provjera pet kandidata i izbor A/B.",
+  "updated_at_utc": "2026-12-21T12:07:56.155Z",
+  "phase": "selection_ready",
+  "next_step": "Ponovno provjeriti rezervaciju, banku i odobrenje, zatim predati A/B.",
   "inputs": {
     "offer_commit": "6bb1b37d07dac19265a936f374a8e1f02cf128b6",
     "analysis_commit": "377ffbb59dcc4f31674780255e280cac73e559c6"
   },
   "lease": {
     "id": "scheduled-20261221-1300-9991d355",
-    "expires_at_utc": "2026-12-21T12:33:37.000Z"
+    "expires_at_utc": "2026-12-21T12:37:56.155Z"
   },
   "publication": {
     "status": "checking"
+  },
+  "comparison": {
+    "fixtures_reviewed": 5,
+    "A_market_pairs_reviewed": 250,
+    "B_market_pairs_reviewed": 10,
+    "A_valid": 52,
+    "B_valid": 9,
+    "A_compatible_with_selected_B": 16,
+    "A_valid_price_variants": 3341,
+    "B_valid_price_variants": 567,
+    "exclusions": [
+      "Nijedan meč isključen zbog termina ili manjka analize. Parovi s kvotom izvan 2,00–3,00 isključeni po cijenama svakog bookmakera.",
+      "Rio Ave – Benfica / Chelsea – Aston Villa na 3+ ne zadovoljavaju donju granicu po 1xBet cijenama (1,9584), ali po vidljivim 1Win cijenama daju 2,0066.",
+      "Chelsea – Aston Villa i Rio Ave – Benfica izuzeti iz A nakon izbora B. Trabzonspor – Kocaelispor je razmatran, ali kombinacije s tim mečem nisu nadmašile odabrani A.",
+      "Poredak prema zajedničkoj procjeni uz pretpostavku nezavisnosti različitih utakmica. Za jednak izbor tržišta prednost kombinaciji iz jednog izvora, pa većoj važećoj kvoti.",
+      "Na pojedinim redovima ponuđača nedostaje cijena 3+ za Rio Ave – Benfica. Te pojedinačne varijante nisu korištene. U B se razmatralo samo tržište 3+."
+    ]
+  },
+  "source_fingerprint": "c9bf3a10ea7c4c546a3592cbdfc76eea1e7c287419125403777df20e01f9a6ba",
+  "model": "50% nezavisna dokumentovana Poisson procjena iz prve analize, 30% FairXG gol-model, 20% tržište 1xBet bez marže (normalizovane recipročne kvote na cijelom tržištu). Procjene modela nisu empirijski potvrđene za ovaj presjek. Zajednička prolaznost je proizvod pod pretpostavkom nezavisnosti.",
+  "selection": [
+    {
+      "id": "B",
+      "combined_odds": 2.0066,
+      "joint_probability_pct_if_independent": 45.528,
+      "matches": [
+        {
+          "match": "Chelsea – Aston Villa",
+          "pick": "3+",
+          "odd": 1.58,
+          "bookmaker": "1Win"
+        },
+        {
+          "match": "Rio Ave – Benfica",
+          "pick": "3+",
+          "odd": 1.27,
+          "bookmaker": "1Win"
+        }
+      ]
+    },
+    {
+      "id": "A",
+      "combined_odds": 2.272,
+      "joint_probability_pct_if_independent": 34.964,
+      "matches": [
+        {
+          "match": "Athletic Club – Real Betis",
+          "pick": "GG",
+          "odd": 1.6,
+          "bookmaker": "1xBet"
+        },
+        {
+          "match": "Famalicão – FC Porto",
+          "pick": "2",
+          "odd": 1.42,
+          "bookmaker": "1xBet"
+        }
+      ]
+    }
+  ],
+  "fixtures": {
+    "espn:football:eng.1:401879202": {
+      "name": "Chelsea – Aston Villa",
+      "home": "Chelsea",
+      "away": "Aston Villa",
+      "league": "eng.1",
+      "event": "401879202",
+      "espn_url": "https://www.espn.com/soccer/match/_/gameId/401879202",
+      "start_utc": "2026-12-21T20:00:00Z",
+      "p_market": [
+        46.20326140668753,
+        24.85175424147587,
+        28.9449843518366,
+        62.03473945409429,
+        64.10891089108911
+      ],
+      "p_ind": [
+        37.7,
+        21.3,
+        41,
+        72.7,
+        72
+      ],
+      "p_fair": [
+        45,
+        24,
+        30,
+        60,
+        62
+      ],
+      "p_final": [
+        41.590652281337505,
+        22.820350848295174,
+        35.28899687036732,
+        66.75694789081886,
+        67.42178217821782
+      ],
+      "quote_url": "https://verdict.football/predictions/england/premier-league/chelsea-vs-aston-villa-2026-12-21/",
+      "quote_check": "2026-12-21T12:05:24Z",
+      "fit_check": "2026-12-21T12:05:25Z",
+      "fit_url": "https://www.fotmob.com/matches/chelsea-vs-aston-villa/2w6q11#5795569",
+      "lineup": "očekivane",
+      "current_unavailable": {
+        "home": [
+          "João Pedro",
+          "Aaron Anselmino",
+          "Jorrel Hato",
+          "Reece James",
+          "Emanuel Emegha"
+        ],
+        "away": [
+          "Victor Nilsson Lindelöf",
+          "Amadou Onana",
+          "Leon Goretzka"
+        ]
+      },
+      "absences": {
+        "home": [
+          {
+            "player": "João Pedro",
+            "status": "upitan; vratio se treningu, Chelsea najavio pregled (napad, ST,CAM, 5G/3A u ligi)."
+          },
+          {
+            "player": "Aaron Anselmino",
+            "status": "povreda (odbrana, CB)."
+          },
+          {
+            "player": "Jorrel Hato",
+            "status": "povreda (odbrana, LB,CB,LWB)."
+          },
+          {
+            "player": "Reece James",
+            "status": "povreda (vezni red, CDM,RB)."
+          },
+          {
+            "player": "Emanuel Emegha",
+            "status": "odsutan; povreda zadnje lože prema klubu (napad, ST, 4G/0A u ligi)."
+          },
+          {
+            "player": "Moisés Caicedo",
+            "status": "dobio udarac protiv Cityja; klub naveo napredak, u očekivanom kadru (vezni red, CDM,CM,CB)."
+          }
+        ],
+        "away": [
+          {
+            "player": "Victor Nilsson Lindelöf",
+            "status": "odsutan po klubu (odbrana, CB,CDM)."
+          },
+          {
+            "player": "Amadou Onana",
+            "status": "odsutan, dugotrajnija povreda po klubu (vezni red, CDM)."
+          },
+          {
+            "player": "Leon Goretzka",
+            "status": "odsutan po klubu (vezni red, CDM,CAM)."
+          }
+        ]
+      },
+      "tactical": "Palmer može zadržati loptu između linija dok Estêvão i Pedro Neto razvlače Villine bokove. Chelsea s Rogersom u projekciji ima mobilniji, ali manje prirodan profil u špicu ako João Pedro ne prođe procjenu i Emegha izostane. Villa bez Onane i Goretzke teže štiti drugi posjed. McGinn može ubrzati izlazak prema Nicolasu Jacksonu, posebno ako Chelsea zbog Jamesovog izostanka promijeni pokrivanje desnog boka. To daje put do GG, uz rizik da promjena napadača uspori završnicu domaćih. Tabela prije meča: 9. i 11. mjesto, razlika 1 bodova. Razlika i raspored ulaze u procjenu pristupa bez pretpostavke o konačnoj rotaciji.",
+      "fair_url": "https://fairxg.com/sport/football/match/chelsea-vs-aston-villa",
+      "opens": [
+        "- Chelsea – upitni: João Pedro",
+        "- potvrđene startne postave",
+        "- ukupni pokušaji šuta; dostupni su šutevi u okvir"
+      ],
+      "sources": [
+        "https://www.livescore.mobi/football/england/premier-league/chelsea-vs-aston-villa/1793722/?tz=1",
+        "https://tipsterarea.com/match/chelsea-aston-villa-premier-league-england-960848",
+        "https://www.fotmob.com/matches/chelsea-vs-aston-villa/2w6q11#5795569",
+        "https://fairxg.com/sport/football/match/chelsea-vs-aston-villa",
+        "https://www.chelseafc.com/en/news/article/xabi-alonso-confirms-chelsea-team-news-for-aston-villa",
+        "https://www.avfc.co.uk/news/2026/december/18/prematch-team-news-for-chelsea-clash/",
+        "https://www.chelseafc.com/en/news/article/chelsea-vs-aston-villa-key-facts-and-statistics",
+        "https://www.fotmob.com/teams/8455/fixtures",
+        "https://www.fotmob.com/teams/8455/table",
+        "https://www.fotmob.com/teams/10252/fixtures",
+        "https://www.fotmob.com/teams/10252/table",
+        "https://data.fotmob.com/stats/47/season/36781/possession_percentage_team.json",
+        "https://data.fotmob.com/stats/47/season/36781/ontarget_scoring_att_team.json",
+        "https://data.fotmob.com/stats/47/season/36781/big_chance_team.json",
+        "https://www.fotmob.com/teams/10252/overview"
+      ],
+      "status": "complete",
+      "findings": "Palmer može zadržati loptu između linija dok Estêvão i Pedro Neto razvlače Villine bokove. Chelsea s Rogersom u projekciji ima mobilniji, ali manje prirodan profil u špicu ako João Pedro ne prođe procjenu i Emegha izostane. Villa bez Onane i Goretzke teže štiti drugi posjed. McGinn može ubrzati izlazak prema Nicolasu Jacksonu, posebno ako Chelsea zbog Jamesovog izostanka promijeni pokrivanje desnog boka. To daje put do GG, uz rizik da promjena napadača uspori završnicu domaćih. Tabela prije meča: 9. i 11. mjesto, razlika 1 bodova. Razlika i raspored ulaze u procjenu pristupa bez pretpostavke o konačnoj rotaciji.",
+      "candidates": [
+        {
+          "pick": "1",
+          "probability_pct": 41.591,
+          "odds_by_bookmaker": {
+            "1Win": 2.04,
+            "1xBet": 2.13,
+            "22Bet": 1.99,
+            "BC.Game": 1.97,
+            "Betfury": 1.99,
+            "Betwinner": 2.06,
+            "Gamdom": 2.08,
+            "Megapari": 2.06,
+            "Melbet": 2.06
+          }
+        },
+        {
+          "pick": "X",
+          "probability_pct": 22.82,
+          "odds_by_bookmaker": {
+            "1Win": 3.79,
+            "1xBet": 3.96,
+            "22Bet": 3.74,
+            "BC.Game": 3.7,
+            "Betfury": 3.75,
+            "Betwinner": 3.88,
+            "Gamdom": 3.8,
+            "Megapari": 3.88,
+            "Melbet": 3.88
+          }
+        },
+        {
+          "pick": "2",
+          "probability_pct": 35.289,
+          "odds_by_bookmaker": {
+            "1Win": 3.53,
+            "1xBet": 3.4,
+            "22Bet": 3.52,
+            "BC.Game": 3.5,
+            "Betfury": 3.55,
+            "Betwinner": 3.66,
+            "Gamdom": 3.4,
+            "Megapari": 3.66,
+            "Melbet": 3.66
+          }
+        },
+        {
+          "pick": "3+",
+          "probability_pct": 66.757,
+          "odds_by_bookmaker": {
+            "1Win": 1.58,
+            "1xBet": 1.53,
+            "22Bet": 1.57,
+            "BC.Game": 1.56,
+            "Betfury": 1.57,
+            "Betwinner": 1.57,
+            "Gamdom": 1.58,
+            "Megapari": 1.57,
+            "Melbet": 1.57
+          }
+        },
+        {
+          "pick": "GG",
+          "probability_pct": 67.422,
+          "odds_by_bookmaker": {
+            "1Win": 1.51,
+            "1xBet": 1.45,
+            "22Bet": 1.49,
+            "BC.Game": 1.48,
+            "Betfury": 1.48,
+            "Betwinner": 1.49,
+            "Gamdom": 1.54,
+            "Megapari": 1.49,
+            "Melbet": 1.49
+          }
+        }
+      ]
+    },
+    "espn:football:esp.1:401882765": {
+      "name": "Athletic Club – Real Betis",
+      "home": "Athletic Club",
+      "away": "Real Betis",
+      "league": "esp.1",
+      "event": "401882765",
+      "espn_url": "https://www.espn.com/soccer/match/_/gameId/401882765",
+      "start_utc": "2026-12-21T20:00:00Z",
+      "p_market": [
+        48.98410068252653,
+        25.375784116463485,
+        25.64011520100998,
+        55.6390977443609,
+        58.1151832460733
+      ],
+      "p_ind": [
+        45,
+        23.5,
+        31.5,
+        60.1,
+        61.7
+      ],
+      "p_fair": [
+        45,
+        26,
+        29,
+        54,
+        58
+      ],
+      "p_final": [
+        45.7968201365053,
+        24.6251568232927,
+        29.578023040201995,
+        57.37781954887218,
+        59.87303664921466
+      ],
+      "quote_url": "https://verdict.football/predictions/spain/laliga/athletic-club-vs-real-betis-2026-12-21/",
+      "quote_check": "2026-12-21T12:05:24Z",
+      "fit_check": "2026-12-21T12:05:25Z",
+      "fit_url": "https://www.fotmob.com/matches/athletic-club-vs-real-betis/2d7p20#5868172",
+      "lineup": "očekivane",
+      "current_unavailable": {
+        "home": [
+          "Unai Eguiluz",
+          "Yeray Álvarez",
+          "Gorka Guruzeta"
+        ],
+        "away": [
+          "Pablo Fornals",
+          "Valentín Gómez",
+          "Dani Ceballos",
+          "Giovani Lo Celso",
+          "Antony"
+        ]
+      },
+      "absences": {
+        "home": [
+          {
+            "player": "Unai Eguiluz",
+            "status": "povreda."
+          },
+          {
+            "player": "Yeray Álvarez",
+            "status": "povreda (odbrana, CB)."
+          },
+          {
+            "player": "Gorka Guruzeta",
+            "status": "izostavljen iz klupskog spiska; FotMob navodi povredu (napad, ST,CAM)."
+          }
+        ],
+        "away": [
+          {
+            "player": "Pablo Fornals",
+            "status": "povreda (vezni red, CAM,CM,CDM,RW, 1G/3A u ligi)."
+          },
+          {
+            "player": "Valentín Gómez",
+            "status": "povreda (odbrana, CB,LB)."
+          },
+          {
+            "player": "Dani Ceballos",
+            "status": "povreda (vezni red, CDM)."
+          },
+          {
+            "player": "Giovani Lo Celso",
+            "status": "povreda (vezni red, CM,RW,CAM)."
+          },
+          {
+            "player": "Antony",
+            "status": "povreda (napad, RW,RM)."
+          }
+        ]
+      },
+      "tactical": "Athletic može ulaskom Sanceta privući veznog Betisa i izbaciti Nica Williamsa na bok. Uz izostanak Guruzete očekivana centralna uloga Iñakija Williamsa daje više dubine i drugačiju metu za centaršut. Betis može graditi prijelaze kroz Isca i Ezzalzoulija, ali prijavljeni izostanci Fornalsa i Lo Celsa smanjuju broj alternativa za zadnji pas. Terzić je istakao cilj da Athletic završi godinu pobjedom. Ako oba tima dugo zaštite centar, to ograničava argument za tri gola. Tabela prije meča: 8. i 4. mjesto, razlika 7 bodova. Razlika i raspored ulaze u procjenu pristupa bez pretpostavke o konačnoj rotaciji.",
+      "fair_url": "https://fairxg.com/sport/football/match/ath-bilbao-vs-betis",
+      "opens": [
+        "- potvrđene startne postave",
+        "- ukupni pokušaji šuta; dostupni su šutevi u okvir"
+      ],
+      "sources": [
+        "https://www.livescore.mobi/football/spain/laliga/athletic-club-vs-real-betis/1810805/?tz=1",
+        "https://tipsterarea.com/match/athletic-bilbao-real-betis-primera-division-spain-960849",
+        "https://www.fotmob.com/matches/athletic-club-vs-real-betis/2d7p20#5868172",
+        "https://fairxg.com/sport/football/match/ath-bilbao-vs-betis",
+        "https://www.athletic-club.eus/noticias/2026/12/14/convocatoria-athletic-club-real-betis-laliga-2026-27-j17/",
+        "https://www.athletic-club.eus/en/news/2026/12/20/terzic-we-want-to-finish-2026-with-a-win/",
+        "https://www.sportsmole.co.uk/football/athletic-bilbao/preview/athletic-bilbao-vs-betis-prediction-team-news-lineups_611539.html",
+        "https://www.fotmob.com/teams/8315/fixtures",
+        "https://www.fotmob.com/teams/8315/table",
+        "https://www.fotmob.com/teams/8603/fixtures",
+        "https://www.fotmob.com/teams/8603/table",
+        "https://data.fotmob.com/stats/87/season/38843/possession_percentage_team.json",
+        "https://data.fotmob.com/stats/87/season/38843/ontarget_scoring_att_team.json",
+        "https://data.fotmob.com/stats/87/season/38843/big_chance_team.json",
+        "https://www.fotmob.com/teams/8603/overview"
+      ],
+      "status": "complete",
+      "findings": "Athletic može ulaskom Sanceta privući veznog Betisa i izbaciti Nica Williamsa na bok. Uz izostanak Guruzete očekivana centralna uloga Iñakija Williamsa daje više dubine i drugačiju metu za centaršut. Betis može graditi prijelaze kroz Isca i Ezzalzoulija, ali prijavljeni izostanci Fornalsa i Lo Celsa smanjuju broj alternativa za zadnji pas. Terzić je istakao cilj da Athletic završi godinu pobjedom. Ako oba tima dugo zaštite centar, to ograničava argument za tri gola. Tabela prije meča: 8. i 4. mjesto, razlika 7 bodova. Razlika i raspored ulaze u procjenu pristupa bez pretpostavke o konačnoj rotaciji.",
+      "candidates": [
+        {
+          "pick": "1",
+          "probability_pct": 45.797,
+          "odds_by_bookmaker": {
+            "1Win": 1.92,
+            "1xBet": 2.01,
+            "22Bet": 1.91,
+            "BC.Game": 1.88,
+            "Betfury": 1.9,
+            "Betwinner": 1.98,
+            "Gamdom": 1.99,
+            "Megapari": 1.98,
+            "Melbet": 1.98
+          }
+        },
+        {
+          "pick": "X",
+          "probability_pct": 24.625,
+          "odds_by_bookmaker": {
+            "1Win": 3.88,
+            "1xBet": 3.88,
+            "22Bet": 3.8,
+            "BC.Game": 3.8,
+            "Betfury": 3.85,
+            "Betwinner": 3.95,
+            "Gamdom": 3.85,
+            "Megapari": 3.95,
+            "Melbet": 3.95
+          }
+        },
+        {
+          "pick": "2",
+          "probability_pct": 29.578,
+          "odds_by_bookmaker": {
+            "1Win": 3.78,
+            "1xBet": 3.84,
+            "22Bet": 3.74,
+            "BC.Game": 3.75,
+            "Betfury": 3.8,
+            "Betwinner": 3.88,
+            "Gamdom": 3.6,
+            "Megapari": 3.88,
+            "Melbet": 3.88
+          }
+        },
+        {
+          "pick": "3+",
+          "probability_pct": 57.378,
+          "odds_by_bookmaker": {
+            "1Win": 1.62,
+            "1xBet": 1.77,
+            "22Bet": 1.65,
+            "BC.Game": 1.58,
+            "Betfury": 1.59,
+            "Betwinner": 1.71,
+            "Gamdom": 1.6,
+            "Megapari": 1.71,
+            "Melbet": 1.71
+          }
+        },
+        {
+          "pick": "GG",
+          "probability_pct": 59.873,
+          "odds_by_bookmaker": {
+            "1Win": 1.56,
+            "1xBet": 1.6,
+            "22Bet": 1.56,
+            "BC.Game": 1.5,
+            "Betfury": 1.5,
+            "Betwinner": 1.56,
+            "Gamdom": 1.57,
+            "Megapari": 1.56,
+            "Melbet": 1.56
+          }
+        }
+      ]
+    },
+    "espn:football:por.1:401885360": {
+      "name": "Rio Ave – Benfica",
+      "home": "Rio Ave",
+      "away": "Benfica",
+      "league": "por.1",
+      "event": "401885360",
+      "espn_url": "https://www.espn.com/soccer/match/_/gameId/401885360",
+      "start_utc": "2026-12-21T18:45:00Z",
+      "p_market": [
+        3.7105771764912587,
+        7.78024246683651,
+        88.50918035667223,
+        73.49896480331263,
+        45.84450402144772
+      ],
+      "p_ind": [
+        10.4,
+        15.1,
+        74.5,
+        68.6,
+        55
+      ],
+      "p_fair": [
+        10,
+        17,
+        73,
+        64,
+        52
+      ],
+      "p_final": [
+        8.942115435298252,
+        14.206048493367302,
+        76.85183607133445,
+        68.19979296066252,
+        52.268900804289544
+      ],
+      "quote_url": "https://verdict.football/predictions/portugal/liga-portugal/rio-ave-vs-benfica-2026-12-21/",
+      "quote_check": "2026-12-21T12:05:24Z",
+      "fit_check": "2026-12-21T12:05:25Z",
+      "fit_url": "https://www.fotmob.com/matches/rio-ave-vs-benfica/2kcx47#5887714",
+      "lineup": "očekivane",
+      "current_unavailable": {
+        "home": [
+          "Cezary Miszta",
+          "Marios Vrousai",
+          "Zé Carlos"
+        ],
+        "away": [
+          "Leandro Barreiro"
+        ]
+      },
+      "absences": {
+        "home": [
+          {
+            "player": "Cezary Miszta",
+            "status": "povreda (golman, GK)."
+          },
+          {
+            "player": "Marios Vrousai",
+            "status": "povreda (odbrana, RB,LB,RM,LM)."
+          },
+          {
+            "player": "Zé Carlos",
+            "status": "povreda (odbrana, RB)."
+          },
+          {
+            "player": "Nelson Abbey",
+            "status": "upitan prema kadrovskom presjeku FairXG (odbrana, LB,CB)."
+          }
+        ],
+        "away": [
+          {
+            "player": "Leandro Barreiro",
+            "status": "povreda (vezni red, CDM,CAM)."
+          }
+        ]
+      },
+      "tactical": "Benfica traži nastavak niza od sedam ligaških pobjeda prema klupskom pregledu. Palhinha i Echeverri mogu pomjerati domaći blok dok Pavlidis napada prostor između stopera. Bez Miszte, Rio Ave može imati promjenu na golu; prijavljeni izostanak Vrousai mijenja zaštitu boka. Napad domaćih zavisi od tranzicije prema Monteiru i Bezerrai. Barreirov izostanak smanjuje dubinu rotacije Benfice, ali Palhinha ostavlja mogućnost pritiska poslije izgubljene lopte. Projekcija ukupnih golova može rasti i kad GG ostane slab. Tabela prije meča: 15. i 2. mjesto, razlika 25 bodova. Razlika i raspored ulaze u procjenu pristupa bez pretpostavke o konačnoj rotaciji.",
+      "fair_url": "https://fairxg.com/sport/football/match/rio-ave-vs-benfica",
+      "opens": [
+        "- Rio Ave – upitni: Nelson Abbey",
+        "- potvrđene startne postave",
+        "- ukupni pokušaji šuta; dostupni su šutevi u okvir"
+      ],
+      "sources": [
+        "https://www.livescore.mobi/football/portugal/primeira-liga/rio-ave-vs-benfica/1816493/?tz=1",
+        "https://tipsterarea.com/match/rio-ave-benfica-primeira-liga-portugal-960851",
+        "https://www.fotmob.com/matches/rio-ave-vs-benfica/2kcx47#5887714",
+        "https://fairxg.com/sport/football/match/rio-ave-vs-benfica",
+        "https://www.slbenfica.pt/pt-pt/futebol/match-center/rio-ave-benfica-21-dezembro-2026",
+        "https://www.slbenfica.pt/pt-pt/agora/noticias/2026/12/16/futebol-arbitro-jogo-rio-ave-benfica-15-jornada-liga-betclic",
+        "https://www.zerozero.pt/jogo/2026-12-21-rio-ave-benfica/12278349",
+        "https://www.noticiasaominuto.com/desporto/3102640/rio-ave-benfica-aguias-iniciam-ciclo-infernal-em-vila-do-conde",
+        "https://www.fotmob.com/teams/7841/fixtures",
+        "https://www.fotmob.com/teams/7841/table",
+        "https://www.fotmob.com/teams/9772/fixtures",
+        "https://www.fotmob.com/teams/9772/table",
+        "https://data.fotmob.com/stats/61/season/40067/possession_percentage_team.json",
+        "https://data.fotmob.com/stats/61/season/40067/ontarget_scoring_att_team.json",
+        "https://data.fotmob.com/stats/61/season/40067/big_chance_team.json",
+        "https://www.fotmob.com/teams/9772/overview"
+      ],
+      "status": "complete",
+      "findings": "Benfica traži nastavak niza od sedam ligaških pobjeda prema klupskom pregledu. Palhinha i Echeverri mogu pomjerati domaći blok dok Pavlidis napada prostor između stopera. Bez Miszte, Rio Ave može imati promjenu na golu; prijavljeni izostanak Vrousai mijenja zaštitu boka. Napad domaćih zavisi od tranzicije prema Monteiru i Bezerrai. Barreirov izostanak smanjuje dubinu rotacije Benfice, ali Palhinha ostavlja mogućnost pritiska poslije izgubljene lopte. Projekcija ukupnih golova može rasti i kad GG ostane slab. Tabela prije meča: 15. i 2. mjesto, razlika 25 bodova. Razlika i raspored ulaze u procjenu pristupa bez pretpostavke o konačnoj rotaciji.",
+      "candidates": [
+        {
+          "pick": "1",
+          "probability_pct": 8.942,
+          "odds_by_bookmaker": {
+            "1Win": 22.2,
+            "1xBet": 26,
+            "22Bet": 28,
+            "BC.Game": 20,
+            "Betfury": 25,
+            "Betwinner": 29,
+            "Gamdom": 21,
+            "Megapari": 28,
+            "Melbet": 29
+          }
+        },
+        {
+          "pick": "X",
+          "probability_pct": 14.206,
+          "odds_by_bookmaker": {
+            "1Win": 10,
+            "1xBet": 12.4,
+            "22Bet": 13.5,
+            "BC.Game": 9.2,
+            "Betfury": 9.8,
+            "Betwinner": 13.8,
+            "Gamdom": 10,
+            "Megapari": 13.5,
+            "Melbet": 13.8
+          }
+        },
+        {
+          "pick": "2",
+          "probability_pct": 76.852,
+          "odds_by_bookmaker": {
+            "1Win": 1.1,
+            "1xBet": 1.09,
+            "22Bet": 1.06,
+            "BC.Game": 1.09,
+            "Betfury": 1.09,
+            "Betwinner": 1.08,
+            "Gamdom": 1.09,
+            "Megapari": 1.06,
+            "Melbet": 1.08
+          }
+        },
+        {
+          "pick": "3+",
+          "probability_pct": 68.2,
+          "odds_by_bookmaker": {
+            "1Win": 1.27,
+            "1xBet": 1.28,
+            "22Bet": 1.26,
+            "BC.Game": 1.25,
+            "Betfury": 1.25,
+            "Betwinner": 1.26,
+            "Megapari": 1.26,
+            "Melbet": 1.26
+          }
+        },
+        {
+          "pick": "GG",
+          "probability_pct": 52.269,
+          "odds_by_bookmaker": {
+            "1Win": 2.06,
+            "1xBet": 2.02,
+            "22Bet": 2.03,
+            "BC.Game": 2.02,
+            "Betfury": 2.02,
+            "Betwinner": 2.03,
+            "Gamdom": 2.08,
+            "Megapari": 2.03,
+            "Melbet": 2.03
+          }
+        }
+      ]
+    },
+    "espn:football:por.1:401885362": {
+      "name": "Famalicão – FC Porto",
+      "home": "Famalicão",
+      "away": "FC Porto",
+      "league": "por.1",
+      "event": "401885362",
+      "espn_url": "https://www.espn.com/soccer/match/_/gameId/401885362",
+      "start_utc": "2026-12-21T20:45:00Z",
+      "p_market": [
+        11.535161059461586,
+        20.228674926821988,
+        68.23616401371642,
+        51.54639175257732,
+        45.18716577540107
+      ],
+      "p_ind": [
+        19.3,
+        22.5,
+        58.3,
+        53.5,
+        52.2
+      ],
+      "p_fair": [
+        21,
+        27,
+        52,
+        45,
+        48
+      ],
+      "p_final": [
+        18.257032211892316,
+        23.3957349853644,
+        58.39723280274328,
+        50.55927835051546,
+        49.537433155080215
+      ],
+      "quote_url": "https://verdict.football/predictions/portugal/liga-portugal/famalicao-vs-fc-porto-2026-12-21/",
+      "quote_check": "2026-12-21T12:05:24Z",
+      "fit_check": "2026-12-21T12:05:25Z",
+      "fit_url": "https://www.fotmob.com/matches/famalicao-vs-fc-porto/12qsf9#5887712",
+      "lineup": "očekivane",
+      "current_unavailable": {
+        "home": [
+          "Finn van Breemen",
+          "Leny Meyer"
+        ],
+        "away": [
+          "Vasco Sousa",
+          "Santiago Giménez"
+        ]
+      },
+      "absences": {
+        "home": [
+          {
+            "player": "Finn van Breemen",
+            "status": "povreda / upitan prema FairXG (odbrana, CB)."
+          },
+          {
+            "player": "Leny Meyer",
+            "status": "povreda (odbrana, LB)."
+          }
+        ],
+        "away": [
+          {
+            "player": "Vasco Sousa",
+            "status": "povreda; trenirao odvojeno prema Recordu (vezni red, CAM)."
+          },
+          {
+            "player": "Santiago Giménez",
+            "status": "vjerovatno odsutan; trenirao odvojeno prema Recordu (napad, ST)."
+          }
+        ]
+      },
+      "tactical": "Porto može nametnuti posjed preko Varele i Veige, pa osloboditi Pepêa za loptu prema Andréu Silvi. Record navodi Samua kao drugu centralnu opciju ako Giménez ne bude spreman. Van Breemen i Meyer su prijavljeni kao povrijeđeni, a Famalicão i dalje može tražiti Koutsiasa poslije direktnog izlaza i Arandu između linija. Portova prednost u kontroli daje jasniji signal za ishod nego za tri gola ako domaćin uspori ritam. Tabela prije meča: 10. i 1. mjesto, razlika 23 bodova. Razlika i raspored ulaze u procjenu pristupa bez pretpostavke o konačnoj rotaciji.",
+      "fair_url": "https://fairxg.com/sport/football/match/famalicao-vs-porto",
+      "opens": [
+        "- Famalicão – upitni: Finn van Breemen",
+        "- potvrđene startne postave",
+        "- ukupni pokušaji šuta; dostupni su šutevi u okvir"
+      ],
+      "sources": [
+        "https://www.livescore.mobi/football/portugal/primeira-liga/famalicao-vs-fc-porto/1816489/?tz=1",
+        "https://tipsterarea.com/match/famalicao-porto-primeira-liga-portugal-960852",
+        "https://www.fotmob.com/matches/famalicao-vs-fc-porto/12qsf9#5887712",
+        "https://fairxg.com/sport/football/match/famalicao-vs-porto",
+        "https://www.record.pt/futebol/futebol-nacional/liga-betclic/fc-porto/detalhe/gimenez-segue-condicionado-e-ainda-deve-falhar-visita-a-famalicao",
+        "https://www.flashscore.pt/noticias/fc-porto-comeca-a-preparar-famalicao-com-duas-ausencias/QsWaNQYI/",
+        "https://diadejogo.pt/noticias/antevisao-famalicao-fc-porto-2026-12-17",
+        "https://www.ligaportugal.pt/backoffice/assets/FC_Famalicao_FC_Porto_Jornada_15_1ff62968d3.pdf",
+        "https://www.fotmob.com/teams/1634/fixtures",
+        "https://www.fotmob.com/teams/1634/table",
+        "https://www.fotmob.com/teams/9773/fixtures",
+        "https://www.fotmob.com/teams/9773/table",
+        "https://data.fotmob.com/stats/61/season/40067/possession_percentage_team.json",
+        "https://data.fotmob.com/stats/61/season/40067/ontarget_scoring_att_team.json",
+        "https://data.fotmob.com/stats/61/season/40067/big_chance_team.json",
+        "https://www.fotmob.com/teams/9773/overview"
+      ],
+      "status": "complete",
+      "findings": "Porto može nametnuti posjed preko Varele i Veige, pa osloboditi Pepêa za loptu prema Andréu Silvi. Record navodi Samua kao drugu centralnu opciju ako Giménez ne bude spreman. Van Breemen i Meyer su prijavljeni kao povrijeđeni, a Famalicão i dalje može tražiti Koutsiasa poslije direktnog izlaza i Arandu između linija. Portova prednost u kontroli daje jasniji signal za ishod nego za tri gola ako domaćin uspori ritam. Tabela prije meča: 10. i 1. mjesto, razlika 23 bodova. Razlika i raspored ulaze u procjenu pristupa bez pretpostavke o konačnoj rotaciji.",
+      "candidates": [
+        {
+          "pick": "1",
+          "probability_pct": 18.257,
+          "odds_by_bookmaker": {
+            "1Win": 9.1,
+            "1xBet": 8.4,
+            "22Bet": 9.1,
+            "BC.Game": 8.8,
+            "Betfury": 9,
+            "Betwinner": 9.3,
+            "Gamdom": 8.4,
+            "Megapari": 9.1,
+            "Melbet": 9.3
+          }
+        },
+        {
+          "pick": "X",
+          "probability_pct": 23.396,
+          "odds_by_bookmaker": {
+            "1Win": 4.84,
+            "1xBet": 4.79,
+            "22Bet": 4.98,
+            "BC.Game": 4.7,
+            "Betfury": 4.8,
+            "Betwinner": 5.1,
+            "Gamdom": 4.9,
+            "Megapari": 4.98,
+            "Melbet": 5.1
+          }
+        },
+        {
+          "pick": "2",
+          "probability_pct": 58.397,
+          "odds_by_bookmaker": {
+            "1Win": 1.36,
+            "1xBet": 1.42,
+            "22Bet": 1.34,
+            "BC.Game": 1.34,
+            "Betfury": 1.35,
+            "Betwinner": 1.37,
+            "Gamdom": 1.36,
+            "Megapari": 1.34,
+            "Melbet": 1.37
+          }
+        },
+        {
+          "pick": "3+",
+          "probability_pct": 50.559,
+          "odds_by_bookmaker": {
+            "1Win": 1.82,
+            "1xBet": 1.88,
+            "22Bet": 1.83,
+            "BC.Game": 1.79,
+            "Betfury": 1.8,
+            "Betwinner": 1.87,
+            "Gamdom": 1.8,
+            "Megapari": 1.83,
+            "Melbet": 1.87
+          }
+        },
+        {
+          "pick": "GG",
+          "probability_pct": 49.537,
+          "odds_by_bookmaker": {
+            "1Win": 2.15,
+            "1xBet": 2.05,
+            "22Bet": 2.11,
+            "BC.Game": 2.16,
+            "Betfury": 2.16,
+            "Betwinner": 2.11,
+            "Gamdom": 2.15,
+            "Megapari": 2.11,
+            "Melbet": 2.11
+          }
+        }
+      ]
+    },
+    "espn:football:tur.1:401888220": {
+      "name": "Trabzonspor – Kocaelispor",
+      "home": "Trabzonspor",
+      "away": "Kocaelispor",
+      "league": "tur.1",
+      "event": "401888220",
+      "espn_url": "https://www.espn.com/soccer/match/_/gameId/401888220",
+      "start_utc": "2026-12-21T17:00:00Z",
+      "p_market": [
+        63.73456991138147,
+        21.15208433740171,
+        15.113345751216823,
+        56.598984771573605,
+        52.2911051212938
+      ],
+      "p_ind": [
+        52.1,
+        24,
+        23.9,
+        52.6,
+        53.9
+      ],
+      "p_fair": [
+        53,
+        25,
+        22,
+        50,
+        52
+      ],
+      "p_final": [
+        54.69691398227629,
+        23.730416867480344,
+        21.572669150243364,
+        52.61979695431472,
+        53.00822102425876
+      ],
+      "quote_url": "https://verdict.football/predictions/turkey/super-lig/trabzonspor-vs-kocaelispor-2026-12-21/",
+      "quote_check": "2026-12-21T12:05:24Z",
+      "fit_check": "2026-12-21T12:05:25Z",
+      "fit_url": "https://www.fotmob.com/matches/kocaelispor-vs-trabzonspor/125ua5#5904839",
+      "lineup": "prethodne postave",
+      "current_unavailable": {
+        "home": [
+          "Mohamed Salah",
+          "Fabinho",
+          "Arseniy Batagov",
+          "Okay Yokuşlu"
+        ],
+        "away": [
+          "Dan Agyei",
+          "Show",
+          "Massadio Haïdara"
+        ]
+      },
+      "absences": {
+        "home": [
+          {
+            "player": "Mohamed Salah",
+            "status": "upitan do završne provjere prema beIN-u (napad, RW,ST,CAM)."
+          },
+          {
+            "player": "Fabinho",
+            "status": "suspenzija prema beIN-u; FotMob vodi povredu (vezni red, CDM,CM,CB)."
+          },
+          {
+            "player": "Arseniy Batagov",
+            "status": "oporavio se, ali se ne očekuje u kadru prema beIN-u (odbrana, CB)."
+          },
+          {
+            "player": "Okay Yokuşlu",
+            "status": "povreda (vezni red, CM)."
+          },
+          {
+            "player": "Aral Şimşir",
+            "status": "upitan prema kadrovskom presjeku FairXG (napad, CAM,LW,ST,LM)."
+          }
+        ],
+        "away": [
+          {
+            "player": "Dan Agyei",
+            "status": "povreda; status otvoren prema beIN-u (napad, RW,ST,LW)."
+          },
+          {
+            "player": "Show",
+            "status": "povreda; status otvoren prema beIN-u (vezni red, CM,CDM,CB)."
+          },
+          {
+            "player": "Massadio Haïdara",
+            "status": "vratio se treninzima; konačan status otvoren prema beIN-u (odbrana, LB)."
+          }
+        ]
+      },
+      "tactical": "Prethodni Trabzonsporov raspored daje Onuachuu centralnu ulogu, dok beIN kao predmeč opciju navodi Franculina. Ta promjena može donijeti više utrčavanja, uz manje oslanjanja na čistu visinu u šesnaestercu. Ako Salah izostane, Saviolo ili druga opcija na krilu dobija veću ulogu u izolaciji i isporuci. Odsustva Fabinha i Yokuşlua slabe zaštitu poslije izgubljene lopte. Kocaelispor može izlaziti kroz Bakua i Ayéa, ali povrede Agyeija i Showa smanjuju broj promjena naprijed i u sredini. To ostavlja veću razliku između modela ishoda i GG, uz rizik rotacije nakon evropskog termina. Tabela prije meča: 3. i 7. mjesto, razlika 7 bodova. Razlika i raspored ulaze u procjenu pristupa bez pretpostavke o konačnoj rotaciji.",
+      "fair_url": "https://fairxg.com/sport/football/match/trabzonspor-vs-kocaelispor",
+      "opens": [
+        "- Trabzonspor – upitni: Mohamed Salah, Aral Şimşir",
+        "- potvrđene startne postave",
+        "- FotMob predviđanje startne postave; prikazana prethodna",
+        "- ukupni pokušaji šuta; dostupni su šutevi u okvir"
+      ],
+      "sources": [
+        "https://www.livescore.mobi/football/turkey/super-lig/trabzonspor-vs-kocaelispor/1821087/?tz=1",
+        "https://tipsterarea.com/match/trabzonspor-kocaelispor-super-lig-turkiye-960850",
+        "https://www.fotmob.com/matches/kocaelispor-vs-trabzonspor/125ua5#5904839",
+        "https://fairxg.com/sport/football/match/trabzonspor-vs-kocaelispor",
+        "https://beinsports.com.tr/haber/trabzonspor-kocaelispor",
+        "https://www.sportsmole.co.uk/football/trabzonspor/preview/trabzonspor-vs-kocaelispor-prediction-team-news-lineups_611535.html",
+        "https://www.takvim.com.tr/spor/trabzonspor/2026/12/21/canli-trabzonspor-kocaelispor-super-lig-maci",
+        "https://www.fotmob.com/teams/9752/fixtures",
+        "https://www.fotmob.com/teams/9752/table",
+        "https://www.fotmob.com/teams/1569/fixtures",
+        "https://www.fotmob.com/teams/1569/table",
+        "https://data.fotmob.com/stats/71/season/1000000512/possession_percentage_team.json",
+        "https://data.fotmob.com/stats/71/season/1000000512/ontarget_scoring_att_team.json",
+        "https://data.fotmob.com/stats/71/season/1000000512/big_chance_team.json",
+        "https://www.fotmob.com/teams/1569/overview"
+      ],
+      "status": "complete",
+      "findings": "Prethodni Trabzonsporov raspored daje Onuachuu centralnu ulogu, dok beIN kao predmeč opciju navodi Franculina. Ta promjena može donijeti više utrčavanja, uz manje oslanjanja na čistu visinu u šesnaestercu. Ako Salah izostane, Saviolo ili druga opcija na krilu dobija veću ulogu u izolaciji i isporuci. Odsustva Fabinha i Yokuşlua slabe zaštitu poslije izgubljene lopte. Kocaelispor može izlaziti kroz Bakua i Ayéa, ali povrede Agyeija i Showa smanjuju broj promjena naprijed i u sredini. To ostavlja veću razliku između modela ishoda i GG, uz rizik rotacije nakon evropskog termina. Tabela prije meča: 3. i 7. mjesto, razlika 7 bodova. Razlika i raspored ulaze u procjenu pristupa bez pretpostavke o konačnoj rotaciji.",
+      "candidates": [
+        {
+          "pick": "1",
+          "probability_pct": 54.697,
+          "odds_by_bookmaker": {
+            "1Win": 1.54,
+            "1xBet": 1.52,
+            "22Bet": 1.53,
+            "BC.Game": 1.5,
+            "Betfury": 1.51,
+            "Betwinner": 1.56,
+            "Gamdom": 1.54,
+            "Megapari": 1.56,
+            "Melbet": 1.56
+          }
+        },
+        {
+          "pick": "X",
+          "probability_pct": 23.73,
+          "odds_by_bookmaker": {
+            "1Win": 4.17,
+            "1xBet": 4.58,
+            "22Bet": 4.32,
+            "BC.Game": 4.2,
+            "Betfury": 4.3,
+            "Betwinner": 4.43,
+            "Gamdom": 4.4,
+            "Megapari": 4.43,
+            "Melbet": 4.43
+          }
+        },
+        {
+          "pick": "2",
+          "probability_pct": 21.573,
+          "odds_by_bookmaker": {
+            "1Win": 5.8,
+            "1xBet": 6.41,
+            "22Bet": 5.9,
+            "BC.Game": 6,
+            "Betfury": 6.2,
+            "Betwinner": 6.04,
+            "Gamdom": 5.8,
+            "Megapari": 6.04,
+            "Melbet": 6.04
+          }
+        },
+        {
+          "pick": "3+",
+          "probability_pct": 52.62,
+          "odds_by_bookmaker": {
+            "1Win": 1.74,
+            "1xBet": 1.71,
+            "22Bet": 1.7,
+            "BC.Game": 1.72,
+            "Betfury": 1.72,
+            "Betwinner": 1.74,
+            "Gamdom": 1.73,
+            "Megapari": 1.74,
+            "Melbet": 1.74
+          }
+        },
+        {
+          "pick": "GG",
+          "probability_pct": 53.008,
+          "odds_by_bookmaker": {
+            "1Win": 1.83,
+            "1xBet": 1.77,
+            "22Bet": 1.77,
+            "BC.Game": 1.82,
+            "Betfury": 1.82,
+            "Betwinner": 1.77,
+            "Gamdom": 1.84,
+            "Megapari": 1.77,
+            "Melbet": 1.77
+          }
+        }
+      ]
+    }
   }
 }
