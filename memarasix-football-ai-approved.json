@@ -1,495 +1,495 @@
 {
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "approval_source": "chatgpt_ai_analyst",
-  "publication_allowed": true,
   "publication_mode": "scheduled_1300",
-  "approved_at_utc": "2026-12-20T12:08:26Z",
-  "source_fingerprint": "555a96ba8da065bf6c62a90c47844facfbefbc79c39335c00737e47188bda021",
-  "model": "Rangiranje: 50% nezavisni Poisson prvog zvaničnog presjeka, 30% FairXG gol-model, 20% tržište bez marže iz ponovo očitanih kotacija. Vjerovatnoće bez marže su recipročne kvote podijeljene zbirom iste grupe. Zajedničke procjene su proizvod dva različita meča uz pretpostavku nezavisnosti. Neprovjerena izmjena postave ne dobija brojčani dodatak.",
+  "publication_allowed": true,
+  "approved_at_utc": "2026-12-21T12:08:10Z",
+  "source_fingerprint": "c9bf3a10ea7c4c546a3592cbdfc76eea1e7c287419125403777df20e01f9a6ba",
+  "model": "50% nezavisna dokumentovana Poisson procjena iz prve analize, 30% FairXG gol-model, 20% tržište 1xBet bez marže (normalizovane recipročne kvote na cijelom tržištu). Procjene modela nisu empirijski potvrđene za ovaj presjek. Zajednička prolaznost je proizvod pod pretpostavkom nezavisnosti.",
   "comparison": {
-    "candidates": 28,
-    "B_valid": 157,
-    "A_valid_before_B": 1306,
-    "A_valid_after_B": 1104,
-    "excluded_fixtures": {
-      "Fiorentina – Bologna": "Zakazan prije 14:00 po BiH.",
-      "NEC Nijmegen – ADO Den Haag": "Zakazan prije 14:00 po BiH.",
-      "Standard Liege – Anderlecht": "Zakazan prije 14:00 po BiH.",
-      "Gençlerbirliği – Corum FK": "Zakazan prije 14:00 po BiH."
-    },
-    "B_used": [
-      "Freiburg – VfB Stuttgart",
-      "Cambuur – FC Groningen"
+    "fixtures_reviewed": 5,
+    "A_market_pairs_reviewed": 250,
+    "B_market_pairs_reviewed": 10,
+    "A_valid": 52,
+    "B_valid": 9,
+    "A_compatible_with_selected_B": 16,
+    "A_valid_price_variants": 3341,
+    "B_valid_price_variants": 567,
+    "exclusions": [
+      "Nijedan meč isključen zbog termina ili manjka analize. Parovi s kvotom izvan 2,00–3,00 isključeni po cijenama svakog bookmakera.",
+      "Rio Ave – Benfica / Chelsea – Aston Villa na 3+ ne zadovoljavaju donju granicu po 1xBet cijenama (1,9584), ali po vidljivim 1Win cijenama daju 2,0066.",
+      "Chelsea – Aston Villa i Rio Ave – Benfica izuzeti iz A nakon izbora B. Trabzonspor – Kocaelispor je razmatran, ali kombinacije s tim mečem nisu nadmašile odabrani A.",
+      "Poredak prema zajedničkoj procjeni uz pretpostavku nezavisnosti različitih utakmica. Za jednak izbor tržišta prednost kombinaciji iz jednog izvora, pa većoj važećoj kvoti.",
+      "Na pojedinim redovima ponuđača nedostaje cijena 3+ za Rio Ave – Benfica. Te pojedinačne varijante nisu korištene. U B se razmatralo samo tržište 3+."
     ]
   },
   "tickets": [
     {
       "id": "B",
       "label": "GOLOVI 3+",
-      "combined_odds": 2.3124,
-      "joint_probability_pct_if_independent": 48.14,
-      "joint_independent_assessment_pct": 55.48,
-      "analysis": "B Freiburg – VfB Stuttgart 3+ i Cambuur – FC Groningen 3+. Kvota 2.3124; zajednička procjena 48.14%, proizvod nezavisnih procjena 55.48%.",
+      "combined_odds": 2.0066,
+      "joint_probability_pct_if_independent": 45.528,
+      "analysis": "Odabrana među devet valjanih kombinacija s dva tržišta 3+. Najviša procijenjena zajednička prolaznost.",
       "matches": [
         {
-          "fixture_id": "espn:football:ger.1:401884697",
-          "home": "SC Freiburg",
-          "away": "VfB Stuttgart",
-          "league": "ger.1",
-          "match": "Freiburg – VfB Stuttgart",
+          "fixture_id": "espn:football:eng.1:401879202",
+          "espn_event_id": "401879202",
+          "league": "eng.1",
+          "home": "Chelsea",
+          "away": "Aston Villa",
+          "match": "Chelsea – Aston Villa",
           "sport": "football",
-          "start_utc": "2026-12-20T14:30:00+00:00",
+          "start_utc": "2026-12-21T20:00:00Z",
           "pick": "3+",
-          "odd": 1.64,
+          "odd": 1.58,
           "odds_type": "bookmaker",
-          "bookmaker": "1xBet",
-          "source": "https://verdict.football/predictions/germany/bundesliga/sc-freiburg-vs-vfb-stuttgart-2026-12-20/",
-          "quote_checked_at_utc": "2026-12-20T12:07:58+00:00",
-          "quote_snapshot": "Javno očitano; minut objave cijene nije prikazan.",
-          "independent_probability_pct": 69,
-          "fairxg_probability_pct": 63,
-          "fairxg_source": "https://fairxg.com/sport/football/match/freiburg-vs-stuttgart",
-          "market_probability_pct": 60,
-          "final_probability_pct": 65.4,
-          "analysis": "Freiburg – VfB Stuttgart | 3+ | nezavisna procjena 69.0%, FairXG 63.0%, tržište bez marže 60.0%, kombinovana procjena 65.4%. Posljednjih pet: golovi domaćina 12:4, gosta 8:10; GG 4/5 i 4/5; 3+ 4/5 i 4/5. Grifo i Beste mogu dati Freiburgu širinu protiv očekivane četvorke Stuttgarta, a Demirović je meta za izlazak iza Freiburgovog prvog pritiska. Ako Stuttgart mora zamijeniti Chabota i Hendriksa, učestalost kvalitetnih centaršuteva domaćina postaje važnija za 3+. Freiburg: ako Florent Muslija izostane iz veznog reda, promjena u prenosu lopte može usporiti ulazak u zadnju trećinu. To je rizik za ukupne golove i ishod ekipe. VfB Stuttgart: ako Jeff Chabot izostane, zamjena mora pokriti prijem iza vezne linije i centaršut. To podiže rizik da Freiburg dođe do gola i mijenja osjetljivost GG. Freiburg ima 10 bodova više. Taj odnos objašnjava jedan dio prednosti, uz provjeru forme i odmora prije procjene ishoda. Bundesliga navodi da Stuttgart nema stopere Chabota i Hendriksa, a Freiburg Musliju i Scherhanta. Izmijenjena odbrana gosta može biti slabija na Grifove centaršuteve i Matanovićev napad na prvu stativu. Ako upitni Matanović izostane, slabija završnica Freiburga je rizik za 3+. Stuttgart zadržava Demirovića kao izlaz u tranziciju.",
+          "bookmaker": "1Win",
+          "source": "https://verdict.football/predictions/england/premier-league/chelsea-vs-aston-villa-2026-12-21/",
+          "quote_checked_at_utc": "2026-12-21T12:05:24Z",
+          "quote_snapshot": "Javna cijena viđena pri ponovnom čitanju. Vrijeme izvornog bookmaker presjeka nije prikazano.",
+          "fairxg_source": "https://fairxg.com/sport/football/match/chelsea-vs-aston-villa",
+          "fairxg_probability_pct": 60,
+          "market_probability_pct": 62.035,
+          "independent_probability_pct": 72.7,
+          "final_probability_pct": 66.757,
+          "analysis": "Chelsea ima 3+ u svih pet posljednjih utakmica, a Villa u četiri od pet. Izostanci Onane i Goretzke umanjuju zaštitu drugog posjeda Ville. Chelsea bez Jamesa ima manje opcija za pokrivanje desnog boka. João Pedro je upitan, a Emegha je van stroja. Drugačiji profil u špicu može usporiti završnicu Chelsea. Nezavisna procjena 72,7%, FairXG gol-model 60,0%, tržište 1xBet bez marže 62,0%. Kombinovana procjena 66,8%. Postave na ponovnoj provjeri: očekivane.",
           "research": {
-            "summary": "Freiburg – VfB Stuttgart | 3+ | nezavisna procjena 69.0%, FairXG 63.0%, tržište bez marže 60.0%, kombinovana procjena 65.4%.",
-            "pros": "Posljednjih pet: golovi domaćina 12:4, gosta 8:10; GG 4/5 i 4/5; 3+ 4/5 i 4/5. Grifo i Beste mogu dati Freiburgu širinu protiv očekivane četvorke Stuttgarta, a Demirović je meta za izlazak iza Freiburgovog prvog pritiska. Ako Stuttgart mora zamijeniti Chabota i Hendriksa, učestalost kvalitetnih centaršuteva domaćina postaje važnija za 3+. Freiburg: ako Florent Muslija izostane iz veznog reda, promjena u prenosu lopte može usporiti ulazak u zadnju trećinu. To je rizik za ukupne golove i ishod ekipe. VfB Stuttgart: ako Jeff Chabot izostane, zamjena mora pokriti prijem iza vezne linije i centaršut. To podiže rizik da Freiburg dođe do gola i mijenja osjetljivost GG. Freiburg ima 10 bodova više. Taj odnos objašnjava jedan dio prednosti, uz provjeru forme i odmora prije procjene ishoda.",
-            "risks": "Bundesliga navodi da Stuttgart nema stopere Chabota i Hendriksa, a Freiburg Musliju i Scherhanta. Izmijenjena odbrana gosta može biti slabija na Grifove centaršuteve i Matanovićev napad na prvu stativu. Ako upitni Matanović izostane, slabija završnica Freiburga je rizik za 3+. Stuttgart zadržava Demirovića kao izlaz u tranziciju. Početne postave još nisu potvrđene.",
-            "conclusion": "3+ | nezavisna procjena 69.0%, FairXG 63.0%, tržište bez marže 60.0%, kombinovana procjena 65.4%. Početne postave još nisu potvrđene.",
-            "injuries": "Bundesliga navodi da Stuttgart nema stopere Chabota i Hendriksa, a Freiburg Musliju i Scherhanta. Izmijenjena odbrana gosta može biti slabija na Grifove centaršuteve i Matanovićev napad na prvu stativu. Ako upitni Matanović izostane, slabija završnica Freiburga je rizik za 3+. Stuttgart zadržava Demirovića kao izlaz u tranziciju.",
+            "summary": "Chelsea ima 3+ u svih pet posljednjih utakmica, a Villa u četiri od pet.",
+            "pros": [
+              "Izostanci Onane i Goretzke umanjuju zaštitu drugog posjeda Ville. Chelsea bez Jamesa ima manje opcija za pokrivanje desnog boka."
+            ],
+            "risks": [
+              "João Pedro je upitan, a Emegha je van stroja. Drugačiji profil u špicu može usporiti završnicu Chelsea."
+            ],
+            "conclusion": "Nezavisna procjena 72,7%, FairXG gol-model 60,0%, tržište 1xBet bez marže 62,0%. Kombinovana procjena 66,8%. Postave na ponovnoj provjeri: očekivane.",
+            "injuries": "Izostanci Onane i Goretzke umanjuju zaštitu drugog posjeda Ville. Chelsea bez Jamesa ima manje opcija za pokrivanje desnog boka. João Pedro je upitan, a Emegha je van stroja. Drugačiji profil u špicu može usporiti završnicu Chelsea.",
             "form": {
               "home": [
                 {
-                  "date": "2026-12-17",
-                  "opponent": "FK Kauno Žalgiris",
-                  "competition": "Conference League",
+                  "date": "2026-12-12",
+                  "opponent": "Man City",
+                  "competition": "Premier League",
                   "venue": "away",
+                  "gf": 3,
+                  "ga": 3
+                },
+                {
+                  "date": "2026-12-05",
+                  "opponent": "Liverpool",
+                  "competition": "Premier League",
+                  "venue": "home",
                   "gf": 3,
                   "ga": 0
                 },
                 {
-                  "date": "2026-12-13",
-                  "opponent": "Mainz",
-                  "competition": "Bundesliga",
-                  "venue": "away",
-                  "gf": 4,
-                  "ga": 1
-                },
-                {
-                  "date": "2026-12-10",
-                  "opponent": "Panathinaikos",
-                  "competition": "Conference League",
-                  "venue": "home",
-                  "gf": 2,
-                  "ga": 1
-                },
-                {
-                  "date": "2026-12-05",
-                  "opponent": "Hoffenheim",
-                  "competition": "Bundesliga",
-                  "venue": "home",
-                  "gf": 1,
-                  "ga": 1
-                },
-                {
                   "date": "2026-12-02",
-                  "opponent": "Kaiserslautern",
-                  "competition": "DFB Pokal",
-                  "venue": "away",
-                  "gf": 2,
-                  "ga": 1
-                }
-              ],
-              "away": [
-                {
-                  "date": "2026-12-12",
-                  "opponent": "Union Berlin",
-                  "competition": "Bundesliga",
+                  "opponent": "Crystal Palace",
+                  "competition": "Premier League",
                   "venue": "home",
                   "gf": 2,
-                  "ga": 1
-                },
-                {
-                  "date": "2026-12-09",
-                  "opponent": "Lille",
-                  "competition": "Champions League",
-                  "venue": "home",
-                  "gf": 0,
-                  "ga": 1
-                },
-                {
-                  "date": "2026-12-06",
-                  "opponent": "Elversberg",
-                  "competition": "Bundesliga",
-                  "venue": "away",
-                  "gf": 2,
-                  "ga": 5
-                },
-                {
-                  "date": "2026-12-01",
-                  "opponent": "Dynamo Dresden",
-                  "competition": "DFB Pokal",
-                  "venue": "home",
-                  "gf": 2,
-                  "ga": 1
-                },
-                {
-                  "date": "2026-11-28",
-                  "opponent": "Frankfurt",
-                  "competition": "Bundesliga",
-                  "venue": "home",
-                  "gf": 2,
-                  "ga": 2
-                }
-              ]
-            },
-            "absences": {
-              "home": [
-                {
-                  "player": "Florent Muslija",
-                  "status": "povreda (vezni red, LW,CM,LM,CAM)"
-                },
-                {
-                  "player": "Derry Scherhant",
-                  "status": "povreda (napad, LW,LM,RW)"
-                },
-                {
-                  "player": "Igor Matanović",
-                  "status": "upitan (FairXG kadrovski presjek) (napad, ST)"
-                }
-              ],
-              "away": [
-                {
-                  "player": "Jeff Chabot",
-                  "status": "povreda (odbrana, CB)"
-                },
-                {
-                  "player": "Ramon Hendriks",
-                  "status": "povreda (odbrana, CB,LB)"
-                },
-                {
-                  "player": "Yanik Spalt",
-                  "status": "povreda"
-                },
-                {
-                  "player": "Justin Diehl",
-                  "status": "povreda"
-                },
-                {
-                  "player": "Dennis Seimen",
-                  "status": "upitan (FairXG kadrovski presjek) (golman, GK)"
-                }
-              ]
-            },
-            "sources": [
-              [
-                "Javna kvota 1xBet",
-                "https://verdict.football/predictions/germany/bundesliga/sc-freiburg-vs-vfb-stuttgart-2026-12-20/"
-              ],
-              [
-                "tipsterarea.com",
-                "https://tipsterarea.com/match/freiburg-stuttgart-bundesliga-germany-960666"
-              ],
-              [
-                "www.livescore.mobi",
-                "https://www.livescore.mobi/football/germany/bundesliga/freiburg-vs-vfb-stuttgart/1812784/?tz=1"
-              ],
-              [
-                "www.fotmob.com",
-                "https://www.fotmob.com/matches/freiburg-vs-vfb-stuttgart/2vapn0#5881264"
-              ],
-              [
-                "fairxg.com",
-                "https://fairxg.com/sport/football/match/freiburg-vs-stuttgart"
-              ],
-              [
-                "ESPN",
-                "https://www.espn.com/soccer/match/_/gameId/401884697"
-              ],
-              [
-                "sports.yahoo.com",
-                "https://sports.yahoo.com/soccer/articles/schuster-confident-matanovi-makes-recovery-184000914.html"
-              ],
-              [
-                "www.wochenblatt-reporter.de",
-                "https://www.wochenblatt-reporter.de/c-sport/ausfall-beim-sc-freiburg-matanovic-fehlt-in-kaunas_a974390"
-              ],
-              [
-                "www.fotmob.com",
-                "https://www.fotmob.com/teams/8358/fixtures"
-              ],
-              [
-                "www.fotmob.com",
-                "https://www.fotmob.com/teams/8358/table"
-              ],
-              [
-                "www.fotmob.com",
-                "https://www.fotmob.com/teams/10269/fixtures"
-              ],
-              [
-                "www.fotmob.com",
-                "https://www.fotmob.com/teams/10269/table"
-              ],
-              [
-                "Bundesliga",
-                "https://www.bundesliga.com/de/bundesliga/spieltag/2026-2027/14/sport-club-freiburg-vs-vfb-stuttgart/liveticker"
-              ]
-            ]
-          },
-          "research_sources": [
-            "https://verdict.football/predictions/germany/bundesliga/sc-freiburg-vs-vfb-stuttgart-2026-12-20/",
-            "https://tipsterarea.com/match/freiburg-stuttgart-bundesliga-germany-960666",
-            "https://www.livescore.mobi/football/germany/bundesliga/freiburg-vs-vfb-stuttgart/1812784/?tz=1",
-            "https://www.fotmob.com/matches/freiburg-vs-vfb-stuttgart/2vapn0#5881264",
-            "https://fairxg.com/sport/football/match/freiburg-vs-stuttgart",
-            "https://www.espn.com/soccer/match/_/gameId/401884697",
-            "https://sports.yahoo.com/soccer/articles/schuster-confident-matanovi-makes-recovery-184000914.html",
-            "https://www.wochenblatt-reporter.de/c-sport/ausfall-beim-sc-freiburg-matanovic-fehlt-in-kaunas_a974390",
-            "https://www.fotmob.com/teams/8358/fixtures",
-            "https://www.fotmob.com/teams/8358/table",
-            "https://www.fotmob.com/teams/10269/fixtures",
-            "https://www.fotmob.com/teams/10269/table",
-            "https://www.bundesliga.com/de/bundesliga/spieltag/2026-2027/14/sport-club-freiburg-vs-vfb-stuttgart/liveticker"
-          ]
-        },
-        {
-          "fixture_id": "espn:football:ned.1:401875504",
-          "home": "SC Cambuur",
-          "away": "FC Groningen",
-          "league": "ned.1",
-          "match": "Cambuur – FC Groningen",
-          "sport": "football",
-          "start_utc": "2026-12-20T13:30:00+00:00",
-          "pick": "3+",
-          "odd": 1.41,
-          "odds_type": "bookmaker",
-          "bookmaker": "1xBet",
-          "source": "https://oddsfilter.com/event/1001552261-cambuur-groningen",
-          "quote_checked_at_utc": "2026-12-20T12:07:58+00:00",
-          "quote_snapshot": "Javno očitano. Izvor datira 1/X/2 na 20 Dec 08:06 UTC; vrijeme presjeka ovog tržišta nije navedeno.",
-          "independent_probability_pct": 80.4,
-          "fairxg_probability_pct": 67,
-          "fairxg_source": "https://fairxg.com/sport/football/match/cambuur-vs-groningen",
-          "market_probability_pct": 66.51,
-          "final_probability_pct": 73.6,
-          "analysis": "Cambuur – FC Groningen | 3+ | nezavisna procjena 80.4%, FairXG 67.0%, tržište bez marže 66.51%, kombinovana procjena 73.6%. Posljednjih pet: golovi domaćina 9:9, gosta 12:14; GG 5/5 i 5/5; 3+ 5/5 i 3/5. Cambuur kroz El Arguiuija i Çeku može napasti prostor iza prve linije Groningena, dok gost ima Van Bergena i Ondrejku za široki izlaz. Promjene u domaćoj odbrani znače da pritisak prema binderu treba vrednovati zajedno s rizikom kontre. Cambuur: ako Ismaël Baouf izostane, zamjena mora pokriti prijem iza vezne linije i centaršut. To podiže rizik da FC Groningen dođe do gola i mijenja osjetljivost GG. FC Groningen: ako Jesper Mosselaar izostane, zamjena mora pokriti prijem iza vezne linije i centaršut. To podiže rizik da Cambuur dođe do gola i mijenja osjetljivost GG. Razlika je 1 bodova. Bodovni ulog bliskih ekipa čini kontrolu rizika pri remiju mogućom. Cambuur ima prijavljenu suspenziju stopera Baoufa i povredu Amofe. Groningen potvrđuje odsustvo Jenga, Jansea, Hernesa i Van der Werffa, a golmana Vaessena i braniča Mosselaara vodi kao upitne. Promjene na oba kraja mogu dati više prostora za završnicu. Ako Groningen izgubi Van der Werffov kreativni doprinos i domaćin ostane nizak, tempo može pasti. Vaessen je igrač gostiju.",
-          "research": {
-            "summary": "Cambuur – FC Groningen | 3+ | nezavisna procjena 80.4%, FairXG 67.0%, tržište bez marže 66.51%, kombinovana procjena 73.6%.",
-            "pros": "Posljednjih pet: golovi domaćina 9:9, gosta 12:14; GG 5/5 i 5/5; 3+ 5/5 i 3/5. Cambuur kroz El Arguiuija i Çeku može napasti prostor iza prve linije Groningena, dok gost ima Van Bergena i Ondrejku za široki izlaz. Promjene u domaćoj odbrani znače da pritisak prema binderu treba vrednovati zajedno s rizikom kontre. Cambuur: ako Ismaël Baouf izostane, zamjena mora pokriti prijem iza vezne linije i centaršut. To podiže rizik da FC Groningen dođe do gola i mijenja osjetljivost GG. FC Groningen: ako Jesper Mosselaar izostane, zamjena mora pokriti prijem iza vezne linije i centaršut. To podiže rizik da Cambuur dođe do gola i mijenja osjetljivost GG. Razlika je 1 bodova. Bodovni ulog bliskih ekipa čini kontrolu rizika pri remiju mogućom.",
-            "risks": "Cambuur ima prijavljenu suspenziju stopera Baoufa i povredu Amofe. Groningen potvrđuje odsustvo Jenga, Jansea, Hernesa i Van der Werffa, a golmana Vaessena i braniča Mosselaara vodi kao upitne. Promjene na oba kraja mogu dati više prostora za završnicu. Ako Groningen izgubi Van der Werffov kreativni doprinos i domaćin ostane nizak, tempo može pasti. Vaessen je igrač gostiju. Početne postave još nisu potvrđene.",
-            "conclusion": "3+ | nezavisna procjena 80.4%, FairXG 67.0%, tržište bez marže 66.51%, kombinovana procjena 73.6%. Početne postave još nisu potvrđene.",
-            "injuries": "Cambuur ima prijavljenu suspenziju stopera Baoufa i povredu Amofe. Groningen potvrđuje odsustvo Jenga, Jansea, Hernesa i Van der Werffa, a golmana Vaessena i braniča Mosselaara vodi kao upitne. Promjene na oba kraja mogu dati više prostora za završnicu. Ako Groningen izgubi Van der Werffov kreativni doprinos i domaćin ostane nizak, tempo može pasti. Vaessen je igrač gostiju.",
-            "form": {
-              "home": [
-                {
-                  "date": "2026-12-13",
-                  "opponent": "Ajax",
-                  "competition": "Eredivisie",
-                  "venue": "away",
-                  "gf": 1,
-                  "ga": 2
-                },
-                {
-                  "date": "2026-12-06",
-                  "opponent": "SC Heerenveen",
-                  "competition": "Eredivisie",
-                  "venue": "away",
-                  "gf": 1,
-                  "ga": 2
-                },
-                {
-                  "date": "2026-12-01",
-                  "opponent": "RKC Waalwijk",
-                  "competition": "KNVB Cup",
-                  "venue": "away",
-                  "gf": 2,
-                  "ga": 1
-                },
-                {
-                  "date": "2026-11-28",
-                  "opponent": "Sparta Rotterdam",
-                  "competition": "Eredivisie",
-                  "venue": "home",
-                  "gf": 2,
-                  "ga": 2
-                },
-                {
-                  "date": "2026-11-21",
-                  "opponent": "FC Utrecht",
-                  "competition": "Eredivisie",
-                  "venue": "away",
-                  "gf": 3,
-                  "ga": 2
-                }
-              ],
-              "away": [
-                {
-                  "date": "2026-12-13",
-                  "opponent": "Feyenoord",
-                  "competition": "Eredivisie",
-                  "venue": "home",
-                  "gf": 6,
-                  "ga": 5
-                },
-                {
-                  "date": "2026-12-04",
-                  "opponent": "Telstar",
-                  "competition": "Eredivisie",
-                  "venue": "away",
-                  "gf": 1,
                   "ga": 1
                 },
                 {
                   "date": "2026-11-27",
-                  "opponent": "Willem II",
-                  "competition": "Eredivisie",
+                  "opponent": "Nottm Forest",
+                  "competition": "Premier League",
+                  "venue": "away",
+                  "gf": 2,
+                  "ga": 3
+                },
+                {
+                  "date": "2026-11-21",
+                  "opponent": "Leeds",
+                  "competition": "Premier League",
+                  "venue": "home",
+                  "gf": 1,
+                  "ga": 4
+                }
+              ],
+              "away": [
+                {
+                  "date": "2026-12-13",
+                  "opponent": "Coventry",
+                  "competition": "Premier League",
+                  "venue": "away",
+                  "gf": 6,
+                  "ga": 0
+                },
+                {
+                  "date": "2026-12-08",
+                  "opponent": "PSG",
+                  "competition": "Champions League",
                   "venue": "home",
                   "gf": 1,
                   "ga": 1
                 },
                 {
-                  "date": "2026-11-21",
-                  "opponent": "SC Heerenveen",
-                  "competition": "Eredivisie",
+                  "date": "2026-12-05",
+                  "opponent": "Crystal Palace",
+                  "competition": "Premier League",
                   "venue": "home",
-                  "gf": 1,
+                  "gf": 3,
                   "ga": 3
                 },
                 {
-                  "date": "2026-11-08",
-                  "opponent": "AZ Alkmaar",
-                  "competition": "Eredivisie",
+                  "date": "2026-12-02",
+                  "opponent": "Everton",
+                  "competition": "Premier League",
+                  "venue": "home",
+                  "gf": 2,
+                  "ga": 1
+                },
+                {
+                  "date": "2026-11-28",
+                  "opponent": "Ipswich",
+                  "competition": "Premier League",
                   "venue": "away",
-                  "gf": 3,
-                  "ga": 4
+                  "gf": 2,
+                  "ga": 2
                 }
               ]
             },
             "absences": {
               "home": [
                 {
-                  "player": "Jasper Meijster",
-                  "status": "povreda (golman, GK)"
+                  "player": "João Pedro",
+                  "status": "upitan; vratio se treningu, Chelsea najavio pregled (napad, ST,CAM, 5G/3A u ligi)."
                 },
                 {
-                  "player": "Ismaël Baouf",
-                  "status": "suspenzija (odbrana, CB)"
+                  "player": "Aaron Anselmino",
+                  "status": "povreda (odbrana, CB)."
                 },
                 {
-                  "player": "Jamal Amofa",
-                  "status": "povreda (odbrana, CB)"
+                  "player": "Jorrel Hato",
+                  "status": "povreda (odbrana, LB,CB,LWB)."
                 },
                 {
-                  "player": "Damian Westerhof",
-                  "status": "povreda (vezni red, CDM)"
+                  "player": "Reece James",
+                  "status": "povreda (vezni red, CDM,RB)."
                 },
                 {
-                  "player": "Skye Vink",
-                  "status": "povreda (napad, ST,CAM,CM)"
+                  "player": "Emanuel Emegha",
+                  "status": "odsutan; povreda zadnje lože prema klubu (napad, ST, 4G/0A u ligi)."
+                },
+                {
+                  "player": "Moisés Caicedo",
+                  "status": "dobio udarac protiv Cityja; klub naveo napredak, u očekivanom kadru (vezni red, CDM,CM,CB)."
                 }
               ],
               "away": [
                 {
-                  "player": "Jesper Mosselaar",
-                  "status": "upitan prema FC Groningen"
+                  "player": "Victor Nilsson Lindelöf",
+                  "status": "odsutan po klubu (odbrana, CB,CDM)."
                 },
                 {
-                  "player": "Rijk Janse",
-                  "status": "van sastava prema FC Groningen"
+                  "player": "Amadou Onana",
+                  "status": "odsutan, dugotrajnija povreda po klubu (vezni red, CDM)."
                 },
                 {
-                  "player": "Malcolm Jeng",
-                  "status": "van sastava prema FC Groningen"
-                },
-                {
-                  "player": "Travis Hernes",
-                  "status": "van sastava prema FC Groningen"
-                },
-                {
-                  "player": "David van der Werff",
-                  "status": "van sastava prema FC Groningen"
-                },
-                {
-                  "player": "Etienne Vaessen",
-                  "status": "upitan prema FC Groningen"
+                  "player": "Leon Goretzka",
+                  "status": "odsutan po klubu (vezni red, CDM,CAM)."
                 }
               ]
             },
             "sources": [
               [
-                "Javna kvota 1xBet",
-                "https://oddsfilter.com/event/1001552261-cambuur-groningen"
+                "ESPN, termin i identitet",
+                "https://www.espn.com/soccer/match/_/gameId/401879202"
               ],
               [
-                "tipsterarea.com",
-                "https://tipsterarea.com/match/sc-cambuur-fc-groningen-eredivisie-netherlands-960679"
+                "Verdict Football, javna kvota 1Win",
+                "https://verdict.football/predictions/england/premier-league/chelsea-vs-aston-villa-2026-12-21/"
               ],
               [
-                "www.livescore.mobi",
-                "https://www.livescore.mobi/football/holland/eredivisie/cambuur-vs-fc-groningen/1790297/?tz=1"
+                "LiveScore",
+                "https://www.livescore.mobi/football/england/premier-league/chelsea-vs-aston-villa/1793722/?tz=1"
               ],
               [
-                "www.fotmob.com",
-                "https://www.fotmob.com/matches/cambuur-vs-fc-groningen/28okiz#5781842"
+                "TipsterArea",
+                "https://tipsterarea.com/match/chelsea-aston-villa-premier-league-england-960848"
               ],
               [
-                "fairxg.com",
-                "https://fairxg.com/sport/football/match/cambuur-vs-groningen"
+                "FotMob",
+                "https://www.fotmob.com/matches/chelsea-vs-aston-villa/2w6q11#5795569"
               ],
               [
-                "ESPN",
-                "https://www.espn.com/soccer/match/_/gameId/401875504"
+                "FairXG",
+                "https://fairxg.com/sport/football/match/chelsea-vs-aston-villa"
               ],
               [
-                "www.fcgfans.nl",
-                "https://www.fcgfans.nl/fc-groningen-meldt-domper-steunpilaar-twijfelachtig-voor-sc-cambuur/"
+                "Chelsea",
+                "https://www.chelseafc.com/en/news/article/xabi-alonso-confirms-chelsea-team-news-for-aston-villa"
               ],
               [
-                "www.voetbalzone.nl",
-                "https://www.voetbalzone.nl/nieuws/waar-je-SC%20Cambuur-vs-FC%20Groningen-kunt-kijken-tv-zender-online-livestream-aanvangstijdstip-en-recente-vorm-van-beide-teams/blta51fea65933aeff3"
+                "Aston Villa",
+                "https://www.avfc.co.uk/news/2026/december/18/prematch-team-news-for-chelsea-clash/"
               ],
               [
-                "www.fotmob.com",
-                "https://www.fotmob.com/teams/7788/fixtures"
+                "Chelsea",
+                "https://www.chelseafc.com/en/news/article/chelsea-vs-aston-villa-key-facts-and-statistics"
               ],
               [
-                "www.fotmob.com",
-                "https://www.fotmob.com/teams/7788/table"
+                "FotMob",
+                "https://www.fotmob.com/teams/8455/fixtures"
               ],
               [
-                "www.fotmob.com",
-                "https://www.fotmob.com/teams/8674/fixtures"
+                "FotMob",
+                "https://www.fotmob.com/teams/8455/table"
               ],
               [
-                "www.fotmob.com",
-                "https://www.fotmob.com/teams/8674/table"
+                "FotMob",
+                "https://www.fotmob.com/teams/10252/fixtures"
               ],
               [
-                "FC Groningen",
-                "https://www.fcgroningen.nl/nieuws/fc-groningen-sluit-het-jaar-af-in-leeuwarden/"
+                "FotMob",
+                "https://www.fotmob.com/teams/10252/table"
               ],
               [
-                "Druga javna cijena 1xBet",
-                "https://verdict.football/predictions/netherlands/eredivisie/cambuur-vs-groningen-2026-12-20/"
+                "FotMob",
+                "https://www.fotmob.com/teams/10252/overview"
               ]
             ]
           },
           "research_sources": [
-            "https://oddsfilter.com/event/1001552261-cambuur-groningen",
-            "https://tipsterarea.com/match/sc-cambuur-fc-groningen-eredivisie-netherlands-960679",
-            "https://www.livescore.mobi/football/holland/eredivisie/cambuur-vs-fc-groningen/1790297/?tz=1",
-            "https://www.fotmob.com/matches/cambuur-vs-fc-groningen/28okiz#5781842",
-            "https://fairxg.com/sport/football/match/cambuur-vs-groningen",
-            "https://www.espn.com/soccer/match/_/gameId/401875504",
-            "https://www.fcgfans.nl/fc-groningen-meldt-domper-steunpilaar-twijfelachtig-voor-sc-cambuur/",
-            "https://www.voetbalzone.nl/nieuws/waar-je-SC%20Cambuur-vs-FC%20Groningen-kunt-kijken-tv-zender-online-livestream-aanvangstijdstip-en-recente-vorm-van-beide-teams/blta51fea65933aeff3",
-            "https://www.fotmob.com/teams/7788/fixtures",
-            "https://www.fotmob.com/teams/7788/table",
-            "https://www.fotmob.com/teams/8674/fixtures",
-            "https://www.fotmob.com/teams/8674/table",
-            "https://www.fcgroningen.nl/nieuws/fc-groningen-sluit-het-jaar-af-in-leeuwarden/",
-            "https://verdict.football/predictions/netherlands/eredivisie/cambuur-vs-groningen-2026-12-20/"
+            "https://www.espn.com/soccer/match/_/gameId/401879202",
+            "https://verdict.football/predictions/england/premier-league/chelsea-vs-aston-villa-2026-12-21/",
+            "https://www.livescore.mobi/football/england/premier-league/chelsea-vs-aston-villa/1793722/?tz=1",
+            "https://tipsterarea.com/match/chelsea-aston-villa-premier-league-england-960848",
+            "https://www.fotmob.com/matches/chelsea-vs-aston-villa/2w6q11#5795569",
+            "https://fairxg.com/sport/football/match/chelsea-vs-aston-villa",
+            "https://www.chelseafc.com/en/news/article/xabi-alonso-confirms-chelsea-team-news-for-aston-villa",
+            "https://www.avfc.co.uk/news/2026/december/18/prematch-team-news-for-chelsea-clash/",
+            "https://www.chelseafc.com/en/news/article/chelsea-vs-aston-villa-key-facts-and-statistics",
+            "https://www.fotmob.com/teams/8455/fixtures",
+            "https://www.fotmob.com/teams/8455/table",
+            "https://www.fotmob.com/teams/10252/fixtures",
+            "https://www.fotmob.com/teams/10252/table",
+            "https://www.fotmob.com/teams/10252/overview"
+          ]
+        },
+        {
+          "fixture_id": "espn:football:por.1:401885360",
+          "espn_event_id": "401885360",
+          "league": "por.1",
+          "home": "Rio Ave",
+          "away": "Benfica",
+          "match": "Rio Ave – Benfica",
+          "sport": "football",
+          "start_utc": "2026-12-21T18:45:00Z",
+          "pick": "3+",
+          "odd": 1.27,
+          "odds_type": "bookmaker",
+          "bookmaker": "1Win",
+          "source": "https://verdict.football/predictions/portugal/liga-portugal/rio-ave-vs-benfica-2026-12-21/",
+          "quote_checked_at_utc": "2026-12-21T12:05:24Z",
+          "quote_snapshot": "Javna cijena viđena pri ponovnom čitanju. Vrijeme izvornog bookmaker presjeka nije prikazano.",
+          "fairxg_source": "https://fairxg.com/sport/football/match/rio-ave-vs-benfica",
+          "fairxg_probability_pct": 64,
+          "market_probability_pct": 73.499,
+          "independent_probability_pct": 68.6,
+          "final_probability_pct": 68.2,
+          "analysis": "Benfica može do tri gola i bez pogotka Rio Avea. FairXG procjenjuje 2,49 xG za Benficu. Miszta, Vrousai i Zé Carlos su na listi izostanaka. To mijenja opcije na golu i desnom boku, gdje Benfica može tražiti prostor za završnicu Pavlidisa. Barreirov izostanak smanjuje rotaciju Benfice. Niz od tri meča u 14 dana i nizak doprinos domaćih stvaraju rizik rezultata 0:2. Nezavisna procjena 68,6%, FairXG gol-model 64,0%, tržište 1xBet bez marže 73,5%. Kombinovana procjena 68,2%. Postave na ponovnoj provjeri: očekivane.",
+          "research": {
+            "summary": "Benfica može do tri gola i bez pogotka Rio Avea. FairXG procjenjuje 2,49 xG za Benficu.",
+            "pros": [
+              "Miszta, Vrousai i Zé Carlos su na listi izostanaka. To mijenja opcije na golu i desnom boku, gdje Benfica može tražiti prostor za završnicu Pavlidisa."
+            ],
+            "risks": [
+              "Barreirov izostanak smanjuje rotaciju Benfice. Niz od tri meča u 14 dana i nizak doprinos domaćih stvaraju rizik rezultata 0:2."
+            ],
+            "conclusion": "Nezavisna procjena 68,6%, FairXG gol-model 64,0%, tržište 1xBet bez marže 73,5%. Kombinovana procjena 68,2%. Postave na ponovnoj provjeri: očekivane.",
+            "injuries": "Miszta, Vrousai i Zé Carlos su na listi izostanaka. To mijenja opcije na golu i desnom boku, gdje Benfica može tražiti prostor za završnicu Pavlidisa. Barreirov izostanak smanjuje rotaciju Benfice. Niz od tri meča u 14 dana i nizak doprinos domaćih stvaraju rizik rezultata 0:2.",
+            "form": {
+              "home": [
+                {
+                  "date": "2026-12-12",
+                  "opponent": "Marítimo",
+                  "competition": "Liga Portugal",
+                  "venue": "away",
+                  "gf": 2,
+                  "ga": 1
+                },
+                {
+                  "date": "2026-12-06",
+                  "opponent": "Casa Pia AC",
+                  "competition": "Liga Portugal",
+                  "venue": "home",
+                  "gf": 2,
+                  "ga": 2
+                },
+                {
+                  "date": "2026-11-28",
+                  "opponent": "Arouca",
+                  "competition": "Liga Portugal",
+                  "venue": "away",
+                  "gf": 0,
+                  "ga": 0
+                },
+                {
+                  "date": "2026-11-22",
+                  "opponent": "Vianense",
+                  "competition": "Taca de Portugal",
+                  "venue": "away",
+                  "gf": 0,
+                  "ga": 1
+                },
+                {
+                  "date": "2026-11-08",
+                  "opponent": "Braga",
+                  "competition": "Liga Portugal",
+                  "venue": "home",
+                  "gf": 0,
+                  "ga": 1
+                }
+              ],
+              "away": [
+                {
+                  "date": "2026-12-17",
+                  "opponent": "Tondela",
+                  "competition": "Taca de Portugal",
+                  "venue": "home",
+                  "gf": 3,
+                  "ga": 1
+                },
+                {
+                  "date": "2026-12-14",
+                  "opponent": "Braga",
+                  "competition": "Liga Portugal",
+                  "venue": "home",
+                  "gf": 3,
+                  "ga": 2
+                },
+                {
+                  "date": "2026-12-10",
+                  "opponent": "OFI Crete",
+                  "competition": "Europa League",
+                  "venue": "home",
+                  "gf": 6,
+                  "ga": 1
+                },
+                {
+                  "date": "2026-12-05",
+                  "opponent": "Nacional",
+                  "competition": "Liga Portugal",
+                  "venue": "away",
+                  "gf": 4,
+                  "ga": 0
+                },
+                {
+                  "date": "2026-11-30",
+                  "opponent": "Famalicão",
+                  "competition": "Liga Portugal",
+                  "venue": "home",
+                  "gf": 4,
+                  "ga": 0
+                }
+              ]
+            },
+            "absences": {
+              "home": [
+                {
+                  "player": "Cezary Miszta",
+                  "status": "povreda (golman, GK)."
+                },
+                {
+                  "player": "Marios Vrousai",
+                  "status": "povreda (odbrana, RB,LB,RM,LM)."
+                },
+                {
+                  "player": "Zé Carlos",
+                  "status": "povreda (odbrana, RB)."
+                },
+                {
+                  "player": "Nelson Abbey",
+                  "status": "upitan prema kadrovskom presjeku FairXG (odbrana, LB,CB)."
+                }
+              ],
+              "away": [
+                {
+                  "player": "Leandro Barreiro",
+                  "status": "povreda (vezni red, CDM,CAM)."
+                }
+              ]
+            },
+            "sources": [
+              [
+                "ESPN, termin i identitet",
+                "https://www.espn.com/soccer/match/_/gameId/401885360"
+              ],
+              [
+                "Verdict Football, javna kvota 1Win",
+                "https://verdict.football/predictions/portugal/liga-portugal/rio-ave-vs-benfica-2026-12-21/"
+              ],
+              [
+                "LiveScore",
+                "https://www.livescore.mobi/football/portugal/primeira-liga/rio-ave-vs-benfica/1816493/?tz=1"
+              ],
+              [
+                "TipsterArea",
+                "https://tipsterarea.com/match/rio-ave-benfica-primeira-liga-portugal-960851"
+              ],
+              [
+                "FotMob",
+                "https://www.fotmob.com/matches/rio-ave-vs-benfica/2kcx47#5887714"
+              ],
+              [
+                "FairXG",
+                "https://fairxg.com/sport/football/match/rio-ave-vs-benfica"
+              ],
+              [
+                "www.slbenfica.pt",
+                "https://www.slbenfica.pt/pt-pt/futebol/match-center/rio-ave-benfica-21-dezembro-2026"
+              ],
+              [
+                "www.slbenfica.pt",
+                "https://www.slbenfica.pt/pt-pt/agora/noticias/2026/12/16/futebol-arbitro-jogo-rio-ave-benfica-15-jornada-liga-betclic"
+              ],
+              [
+                "www.zerozero.pt",
+                "https://www.zerozero.pt/jogo/2026-12-21-rio-ave-benfica/12278349"
+              ],
+              [
+                "www.noticiasaominuto.com",
+                "https://www.noticiasaominuto.com/desporto/3102640/rio-ave-benfica-aguias-iniciam-ciclo-infernal-em-vila-do-conde"
+              ],
+              [
+                "FotMob",
+                "https://www.fotmob.com/teams/7841/fixtures"
+              ],
+              [
+                "FotMob",
+                "https://www.fotmob.com/teams/7841/table"
+              ],
+              [
+                "FotMob",
+                "https://www.fotmob.com/teams/9772/fixtures"
+              ],
+              [
+                "FotMob",
+                "https://www.fotmob.com/teams/9772/table"
+              ],
+              [
+                "FotMob",
+                "https://www.fotmob.com/teams/9772/overview"
+              ]
+            ]
+          },
+          "research_sources": [
+            "https://www.espn.com/soccer/match/_/gameId/401885360",
+            "https://verdict.football/predictions/portugal/liga-portugal/rio-ave-vs-benfica-2026-12-21/",
+            "https://www.livescore.mobi/football/portugal/primeira-liga/rio-ave-vs-benfica/1816493/?tz=1",
+            "https://tipsterarea.com/match/rio-ave-benfica-primeira-liga-portugal-960851",
+            "https://www.fotmob.com/matches/rio-ave-vs-benfica/2kcx47#5887714",
+            "https://fairxg.com/sport/football/match/rio-ave-vs-benfica",
+            "https://www.slbenfica.pt/pt-pt/futebol/match-center/rio-ave-benfica-21-dezembro-2026",
+            "https://www.slbenfica.pt/pt-pt/agora/noticias/2026/12/16/futebol-arbitro-jogo-rio-ave-benfica-15-jornada-liga-betclic",
+            "https://www.zerozero.pt/jogo/2026-12-21-rio-ave-benfica/12278349",
+            "https://www.noticiasaominuto.com/desporto/3102640/rio-ave-benfica-aguias-iniciam-ciclo-infernal-em-vila-do-conde",
+            "https://www.fotmob.com/teams/7841/fixtures",
+            "https://www.fotmob.com/teams/7841/table",
+            "https://www.fotmob.com/teams/9772/fixtures",
+            "https://www.fotmob.com/teams/9772/table",
+            "https://www.fotmob.com/teams/9772/overview"
           ]
         }
       ]
@@ -497,120 +497,124 @@
     {
       "id": "A",
       "label": "FIXEVI",
-      "combined_odds": 2.0241,
-      "joint_probability_pct_if_independent": 45.64,
-      "joint_independent_assessment_pct": 44.6,
-      "analysis": "A PSV Eindhoven – PEC Zwolle 3+ i Westerlo – Gent 3+. Kvota 2.0241; zajednička procjena 45.64%, proizvod nezavisnih procjena 44.6%.",
+      "combined_odds": 2.272,
+      "joint_probability_pct_if_independent": 34.964,
+      "analysis": "Najviša procijenjena zajednička prolaznost među 16 validnih kombinacija nakon izbora B, bez ponavljanja mečeva.",
       "matches": [
         {
-          "fixture_id": "espn:football:ned.1:401875505",
-          "home": "PSV Eindhoven",
-          "away": "PEC Zwolle",
-          "league": "ned.1",
-          "match": "PSV Eindhoven – PEC Zwolle",
+          "fixture_id": "espn:football:esp.1:401882765",
+          "espn_event_id": "401882765",
+          "league": "esp.1",
+          "home": "Athletic Club",
+          "away": "Real Betis",
+          "match": "Athletic Club – Real Betis",
           "sport": "football",
-          "start_utc": "2026-12-20T19:00:00+00:00",
-          "pick": "3+",
-          "odd": 1.17,
+          "start_utc": "2026-12-21T20:00:00Z",
+          "pick": "GG",
+          "odd": 1.6,
           "odds_type": "bookmaker",
           "bookmaker": "1xBet",
-          "source": "https://oddsfilter.com/event/1001552266-psv-eindhoven-pec-zwolle",
-          "quote_checked_at_utc": "2026-12-20T12:07:58+00:00",
-          "quote_snapshot": "Javno očitano. Izvor datira 1/X/2 na 20 Dec 08:06 UTC; vrijeme presjeka ovog tržišta nije navedeno.",
-          "independent_probability_pct": 65.3,
-          "fairxg_probability_pct": 80,
-          "fairxg_source": "https://fairxg.com/sport/football/match/psv-eindhoven-vs-zwolle",
-          "market_probability_pct": 79.47,
-          "final_probability_pct": 72.54,
-          "analysis": "PSV Eindhoven – PEC Zwolle | 3+ | nezavisna procjena 65.3%, FairXG 80.0%, tržište bez marže 79.47%, kombinovana procjena 72.54%. Posljednjih pet: golovi domaćina 14:3, gosta 5:5; GG 3/5 i 3/5; 3+ 4/5 i 1/5. PSV može napasti Zwolleov 4-1-4-1 promjenom strane preko Bajraktarevića i Van Bommela pa tražiti Pepija. Zwolle može izaći kroz Mbaya i Van Hooijdonka ako se prostor iza prvog presinga otvori. Tri gola imaju put i kroz domaći napad, dok GG zavisi od učestalosti gostujućeg izlaza. PSV Eindhoven: odsustvo igrača Sven Mijnans ograničava završnicu ili zadnji pas. Nadoknada uloge može promijeniti procjenu 3+ i ishoda. PEC Zwolle: ako Dylan Ruward izostane, zamjena mora zatvoriti bok i centaršut. To podiže rizik da PSV Eindhoven dođe do gola i mijenja osjetljivost GG. PSV Eindhoven ima 21 bodova više. Taj odnos objašnjava jedan dio prednosti, uz provjeru forme i odmora prije procjene ishoda. PSV je potvrdio da Mijnans neće igrati do kraja godine. Bez njegovih 10 ligaških golova i uz izostanke Plée i Perišića, domaća završnica više zavisi od Pepija i isporuke preko krila. Izostanci Schoutena i Gasiorowskog mogu ostaviti prostor za kontru gosta. Glavni put do 3+ ostaje pritisak PSV-a na duboki blok Zwollea.",
+          "source": "https://verdict.football/predictions/spain/laliga/athletic-club-vs-real-betis-2026-12-21/",
+          "quote_checked_at_utc": "2026-12-21T12:05:24Z",
+          "quote_snapshot": "Javna cijena viđena pri ponovnom čitanju. Vrijeme izvornog bookmaker presjeka nije prikazano.",
+          "fairxg_source": "https://fairxg.com/sport/football/match/ath-bilbao-vs-betis",
+          "fairxg_probability_pct": 58,
+          "market_probability_pct": 58.115,
+          "independent_probability_pct": 61.7,
+          "final_probability_pct": 59.873,
+          "analysis": "Athletic može napasti bokove preko Williamsa, dok Betis može do završnice iz tranzicije preko Isca i Ezzalzoulija. Izostanak Guruzete vodi ka pokretljivijoj centralnoj ulozi Iñakija Williamsa. To daje dubinu, uz manje prirodnih meta za centaršut. Betis bez Fornalsa, Lo Celsa i Antonyja ima manje kreacije i varijanti u završnici. Ako dugo štiti sredinu, domaći gol je moguć i bez odgovora gosta. Nezavisna procjena 61,7%, FairXG gol-model 58,0%, tržište 1xBet bez marže 58,1%. Kombinovana procjena 59,9%. Postave na ponovnoj provjeri: očekivane.",
           "research": {
-            "summary": "PSV Eindhoven – PEC Zwolle | 3+ | nezavisna procjena 65.3%, FairXG 80.0%, tržište bez marže 79.47%, kombinovana procjena 72.54%.",
-            "pros": "Posljednjih pet: golovi domaćina 14:3, gosta 5:5; GG 3/5 i 3/5; 3+ 4/5 i 1/5. PSV može napasti Zwolleov 4-1-4-1 promjenom strane preko Bajraktarevića i Van Bommela pa tražiti Pepija. Zwolle može izaći kroz Mbaya i Van Hooijdonka ako se prostor iza prvog presinga otvori. Tri gola imaju put i kroz domaći napad, dok GG zavisi od učestalosti gostujućeg izlaza. PSV Eindhoven: odsustvo igrača Sven Mijnans ograničava završnicu ili zadnji pas. Nadoknada uloge može promijeniti procjenu 3+ i ishoda. PEC Zwolle: ako Dylan Ruward izostane, zamjena mora zatvoriti bok i centaršut. To podiže rizik da PSV Eindhoven dođe do gola i mijenja osjetljivost GG. PSV Eindhoven ima 21 bodova više. Taj odnos objašnjava jedan dio prednosti, uz provjeru forme i odmora prije procjene ishoda.",
-            "risks": "PSV je potvrdio da Mijnans neće igrati do kraja godine. Bez njegovih 10 ligaških golova i uz izostanke Plée i Perišića, domaća završnica više zavisi od Pepija i isporuke preko krila. Izostanci Schoutena i Gasiorowskog mogu ostaviti prostor za kontru gosta. Glavni put do 3+ ostaje pritisak PSV-a na duboki blok Zwollea. Početne postave još nisu potvrđene.",
-            "conclusion": "3+ | nezavisna procjena 65.3%, FairXG 80.0%, tržište bez marže 79.47%, kombinovana procjena 72.54%. Početne postave još nisu potvrđene.",
-            "injuries": "PSV je potvrdio da Mijnans neće igrati do kraja godine. Bez njegovih 10 ligaških golova i uz izostanke Plée i Perišića, domaća završnica više zavisi od Pepija i isporuke preko krila. Izostanci Schoutena i Gasiorowskog mogu ostaviti prostor za kontru gosta. Glavni put do 3+ ostaje pritisak PSV-a na duboki blok Zwollea.",
+            "summary": "Athletic može napasti bokove preko Williamsa, dok Betis može do završnice iz tranzicije preko Isca i Ezzalzoulija.",
+            "pros": [
+              "Izostanak Guruzete vodi ka pokretljivijoj centralnoj ulozi Iñakija Williamsa. To daje dubinu, uz manje prirodnih meta za centaršut."
+            ],
+            "risks": [
+              "Betis bez Fornalsa, Lo Celsa i Antonyja ima manje kreacije i varijanti u završnici. Ako dugo štiti sredinu, domaći gol je moguć i bez odgovora gosta."
+            ],
+            "conclusion": "Nezavisna procjena 61,7%, FairXG gol-model 58,0%, tržište 1xBet bez marže 58,1%. Kombinovana procjena 59,9%. Postave na ponovnoj provjeri: očekivane.",
+            "injuries": "Izostanak Guruzete vodi ka pokretljivijoj centralnoj ulozi Iñakija Williamsa. To daje dubinu, uz manje prirodnih meta za centaršut. Betis bez Fornalsa, Lo Celsa i Antonyja ima manje kreacije i varijanti u završnici. Ako dugo štiti sredinu, domaći gol je moguć i bez odgovora gosta.",
             "form": {
               "home": [
                 {
-                  "date": "2026-12-16",
-                  "opponent": "Vitesse",
-                  "competition": "KNVB Cup",
-                  "venue": "home",
-                  "gf": 3,
+                  "date": "2026-12-17",
+                  "opponent": "Granada",
+                  "competition": "Copa del Rey",
+                  "venue": "away",
+                  "gf": 6,
                   "ga": 0
                 },
                 {
                   "date": "2026-12-13",
-                  "opponent": "Telstar",
-                  "competition": "Eredivisie",
-                  "venue": "home",
-                  "gf": 4,
+                  "opponent": "Deportivo A Coruña",
+                  "competition": "LaLiga",
+                  "venue": "away",
+                  "gf": 1,
                   "ga": 1
                 },
                 {
                   "date": "2026-12-09",
-                  "opponent": "Atlético Madrid",
-                  "competition": "Champions League",
+                  "opponent": "Rayo Vallecano",
+                  "competition": "LaLiga",
+                  "venue": "away",
+                  "gf": 5,
+                  "ga": 0
+                },
+                {
+                  "date": "2026-12-06",
+                  "opponent": "Real Madrid",
+                  "competition": "LaLiga",
                   "venue": "home",
                   "gf": 1,
                   "ga": 1
                 },
                 {
-                  "date": "2026-12-05",
-                  "opponent": "AZ Alkmaar",
-                  "competition": "Eredivisie",
+                  "date": "2026-12-01",
+                  "opponent": "Numancia",
+                  "competition": "Copa del Rey",
                   "venue": "away",
                   "gf": 2,
-                  "ga": 1
-                },
-                {
-                  "date": "2026-11-28",
-                  "opponent": "Go Ahead Eagles",
-                  "competition": "Eredivisie",
-                  "venue": "home",
-                  "gf": 4,
                   "ga": 0
                 }
               ],
               "away": [
                 {
-                  "date": "2026-12-12",
-                  "opponent": "Excelsior",
-                  "competition": "Eredivisie",
-                  "venue": "home",
-                  "gf": 0,
-                  "ga": 2
+                  "date": "2026-12-15",
+                  "opponent": "Zamora",
+                  "competition": "Copa del Rey",
+                  "venue": "away",
+                  "gf": 3,
+                  "ga": 0
                 },
                 {
-                  "date": "2026-12-05",
-                  "opponent": "Fortuna Sittard",
-                  "competition": "Eredivisie",
-                  "venue": "away",
+                  "date": "2026-12-12",
+                  "opponent": "Racing Santander",
+                  "competition": "LaLiga",
+                  "venue": "home",
+                  "gf": 1,
+                  "ga": 1
+                },
+                {
+                  "date": "2026-12-09",
+                  "opponent": "Como",
+                  "competition": "Champions League",
+                  "venue": "home",
                   "gf": 0,
                   "ga": 0
                 },
                 {
-                  "date": "2026-11-29",
-                  "opponent": "AZ Alkmaar",
-                  "competition": "Eredivisie",
-                  "venue": "home",
-                  "gf": 1,
-                  "ga": 1
+                  "date": "2026-12-06",
+                  "opponent": "Atlético Madrid",
+                  "competition": "LaLiga",
+                  "venue": "away",
+                  "gf": 6,
+                  "ga": 5
                 },
                 {
-                  "date": "2026-11-21",
-                  "opponent": "Telstar",
-                  "competition": "Eredivisie",
+                  "date": "2026-12-01",
+                  "opponent": "CD Extremadura",
+                  "competition": "Copa del Rey",
                   "venue": "away",
                   "gf": 3,
-                  "ga": 1
-                },
-                {
-                  "date": "2026-11-06",
-                  "opponent": "Willem II",
-                  "competition": "Eredivisie",
-                  "venue": "away",
-                  "gf": 1,
                   "ga": 1
                 }
               ]
@@ -618,349 +622,336 @@
             "absences": {
               "home": [
                 {
-                  "player": "Adamo Nagalo",
-                  "status": "povreda (odbrana, CB)"
+                  "player": "Unai Eguiluz",
+                  "status": "povreda."
                 },
                 {
-                  "player": "Jerdy Schouten",
-                  "status": "povreda (odbrana, CB,CDM)"
+                  "player": "Yeray Álvarez",
+                  "status": "povreda (odbrana, CB)."
                 },
                 {
-                  "player": "Mauro Júnior",
-                  "status": "povreda (odbrana, LB,CDM, 2G/2A u ligi)"
-                },
-                {
-                  "player": "Sami Ouaissa",
-                  "status": "povreda"
-                },
-                {
-                  "player": "Sven Mijnans",
-                  "status": "povreda (vezni red, CAM,CM,ST, 10G/4A u ligi)"
-                },
-                {
-                  "player": "Alassane Pléa",
-                  "status": "povreda (napad, ST)"
-                },
-                {
-                  "player": "Ivan Perišić",
-                  "status": "povreda (napad, LW,RW,LB,LM,LWB,RM, 3G/1A u ligi)"
-                },
-                {
-                  "player": "Yarek Gasiorowski",
-                  "status": "odsutan (FairXG kadrovski presjek) (odbrana, CB)"
+                  "player": "Gorka Guruzeta",
+                  "status": "izostavljen iz klupskog spiska; FotMob navodi povredu (napad, ST,CAM)."
                 }
               ],
               "away": [
                 {
-                  "player": "Ryan Thomas",
-                  "status": "povreda (vezni red, CDM,CM)"
+                  "player": "Pablo Fornals",
+                  "status": "povreda (vezni red, CAM,CM,CDM,RW, 1G/3A u ligi)."
                 },
                 {
-                  "player": "Filip Krastev",
-                  "status": "povreda (vezni red, CAM,CDM)"
+                  "player": "Valentín Gómez",
+                  "status": "povreda (odbrana, CB,LB)."
                 },
                 {
-                  "player": "Givaro Rahajaän",
-                  "status": "povreda (vezni red)"
+                  "player": "Dani Ceballos",
+                  "status": "povreda (vezni red, CDM)."
                 },
                 {
-                  "player": "Nick Fichtinger",
-                  "status": "povreda (vezni red, CDM,CM)"
+                  "player": "Giovani Lo Celso",
+                  "status": "povreda (vezni red, CM,RW,CAM)."
                 },
                 {
-                  "player": "Dylan Ruward",
-                  "status": "odsutan (FairXG kadrovski presjek) (odbrana, LB)"
+                  "player": "Antony",
+                  "status": "povreda (napad, RW,RM)."
                 }
               ]
             },
             "sources": [
               [
-                "Javna kvota 1xBet",
-                "https://oddsfilter.com/event/1001552266-psv-eindhoven-pec-zwolle"
+                "ESPN, termin i identitet",
+                "https://www.espn.com/soccer/match/_/gameId/401882765"
               ],
               [
-                "tipsterarea.com",
-                "https://tipsterarea.com/match/psv-eindhoven-fc-zwolle-eredivisie-netherlands-960682"
+                "Verdict Football, javna kvota 1xBet",
+                "https://verdict.football/predictions/spain/laliga/athletic-club-vs-real-betis-2026-12-21/"
               ],
               [
-                "www.livescore.mobi",
-                "https://www.livescore.mobi/football/holland/eredivisie/psv-eindhoven-vs-pec-zwolle/1790301/?tz=1"
+                "LiveScore",
+                "https://www.livescore.mobi/football/spain/laliga/athletic-club-vs-real-betis/1810805/?tz=1"
               ],
               [
-                "www.fotmob.com",
-                "https://www.fotmob.com/matches/pec-zwolle-vs-psv-eindhoven/1vgojf#5781845"
+                "TipsterArea",
+                "https://tipsterarea.com/match/athletic-bilbao-real-betis-primera-division-spain-960849"
               ],
               [
-                "fairxg.com",
-                "https://fairxg.com/sport/football/match/psv-eindhoven-vs-zwolle"
+                "FotMob",
+                "https://www.fotmob.com/matches/athletic-club-vs-real-betis/2d7p20#5868172"
               ],
               [
-                "ESPN",
-                "https://www.espn.com/soccer/match/_/gameId/401875505"
+                "FairXG",
+                "https://fairxg.com/sport/football/match/ath-bilbao-vs-betis"
               ],
               [
-                "www.goal.com",
-                "https://www.goal.com/en-us/news/how-to-watch-psv-vs-pec-zwolle-tv-channel-live-stream-kick-off-time-and-both-teams-recent-form/blta4dd25b2412bae42"
+                "Athletic Club",
+                "https://www.athletic-club.eus/noticias/2026/12/14/convocatoria-athletic-club-real-betis-laliga-2026-27-j17/"
               ],
               [
-                "www.omroepbrabant.nl",
-                "https://www.omroepbrabant.nl/nieuws/6039803/ziekenboeg-psv-groeit-ook-gasiorowski-ontbreekt-tegen-pec-zwolle"
+                "Athletic Club",
+                "https://www.athletic-club.eus/en/news/2026/12/20/terzic-we-want-to-finish-2026-with-a-win/"
               ],
               [
-                "www.fotmob.com",
-                "https://www.fotmob.com/teams/8640/fixtures"
+                "www.sportsmole.co.uk",
+                "https://www.sportsmole.co.uk/football/athletic-bilbao/preview/athletic-bilbao-vs-betis-prediction-team-news-lineups_611539.html"
               ],
               [
-                "www.fotmob.com",
-                "https://www.fotmob.com/teams/8640/table"
+                "FotMob",
+                "https://www.fotmob.com/teams/8315/fixtures"
               ],
               [
-                "www.fotmob.com",
-                "https://www.fotmob.com/teams/6413/fixtures"
+                "FotMob",
+                "https://www.fotmob.com/teams/8315/table"
               ],
               [
-                "www.fotmob.com",
-                "https://www.fotmob.com/teams/6413/table"
+                "FotMob",
+                "https://www.fotmob.com/teams/8603/fixtures"
               ],
               [
-                "PSV",
-                "https://www.psv.nl/media/artikel/nieuws-medische-update-sven-mijnans"
+                "FotMob",
+                "https://www.fotmob.com/teams/8603/table"
               ],
               [
-                "PSV konferencija",
-                "https://www.psv.nl/en/media/artikel/persconferentie-ik-kijk-met-trots-terug-op-de-eerste-seizoenshelft"
-              ],
-              [
-                "Druga javna cijena 1xBet",
-                "https://verdict.football/predictions/netherlands/eredivisie/psv-eindhoven-vs-pec-zwolle-2026-12-20/"
+                "FotMob",
+                "https://www.fotmob.com/teams/8603/overview"
               ]
             ]
           },
           "research_sources": [
-            "https://oddsfilter.com/event/1001552266-psv-eindhoven-pec-zwolle",
-            "https://tipsterarea.com/match/psv-eindhoven-fc-zwolle-eredivisie-netherlands-960682",
-            "https://www.livescore.mobi/football/holland/eredivisie/psv-eindhoven-vs-pec-zwolle/1790301/?tz=1",
-            "https://www.fotmob.com/matches/pec-zwolle-vs-psv-eindhoven/1vgojf#5781845",
-            "https://fairxg.com/sport/football/match/psv-eindhoven-vs-zwolle",
-            "https://www.espn.com/soccer/match/_/gameId/401875505",
-            "https://www.goal.com/en-us/news/how-to-watch-psv-vs-pec-zwolle-tv-channel-live-stream-kick-off-time-and-both-teams-recent-form/blta4dd25b2412bae42",
-            "https://www.omroepbrabant.nl/nieuws/6039803/ziekenboeg-psv-groeit-ook-gasiorowski-ontbreekt-tegen-pec-zwolle",
-            "https://www.fotmob.com/teams/8640/fixtures",
-            "https://www.fotmob.com/teams/8640/table",
-            "https://www.fotmob.com/teams/6413/fixtures",
-            "https://www.fotmob.com/teams/6413/table",
-            "https://www.psv.nl/media/artikel/nieuws-medische-update-sven-mijnans",
-            "https://www.psv.nl/en/media/artikel/persconferentie-ik-kijk-met-trots-terug-op-de-eerste-seizoenshelft",
-            "https://verdict.football/predictions/netherlands/eredivisie/psv-eindhoven-vs-pec-zwolle-2026-12-20/"
+            "https://www.espn.com/soccer/match/_/gameId/401882765",
+            "https://verdict.football/predictions/spain/laliga/athletic-club-vs-real-betis-2026-12-21/",
+            "https://www.livescore.mobi/football/spain/laliga/athletic-club-vs-real-betis/1810805/?tz=1",
+            "https://tipsterarea.com/match/athletic-bilbao-real-betis-primera-division-spain-960849",
+            "https://www.fotmob.com/matches/athletic-club-vs-real-betis/2d7p20#5868172",
+            "https://fairxg.com/sport/football/match/ath-bilbao-vs-betis",
+            "https://www.athletic-club.eus/noticias/2026/12/14/convocatoria-athletic-club-real-betis-laliga-2026-27-j17/",
+            "https://www.athletic-club.eus/en/news/2026/12/20/terzic-we-want-to-finish-2026-with-a-win/",
+            "https://www.sportsmole.co.uk/football/athletic-bilbao/preview/athletic-bilbao-vs-betis-prediction-team-news-lineups_611539.html",
+            "https://www.fotmob.com/teams/8315/fixtures",
+            "https://www.fotmob.com/teams/8315/table",
+            "https://www.fotmob.com/teams/8603/fixtures",
+            "https://www.fotmob.com/teams/8603/table",
+            "https://www.fotmob.com/teams/8603/overview"
           ]
         },
         {
-          "fixture_id": "espn:football:bel.1:401878907",
-          "home": "KVC Westerlo",
-          "away": "KAA Gent",
-          "league": "bel.1",
-          "match": "Westerlo – Gent",
+          "fixture_id": "espn:football:por.1:401885362",
+          "espn_event_id": "401885362",
+          "league": "por.1",
+          "home": "Famalicão",
+          "away": "FC Porto",
+          "match": "Famalicão – FC Porto",
           "sport": "football",
-          "start_utc": "2026-12-20T18:15:00+00:00",
-          "pick": "3+",
-          "odd": 1.73,
+          "start_utc": "2026-12-21T20:45:00Z",
+          "pick": "2",
+          "odd": 1.42,
           "odds_type": "bookmaker",
           "bookmaker": "1xBet",
-          "source": "https://oddsfilter.com/event/1001558715-kvc-westerlo-gent",
-          "quote_checked_at_utc": "2026-12-20T12:07:58+00:00",
-          "quote_snapshot": "Javno očitano. Izvor datira 1/X/2 na 20 Dec 08:11 UTC; vrijeme presjeka ovog tržišta nije navedeno.",
-          "independent_probability_pct": 68.3,
-          "fairxg_probability_pct": 59,
-          "fairxg_source": "https://fairxg.com/sport/football/match/westerlo-vs-gent",
-          "market_probability_pct": 55.3,
-          "final_probability_pct": 62.91,
-          "analysis": "Westerlo – Gent | 3+ | nezavisna procjena 68.3%, FairXG 59.0%, tržište bez marže 55.3%, kombinovana procjena 62.91%. Posljednjih pet: golovi domaćina 4:13, gosta 9:8; GG 3/5 i 4/5; 3+ 3/5 i 3/5. Westerlo u prethodnom rasporedu može dovesti Congrevea iza gostujuće veze i tražiti Bassettea. Gent ima Sonka i Omgbaa za reakciju iz tranzicije, ali promjene iza njih mogu dati domaćinu više osvojenih drugolopti. Današnja postava može promijeniti smjer tog odnosa. Westerlo: ako Dylan Ourega izostane, zamjena mora zatvoriti bok i centaršut. To podiže rizik da Gent dođe do gola i mijenja osjetljivost GG. Gent: ako Siebe van der Heyden izostane, zamjena mora pokriti prijem iza vezne linije i centaršut. To podiže rizik da Westerlo dođe do gola i mijenja osjetljivost GG. Gent ima 15 bodova više. Taj odnos objašnjava jedan dio prednosti, uz provjeru forme i odmora prije procjene ishoda. FotMob navodi Ouregu kao povrijeđenog kod Westerloa te suspenziju Van der Heydena i povredu Burgessa kod Genta. Izmjene među Gentovim stoperima mogu Westerlou olakšati prijem iza prvog presinga. Bez Ourege domaćin mora bolje zatvoriti bok ako Gent ubrza preko Sonka. Prethodni rasporedi sugerišu dva puta do gola, uz rizik ako Gent ostane duboko.",
+          "source": "https://verdict.football/predictions/portugal/liga-portugal/famalicao-vs-fc-porto-2026-12-21/",
+          "quote_checked_at_utc": "2026-12-21T12:05:24Z",
+          "quote_snapshot": "Javna cijena viđena pri ponovnom čitanju. Vrijeme izvornog bookmaker presjeka nije prikazano.",
+          "fairxg_source": "https://fairxg.com/sport/football/match/famalicao-vs-porto",
+          "fairxg_probability_pct": 52,
+          "market_probability_pct": 68.236,
+          "independent_probability_pct": 58.3,
+          "final_probability_pct": 58.397,
+          "analysis": "Porto je prvi s 23 boda prednosti nad Famalicãom i ima četiri pobjede i remi u posljednjih pet takmičarskih mečeva. Povrede Meyera i Van Breemena sužavaju izbor domaće odbrane. Porto može razviti posjed preko Varele i Veige te tražiti Pepêa i špica. Giménez je vjerovatno odsutan, a Vasco Sousa je trenirao odvojeno. André Silva ili Samu daju različitu završnicu. Famalicão je odmorniji i ima prijetnju iz direktnog izlaza. Nezavisna procjena 58,3%, FairXG gol-model 52,0%, tržište 1xBet bez marže 68,2%. Kombinovana procjena 58,4%. Postave na ponovnoj provjeri: očekivane.",
           "research": {
-            "summary": "Westerlo – Gent | 3+ | nezavisna procjena 68.3%, FairXG 59.0%, tržište bez marže 55.3%, kombinovana procjena 62.91%.",
-            "pros": "Posljednjih pet: golovi domaćina 4:13, gosta 9:8; GG 3/5 i 4/5; 3+ 3/5 i 3/5. Westerlo u prethodnom rasporedu može dovesti Congrevea iza gostujuće veze i tražiti Bassettea. Gent ima Sonka i Omgbaa za reakciju iz tranzicije, ali promjene iza njih mogu dati domaćinu više osvojenih drugolopti. Današnja postava može promijeniti smjer tog odnosa. Westerlo: ako Dylan Ourega izostane, zamjena mora zatvoriti bok i centaršut. To podiže rizik da Gent dođe do gola i mijenja osjetljivost GG. Gent: ako Siebe van der Heyden izostane, zamjena mora pokriti prijem iza vezne linije i centaršut. To podiže rizik da Westerlo dođe do gola i mijenja osjetljivost GG. Gent ima 15 bodova više. Taj odnos objašnjava jedan dio prednosti, uz provjeru forme i odmora prije procjene ishoda.",
-            "risks": "FotMob navodi Ouregu kao povrijeđenog kod Westerloa te suspenziju Van der Heydena i povredu Burgessa kod Genta. Izmjene među Gentovim stoperima mogu Westerlou olakšati prijem iza prvog presinga. Bez Ourege domaćin mora bolje zatvoriti bok ako Gent ubrza preko Sonka. Prethodni rasporedi sugerišu dva puta do gola, uz rizik ako Gent ostane duboko. Početne postave još nisu potvrđene.",
-            "conclusion": "3+ | nezavisna procjena 68.3%, FairXG 59.0%, tržište bez marže 55.3%, kombinovana procjena 62.91%. Početne postave još nisu potvrđene.",
-            "injuries": "FotMob navodi Ouregu kao povrijeđenog kod Westerloa te suspenziju Van der Heydena i povredu Burgessa kod Genta. Izmjene među Gentovim stoperima mogu Westerlou olakšati prijem iza prvog presinga. Bez Ourege domaćin mora bolje zatvoriti bok ako Gent ubrza preko Sonka. Prethodni rasporedi sugerišu dva puta do gola, uz rizik ako Gent ostane duboko.",
+            "summary": "Porto je prvi s 23 boda prednosti nad Famalicãom i ima četiri pobjede i remi u posljednjih pet takmičarskih mečeva.",
+            "pros": [
+              "Povrede Meyera i Van Breemena sužavaju izbor domaće odbrane. Porto može razviti posjed preko Varele i Veige te tražiti Pepêa i špica."
+            ],
+            "risks": [
+              "Giménez je vjerovatno odsutan, a Vasco Sousa je trenirao odvojeno. André Silva ili Samu daju različitu završnicu. Famalicão je odmorniji i ima prijetnju iz direktnog izlaza."
+            ],
+            "conclusion": "Nezavisna procjena 58,3%, FairXG gol-model 52,0%, tržište 1xBet bez marže 68,2%. Kombinovana procjena 58,4%. Postave na ponovnoj provjeri: očekivane.",
+            "injuries": "Povrede Meyera i Van Breemena sužavaju izbor domaće odbrane. Porto može razviti posjed preko Varele i Veige te tražiti Pepêa i špica. Giménez je vjerovatno odsutan, a Vasco Sousa je trenirao odvojeno. André Silva ili Samu daju različitu završnicu. Famalicão je odmorniji i ima prijetnju iz direktnog izlaza.",
             "form": {
               "home": [
                 {
                   "date": "2026-12-13",
-                  "opponent": "Club Brugge",
-                  "competition": "First Division A",
-                  "venue": "away",
-                  "gf": 1,
-                  "ga": 2
-                },
-                {
-                  "date": "2026-12-04",
-                  "opponent": "Union St.Gilloise",
-                  "competition": "Cup",
+                  "opponent": "Moreirense",
+                  "competition": "Liga Portugal",
                   "venue": "away",
                   "gf": 2,
-                  "ga": 3
-                },
-                {
-                  "date": "2026-11-28",
-                  "opponent": "RAAL La Louvière",
-                  "competition": "First Division A",
-                  "venue": "home",
-                  "gf": 0,
                   "ga": 2
                 },
                 {
-                  "date": "2026-11-20",
-                  "opponent": "Cercle Brugge",
-                  "competition": "First Division A",
-                  "venue": "away",
-                  "gf": 0,
+                  "date": "2026-12-06",
+                  "opponent": "Académico Viseu",
+                  "competition": "Liga Portugal",
+                  "venue": "home",
+                  "gf": 3,
                   "ga": 1
                 },
                 {
-                  "date": "2026-11-07",
-                  "opponent": "Sporting Charleroi",
-                  "competition": "First Division A",
+                  "date": "2026-11-30",
+                  "opponent": "Benfica",
+                  "competition": "Liga Portugal",
+                  "venue": "away",
+                  "gf": 0,
+                  "ga": 4
+                },
+                {
+                  "date": "2026-11-06",
+                  "opponent": "Arouca",
+                  "competition": "Liga Portugal",
                   "venue": "home",
                   "gf": 1,
-                  "ga": 5
+                  "ga": 0
+                },
+                {
+                  "date": "2026-11-01",
+                  "opponent": "Braga",
+                  "competition": "Liga Portugal",
+                  "venue": "away",
+                  "gf": 0,
+                  "ga": 3
                 }
               ],
               "away": [
                 {
                   "date": "2026-12-17",
-                  "opponent": "Brann",
-                  "competition": "Conference League",
-                  "venue": "home",
+                  "opponent": "União de Leiria",
+                  "competition": "Taca de Portugal",
+                  "venue": "away",
                   "gf": 2,
                   "ga": 0
                 },
                 {
                   "date": "2026-12-13",
-                  "opponent": "St.Truiden",
-                  "competition": "First Division A",
+                  "opponent": "Estrela da Amadora",
+                  "competition": "Liga Portugal",
                   "venue": "home",
-                  "gf": 2,
-                  "ga": 2
-                },
-                {
-                  "date": "2026-12-10",
-                  "opponent": "Thun",
-                  "competition": "Conference League",
-                  "venue": "away",
                   "gf": 3,
                   "ga": 2
                 },
                 {
-                  "date": "2026-11-29",
-                  "opponent": "Union St.Gilloise",
-                  "competition": "First Division A",
+                  "date": "2026-12-09",
+                  "opponent": "Liverpool",
+                  "competition": "Champions League",
                   "venue": "away",
-                  "gf": 1,
-                  "ga": 3
+                  "gf": 2,
+                  "ga": 1
                 },
                 {
-                  "date": "2026-11-26",
-                  "opponent": "FK Crvena Zvezda",
-                  "competition": "Conference League",
+                  "date": "2026-12-05",
+                  "opponent": "Santa Clara",
+                  "competition": "Liga Portugal",
+                  "venue": "away",
+                  "gf": 2,
+                  "ga": 2
+                },
+                {
+                  "date": "2026-11-29",
+                  "opponent": "Sporting CP",
+                  "competition": "Liga Portugal",
                   "venue": "home",
-                  "gf": 1,
-                  "ga": 1
+                  "gf": 2,
+                  "ga": 0
                 }
               ]
             },
             "absences": {
               "home": [
                 {
-                  "player": "Dylan Ourega",
-                  "status": "povreda (odbrana, LB)"
+                  "player": "Finn van Breemen",
+                  "status": "povreda / upitan prema FairXG (odbrana, CB)."
+                },
+                {
+                  "player": "Leny Meyer",
+                  "status": "povreda (odbrana, LB)."
                 }
               ],
               "away": [
                 {
-                  "player": "Siebe van der Heyden",
-                  "status": "suspenzija (odbrana, CB)"
+                  "player": "Vasco Sousa",
+                  "status": "povreda; trenirao odvojeno prema Recordu (vezni red, CAM)."
                 },
                 {
-                  "player": "Tibe De Vlieger",
-                  "status": "povreda (vezni red, CDM,CM)"
-                },
-                {
-                  "player": "Christian Burgess",
-                  "status": "povreda (odbrana, CB)"
-                },
-                {
-                  "player": "Michel-Ange Balikwisha",
-                  "status": "povreda (vezni red, CAM,RW)"
-                },
-                {
-                  "player": "Mouhamed Ngom",
-                  "status": "povreda (odbrana, CB,RB)"
+                  "player": "Santiago Giménez",
+                  "status": "vjerovatno odsutan; trenirao odvojeno prema Recordu (napad, ST)."
                 }
               ]
             },
             "sources": [
               [
-                "Javna kvota 1xBet",
-                "https://oddsfilter.com/event/1001558715-kvc-westerlo-gent"
+                "ESPN, termin i identitet",
+                "https://www.espn.com/soccer/match/_/gameId/401885362"
               ],
               [
-                "tipsterarea.com",
-                "https://tipsterarea.com/match/westerlo-kaa-gent-pro-league-belgium-960697"
+                "Verdict Football, javna kvota 1xBet",
+                "https://verdict.football/predictions/portugal/liga-portugal/famalicao-vs-fc-porto-2026-12-21/"
               ],
               [
-                "www.livescore.mobi",
-                "https://www.livescore.mobi/football/belgium/belgian-pro-league-2025/westerlo-vs-gent/1798195/?tz=1"
+                "LiveScore",
+                "https://www.livescore.mobi/football/portugal/primeira-liga/famalicao-vs-fc-porto/1816489/?tz=1"
               ],
               [
-                "www.fotmob.com",
-                "https://www.fotmob.com/matches/gent-vs-westerlo/3azoz7#5811844"
+                "TipsterArea",
+                "https://tipsterarea.com/match/famalicao-porto-primeira-liga-portugal-960852"
               ],
               [
-                "fairxg.com",
-                "https://fairxg.com/sport/football/match/westerlo-vs-gent"
+                "FotMob",
+                "https://www.fotmob.com/matches/famalicao-vs-fc-porto/12qsf9#5887712"
               ],
               [
-                "ESPN",
-                "https://www.espn.com/soccer/match/_/gameId/401878907"
+                "FairXG",
+                "https://fairxg.com/sport/football/match/famalicao-vs-porto"
               ],
               [
-                "scoregpt.app",
-                "https://scoregpt.app/ai-football-predictions/belgian-pro-league/kvc-westerlo-vs-gent-2026-12-20"
+                "www.record.pt",
+                "https://www.record.pt/futebol/futebol-nacional/liga-betclic/fc-porto/detalhe/gimenez-segue-condicionado-e-ainda-deve-falhar-visita-a-famalicao"
               ],
               [
-                "www.fotmob.com",
-                "https://www.fotmob.com/teams/10001/fixtures"
+                "www.flashscore.pt",
+                "https://www.flashscore.pt/noticias/fc-porto-comeca-a-preparar-famalicao-com-duas-ausencias/QsWaNQYI/"
               ],
               [
-                "www.fotmob.com",
-                "https://www.fotmob.com/teams/10001/table"
+                "diadejogo.pt",
+                "https://diadejogo.pt/noticias/antevisao-famalicao-fc-porto-2026-12-17"
               ],
               [
-                "www.fotmob.com",
-                "https://www.fotmob.com/teams/9991/fixtures"
+                "Liga Portugal",
+                "https://www.ligaportugal.pt/backoffice/assets/FC_Famalicao_FC_Porto_Jornada_15_1ff62968d3.pdf"
               ],
               [
-                "www.fotmob.com",
-                "https://www.fotmob.com/teams/9991/table"
+                "FotMob",
+                "https://www.fotmob.com/teams/1634/fixtures"
               ],
               [
-                "Dodatna 1xBet potvrda",
-                "https://www.betting-tips.co/match/football/gent-07448-vs-westerlo-07275/"
+                "FotMob",
+                "https://www.fotmob.com/teams/1634/table"
+              ],
+              [
+                "FotMob",
+                "https://www.fotmob.com/teams/9773/fixtures"
+              ],
+              [
+                "FotMob",
+                "https://www.fotmob.com/teams/9773/table"
+              ],
+              [
+                "FotMob",
+                "https://www.fotmob.com/teams/9773/overview"
               ]
             ]
           },
           "research_sources": [
-            "https://oddsfilter.com/event/1001558715-kvc-westerlo-gent",
-            "https://tipsterarea.com/match/westerlo-kaa-gent-pro-league-belgium-960697",
-            "https://www.livescore.mobi/football/belgium/belgian-pro-league-2025/westerlo-vs-gent/1798195/?tz=1",
-            "https://www.fotmob.com/matches/gent-vs-westerlo/3azoz7#5811844",
-            "https://fairxg.com/sport/football/match/westerlo-vs-gent",
-            "https://www.espn.com/soccer/match/_/gameId/401878907",
-            "https://scoregpt.app/ai-football-predictions/belgian-pro-league/kvc-westerlo-vs-gent-2026-12-20",
-            "https://www.fotmob.com/teams/10001/fixtures",
-            "https://www.fotmob.com/teams/10001/table",
-            "https://www.fotmob.com/teams/9991/fixtures",
-            "https://www.fotmob.com/teams/9991/table",
-            "https://www.betting-tips.co/match/football/gent-07448-vs-westerlo-07275/"
+            "https://www.espn.com/soccer/match/_/gameId/401885362",
+            "https://verdict.football/predictions/portugal/liga-portugal/famalicao-vs-fc-porto-2026-12-21/",
+            "https://www.livescore.mobi/football/portugal/primeira-liga/famalicao-vs-fc-porto/1816489/?tz=1",
+            "https://tipsterarea.com/match/famalicao-porto-primeira-liga-portugal-960852",
+            "https://www.fotmob.com/matches/famalicao-vs-fc-porto/12qsf9#5887712",
+            "https://fairxg.com/sport/football/match/famalicao-vs-porto",
+            "https://www.record.pt/futebol/futebol-nacional/liga-betclic/fc-porto/detalhe/gimenez-segue-condicionado-e-ainda-deve-falhar-visita-a-famalicao",
+            "https://www.flashscore.pt/noticias/fc-porto-comeca-a-preparar-famalicao-com-duas-ausencias/QsWaNQYI/",
+            "https://diadejogo.pt/noticias/antevisao-famalicao-fc-porto-2026-12-17",
+            "https://www.ligaportugal.pt/backoffice/assets/FC_Famalicao_FC_Porto_Jornada_15_1ff62968d3.pdf",
+            "https://www.fotmob.com/teams/1634/fixtures",
+            "https://www.fotmob.com/teams/1634/table",
+            "https://www.fotmob.com/teams/9773/fixtures",
+            "https://www.fotmob.com/teams/9773/table",
+            "https://www.fotmob.com/teams/9773/overview"
           ]
         }
       ]
