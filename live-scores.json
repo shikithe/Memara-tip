@@ -1,8 +1,61 @@
 {
   "date": "2026-12-21",
-  "updated_at_utc": "2026-12-21T10:55:56.495366+00:00",
+  "updated_at_utc": "2026-12-21T12:08:41.204725+00:00",
   "source": "espn-public-unofficial",
   "errors_count": 0,
-  "matches": [],
+  "matches": [
+    {
+      "ticket": "B",
+      "index": 0,
+      "home": "Chelsea",
+      "away": "Aston Villa",
+      "state": "scheduled",
+      "fixture_id": "espn:football:eng.1:401879202",
+      "source": "espn-public-unofficial",
+      "event_id": "401879202",
+      "league": "eng.1",
+      "minute": null,
+      "observed_at_utc": "2026-12-21T12:08:41.204725+00:00"
+    },
+    {
+      "ticket": "B",
+      "index": 1,
+      "home": "Rio Ave",
+      "away": "Benfica",
+      "state": "scheduled",
+      "fixture_id": "espn:football:por.1:401885360",
+      "source": "espn-public-unofficial",
+      "event_id": "401885360",
+      "league": "por.1",
+      "minute": null,
+      "observed_at_utc": "2026-12-21T12:08:41.204725+00:00"
+    },
+    {
+      "ticket": "A",
+      "index": 0,
+      "home": "Athletic Club",
+      "away": "Real Betis",
+      "state": "scheduled",
+      "fixture_id": "espn:football:esp.1:401882765",
+      "source": "espn-public-unofficial",
+      "event_id": "401882765",
+      "league": "esp.1",
+      "minute": null,
+      "observed_at_utc": "2026-12-21T12:08:41.204725+00:00"
+    },
+    {
+      "ticket": "A",
+      "index": 1,
+      "home": "Famalicão",
+      "away": "FC Porto",
+      "state": "scheduled",
+      "fixture_id": "espn:football:por.1:401885362",
+      "source": "espn-public-unofficial",
+      "event_id": "401885362",
+      "league": "por.1",
+      "minute": null,
+      "observed_at_utc": "2026-12-21T12:08:41.204725+00:00"
+    }
+  ],
   "bank_unchanged": true
 }
