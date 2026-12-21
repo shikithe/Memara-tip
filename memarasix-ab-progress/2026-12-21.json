@@ -1,18 +1,25 @@
 {
   "date": "2026-12-21",
-  "updated_at_utc": "2026-12-21T12:07:56.155Z",
-  "phase": "selection_ready",
-  "next_step": "Ponovno provjeriti rezervaciju, banku i odobrenje, zatim predati A/B.",
+  "updated_at_utc": "2026-12-21T12:09:02.567Z",
+  "phase": "github_published",
+  "next_step": "Potvrditi javne podatke i praćenje, završiti evidenciju, ukloniti rezervaciju.",
   "inputs": {
     "offer_commit": "6bb1b37d07dac19265a936f374a8e1f02cf128b6",
     "analysis_commit": "377ffbb59dcc4f31674780255e280cac73e559c6"
   },
   "lease": {
     "id": "scheduled-20261221-1300-9991d355",
-    "expires_at_utc": "2026-12-21T12:37:56.155Z"
+    "expires_at_utc": "2026-12-21T12:39:02.567Z"
   },
   "publication": {
-    "status": "checking"
+    "status": "github_published",
+    "approval_commit": "65a165d754f1355e126e27ff5e8442531c273d75",
+    "workflow_run": 50797180192,
+    "github_data_blob": "1bede88557eda0fc50060398cbca1f7f65eaf6d2",
+    "published_at_utc": "2026-12-21T12:08:25.113013+00:00",
+    "audit_blob": "02f4bdb0d961b2a4605b8130bc9108e8ada4199e",
+    "public_pages": "Prethodni prikaz potvrđen direktnim GET; osvježenje zatraženo ovim commitom.",
+    "kickoffs": "ESPN potvrđuje da su četiri meča zakazana; čeka se upis mapiranja u live-scores.json."
   },
   "comparison": {
     "fixtures_reviewed": 5,
