@@ -1,6 +1,6 @@
 {
   "date": "2026-12-21",
-  "updated_at_utc": "2026-12-21T18:04:39.833086+00:00",
+  "updated_at_utc": "2026-12-21T20:00:08.614624+00:00",
   "source": "espn-public-unofficial",
   "errors_count": 0,
   "matches": [
@@ -15,20 +15,22 @@
       "event_id": "401879202",
       "league": "eng.1",
       "minute": null,
-      "observed_at_utc": "2026-12-21T18:04:39.833086+00:00"
+      "observed_at_utc": "2026-12-21T20:00:08.614624+00:00"
     },
     {
       "ticket": "B",
       "index": 1,
       "home": "Rio Ave",
       "away": "Benfica",
-      "state": "scheduled",
+      "state": "live",
       "fixture_id": "espn:football:por.1:401885360",
       "source": "espn-public-unofficial",
       "event_id": "401885360",
       "league": "por.1",
-      "minute": null,
-      "observed_at_utc": "2026-12-21T18:04:39.833086+00:00"
+      "minute": "55",
+      "observed_at_utc": "2026-12-21T20:00:08.614624+00:00",
+      "score": "1:2",
+      "result_status": "pogođen"
     },
     {
       "ticket": "A",
@@ -41,7 +43,7 @@
       "event_id": "401882765",
       "league": "esp.1",
       "minute": null,
-      "observed_at_utc": "2026-12-21T18:04:39.833086+00:00"
+      "observed_at_utc": "2026-12-21T20:00:08.614624+00:00"
     },
     {
       "ticket": "A",
@@ -54,7 +56,7 @@
       "event_id": "401885362",
       "league": "por.1",
       "minute": null,
-      "observed_at_utc": "2026-12-21T18:04:39.833086+00:00"
+      "observed_at_utc": "2026-12-21T20:00:08.614624+00:00"
     }
   ],
   "bank_unchanged": true
