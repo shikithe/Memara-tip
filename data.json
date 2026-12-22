@@ -6,7 +6,7 @@
   "daily_stake": 6.17,
   "bank_after": 255.17,
   "bank_after_stakes": 255.17,
-  "provisional": false,
+  "provisional": true,
   "settled": false,
   "odds_verified": false,
   "tickets": [
@@ -542,8 +542,8 @@
       "payout": 0
     }
   ],
-  "total_payout": 0,
-  "net_change": 0,
+  "total_payout": 0.0,
+  "net_change": null,
   "analysis_status": "MemaraSix A/B · nezavisna analiza fudbalske ponude",
   "selection_method": "MemaraSix A/B · FairXG i alternativni izvori",
   "published_at_utc": "2026-12-22T12:00:13.934278+00:00",
