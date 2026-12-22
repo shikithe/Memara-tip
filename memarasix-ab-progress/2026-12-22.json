@@ -1,7 +1,7 @@
 {
   "date": "2026-12-22",
-  "updated_at_utc": "2026-12-22T11:56:20.305Z",
-  "phase": "checking",
+  "updated_at_utc": "2026-12-22T11:58:38.342Z",
+  "phase": "selection_ready",
   "inputs": {
     "offer_commit": "48d4361cfb2ff0c741a189d12dbadcdac49f30a1",
     "analysis_commit": "b34d9885f7f99ee815f88fcf1ee89e449e19ba96",
@@ -12,9 +12,919 @@
   },
   "lease": {
     "id": "scheduled-20261222-1300-a2bfeff1",
-    "expires_at_utc": "2026-12-22T12:26:20.305Z"
+    "expires_at_utc": "2026-12-22T12:28:38.342Z"
   },
   "publication": {
-    "status": "checking"
-  }
+    "status": "selection_ready",
+    "A": {
+      "status": "no_valid_combination",
+      "reason": "Postoje samo dva potvrđena meča s analizama i oba su na prioritetnom tiketu B. Za tiket A nema drugih mečeva."
+    },
+    "B": {
+      "status": "ready"
+    }
+  },
+  "fixtures": {
+    "espn:football:por.1:401885363": {
+      "name": "SC Braga – Académico de Viseu",
+      "home": "SC Braga",
+      "away": "Académico de Viseu",
+      "id": "espn:football:por.1:401885363",
+      "event_id": "401885363",
+      "espn": "https://www.espn.com/soccer/match/_/gameId/401885363",
+      "start": "2026-12-22T18:45:00Z",
+      "squads": {
+        "home": [
+          "Bernardo Fontes",
+          "Víctor Gómez",
+          "Sergio Barcia",
+          "Bright Arrey-Mbi",
+          "Diogo Travassos",
+          "João Moutinho",
+          "Jean-Baptiste Gorby",
+          "Gabriel Silva",
+          "Ricardo Horta",
+          "Pau Víctor",
+          "Jovan Milošević"
+        ],
+        "away": [
+          "Ewerton",
+          "Tomás Domingos",
+          "Anthony Correia",
+          "Nikolaos Michelis",
+          "Gu Costa",
+          "Soufiane Messeguem",
+          "André Ceitil",
+          "João Guilherme",
+          "Cihan Kahraman",
+          "Álvaro Zamora",
+          "André Clóvis"
+        ]
+      },
+      "lineup_type": "predicted",
+      "current_unavailable": {
+        "home": [
+          [
+            "Adrian Barišić",
+            "injury"
+          ],
+          [
+            "Tomás Marqués",
+            "injury"
+          ],
+          [
+            "Jonas Wind",
+            "injury"
+          ],
+          [
+            "Gustaf Lagerbielke",
+            "injury"
+          ],
+          [
+            "Sikou Niakaté",
+            "injury"
+          ]
+        ],
+        "away": [
+          [
+            "Miguel Ángel Brau",
+            "injury"
+          ],
+          [
+            "Luís Silva",
+            "suspension"
+          ]
+        ]
+      },
+      "source_lineup": "https://www.fotmob.com/matches/academico-viseu-vs-braga/1789id",
+      "lineup_checked": "2026-12-22T11:56:26Z",
+      "odds": {
+        "1Win": {
+          "q": [
+            1.47,
+            4.51,
+            6.5,
+            1.65,
+            2.23,
+            1.79,
+            1.98
+          ],
+          "url": "https://verdict.football/predictions/portugal/liga-portugal/sc-braga-vs-academico-viseu-2026-12-22/",
+          "checked": "2026-12-22T11:56:24Z",
+          "modified": "2026-12-22T09:45:06+00:00",
+          "source_type": "Verdict Football"
+        },
+        "1xBet": {
+          "q": [
+            1.44,
+            4.74,
+            7.85,
+            1.76,
+            2.16,
+            1.9,
+            1.8
+          ],
+          "url": "https://verdict.football/predictions/portugal/liga-portugal/sc-braga-vs-academico-viseu-2026-12-22/",
+          "checked": "2026-12-22T11:56:24Z",
+          "modified": "2026-12-22T09:45:06+00:00",
+          "source_type": "Verdict Football"
+        },
+        "22Bet": {
+          "q": [
+            1.46,
+            4.54,
+            6.7,
+            1.67,
+            2.21,
+            1.78,
+            1.93
+          ],
+          "url": "https://verdict.football/predictions/portugal/liga-portugal/sc-braga-vs-academico-viseu-2026-12-22/",
+          "checked": "2026-12-22T11:56:24Z",
+          "modified": "2026-12-22T09:45:06+00:00",
+          "source_type": "Verdict Football"
+        },
+        "BC.Game": {
+          "q": [
+            1.44,
+            4.3,
+            6.6,
+            1.62,
+            2.18,
+            1.76,
+            1.97
+          ],
+          "url": "https://verdict.football/predictions/portugal/liga-portugal/sc-braga-vs-academico-viseu-2026-12-22/",
+          "checked": "2026-12-22T11:56:24Z",
+          "modified": "2026-12-22T09:45:06+00:00",
+          "source_type": "Verdict Football"
+        },
+        "Betfury": {
+          "q": [
+            1.46,
+            4.5,
+            6.8,
+            1.63,
+            2.2,
+            1.76,
+            1.97
+          ],
+          "url": "https://verdict.football/predictions/portugal/liga-portugal/sc-braga-vs-academico-viseu-2026-12-22/",
+          "checked": "2026-12-22T11:56:24Z",
+          "modified": "2026-12-22T09:45:06+00:00",
+          "source_type": "Verdict Football"
+        },
+        "Betwinner": {
+          "q": [
+            1.49,
+            4.64,
+            6.88,
+            1.7,
+            2.25,
+            1.78,
+            1.93
+          ],
+          "url": "https://verdict.football/predictions/portugal/liga-portugal/sc-braga-vs-academico-viseu-2026-12-22/",
+          "checked": "2026-12-22T11:56:24Z",
+          "modified": "2026-12-22T09:45:06+00:00",
+          "source_type": "Verdict Football"
+        },
+        "Gamdom": {
+          "q": [
+            1.46,
+            4.6,
+            6.25,
+            1.64,
+            2.23,
+            1.8,
+            1.94
+          ],
+          "url": "https://verdict.football/predictions/portugal/liga-portugal/sc-braga-vs-academico-viseu-2026-12-22/",
+          "checked": "2026-12-22T11:56:24Z",
+          "modified": "2026-12-22T09:45:06+00:00",
+          "source_type": "Verdict Football"
+        },
+        "Megapari": {
+          "q": [
+            1.46,
+            4.54,
+            6.7,
+            1.67,
+            2.21,
+            1.78,
+            1.93
+          ],
+          "url": "https://verdict.football/predictions/portugal/liga-portugal/sc-braga-vs-academico-viseu-2026-12-22/",
+          "checked": "2026-12-22T11:56:24Z",
+          "modified": "2026-12-22T09:45:06+00:00",
+          "source_type": "Verdict Football"
+        },
+        "Melbet": {
+          "q": [
+            1.49,
+            4.64,
+            6.88,
+            1.7,
+            2.25,
+            1.78,
+            1.93
+          ],
+          "url": "https://verdict.football/predictions/portugal/liga-portugal/sc-braga-vs-academico-viseu-2026-12-22/",
+          "checked": "2026-12-22T11:56:24Z",
+          "modified": "2026-12-22T09:45:06+00:00",
+          "source_type": "Verdict Football"
+        }
+      },
+      "ind": {
+        "1": 44.5,
+        "2": 30.7,
+        "X": 24.7,
+        "3+": 54,
+        "GG": 57
+      },
+      "fair": {
+        "1": 53,
+        "2": 22,
+        "X": 25,
+        "3+": 51,
+        "GG": 52
+      },
+      "fair_url": "https://fairxg.com/sport/football/match/sp-braga-vs-academico-viseu",
+      "form": {
+        "home": [
+          {
+            "date": "2026-12-17",
+            "opponent": "Egnatia",
+            "competition": "UEFA Konferencijska liga",
+            "venue": "home",
+            "gf": 4,
+            "ga": 2
+          },
+          {
+            "date": "2026-12-14",
+            "opponent": "Benfica",
+            "competition": "Liga Portugal",
+            "venue": "away",
+            "gf": 2,
+            "ga": 3
+          },
+          {
+            "date": "2026-12-10",
+            "opponent": "Brann",
+            "competition": "UEFA Konferencijska liga",
+            "venue": "away",
+            "gf": 0,
+            "ga": 1
+          },
+          {
+            "date": "2026-12-05",
+            "opponent": "Arouca",
+            "competition": "Liga Portugal",
+            "venue": "home",
+            "gf": 3,
+            "ga": 2
+          },
+          {
+            "date": "2026-11-30",
+            "opponent": "Casa Pia AC",
+            "competition": "Liga Portugal",
+            "venue": "away",
+            "gf": 1,
+            "ga": 1
+          }
+        ],
+        "away": [
+          {
+            "date": "2026-12-11",
+            "opponent": "Arouca",
+            "competition": "Liga Portugal",
+            "venue": "home",
+            "gf": 1,
+            "ga": 1
+          },
+          {
+            "date": "2026-12-06",
+            "opponent": "Famalicão",
+            "competition": "Liga Portugal",
+            "venue": "away",
+            "gf": 1,
+            "ga": 3
+          },
+          {
+            "date": "2026-11-28",
+            "opponent": "Alverca",
+            "competition": "Liga Portugal",
+            "venue": "home",
+            "gf": 1,
+            "ga": 2
+          },
+          {
+            "date": "2026-11-08",
+            "opponent": "Nacional",
+            "competition": "Liga Portugal",
+            "venue": "away",
+            "gf": 0,
+            "ga": 1
+          },
+          {
+            "date": "2026-11-01",
+            "opponent": "Rio Ave",
+            "competition": "Liga Portugal",
+            "venue": "home",
+            "gf": 2,
+            "ga": 1
+          }
+        ]
+      },
+      "absences": {
+        "home": [
+          {
+            "player": "Adrian Barišić",
+            "status": "povreda"
+          },
+          {
+            "player": "Gustaf Lagerbielke",
+            "status": "povreda"
+          },
+          {
+            "player": "Sikou Niakaté",
+            "status": "povreda tetive"
+          },
+          {
+            "player": "Tommy Marqués",
+            "status": "povreda"
+          },
+          {
+            "player": "Jonas Wind",
+            "status": "povreda"
+          }
+        ],
+        "away": [
+          {
+            "player": "Luís Silva",
+            "status": "suspenzija zbog kartona"
+          },
+          {
+            "player": "Hugo Gambor",
+            "status": "teška povreda koljena, potrebna operacija"
+          },
+          {
+            "player": "Miguel Ángel Brau",
+            "status": "povreda, oporavak"
+          },
+          {
+            "player": "Bouldini",
+            "status": "oporavak, van kadra prema treneru"
+          },
+          {
+            "player": "Rúben Pereira",
+            "status": "oporavak, još nedostupan prema predmeč izvještaju"
+          }
+        ]
+      },
+      "analysis_sources": [
+        "https://www.livescore.mobi/football/portugal/primeira-liga/sc-braga-vs-academico-viseu/1816486/?tz=1",
+        "https://tipsterarea.com/match/sc-braga-academico-de-viseu-primeira-liga-portugal-960904",
+        "https://verdict.football/predictions/portugal/liga-portugal/sc-braga-vs-academico-viseu-2026-12-22/",
+        "https://www.fotmob.com/matches/academico-viseu-vs-braga/1789id",
+        "https://fairxg.com/sport/football/match/sp-braga-vs-academico-viseu",
+        "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/scoreboard?dates=20261222",
+        "https://www.ligaportugal.pt/competicao/911/liga-portugal-betclic/20262027/nomeacoes",
+        "https://www.ligaportugal.pt/backoffice/assets/SC_Braga_Academico_Jornada_15_48b99efbb2.pdf",
+        "https://scbraga.pt/pt/news/franclim-carvalho%3A-%22adversario-dificil-mas-totalmente-focados-em-vencer%22",
+        "https://www.flashscore.pt/noticias/futebol-liga-portugal-betclic-sc-braga-academico-de-viseu-onde-ver-antevisao-onzes-provaveis-e-odds/pOfQtZOH/",
+        "https://diadejogo.pt/noticias/bruno-pinheiro-sc-braga-e-um-dos-grandes-2026-12-21",
+        "https://academicodeviseu.pt/noticias.php",
+        "https://www.fotmob.com/leagues/61/stats/liga-portugal",
+        "https://data.fotmob.com/stats/61/season/40067/expected_goals_team.json",
+        "https://data.fotmob.com/stats/61/season/40067/expected_goals_conceded_team.json",
+        "https://data.fotmob.com/stats/61/season/40067/ontarget_scoring_att_team.json",
+        "https://data.fotmob.com/stats/61/season/40067/possession_percentage_team.json",
+        "https://data.fotmob.com/stats/61/season/40067/big_chance_team.json",
+        "https://www.fotmob.com/teams/10264/fixtures",
+        "https://www.fotmob.com/teams/10264/table",
+        "https://www.fotmob.com/teams/1786/fixtures",
+        "https://www.fotmob.com/teams/1786/table",
+        "https://www.bdfutbol.com/en/r/r611928.html"
+      ],
+      "tipsterarea_crosscheck": {
+        "url": "https://tipsterarea.com/match/sc-braga-academico-de-viseu-primeira-liga-portugal-960904",
+        "checked_at": "2026-12-22T11:56:25Z",
+        "snapshot": "22.12.2026 08:06 (zona nije označena)"
+      },
+      "risk": "Académico je imao oko šest dana više odmora. Kompaktan blok može usporiti meč, a Windov izostanak smanjuje napadačku rotaciju Brage. Neizvjestan je drugi stoper Brage.",
+      "status": "complete"
+    },
+    "espn:football:por.1:401885358": {
+      "name": "Sporting CP – Estoril Praia",
+      "home": "Sporting CP",
+      "away": "Estoril Praia",
+      "id": "espn:football:por.1:401885358",
+      "event_id": "401885358",
+      "espn": "https://www.espn.com/soccer/match/_/gameId/401885358",
+      "start": "2026-12-22T20:45:00Z",
+      "squads": {
+        "home": [
+          "Kaique Pereira",
+          "Iván Fresneda",
+          "Eduardo Felicíssimo",
+          "Gonçalo Inácio",
+          "Georgios Vagiannidis",
+          "Sergi Altimira",
+          "Silas Andersen",
+          "Luís Guilherme",
+          "Rodrigo Zalazar",
+          "Flávio Gonçalves",
+          "Luis Suárez"
+        ],
+        "away": [
+          "Martin Turk",
+          "Stélios Andreou",
+          "Ferro",
+          "Samuel Amissah",
+          "Ricard Sánchez",
+          "Jordan Holsgrove",
+          "Tiago Brito",
+          "Axel Camblan",
+          "Rafik Guitane",
+          "João Carvalho",
+          "Yanis Begraoui"
+        ]
+      },
+      "lineup_type": "predicted",
+      "current_unavailable": {
+        "home": [
+          [
+            "Maxi Araújo",
+            "suspension"
+          ],
+          [
+            "Nuno Santos",
+            "injury"
+          ]
+        ],
+        "away": [
+          [
+            "Fabrício Garcia",
+            "injury"
+          ],
+          [
+            "Isra Salazar",
+            "injury"
+          ]
+        ]
+      },
+      "source_lineup": "https://www.fotmob.com/matches/estoril-vs-sporting-cp/2kbscf",
+      "lineup_checked": "2026-12-22T11:56:26Z",
+      "odds": {
+        "1Win": {
+          "q": [
+            1.18,
+            7.5,
+            12.9,
+            1.37,
+            3.07,
+            1.9,
+            1.85
+          ],
+          "url": "https://verdict.football/predictions/portugal/liga-portugal/sporting-cp-vs-estoril-2026-12-22/",
+          "checked": "2026-12-22T11:56:25Z",
+          "modified": "2026-12-22T11:50:07+00:00",
+          "source_type": "Verdict Football"
+        },
+        "1xBet": {
+          "q": [
+            1.18,
+            8.55,
+            14.6,
+            1.36,
+            3.04,
+            1.83,
+            1.87
+          ],
+          "url": "https://verdict.football/predictions/portugal/liga-portugal/sporting-cp-vs-estoril-2026-12-22/",
+          "checked": "2026-12-22T11:56:25Z",
+          "modified": "2026-12-22T11:50:07+00:00",
+          "source_type": "Verdict Football"
+        },
+        "22Bet": {
+          "q": [
+            1.16,
+            8.3,
+            14,
+            1.37,
+            3.04,
+            1.83,
+            1.87
+          ],
+          "url": "https://verdict.football/predictions/portugal/liga-portugal/sporting-cp-vs-estoril-2026-12-22/",
+          "checked": "2026-12-22T11:56:25Z",
+          "modified": "2026-12-22T11:50:07+00:00",
+          "source_type": "Verdict Football"
+        },
+        "BC.Game": {
+          "q": [
+            1.17,
+            7.2,
+            13,
+            1.35,
+            2.98,
+            1.89,
+            1.84
+          ],
+          "url": "https://verdict.football/predictions/portugal/liga-portugal/sporting-cp-vs-estoril-2026-12-22/",
+          "checked": "2026-12-22T11:56:25Z",
+          "modified": "2026-12-22T11:50:07+00:00",
+          "source_type": "Verdict Football"
+        },
+        "Betfury": {
+          "q": [
+            1.18,
+            7.6,
+            13,
+            1.36,
+            3,
+            1.89,
+            1.84
+          ],
+          "url": "https://verdict.football/predictions/portugal/liga-portugal/sporting-cp-vs-estoril-2026-12-22/",
+          "checked": "2026-12-22T11:56:25Z",
+          "modified": "2026-12-22T11:50:07+00:00",
+          "source_type": "Verdict Football"
+        },
+        "Betwinner": {
+          "q": [
+            1.18,
+            8.55,
+            14.6,
+            1.37,
+            3.04,
+            1.83,
+            1.87
+          ],
+          "url": "https://verdict.football/predictions/portugal/liga-portugal/sporting-cp-vs-estoril-2026-12-22/",
+          "checked": "2026-12-22T11:56:25Z",
+          "modified": "2026-12-22T11:50:07+00:00",
+          "source_type": "Verdict Football"
+        },
+        "Gamdom": {
+          "q": [
+            1.19,
+            7.25,
+            12.5,
+            null,
+            null,
+            1.87,
+            1.87
+          ],
+          "url": "https://verdict.football/predictions/portugal/liga-portugal/sporting-cp-vs-estoril-2026-12-22/",
+          "checked": "2026-12-22T11:56:25Z",
+          "modified": "2026-12-22T11:50:07+00:00",
+          "source_type": "Verdict Football"
+        },
+        "Megapari": {
+          "q": [
+            1.16,
+            8.3,
+            14,
+            1.37,
+            3.04,
+            1.83,
+            1.87
+          ],
+          "url": "https://verdict.football/predictions/portugal/liga-portugal/sporting-cp-vs-estoril-2026-12-22/",
+          "checked": "2026-12-22T11:56:25Z",
+          "modified": "2026-12-22T11:50:07+00:00",
+          "source_type": "Verdict Football"
+        },
+        "Melbet": {
+          "q": [
+            1.18,
+            8.55,
+            14.6,
+            1.37,
+            3.04,
+            1.83,
+            1.87
+          ],
+          "url": "https://verdict.football/predictions/portugal/liga-portugal/sporting-cp-vs-estoril-2026-12-22/",
+          "checked": "2026-12-22T11:56:25Z",
+          "modified": "2026-12-22T11:50:07+00:00",
+          "source_type": "Verdict Football"
+        }
+      },
+      "ind": {
+        "1": 64.9,
+        "2": 15.5,
+        "X": 19.6,
+        "3+": 59.8,
+        "GG": 54.1
+      },
+      "fair": {
+        "1": 74,
+        "2": 10,
+        "X": 16,
+        "3+": 65,
+        "GG": 52
+      },
+      "fair_url": "https://fairxg.com/sport/football/match/sp-lisbon-vs-estoril",
+      "form": {
+        "home": [
+          {
+            "date": "2026-12-16",
+            "opponent": "Atlético",
+            "competition": "Taça de Portugal",
+            "venue": "home",
+            "gf": 7,
+            "ga": 1
+          },
+          {
+            "date": "2026-12-12",
+            "opponent": "Gil Vicente",
+            "competition": "Liga Portugal",
+            "venue": "away",
+            "gf": 4,
+            "ga": 0
+          },
+          {
+            "date": "2026-12-08",
+            "opponent": "Roma",
+            "competition": "UEFA Liga šampiona",
+            "venue": "away",
+            "gf": 0,
+            "ga": 0
+          },
+          {
+            "date": "2026-12-04",
+            "opponent": "Marítimo",
+            "competition": "Liga Portugal",
+            "venue": "home",
+            "gf": 3,
+            "ga": 2
+          },
+          {
+            "date": "2026-11-29",
+            "opponent": "FC Porto",
+            "competition": "Liga Portugal",
+            "venue": "away",
+            "gf": 0,
+            "ga": 2
+          }
+        ],
+        "away": [
+          {
+            "date": "2026-12-12",
+            "opponent": "Santa Clara",
+            "competition": "Liga Portugal",
+            "venue": "home",
+            "gf": 2,
+            "ga": 0
+          },
+          {
+            "date": "2026-12-06",
+            "opponent": "Vitória de Guimarães",
+            "competition": "Liga Portugal",
+            "venue": "home",
+            "gf": 0,
+            "ga": 0
+          },
+          {
+            "date": "2026-11-29",
+            "opponent": "Gil Vicente",
+            "competition": "Liga Portugal",
+            "venue": "away",
+            "gf": 1,
+            "ga": 4
+          },
+          {
+            "date": "2026-11-21",
+            "opponent": "Felgueiras 1932",
+            "competition": "Taça de Portugal",
+            "venue": "home",
+            "gf": 2,
+            "ga": 3
+          },
+          {
+            "date": "2026-10-31",
+            "opponent": "FC Porto",
+            "competition": "Liga Portugal",
+            "venue": "away",
+            "gf": 0,
+            "ga": 4
+          }
+        ]
+      },
+      "absences": {
+        "home": [
+          {
+            "player": "Maximiliano Araújo",
+            "status": "suspenzija zbog petog žutog kartona"
+          },
+          {
+            "player": "Nuno Santos",
+            "status": "van kadra, objavljen završetak igračke karijere"
+          }
+        ],
+        "away": [
+          {
+            "player": "Fabrício Garcia",
+            "status": "povreda, FotMob i FairXG"
+          },
+          {
+            "player": "Isra Salazar",
+            "status": "povreda, FotMob i FairXG"
+          }
+        ]
+      },
+      "analysis_sources": [
+        "https://www.livescore.mobi/football/portugal/primeira-liga/sporting-cp-vs-estoril/1816497/?tz=1",
+        "https://tipsterarea.com/match/sporting-cp-estoril-praia-primeira-liga-portugal-960905",
+        "https://verdict.football/predictions/portugal/liga-portugal/sporting-cp-vs-estoril-2026-12-22/",
+        "https://www.fotmob.com/matches/estoril-vs-sporting-cp/2kbscf",
+        "https://fairxg.com/sport/football/match/sp-lisbon-vs-estoril",
+        "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/scoreboard?dates=20261222",
+        "https://www.ligaportugal.pt/competicao/911/liga-portugal-betclic/20262027/nomeacoes",
+        "https://www.ligaportugal.pt/backoffice/assets/Sporting_CP_Estoril_Praia_Jornada_15_29325b6dd9.pdf",
+        "https://www.flashscore.pt/noticias/sporting-prepara-estoril-com-uma-baixa-e-uma-ausencia/l41Jdk1B/",
+        "https://estorilpraia.pt/blog/joao-giao-estamos-mais-confiantes-e-mais-preparados",
+        "https://www.fotmob.com/leagues/61/stats/liga-portugal",
+        "https://data.fotmob.com/stats/61/season/40067/expected_goals_team.json",
+        "https://data.fotmob.com/stats/61/season/40067/expected_goals_conceded_team.json",
+        "https://data.fotmob.com/stats/61/season/40067/ontarget_scoring_att_team.json",
+        "https://data.fotmob.com/stats/61/season/40067/possession_percentage_team.json",
+        "https://data.fotmob.com/stats/61/season/40067/big_chance_team.json",
+        "https://www.fotmob.com/teams/9768/fixtures",
+        "https://www.fotmob.com/teams/9768/table",
+        "https://www.fotmob.com/teams/7842/fixtures",
+        "https://www.fotmob.com/teams/7842/table",
+        "https://www.abola.pt/noticias/sem-perder-tempo-nuno-santos-segue-ruben-amorim-e-ja-prepara-o-futuro-como-treinador-2026122113245982960",
+        "https://www.livescore.mobi/football/2026-12-22/?tz=1",
+        "https://tipsterarea.com/matches/date-22-12-2026",
+        "https://www.uefa.com/match-calendar/"
+      ],
+      "tipsterarea_crosscheck": {
+        "url": "https://tipsterarea.com/match/sporting-cp-estoril-praia-primeira-liga-portugal-960905",
+        "checked_at": "2026-12-22T11:56:25Z",
+        "snapshot": "22.12.2026 08:06 (zona nije označena)"
+      },
+      "risk": "Tri gola ovdje mogu zavisiti uglavnom od Sportinga. Dublji blok uz Tsounguija i manje prirodne širine domaćina ostavljaju rizik 2:0. Sportingovih 7:1 u kupu ograničeno je na četiri domaća gola pri računanju komponente forme.",
+      "status": "complete"
+    }
+  },
+  "source_fingerprint": "c2a2c49a0832388fff6a6d9a823ed38913b671036f8a5caea4b3e078c10bc406",
+  "model": "Nezavisni Poisson iz objavljenih analiza: 55% učinak po terenu, 30% ligaški xG/xGA, 15% posljednjih pet rezultata s kapom od četiri gola po timu. FairXG i normalizovane tržišne vjerovatnoće prikazane su odvojeno. Zajednička procjena je proizvod nezavisnih procjena.",
+  "comparison": {
+    "fixtures_reviewed": 2,
+    "B_market_pairs_reviewed": 1,
+    "B_valid": 1,
+    "B_valid_price_variants": 72,
+    "A_market_pairs_reviewed_before_B": 25,
+    "A_valid_before_B": 7,
+    "A_valid_price_variants_before_B": 378,
+    "A_compatible_with_B": 0,
+    "A_reason": "Postoje samo dva potvrđena meča s analizama i oba su na prioritetnom tiketu B. Za tiket A nema drugih mečeva.",
+    "market_pair_comparisons_A_before_B": [
+      {
+        "markets": [
+          "GG",
+          "1"
+        ],
+        "quote": [
+          "1xBet",
+          "1xBet",
+          1.9,
+          1.18
+        ],
+        "variants": 81,
+        "joint": 36.993
+      },
+      {
+        "markets": [
+          "3+",
+          "1"
+        ],
+        "quote": [
+          "1xBet",
+          "1xBet",
+          1.76,
+          1.18
+        ],
+        "variants": 21,
+        "joint": 35.04600000000001
+      },
+      {
+        "markets": [
+          "GG",
+          "3+"
+        ],
+        "quote": [
+          "1xBet",
+          "1xBet",
+          1.9,
+          1.36
+        ],
+        "variants": 72,
+        "joint": 34.086
+      },
+      {
+        "markets": [
+          "3+",
+          "3+"
+        ],
+        "quote": [
+          "1xBet",
+          "1xBet",
+          1.76,
+          1.36
+        ],
+        "variants": 72,
+        "joint": 32.292
+      },
+      {
+        "markets": [
+          "3+",
+          "GG"
+        ],
+        "quote": [
+          "Betfury",
+          "1xBet",
+          1.63,
+          1.83
+        ],
+        "variants": 10,
+        "joint": 29.214000000000002
+      },
+      {
+        "markets": [
+          "1",
+          "3+"
+        ],
+        "quote": [
+          "Betwinner",
+          "Betwinner",
+          1.49,
+          1.37
+        ],
+        "variants": 41,
+        "joint": 26.611
+      },
+      {
+        "markets": [
+          "1",
+          "GG"
+        ],
+        "quote": [
+          "1xBet",
+          "1xBet",
+          1.44,
+          1.83
+        ],
+        "variants": 81,
+        "joint": 24.074500000000004
+      }
+    ],
+    "market_pair_comparisons_B": [
+      {
+        "markets": [
+          "3+",
+          "3+"
+        ],
+        "quote": [
+          "1xBet",
+          "1xBet",
+          1.76,
+          1.36
+        ],
+        "variants": 72,
+        "joint": 32.292
+      }
+    ],
+    "note": "Oba različita meča su iz iste lige. Zajednička šansa koristi proizvod nezavisnih procjena kao aproksimaciju; zajednički ligaški uslovi ili sistematska greška modela mogu zavisnost povećati. Prednost istom imenovanom bookmakeru radi dosljednosti, uz dodatnu prednost referentnom 1xBet kad cijene zadovolje raspon."
+  },
+  "selection": [
+    {
+      "id": "B",
+      "combined_odds": 2.3936,
+      "joint_probability_pct_if_independent": 32.292,
+      "matches": [
+        {
+          "match": "SC Braga – Académico de Viseu",
+          "pick": "3+",
+          "odd": 1.76,
+          "bookmaker": "1xBet",
+          "fixture_id": "espn:football:por.1:401885363",
+          "start_utc": "2026-12-22T18:45:00Z"
+        },
+        {
+          "match": "Sporting CP – Estoril Praia",
+          "pick": "3+",
+          "odd": 1.36,
+          "bookmaker": "1xBet",
+          "fixture_id": "espn:football:por.1:401885358",
+          "start_utc": "2026-12-22T20:45:00Z"
+        }
+      ]
+    }
+  ],
+  "next_step": "Provjeriti evidenciju, banku i odobrenje neposredno prije predaje B."
 }
