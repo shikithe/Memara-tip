@@ -1,7 +1,7 @@
 {
   "date": "2026-12-22",
-  "updated_at_utc": "2026-12-22T11:58:38.342Z",
-  "phase": "selection_ready",
+  "updated_at_utc": "2026-12-22T12:00:51.473Z",
+  "phase": "github_published",
   "inputs": {
     "offer_commit": "48d4361cfb2ff0c741a189d12dbadcdac49f30a1",
     "analysis_commit": "b34d9885f7f99ee815f88fcf1ee89e449e19ba96",
@@ -12,17 +12,26 @@
   },
   "lease": {
     "id": "scheduled-20261222-1300-a2bfeff1",
-    "expires_at_utc": "2026-12-22T12:28:38.342Z"
+    "expires_at_utc": "2026-12-22T12:30:51.473Z"
   },
   "publication": {
-    "status": "selection_ready",
+    "status": "github_published",
     "A": {
       "status": "no_valid_combination",
       "reason": "Postoje samo dva potvrđena meča s analizama i oba su na prioritetnom tiketu B. Za tiket A nema drugih mečeva."
     },
     "B": {
-      "status": "ready"
-    }
+      "status": "github_published",
+      "combined_odds": 2.3936,
+      "stake": 6.17
+    },
+    "approval_commit": "51846515b379ddd23e44a92d95e813451fbe16e4",
+    "workflow_run": 51051900992,
+    "published_at_utc": "2026-12-22T12:00:13.934278+00:00",
+    "github_data_blob": "3ea675b2e3bcdafe1d58cb2104ec3b180b597bb6",
+    "github_live_blob": "c9c59085ecfb44a6e399364f0c6ee12f7f97c924",
+    "audit_blob": "8ab906e4fc8631f211ee92a0583ffdededb1b016",
+    "public_pages": "Prethodni prikaz potvrđen direktnim GET; ovim commitom zatraženo je osvježenje."
   },
   "fixtures": {
     "espn:football:por.1:401885363": {
@@ -926,5 +935,5 @@
       ]
     }
   ],
-  "next_step": "Provjeriti evidenciju, banku i odobrenje neposredno prije predaje B."
+  "next_step": "Potvrditi javni prikaz i praćenje, zaključiti evidenciju."
 }
