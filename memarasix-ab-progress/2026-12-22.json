@@ -1,7 +1,7 @@
 {
   "date": "2026-12-22",
-  "updated_at_utc": "2026-12-22T12:00:51.473Z",
-  "phase": "github_published",
+  "updated_at_utc": "2026-12-22T12:02:08.364Z",
+  "phase": "completed",
   "inputs": {
     "offer_commit": "48d4361cfb2ff0c741a189d12dbadcdac49f30a1",
     "analysis_commit": "b34d9885f7f99ee815f88fcf1ee89e449e19ba96",
@@ -10,18 +10,14 @@
     "offer_checked_local": "12:04:19",
     "analysis_checked_local": "12:09:45"
   },
-  "lease": {
-    "id": "scheduled-20261222-1300-a2bfeff1",
-    "expires_at_utc": "2026-12-22T12:30:51.473Z"
-  },
   "publication": {
-    "status": "github_published",
+    "status": "public_verified",
     "A": {
       "status": "no_valid_combination",
       "reason": "Postoje samo dva potvrđena meča s analizama i oba su na prioritetnom tiketu B. Za tiket A nema drugih mečeva."
     },
     "B": {
-      "status": "github_published",
+      "status": "public_verified",
       "combined_odds": 2.3936,
       "stake": 6.17
     },
@@ -31,7 +27,16 @@
     "github_data_blob": "3ea675b2e3bcdafe1d58cb2104ec3b180b597bb6",
     "github_live_blob": "c9c59085ecfb44a6e399364f0c6ee12f7f97c924",
     "audit_blob": "8ab906e4fc8631f211ee92a0583ffdededb1b016",
-    "public_pages": "Prethodni prikaz potvrđen direktnim GET; ovim commitom zatraženo je osvježenje."
+    "public_pages": "Oba javna JSON fajla potvrđena i identična GitHub sadržaju.",
+    "verified_public_at_utc": "2026-12-22T12:01:55.016376+00:00",
+    "bank_after_stakes": 255.17,
+    "reserved_c": 3.93,
+    "pages_refresh_commit": "7a250da437374a519e7418f9b649844207397b15",
+    "fixtures": [
+      "espn:football:por.1:401885363",
+      "espn:football:por.1:401885358"
+    ],
+    "live_status": "Oba meča scheduled, ESPN identitet potvrđen."
   },
   "fixtures": {
     "espn:football:por.1:401885363": {
@@ -935,5 +940,5 @@
       ]
     }
   ],
-  "next_step": "Potvrditi javni prikaz i praćenje, zaključiti evidenciju."
+  "next_step": "Objava B potvrđena; A nema dva slobodna meča."
 }
