@@ -12,15 +12,21 @@ import json
 from datetime import datetime, timezone
 from decimal import Decimal, InvalidOperation, ROUND_HALF_UP
 from pathlib import Path
-from football_identity import identity
+from football_identity import football_fixture, identity
 from football_scores_livescore import SOURCE as LIVESCORE_SOURCE
 
 CENT = Decimal("0.01")
 def trusted_football_score(match, record):
     source = record.get("source")
+    provider, fixture_league, event_id = football_fixture(match)
+    if provider == "livescore" and (
+        source != LIVESCORE_SOURCE or record.get("league") != fixture_league
+        or str(record.get("event_id", "")) != event_id
+    ):
+        return False
     if source == "espn-public-unofficial":
         return True
-    league = match.get("league") or identity(match)[2]
+    league = match.get("league") or fixture_league
     return (source == LIVESCORE_SOURCE and match.get("sport") != "basketball"
             and bool(match.get("fixture_id"))
             and record.get("fixture_id") == match["fixture_id"]

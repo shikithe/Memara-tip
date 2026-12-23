@@ -380,8 +380,9 @@ async function checkEspnDirectly(){
  if(!currentData||document.hidden||!Array.isArray(currentData.tickets))return;
  const jobs=[], now=Date.now();
  for(const t of currentData.tickets)for(const [i,leg] of (t.matches||[]).entries()){
-  if(leg.sport==='basketball'||leg.final_score)continue;
-  const match=String(leg.fixture_id||'').match(/^espn:football:([a-z0-9.]+):(\d+)$/);
+  const fixtureId=String(leg.fixture_id||'');
+  if(leg.sport==='basketball'||leg.final_score||fixtureId.startsWith('livescore:football:'))continue;
+  const match=fixtureId.match(/^espn:football:([a-z0-9.]+):(\d+)$/);
   const rawLeague=match?.[1]||leg.league;
   const league=({'dfb-pokal':'ger.dfb_pokal','dfb pokal':'ger.dfb_pokal','german cup':'ger.dfb_pokal'})[String(rawLeague).toLowerCase()]||rawLeague;
   if(typeof league!=='string'||!/^[a-z0-9._]+$/.test(league))continue;

@@ -114,6 +114,66 @@ class FootballLiveScoreTests(unittest.TestCase):
                 self.assertEqual(settled, [])
                 self.assertFalse(unchanged["settled"])
 
+    def test_direct_livescore_tracking_and_settlement_for_five_top_divisions(self):
+        leagues = (
+            ("israel", "premier-league", None, "state-cup", "isr.1"),
+            ("egypt", "premier-league", "94", "2-division-a", "egy.1"),
+            ("tunisia", "ligue-i", None, "ligue-ii", "tun.1"),
+            ("saudi-arabia", "saudi-professional-league", "403", "super-cup", "ksa.1"),
+            ("iran", "persian-gulf-pro-league", None, "azadegan-league", "irn.1"),
+        )
+        now = datetime.now(timezone.utc).replace(microsecond=0)
+        for country, stage_slug, comp_id, excluded, league in leagues:
+            with self.subTest(league=league), tempfile.TemporaryDirectory() as tmp:
+                match = {"fixture_id": f"livescore:football:{league}:18123",
+                         "start_utc": now.isoformat(), "league": league,
+                         "home": "Alpha", "away": "Beta", "pick": "3+", "odd": 1.5}
+                data = {"date": now.date().isoformat(), "bank_before": 100,
+                        "bank_after_stakes": 95, "bank_after": 95, "tickets": [
+                            {"id": "B", "status": "objavljen", "stake": 5,
+                             "odds": 1.5, "matches": [match]}]}
+                event = {"Eid": "18123", "Esd": int(now.strftime("%Y%m%d%H%M%S")),
+                         "T1": [{"Nm": "Alpha FC"}], "T2": [{"Nm": "Beta"}], "Eps": "NS"}
+                stage = {"Ccd": country, "Scd": stage_slug,
+                         "Events": [event, {**event, "Eid": "18124"}]}
+                if comp_id:
+                    stage["CompId"] = comp_id
+                excluded_stage = {"Ccd": country, "Scd": excluded, "Events": [event]}
+                self.assertEqual(extract_livescore([excluded_stage]), [])
+
+                published, output = Path(tmp)/"data.json", Path(tmp)/"live.json"
+                published.write_text(json.dumps(data), encoding="utf-8")
+                with patch("sync_live_scores.fetch") as espn, \
+                        patch("sync_live_scores.fetch_livescore", side_effect=lambda _: extract_livescore([stage])) as feed:
+                    run(published, output)
+                    row, = json.loads(output.read_text())["matches"]
+                    self.assertEqual((row["state"], row["event_id"]), ("scheduled", "18123"))
+                    feed.assert_called_once_with(now.strftime("%Y%m%d"))
+                    event["Eid"] = "18125"
+                    run(published, output)
+                    row, = json.loads(output.read_text())["matches"]
+                    self.assertEqual(row["state"], "unverified")
+                    event.update(Eid="18123", Eps="67'", Tr1="1", Tr2="1")
+                    run(published, output)
+                    row, = json.loads(output.read_text())["matches"]
+                    self.assertEqual((row["source"], row["score"], row["minute"]),
+                                     ("livescore-public", "1:1", "67"))
+                    event.update(Eps="FT", Tr1="3")
+                    run(published, output)
+                    espn.assert_not_called()
+
+                final = json.loads(output.read_text())
+                booked, settled = settle(data, final)
+                self.assertEqual(settled, ["B"])
+                self.assertEqual(booked["bank_after"], 102.5)
+                self.assertTrue(booked["settled"])
+                self.assertEqual(settle(booked, final), (booked, []))
+                for wrong in ({"event_id": "18124"}, {"source": "espn-public-unofficial"}):
+                    invalid = {**final, "matches": [{**final["matches"][0], **wrong}]}
+                    unchanged, settled = settle(data, invalid)
+                    self.assertEqual(settled, [])
+                    self.assertFalse(unchanged["settled"])
+
     def test_scheduled_match_without_scores_is_identified_without_a_result(self):
         event = {
             "id": "1", "date": "2026-12-02T19:30:00Z",

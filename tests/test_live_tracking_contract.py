@@ -104,6 +104,17 @@ const fetch = async url => {
   leg.fixture_id = 'espn:football:ned.1:401875535';
   await checkEspnDirectly();
   assert.equal(scoreFor(ticket,leg,0,currentData).score,'1:2');
+
+  leg.fixture_id = 'livescore:football:egy.1:1857579';
+  leg.league = 'egy.1';
+  placeholder.fixture_id = leg.fixture_id;
+  Object.assign(placeholder,{event_id:'1857579',league:'egy.1',source:'livescore-public',
+    minute:'67',score:'2:1',state:'live'});
+  snapshotMinute = new Date(now).toISOString();
+  liveScores = null;
+  await loadScores();
+  await checkEspnDirectly();
+  assert.match(scoreLine(leg,scoreFor(ticket,leg,0,currentData)),/67′.*2:1/);
 })().catch(error=>{console.error(error);process.exitCode=1});
 """
         result = subprocess.run(["node"], input=tracking + scenario, text=True, capture_output=True)

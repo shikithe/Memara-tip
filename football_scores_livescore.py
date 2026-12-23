@@ -21,14 +21,27 @@ COMPETITIONS = {
     ("slovakia", "772"): "svk.1",
     ("serbia", "320"): "srb.1",
 }
-LEAGUES = frozenset(COMPETITIONS.values())
+# These competitions use an explicit LiveScore event ID in every approval.
+# Ccd and Scd are available even on first divisions with no provider CompId.
+DIRECT_COMPETITIONS = {
+    ("israel", "premier-league"): "isr.1",
+    ("egypt", "premier-league"): "egy.1",
+    ("tunisia", "ligue-i"): "tun.1",
+    ("saudi-arabia", "saudi-professional-league"): "ksa.1",
+    ("iran", "persian-gulf-pro-league"): "irn.1",
+}
+DIRECT_LEAGUES = frozenset(DIRECT_COMPETITIONS.values())
+LEAGUES = frozenset(COMPETITIONS.values()) | DIRECT_LEAGUES
 MINUTE = re.compile(r"(\d{1,3})(?:['′’]?\s*\+\s*(\d{1,2}))?['′’]")
 
 
 def extract(stages):
     rows = []
     for stage in stages:
-        league = COMPETITIONS.get((stage.get("Ccd"), str(stage.get("CompId"))))
+        country = stage.get("Ccd")
+        league = DIRECT_COMPETITIONS.get((country, stage.get("Scd"))) or COMPETITIONS.get(
+            (country, str(stage.get("CompId")))
+        )
         if not league:
             continue
         for event in stage.get("Events", []):

@@ -44,6 +44,34 @@ CURRENT = {"date":"2026-11-20","settled":True,"bank_after":200.0,
            "tickets":[{"id":"C","stake":2.0,"status":"objavljen"}]}
 
 class ESPNABTests(unittest.TestCase):
+    def test_five_top_divisions_accept_verified_livescore_identities(self):
+        for league, event_id in (("isr.1", "1800696"), ("egy.1", "1857579"),
+                                 ("tun.1", "1873748"), ("ksa.1", "1845663"),
+                                 ("irn.1", "1918637")):
+            for pick in ("1", "X", "2", "3+", "GG"):
+                with self.subTest(league=league, pick=pick):
+                    approval = copy.deepcopy(APPROVAL)
+                    first = approval["tickets"][0]["matches"][0]
+                    second = approval["tickets"][1]["matches"][0]
+                    fixture_id = f"livescore:football:{league}:{event_id}"
+                    first.update(league=league, fixture_id=fixture_id, pick=pick)
+                    second.update(league=league, fixture_id=f"livescore:football:{league}:12345")
+                    tickets = verify(approval, None, CURRENT, NOW)
+                    self.assertEqual(tickets[0]["matches"][0]["fixture_id"], fixture_id)
+                    for invalid in (f"espn:football:{league}:{event_id}", "fairxg:example",
+                                    f"livescore:football:{league}:unknown"):
+                        first["fixture_id"] = invalid
+                        with self.assertRaisesRegex(ValueError, "requires a LiveScore football fixture ID"):
+                            verify(approval, None, CURRENT, NOW)
+                    first["fixture_id"] = fixture_id
+                    first["event_id"] = "9999"
+                    with self.assertRaisesRegex(ValueError, "does not match the LiveScore"):
+                        verify(approval, None, CURRENT, NOW)
+                    first.pop("event_id")
+                    first["fixture_id"] = f"livescore:football:srb.1:{event_id}"
+                    with self.assertRaisesRegex(ValueError, "unsupported league"):
+                        verify(approval, None, CURRENT, NOW)
+
     def test_new_competitions_and_conference_market_restrictions(self):
         for league in ("tur.1", "uefa.champions", "uefa.europa", "uefa.europa.conf"):
             for pick in ("1", "X", "2", "3+", "GG"):

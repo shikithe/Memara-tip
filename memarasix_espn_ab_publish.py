@@ -7,14 +7,16 @@ from pathlib import Path
 from urllib.parse import urlparse
 from zoneinfo import ZoneInfo
 
-from football_identity import identity, norm
+from football_identity import football_fixture, identity, norm
+from football_scores_livescore import DIRECT_LEAGUES
+from football_scores_livescore import LEAGUES as LIVESCORE_LEAGUES
 
 SAR = ZoneInfo("Europe/Sarajevo")
 APPROVAL = "memarasix-football-ai-approved.json"
 CENT = Decimal("0.01")
 LEAGUES = frozenset(("eng.1", "esp.1", "ger.1", "ita.1", "fra.1", "por.1",
                      "ned.1", "bel.1", "pol.1", "svk.1", "srb.1", "tur.1",
-                     "uefa.champions", "uefa.europa", "uefa.europa.conf"))
+                     "uefa.champions", "uefa.europa", "uefa.europa.conf")) | DIRECT_LEAGUES
 MARKETS = {"A": {"1", "X", "2", "3+", "GG"}, "B": {"3+"}}
 
 def utc(value):
@@ -63,6 +65,14 @@ def validate_leg(match, tid, now, approved_at, start, end):
             or match.get("league") not in LEAGUES
             or (provider_league and provider_league != match["league"])):
         raise ValueError("missing fixture identity or unsupported league")
+    provider, _, event_id = football_fixture(match)
+    if match["league"] in DIRECT_LEAGUES and provider != "livescore":
+        raise ValueError("this league requires a LiveScore football fixture ID")
+    if provider == "livescore":
+        if match["league"] not in LIVESCORE_LEAGUES:
+            raise ValueError("this league is not tracked by LiveScore")
+        if match.get("event_id") is not None and str(match["event_id"]) != event_id:
+            raise ValueError("event_id does not match the LiveScore fixture ID")
     if match.get("pick") not in MARKETS[tid]:
         raise ValueError(f"invalid market for ticket {tid}")
     if match["league"] == "uefa.europa.conf" and match.get("pick") not in {"3+", "GG"}:

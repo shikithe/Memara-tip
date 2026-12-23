@@ -12,7 +12,7 @@ from urllib.parse import urlencode
 from urllib.request import Request, urlopen
 from zoneinfo import ZoneInfo
 from nba_live_points import enrich as enrich_nba_points
-from football_identity import identity, norm
+from football_identity import football_fixture, identity, norm
 from football_scores_livescore import LEAGUES as LIVESCORE_LEAGUES
 from football_scores_livescore import SOURCE as LIVESCORE_SOURCE
 from football_scores_livescore import fetch as fetch_livescore
@@ -143,6 +143,8 @@ def run(source="data.json",output="live-scores.json"):
     leagues_by_day={}
     for _,_,m in matches:
         if m.get('sport')=='basketball':continue
+        if football_fixture(m)[0] == "livescore":
+            continue
         try:
             start=dt(m.get("start_sarajevo") or m.get("start_utc") or m["datetime"])
             if start <= now + timedelta(hours=36):
@@ -188,6 +190,7 @@ def run(source="data.json",output="live-scores.json"):
     results=[]
     for ticket,index,m in matches:
         home, away, derived_league, derived_event_id = identity(m)
+        uses_livescore = football_fixture(m)[0] == "livescore"
         record={"ticket":ticket,"index":index,"home":home,
                 "away":away,"state":"unverified"}
         if m.get("fixture_id"):
@@ -198,7 +201,7 @@ def run(source="data.json",output="live-scores.json"):
             is_fairxg=str(m.get("fixture_id") or "").startswith("fairxg:")
             tolerance=900 if is_fairxg else 5400
             candidates=[e for e in all_events
-                        if abs((e["start"]-kickoff).total_seconds())<=tolerance
+                        if not uses_livescore and abs((e["start"]-kickoff).total_seconds())<=tolerance
                         and (e["league"]==league or (not league and not is_fairxg))]
             event_id=str(m.get("event_id") or derived_event_id or "")
             if event_id.isdigit():
@@ -210,7 +213,7 @@ def run(source="data.json",output="live-scores.json"):
             source_name = ESPN_SOURCE
             espn_day = kickoff.astimezone(SAR).strftime("%Y%m%d")
             espn_failed = f"{league}:{espn_day}" in errors
-            if not unique and (not event_id or espn_failed) and league in LIVESCORE_LEAGUES:
+            if league in LIVESCORE_LEAGUES and (uses_livescore or (not unique and (not event_id or espn_failed))):
                 day = kickoff.strftime("%Y%m%d")
                 if day not in livescore_days:
                     try:
@@ -221,6 +224,9 @@ def run(source="data.json",output="live-scores.json"):
                 unique = {
                     e["event_id"]: e for e in livescore_days[day]
                     if e["league"] == league
+                    and (not uses_livescore or (
+                        e["league"] == derived_league and e["event_id"] == derived_event_id
+                    ))
                     and abs(e["start"] - kickoff) <= timedelta(minutes=15)
                     and norm(home) in e["home_names"] and norm(away) in e["away_names"]
                 }

@@ -26,12 +26,15 @@ def norm(value):
     name = " ".join(re.findall(r"[a-z0-9]+", text))
     return ALIASES.get(name, name)
 
+def football_fixture(match):
+    fixture = str(match.get("fixture_id") or "")
+    parsed = re.fullmatch(r"(espn|livescore):football:([a-z0-9.]+):([0-9]+)", fixture)
+    return parsed.groups() if parsed else (None, None, None)
+
 def identity(match):
     if match.get("sport") == "basketball":
         return match.get("home"), match.get("away"), None, None
-    fixture = str(match.get("fixture_id") or "")
-    parsed = re.fullmatch(r"espn:football:([a-z0-9.]+):(\d+)", fixture)
-    league, event_id = (parsed.group(1), parsed.group(2)) if parsed else (None, None)
+    _, league, event_id = football_fixture(match)
     home, away = match.get("home"), match.get("away")
     if not home or not away:
         name = match.get("match")
