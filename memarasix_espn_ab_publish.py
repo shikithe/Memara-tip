@@ -132,7 +132,7 @@ def verify(approval, feed, current, now):
         publication_start = deadline
         deadline = publication_start + timedelta(minutes=15)
         end = datetime.combine(local_date + timedelta(days=1), time.min, SAR)
-    elif today in {"2026-12-02", "2026-12-04", "2026-12-08", "2026-12-09", "2026-12-10", "2026-12-11", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-17"} and approval.get("publication_override") == f"user_requested_{today}":
+    elif today in {"2026-12-02", "2026-12-04", "2026-12-08", "2026-12-09", "2026-12-10", "2026-12-11", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-17", "2026-12-23"} and approval.get("publication_override") == f"user_requested_{today}":
         deadline = datetime.combine(local_date, time.max, SAR)
     if not start <= approved_at <= now or approved_at > deadline:
         raise ValueError("invalid approval timestamp")

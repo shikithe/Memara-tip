@@ -1,667 +1,407 @@
 {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "approval_source": "chatgpt_ai_analyst",
   "publication_allowed": true,
-  "publication_mode": "scheduled_1300",
-  "approved_at_utc": "2026-12-22T12:00:00Z",
-  "source_fingerprint": "c2a2c49a0832388fff6a6d9a823ed38913b671036f8a5caea4b3e078c10bc406",
-  "model": "Nezavisni Poisson iz objavljenih analiza: 55% učinak po terenu, 30% ligaški xG/xGA, 15% posljednjih pet rezultata s kapom od četiri gola po timu. FairXG i normalizovane tržišne vjerovatnoće prikazane su odvojeno. Zajednička procjena je proizvod nezavisnih procjena.",
+  "publication_mode": "manual",
+  "publication_override": "user_requested_2026-12-23",
+  "approved_at_utc": "2026-12-23T13:24:59.998656+00:00",
+  "model": "Nezavisni Poisson iz prvih objavljenih analiza (teren 55%, sezonski xG/xGA 30%, posljednjih pet mečeva 15%). Izostanci su kvalitativni scenariji. Zajednička procjena je proizvod pojedinačnih procjena uz pretpostavku nezavisnosti.",
   "tickets": [
     {
-      "id": "B",
-      "label": "GOLOVI 3+",
-      "combined_odds": 2.3936,
-      "joint_probability_pct_if_independent": 32.292,
-      "analysis": "Jedini valjani par dva različita meča na tržištu 3+. U obje analize tržište i FairXG služe kao odvojena provjera nezavisne procjene.",
+      "id": "A",
+      "label": "FIXEVI",
+      "combined_odds": 2.5281,
+      "joint_probability_pct_if_independent": 28.55,
+      "analysis": "Najviša nezavisna procjena među tri kombinacije koje ispunjavaju kvotu 2,00–3,00. Oba meča su iz egipatske prve lige. Procjena od 28,55% je ispod praga pokrića kombinovane kvote od oko 39,6%.",
       "matches": [
         {
-          "fixture_id": "espn:football:por.1:401885363",
-          "espn_event_id": "401885363",
-          "home": "SC Braga",
-          "away": "Académico de Viseu",
-          "league": "por.1",
-          "match": "SC Braga – Académico de Viseu",
+          "fixture_id": "livescore:football:egy.1:1857579",
+          "league": "egy.1",
+          "home": "Al Masry",
+          "away": "El Gounah",
+          "match": "Al Masry - El Gounah",
           "sport": "football",
-          "start_utc": "2026-12-22T18:45:00Z",
-          "pick": "3+",
-          "odd": 1.76,
+          "start_utc": "2026-12-23T15:00:00Z",
+          "pick": "1",
+          "odd": 1.59,
           "odds_type": "bookmaker",
-          "bookmaker": "1xBet",
-          "source": "https://verdict.football/predictions/portugal/liga-portugal/sc-braga-vs-academico-viseu-2026-12-22/",
-          "quote_checked_at_utc": "2026-12-22T11:56:24Z",
-          "quote_snapshot": "Ponovno učitano u 2026-12-22T11:56:24Z. Zadnja izmjena stranice: 2026-12-22T09:45:06+00:00. Vrijeme nastanka pojedinačne kvote nije prikazano.",
-          "fairxg_source": "https://fairxg.com/sport/football/match/sp-braga-vs-academico-viseu",
-          "fairxg_probability_pct": 51,
-          "independent_probability_pct": 54,
-          "final_probability_pct": 54,
-          "market_probability_pct": 55.1,
-          "analysis": "Braga je u prvenstvu kod kuće 4–0–2, a gosti su vani postigli 10 i primili 9 golova u sedam mečeva. Četiri od pet posljednjih međusobnih susreta imala su tri ili više golova, ali posljednji je bio 2015. i dvoboji nisu ulaz u model. Barišić i Lagerbielke su van kadra. FotMob očekuje Barciju i Arrey-Mbija, a Flashscore Barciju i Bajramija. Promjena može otvoriti prostor Andréu Clóvisu. Kod gosta su izvan kadra Gambor i suspendovani kapiten Luís Silva, za kojeg se očekuje André Ceitil. Ograničena rotacija olakšava Bragi ulaske između linija. Povratak Gabri Martíneza daje širinu. Académico je imao oko šest dana više odmora. Kompaktan blok može usporiti meč, a Windov izostanak smanjuje napadačku rotaciju Brage. Neizvjestan je drugi stoper Brage. Nezavisni Poisson 54.0%, FairXG gol-model 51.0%, tržište 1xBet bez marže 55.1%. Vjerovatnoća tiketa koristi nezavisne procjene. Potvrđene postave još nisu dostupne; FotMob prikazuje očekivane.",
+          "bookmaker": "Epicbet",
+          "source": "https://epicbet.com/en/sports/football/egypt/egypt-premier-league",
+          "quote_checked_at_utc": "2026-12-23T13:21:02.663Z",
+          "quote_snapshot": "Javni predmeč prikaz Epicbeta. Nije vidljiv trenutak posljednje izmjene cijene.",
+          "fairxg_probability_pct": null,
+          "independent_probability_pct": 50,
+          "final_probability_pct": 50,
+          "market_probability_pct": 58.7,
+          "analysis": "Al Masry je bez poraza u posljednjih pet nastupa. El Gounah u pet ligaških gostovanja nema pobjedu i postigao je tri gola. Al Masry je kod kuće ostvario dvije pobjede u šest ligaških mečeva. Povrede Hassana Alija i Salaha Mohsena sužavaju opcije u stvaranju i završavanju napada. Nezavisni model 50% i normalizovano tržište 58.7%.",
           "research": {
-            "summary": "Braga je u prvenstvu kod kuće 4–0–2, a gosti su vani postigli 10 i primili 9 golova u sedam mečeva. Četiri od pet posljednjih međusobnih susreta imala su tri ili više golova, ali posljednji je bio 2015. i dvoboji nisu ulaz u model.",
+            "summary": "Al Masry je bez poraza u posljednjih pet nastupa. El Gounah u pet ligaških gostovanja nema pobjedu i postigao je tri gola.",
             "pros": [
-              "Barišić i Lagerbielke su van kadra. FotMob očekuje Barciju i Arrey-Mbija, a Flashscore Barciju i Bajramija. Promjena može otvoriti prostor Andréu Clóvisu. Kod gosta su izvan kadra Gambor i suspendovani kapiten Luís Silva, za kojeg se očekuje André Ceitil. Ograničena rotacija olakšava Bragi ulaske između linija. Povratak Gabri Martíneza daje širinu."
+              "Al Masry je bez poraza u posljednjih pet nastupa. El Gounah u pet ligaških gostovanja nema pobjedu i postigao je tri gola."
             ],
             "risks": [
-              "Académico je imao oko šest dana više odmora. Kompaktan blok može usporiti meč, a Windov izostanak smanjuje napadačku rotaciju Brage. Neizvjestan je drugi stoper Brage."
+              "Al Masry je kod kuće ostvario dvije pobjede u šest ligaških mečeva. Povrede Hassana Alija i Salaha Mohsena sužavaju opcije u stvaranju i završavanju napada."
             ],
-            "conclusion": "Nezavisni Poisson 54.0%, FairXG gol-model 51.0%, tržište 1xBet bez marže 55.1%. Vjerovatnoća tiketa koristi nezavisne procjene. Potvrđene postave još nisu dostupne; FotMob prikazuje očekivane.",
-            "injuries": "Barišić i Lagerbielke su van kadra. FotMob očekuje Barciju i Arrey-Mbija, a Flashscore Barciju i Bajramija. Promjena može otvoriti prostor Andréu Clóvisu. Kod gosta su izvan kadra Gambor i suspendovani kapiten Luís Silva, za kojeg se očekuje André Ceitil. Ograničena rotacija olakšava Bragi ulaske između linija. Povratak Gabri Martíneza daje širinu.",
-            "form": {
-              "home": [
-                {
-                  "date": "2026-12-17",
-                  "opponent": "Egnatia",
-                  "competition": "UEFA Konferencijska liga",
-                  "venue": "home",
-                  "gf": 4,
-                  "ga": 2
-                },
-                {
-                  "date": "2026-12-14",
-                  "opponent": "Benfica",
-                  "competition": "Liga Portugal",
-                  "venue": "away",
-                  "gf": 2,
-                  "ga": 3
-                },
-                {
-                  "date": "2026-12-10",
-                  "opponent": "Brann",
-                  "competition": "UEFA Konferencijska liga",
-                  "venue": "away",
-                  "gf": 0,
-                  "ga": 1
-                },
-                {
-                  "date": "2026-12-05",
-                  "opponent": "Arouca",
-                  "competition": "Liga Portugal",
-                  "venue": "home",
-                  "gf": 3,
-                  "ga": 2
-                },
-                {
-                  "date": "2026-11-30",
-                  "opponent": "Casa Pia AC",
-                  "competition": "Liga Portugal",
-                  "venue": "away",
-                  "gf": 1,
-                  "ga": 1
-                }
-              ],
-              "away": [
-                {
-                  "date": "2026-12-11",
-                  "opponent": "Arouca",
-                  "competition": "Liga Portugal",
-                  "venue": "home",
-                  "gf": 1,
-                  "ga": 1
-                },
-                {
-                  "date": "2026-12-06",
-                  "opponent": "Famalicão",
-                  "competition": "Liga Portugal",
-                  "venue": "away",
-                  "gf": 1,
-                  "ga": 3
-                },
-                {
-                  "date": "2026-11-28",
-                  "opponent": "Alverca",
-                  "competition": "Liga Portugal",
-                  "venue": "home",
-                  "gf": 1,
-                  "ga": 2
-                },
-                {
-                  "date": "2026-11-08",
-                  "opponent": "Nacional",
-                  "competition": "Liga Portugal",
-                  "venue": "away",
-                  "gf": 0,
-                  "ga": 1
-                },
-                {
-                  "date": "2026-11-01",
-                  "opponent": "Rio Ave",
-                  "competition": "Liga Portugal",
-                  "venue": "home",
-                  "gf": 2,
-                  "ga": 1
-                }
-              ]
-            },
-            "absences": {
-              "home": [
-                {
-                  "player": "Adrian Barišić",
-                  "status": "povreda"
-                },
-                {
-                  "player": "Gustaf Lagerbielke",
-                  "status": "povreda"
-                },
-                {
-                  "player": "Sikou Niakaté",
-                  "status": "povreda tetive"
-                },
-                {
-                  "player": "Tommy Marqués",
-                  "status": "povreda"
-                },
-                {
-                  "player": "Jonas Wind",
-                  "status": "povreda"
-                }
-              ],
-              "away": [
-                {
-                  "player": "Luís Silva",
-                  "status": "suspenzija zbog kartona"
-                },
-                {
-                  "player": "Hugo Gambor",
-                  "status": "teška povreda koljena, potrebna operacija"
-                },
-                {
-                  "player": "Miguel Ángel Brau",
-                  "status": "povreda, oporavak"
-                },
-                {
-                  "player": "Bouldini",
-                  "status": "oporavak, van kadra prema treneru"
-                },
-                {
-                  "player": "Rúben Pereira",
-                  "status": "oporavak, još nedostupan prema predmeč izvještaju"
-                }
-              ]
-            },
-            "sources": [
-              [
-                "ESPN, termin i identitet",
-                "https://www.espn.com/soccer/match/_/gameId/401885363"
-              ],
-              [
-                "Verdict Football, javno prikazana cijena 1xBet",
-                "https://verdict.football/predictions/portugal/liga-portugal/sc-braga-vs-academico-viseu-2026-12-22/"
-              ],
-              [
-                "www.livescore.mobi",
-                "https://www.livescore.mobi/football/portugal/primeira-liga/sc-braga-vs-academico-viseu/1816486/?tz=1"
-              ],
-              [
-                "tipsterarea.com",
-                "https://tipsterarea.com/match/sc-braga-academico-de-viseu-primeira-liga-portugal-960904"
-              ],
-              [
-                "verdict.football",
-                "https://verdict.football/predictions/portugal/liga-portugal/sc-braga-vs-academico-viseu-2026-12-22/"
-              ],
-              [
-                "www.fotmob.com",
-                "https://www.fotmob.com/matches/academico-viseu-vs-braga/1789id"
-              ],
-              [
-                "fairxg.com",
-                "https://fairxg.com/sport/football/match/sp-braga-vs-academico-viseu"
-              ],
-              [
-                "site.api.espn.com",
-                "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/scoreboard?dates=20261222"
-              ],
-              [
-                "www.ligaportugal.pt",
-                "https://www.ligaportugal.pt/competicao/911/liga-portugal-betclic/20262027/nomeacoes"
-              ],
-              [
-                "www.ligaportugal.pt",
-                "https://www.ligaportugal.pt/backoffice/assets/SC_Braga_Academico_Jornada_15_48b99efbb2.pdf"
-              ],
-              [
-                "scbraga.pt",
-                "https://scbraga.pt/pt/news/franclim-carvalho%3A-%22adversario-dificil-mas-totalmente-focados-em-vencer%22"
-              ],
-              [
-                "www.flashscore.pt",
-                "https://www.flashscore.pt/noticias/futebol-liga-portugal-betclic-sc-braga-academico-de-viseu-onde-ver-antevisao-onzes-provaveis-e-odds/pOfQtZOH/"
-              ],
-              [
-                "diadejogo.pt",
-                "https://diadejogo.pt/noticias/bruno-pinheiro-sc-braga-e-um-dos-grandes-2026-12-21"
-              ],
-              [
-                "academicodeviseu.pt",
-                "https://academicodeviseu.pt/noticias.php"
-              ],
-              [
-                "www.fotmob.com",
-                "https://www.fotmob.com/leagues/61/stats/liga-portugal"
-              ],
-              [
-                "www.fotmob.com",
-                "https://www.fotmob.com/teams/10264/fixtures"
-              ],
-              [
-                "www.fotmob.com",
-                "https://www.fotmob.com/teams/10264/table"
-              ],
-              [
-                "www.fotmob.com",
-                "https://www.fotmob.com/teams/1786/fixtures"
-              ],
-              [
-                "www.fotmob.com",
-                "https://www.fotmob.com/teams/1786/table"
-              ],
-              [
-                "www.bdfutbol.com",
-                "https://www.bdfutbol.com/en/r/r611928.html"
-              ]
-            ]
-          },
-          "research_sources": [
-            "https://www.espn.com/soccer/match/_/gameId/401885363",
-            "https://verdict.football/predictions/portugal/liga-portugal/sc-braga-vs-academico-viseu-2026-12-22/",
-            "https://www.livescore.mobi/football/portugal/primeira-liga/sc-braga-vs-academico-viseu/1816486/?tz=1",
-            "https://tipsterarea.com/match/sc-braga-academico-de-viseu-primeira-liga-portugal-960904",
-            "https://www.fotmob.com/matches/academico-viseu-vs-braga/1789id",
-            "https://fairxg.com/sport/football/match/sp-braga-vs-academico-viseu",
-            "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/scoreboard?dates=20261222",
-            "https://www.ligaportugal.pt/competicao/911/liga-portugal-betclic/20262027/nomeacoes",
-            "https://www.ligaportugal.pt/backoffice/assets/SC_Braga_Academico_Jornada_15_48b99efbb2.pdf",
-            "https://scbraga.pt/pt/news/franclim-carvalho%3A-%22adversario-dificil-mas-totalmente-focados-em-vencer%22",
-            "https://www.flashscore.pt/noticias/futebol-liga-portugal-betclic-sc-braga-academico-de-viseu-onde-ver-antevisao-onzes-provaveis-e-odds/pOfQtZOH/",
-            "https://diadejogo.pt/noticias/bruno-pinheiro-sc-braga-e-um-dos-grandes-2026-12-21",
-            "https://academicodeviseu.pt/noticias.php",
-            "https://www.fotmob.com/leagues/61/stats/liga-portugal",
-            "https://www.fotmob.com/teams/10264/fixtures",
-            "https://www.fotmob.com/teams/10264/table",
-            "https://www.fotmob.com/teams/1786/fixtures",
-            "https://www.fotmob.com/teams/1786/table",
-            "https://www.bdfutbol.com/en/r/r611928.html"
-          ]
-        },
-        {
-          "fixture_id": "espn:football:por.1:401885358",
-          "espn_event_id": "401885358",
-          "home": "Sporting CP",
-          "away": "Estoril Praia",
-          "league": "por.1",
-          "match": "Sporting CP – Estoril Praia",
-          "sport": "football",
-          "start_utc": "2026-12-22T20:45:00Z",
-          "pick": "3+",
-          "odd": 1.36,
-          "odds_type": "bookmaker",
-          "bookmaker": "1xBet",
-          "source": "https://verdict.football/predictions/portugal/liga-portugal/sporting-cp-vs-estoril-2026-12-22/",
-          "quote_checked_at_utc": "2026-12-22T11:56:25Z",
-          "quote_snapshot": "Ponovno učitano u 2026-12-22T11:56:25Z. Zadnja izmjena stranice: 2026-12-22T11:50:07+00:00. Vrijeme nastanka pojedinačne kvote nije prikazano.",
-          "fairxg_source": "https://fairxg.com/sport/football/match/sp-lisbon-vs-estoril",
-          "fairxg_probability_pct": 65,
-          "independent_probability_pct": 59.8,
-          "final_probability_pct": 59.8,
-          "market_probability_pct": 69.09,
-          "analysis": "Sporting je na Alvaladeu u prvenstvu 5–1–1 uz 15:9. Estoril je izgubio svih šest gostovanja, uz 3:15. Sporting ima 6,1 šut u okvir po ligaškom meču. Maxi Araújo je suspendovan, a Nuno Santos van kadra. Vagiannidis je predviđen na toj strani, što može usmjeriti napad preko Zalazara i desnog boka. Luis Suárez je dostupan prema FairXG. Estoril bez Garcije i Salazara ima manje opcija u napadu, dok se stoper Antef Tsoungui vraća poslije suspenzije. Tri gola ovdje mogu zavisiti uglavnom od Sportinga. Dublji blok uz Tsounguija i manje prirodne širine domaćina ostavljaju rizik 2:0. Sportingovih 7:1 u kupu ograničeno je na četiri domaća gola pri računanju komponente forme. Nezavisni Poisson 59.8%, FairXG gol-model 65.0%, tržište 1xBet bez marže 69.1%. Vjerovatnoća tiketa koristi nezavisne procjene. Potvrđene postave još nisu dostupne; FotMob prikazuje očekivane.",
-          "research": {
-            "summary": "Sporting je na Alvaladeu u prvenstvu 5–1–1 uz 15:9. Estoril je izgubio svih šest gostovanja, uz 3:15. Sporting ima 6,1 šut u okvir po ligaškom meču.",
-            "pros": [
-              "Maxi Araújo je suspendovan, a Nuno Santos van kadra. Vagiannidis je predviđen na toj strani, što može usmjeriti napad preko Zalazara i desnog boka. Luis Suárez je dostupan prema FairXG. Estoril bez Garcije i Salazara ima manje opcija u napadu, dok se stoper Antef Tsoungui vraća poslije suspenzije."
-            ],
-            "risks": [
-              "Tri gola ovdje mogu zavisiti uglavnom od Sportinga. Dublji blok uz Tsounguija i manje prirodne širine domaćina ostavljaju rizik 2:0. Sportingovih 7:1 u kupu ograničeno je na četiri domaća gola pri računanju komponente forme."
-            ],
-            "conclusion": "Nezavisni Poisson 59.8%, FairXG gol-model 65.0%, tržište 1xBet bez marže 69.1%. Vjerovatnoća tiketa koristi nezavisne procjene. Potvrđene postave još nisu dostupne; FotMob prikazuje očekivane.",
-            "injuries": "Maxi Araújo je suspendovan, a Nuno Santos van kadra. Vagiannidis je predviđen na toj strani, što može usmjeriti napad preko Zalazara i desnog boka. Luis Suárez je dostupan prema FairXG. Estoril bez Garcije i Salazara ima manje opcija u napadu, dok se stoper Antef Tsoungui vraća poslije suspenzije.",
+            "conclusion": "Izabran u kombinaciji A s najvišom procjenom prolaznosti među današnjim valjanim parovima. FairXG projekcija nije pronađena.",
+            "injuries": "FotMob vodi Alija i Mohsena kao povrijeđene. Gosti su bez suspendovanog Metawee i povrijeđenog Zakija, što im smanjuje izbor u oba smjera. Sastavi se još čekaju.",
             "form": {
               "home": [
                 {
                   "date": "2026-12-16",
-                  "opponent": "Atlético",
-                  "competition": "Taça de Portugal",
+                  "opponent": "Ghazl Al Mahalla",
+                  "competition": "Premier League",
                   "venue": "home",
-                  "gf": 7,
+                  "gf": 2,
+                  "ga": 2
+                },
+                {
+                  "date": "2026-12-09",
+                  "opponent": "Zamalek SC",
+                  "competition": "Premier League",
+                  "venue": "away",
+                  "gf": 1,
                   "ga": 1
                 },
                 {
-                  "date": "2026-12-12",
-                  "opponent": "Gil Vicente",
-                  "competition": "Liga Portugal",
-                  "venue": "away",
-                  "gf": 4,
+                  "date": "2026-11-24",
+                  "opponent": "Asyut Petroleum",
+                  "competition": "Premier League",
+                  "venue": "home",
+                  "gf": 2,
                   "ga": 0
                 },
                 {
-                  "date": "2026-12-08",
-                  "opponent": "Roma",
-                  "competition": "UEFA Liga šampiona",
-                  "venue": "away",
-                  "gf": 0,
-                  "ga": 0
-                },
-                {
-                  "date": "2026-12-04",
-                  "opponent": "Marítimo",
-                  "competition": "Liga Portugal",
+                  "date": "2026-11-19",
+                  "opponent": "Asyut Petroleum",
+                  "competition": "Cup",
                   "venue": "home",
                   "gf": 3,
-                  "ga": 2
+                  "ga": 0
                 },
                 {
-                  "date": "2026-11-29",
-                  "opponent": "FC Porto",
-                  "competition": "Liga Portugal",
-                  "venue": "away",
-                  "gf": 0,
-                  "ga": 2
+                  "date": "2026-11-07",
+                  "opponent": "Misr Lel Makkasa SC",
+                  "competition": "Cup",
+                  "venue": "home",
+                  "gf": 2,
+                  "ga": 1
                 }
               ],
               "away": [
                 {
-                  "date": "2026-12-12",
-                  "opponent": "Santa Clara",
-                  "competition": "Liga Portugal",
+                  "date": "2026-12-15",
+                  "opponent": "Abo Qir Semad",
+                  "competition": "Premier League",
                   "venue": "home",
-                  "gf": 2,
-                  "ga": 0
-                },
-                {
-                  "date": "2026-12-06",
-                  "opponent": "Vitória de Guimarães",
-                  "competition": "Liga Portugal",
-                  "venue": "home",
-                  "gf": 0,
-                  "ga": 0
-                },
-                {
-                  "date": "2026-11-29",
-                  "opponent": "Gil Vicente",
-                  "competition": "Liga Portugal",
-                  "venue": "away",
                   "gf": 1,
-                  "ga": 4
+                  "ga": 1
                 },
                 {
-                  "date": "2026-11-21",
-                  "opponent": "Felgueiras 1932",
-                  "competition": "Taça de Portugal",
-                  "venue": "home",
-                  "gf": 2,
+                  "date": "2026-12-08",
+                  "opponent": "National Bank",
+                  "competition": "Premier League",
+                  "venue": "away",
+                  "gf": 0,
                   "ga": 3
                 },
                 {
-                  "date": "2026-10-31",
-                  "opponent": "FC Porto",
-                  "competition": "Liga Portugal",
-                  "venue": "away",
+                  "date": "2026-12-02",
+                  "opponent": "Al Sharkeyah-ENPPI",
+                  "competition": "League Cup Grp. C",
+                  "venue": "home",
                   "gf": 0,
-                  "ga": 4
+                  "ga": 2
+                },
+                {
+                  "date": "2026-11-23",
+                  "opponent": "Zamalek SC",
+                  "competition": "Premier League",
+                  "venue": "home",
+                  "gf": 1,
+                  "ga": 2
+                },
+                {
+                  "date": "2026-11-18",
+                  "opponent": "Al Ittihad Alexandria",
+                  "competition": "Cup",
+                  "venue": "home",
+                  "gf": 0,
+                  "ga": 1,
+                  "note": "Rezultat uključuje produžetke."
                 }
               ]
             },
             "absences": {
               "home": [
                 {
-                  "player": "Maximiliano Araújo",
-                  "status": "suspenzija zbog petog žutog kartona"
+                  "player": "Hassan Ali",
+                  "status": "povreda"
                 },
                 {
-                  "player": "Nuno Santos",
-                  "status": "van kadra, objavljen završetak igračke karijere"
+                  "player": "Salah Mohsen",
+                  "status": "povreda"
                 }
               ],
               "away": [
                 {
-                  "player": "Fabrício Garcia",
-                  "status": "povreda, FotMob i FairXG"
+                  "player": "Mostafa Metawea",
+                  "status": "suspenzija"
                 },
                 {
-                  "player": "Isra Salazar",
-                  "status": "povreda, FotMob i FairXG"
+                  "player": "Ahmed Zaki",
+                  "status": "povreda"
                 }
               ]
             },
             "sources": [
               [
-                "ESPN, termin i identitet",
-                "https://www.espn.com/soccer/match/_/gameId/401885358"
+                "LiveScore",
+                "https://www.livescore.mobi/football/egypt/premier-league/al-masry-vs-el-gounah/1857579/?tz=1"
               ],
               [
-                "Verdict Football, javno prikazana cijena 1xBet",
-                "https://verdict.football/predictions/portugal/liga-portugal/sporting-cp-vs-estoril-2026-12-22/"
+                "FotMob",
+                "https://www.fotmob.com/matches/al-masry-sc-vs-el-gouna-fc/i0fuwzx"
               ],
               [
-                "www.livescore.mobi",
-                "https://www.livescore.mobi/football/portugal/primeira-liga/sporting-cp-vs-estoril/1816497/?tz=1"
+                "Epicbet",
+                "https://epicbet.com/en/sports/football/egypt/egypt-premier-league"
               ],
               [
-                "tipsterarea.com",
-                "https://tipsterarea.com/match/sporting-cp-estoril-praia-primeira-liga-portugal-960905"
-              ],
-              [
-                "verdict.football",
-                "https://verdict.football/predictions/portugal/liga-portugal/sporting-cp-vs-estoril-2026-12-22/"
-              ],
-              [
-                "www.fotmob.com",
-                "https://www.fotmob.com/matches/estoril-vs-sporting-cp/2kbscf"
-              ],
-              [
-                "fairxg.com",
-                "https://fairxg.com/sport/football/match/sp-lisbon-vs-estoril"
-              ],
-              [
-                "site.api.espn.com",
-                "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/scoreboard?dates=20261222"
-              ],
-              [
-                "www.ligaportugal.pt",
-                "https://www.ligaportugal.pt/competicao/911/liga-portugal-betclic/20262027/nomeacoes"
-              ],
-              [
-                "www.ligaportugal.pt",
-                "https://www.ligaportugal.pt/backoffice/assets/Sporting_CP_Estoril_Praia_Jornada_15_29325b6dd9.pdf"
-              ],
-              [
-                "www.flashscore.pt",
-                "https://www.flashscore.pt/noticias/sporting-prepara-estoril-com-uma-baixa-e-uma-ausencia/l41Jdk1B/"
-              ],
-              [
-                "estorilpraia.pt",
-                "https://estorilpraia.pt/blog/joao-giao-estamos-mais-confiantes-e-mais-preparados"
-              ],
-              [
-                "www.fotmob.com",
-                "https://www.fotmob.com/leagues/61/stats/liga-portugal"
-              ],
-              [
-                "www.fotmob.com",
-                "https://www.fotmob.com/teams/9768/fixtures"
-              ],
-              [
-                "www.fotmob.com",
-                "https://www.fotmob.com/teams/9768/table"
-              ],
-              [
-                "www.fotmob.com",
-                "https://www.fotmob.com/teams/7842/fixtures"
-              ],
-              [
-                "www.fotmob.com",
-                "https://www.fotmob.com/teams/7842/table"
-              ],
-              [
-                "www.abola.pt",
-                "https://www.abola.pt/noticias/sem-perder-tempo-nuno-santos-segue-ruben-amorim-e-ja-prepara-o-futuro-como-treinador-2026122113245982960"
-              ],
-              [
-                "www.livescore.mobi",
-                "https://www.livescore.mobi/football/2026-12-22/?tz=1"
-              ],
-              [
-                "tipsterarea.com",
-                "https://tipsterarea.com/matches/date-22-12-2026"
-              ],
-              [
-                "www.uefa.com",
-                "https://www.uefa.com/match-calendar/"
+                "Dnevna analiza",
+                "https://raw.githubusercontent.com/shikithe/Memara-tip/2619921bd2eb32099024a42cc57f846a0f11901a/analiza-utakmica.txt"
               ]
             ]
           },
           "research_sources": [
-            "https://www.espn.com/soccer/match/_/gameId/401885358",
-            "https://verdict.football/predictions/portugal/liga-portugal/sporting-cp-vs-estoril-2026-12-22/",
-            "https://www.livescore.mobi/football/portugal/primeira-liga/sporting-cp-vs-estoril/1816497/?tz=1",
-            "https://tipsterarea.com/match/sporting-cp-estoril-praia-primeira-liga-portugal-960905",
-            "https://www.fotmob.com/matches/estoril-vs-sporting-cp/2kbscf",
-            "https://fairxg.com/sport/football/match/sp-lisbon-vs-estoril",
-            "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/scoreboard?dates=20261222",
-            "https://www.ligaportugal.pt/competicao/911/liga-portugal-betclic/20262027/nomeacoes",
-            "https://www.ligaportugal.pt/backoffice/assets/Sporting_CP_Estoril_Praia_Jornada_15_29325b6dd9.pdf",
-            "https://www.flashscore.pt/noticias/sporting-prepara-estoril-com-uma-baixa-e-uma-ausencia/l41Jdk1B/",
-            "https://estorilpraia.pt/blog/joao-giao-estamos-mais-confiantes-e-mais-preparados",
-            "https://www.fotmob.com/leagues/61/stats/liga-portugal",
-            "https://www.fotmob.com/teams/9768/fixtures",
-            "https://www.fotmob.com/teams/9768/table",
-            "https://www.fotmob.com/teams/7842/fixtures",
-            "https://www.fotmob.com/teams/7842/table",
-            "https://www.abola.pt/noticias/sem-perder-tempo-nuno-santos-segue-ruben-amorim-e-ja-prepara-o-futuro-como-treinador-2026122113245982960",
-            "https://www.livescore.mobi/football/2026-12-22/?tz=1",
-            "https://tipsterarea.com/matches/date-22-12-2026",
-            "https://www.uefa.com/match-calendar/"
+            "https://www.livescore.mobi/football/egypt/premier-league/al-masry-vs-el-gounah/1857579/?tz=1",
+            "https://www.fotmob.com/matches/al-masry-sc-vs-el-gouna-fc/i0fuwzx",
+            "https://epicbet.com/en/sports/football/egypt/egypt-premier-league",
+            "https://raw.githubusercontent.com/shikithe/Memara-tip/2619921bd2eb32099024a42cc57f846a0f11901a/analiza-utakmica.txt"
+          ]
+        },
+        {
+          "fixture_id": "livescore:football:egy.1:1857578",
+          "league": "egy.1",
+          "home": "Smouha SC",
+          "away": "Pyramids FC",
+          "match": "Smouha SC - Pyramids FC",
+          "sport": "football",
+          "start_utc": "2026-12-23T18:00:00Z",
+          "pick": "2",
+          "odd": 1.59,
+          "odds_type": "bookmaker",
+          "bookmaker": "Epicbet",
+          "source": "https://epicbet.com/en/sports/football/egypt/egypt-premier-league",
+          "quote_checked_at_utc": "2026-12-23T13:21:02.663Z",
+          "quote_snapshot": "Javni predmeč prikaz Epicbeta. Nije vidljiv trenutak posljednje izmjene cijene.",
+          "fairxg_probability_pct": null,
+          "independent_probability_pct": 57.1,
+          "final_probability_pct": 57.1,
+          "market_probability_pct": 58.7,
+          "analysis": "Pyramids je dobio svih šest ligaških gostovanja uz golove 14:2. Smouha je u pet ligaških domaćih utakmica postigla tri gola. Suspenzije Mareija i Samyja te izostanak Galala slabe centralnu odbranu. Smouha može braniti duboko i otežati rani gostujući gol. Nezavisni model 57.1% i normalizovano tržište 58.7%.",
+          "research": {
+            "summary": "Pyramids je dobio svih šest ligaških gostovanja uz golove 14:2. Smouha je u pet ligaških domaćih utakmica postigla tri gola.",
+            "pros": [
+              "Pyramids je dobio svih šest ligaških gostovanja uz golove 14:2. Smouha je u pet ligaških domaćih utakmica postigla tri gola."
+            ],
+            "risks": [
+              "Suspenzije Mareija i Samyja te izostanak Galala slabe centralnu odbranu. Smouha može braniti duboko i otežati rani gostujući gol."
+            ],
+            "conclusion": "Izabran u kombinaciji A s najvišom procjenom prolaznosti među današnjim valjanim parovima. FairXG projekcija nije pronađena.",
+            "injuries": "Al-Ahram potvrđuje dva suspendovana stopera i probleme Lasheena, Fakhouryja, Galala i Hamdyja. Povratak Benboualija nudi opciju protiv dubokog bloka. Al-Ahram i FotMob se razlikuju oko Awada. Konačni sastavi se čekaju. Za Smouhu nema potvrđenog klupskog biltena.",
+            "form": {
+              "home": [
+                {
+                  "date": "2026-12-14",
+                  "opponent": "Zamalek SC",
+                  "competition": "Premier League",
+                  "venue": "home",
+                  "gf": 1,
+                  "ga": 0
+                },
+                {
+                  "date": "2026-12-10",
+                  "opponent": "Abo Qir Semad",
+                  "competition": "Premier League",
+                  "venue": "away",
+                  "gf": 0,
+                  "ga": 1
+                },
+                {
+                  "date": "2026-12-01",
+                  "opponent": "National Bank",
+                  "competition": "League Cup Grp. B",
+                  "venue": "away",
+                  "gf": 1,
+                  "ga": 1
+                },
+                {
+                  "date": "2026-11-24",
+                  "opponent": "National Bank",
+                  "competition": "Premier League",
+                  "venue": "home",
+                  "gf": 1,
+                  "ga": 1
+                },
+                {
+                  "date": "2026-11-19",
+                  "opponent": "ZED FC",
+                  "competition": "Cup",
+                  "venue": "away",
+                  "gf": 0,
+                  "ga": 1,
+                  "note": "Rezultat uključuje produžetke."
+                }
+              ],
+              "away": [
+                {
+                  "date": "2026-12-18",
+                  "opponent": "Al Hilal Omdurman",
+                  "competition": "CAF Champions League Grp. D",
+                  "venue": "home",
+                  "gf": 1,
+                  "ga": 1
+                },
+                {
+                  "date": "2026-12-14",
+                  "opponent": "National Bank",
+                  "competition": "Premier League",
+                  "venue": "home",
+                  "gf": 2,
+                  "ga": 0
+                },
+                {
+                  "date": "2026-12-10",
+                  "opponent": "Suez Petrojet",
+                  "competition": "Premier League",
+                  "venue": "away",
+                  "gf": 2,
+                  "ga": 0
+                },
+                {
+                  "date": "2026-12-06",
+                  "opponent": "Horoya AC",
+                  "competition": "CAF Champions League Grp. D",
+                  "venue": "away",
+                  "gf": 3,
+                  "ga": 0
+                },
+                {
+                  "date": "2026-12-01",
+                  "opponent": "Modern Sport FC",
+                  "competition": "League Cup Grp. B",
+                  "venue": "home",
+                  "gf": 4,
+                  "ga": 2
+                }
+              ]
+            },
+            "absences": {
+              "home": [],
+              "away": [
+                {
+                  "player": "Mahmoud Marei",
+                  "status": "suspenzija"
+                },
+                {
+                  "player": "Ahmed Samy",
+                  "status": "suspenzija"
+                },
+                {
+                  "player": "Mohanad Lasheen",
+                  "status": "povreda leđa"
+                },
+                {
+                  "player": "Odeh Fakhoury",
+                  "status": "povreda skočnog zgloba"
+                },
+                {
+                  "player": "Osama Galal",
+                  "status": "oporavak nakon loma noge"
+                },
+                {
+                  "player": "Mohamed Hamdy",
+                  "status": "oporavak nakon povrede koljena"
+                }
+              ]
+            },
+            "sources": [
+              [
+                "LiveScore",
+                "https://www.livescore.mobi/football/egypt/premier-league/smouha-sc-vs-pyramids-fc/1857578/?tz=1"
+              ],
+              [
+                "FotMob",
+                "https://www.fotmob.com/matches/smouha-sc-vs-pyramids-fc/3c3hxfd4"
+              ],
+              [
+                "Epicbet",
+                "https://epicbet.com/en/sports/football/egypt/egypt-premier-league"
+              ],
+              [
+                "Dnevna analiza",
+                "https://raw.githubusercontent.com/shikithe/Memara-tip/2619921bd2eb32099024a42cc57f846a0f11901a/analiza-utakmica.txt"
+              ],
+              [
+                "Al-Ahram",
+                "https://gate.ahram.org.eg/News/6037897.aspx"
+              ]
+            ]
+          },
+          "research_sources": [
+            "https://www.livescore.mobi/football/egypt/premier-league/smouha-sc-vs-pyramids-fc/1857578/?tz=1",
+            "https://www.fotmob.com/matches/smouha-sc-vs-pyramids-fc/3c3hxfd4",
+            "https://epicbet.com/en/sports/football/egypt/egypt-premier-league",
+            "https://raw.githubusercontent.com/shikithe/Memara-tip/2619921bd2eb32099024a42cc57f846a0f11901a/analiza-utakmica.txt",
+            "https://gate.ahram.org.eg/News/6037897.aspx"
           ]
         }
       ]
     }
   ],
   "comparison": {
-    "fixtures_reviewed": 2,
-    "B_market_pairs_reviewed": 1,
-    "B_valid": 1,
-    "B_valid_price_variants": 72,
-    "A_market_pairs_reviewed_before_B": 25,
-    "A_valid_before_B": 7,
-    "A_valid_price_variants_before_B": 378,
-    "A_compatible_with_B": 0,
-    "A_reason": "Postoje samo dva potvrđena meča s analizama i oba su na prioritetnom tiketu B. Za tiket A nema drugih mečeva.",
-    "market_pair_comparisons_A_before_B": [
+    "checked_at_utc": "2026-12-23T13:21:02.663Z",
+    "eligible_fixture_count": 3,
+    "market_combinations_reviewed_A": 75,
+    "valid_combinations_A": 3,
+    "market_combinations_reviewed_B": 3,
+    "valid_combinations_B": 0,
+    "ranked_A": [
       {
-        "markets": [
-          "GG",
-          "1"
+        "matches": [
+          "Al Masry 1",
+          "Pyramids FC 2"
         ],
-        "quote": [
-          "1xBet",
-          "1xBet",
-          1.9,
-          1.18
-        ],
-        "variants": 81,
-        "joint": 36.993
+        "combined_odds": 2.5281,
+        "independent_pct": 28.55
       },
       {
-        "markets": [
-          "3+",
-          "1"
+        "matches": [
+          "Pyramids FC 2",
+          "Zamalek 1"
         ],
-        "quote": [
-          "1xBet",
-          "1xBet",
-          1.76,
-          1.18
-        ],
-        "variants": 21,
-        "joint": 35.04600000000001
+        "combined_odds": 2.9256,
+        "independent_pct": 24.4388
       },
       {
-        "markets": [
-          "GG",
-          "3+"
+        "matches": [
+          "Al Masry 1",
+          "Zamalek 1"
         ],
-        "quote": [
-          "1xBet",
-          "1xBet",
-          1.9,
-          1.36
-        ],
-        "variants": 72,
-        "joint": 34.086
-      },
-      {
-        "markets": [
-          "3+",
-          "3+"
-        ],
-        "quote": [
-          "1xBet",
-          "1xBet",
-          1.76,
-          1.36
-        ],
-        "variants": 72,
-        "joint": 32.292
-      },
-      {
-        "markets": [
-          "3+",
-          "GG"
-        ],
-        "quote": [
-          "Betfury",
-          "1xBet",
-          1.63,
-          1.83
-        ],
-        "variants": 10,
-        "joint": 29.214000000000002
-      },
-      {
-        "markets": [
-          "1",
-          "3+"
-        ],
-        "quote": [
-          "Betwinner",
-          "Betwinner",
-          1.49,
-          1.37
-        ],
-        "variants": 41,
-        "joint": 26.611
-      },
-      {
-        "markets": [
-          "1",
-          "GG"
-        ],
-        "quote": [
-          "1xBet",
-          "1xBet",
-          1.44,
-          1.83
-        ],
-        "variants": 81,
-        "joint": 24.074500000000004
+        "combined_odds": 2.9256,
+        "independent_pct": 21.4
       }
     ],
-    "market_pair_comparisons_B": [
-      {
-        "markets": [
-          "3+",
-          "3+"
-        ],
-        "quote": [
-          "1xBet",
-          "1xBet",
-          1.76,
-          1.36
-        ],
-        "variants": 72,
-        "joint": 32.292
-      }
-    ],
-    "note": "Oba različita meča su iz iste lige. Zajednička šansa koristi proizvod nezavisnih procjena kao aproksimaciju; zajednički ligaški uslovi ili sistematska greška modela mogu zavisnost povećati. Prednost istom imenovanom bookmakeru radi dosljednosti, uz dodatnu prednost referentnom 1xBet kad cijene zadovolje raspon."
-  }
+    "B": {
+      "reason": "Tri para su iznad 3,00. Najniži 1xBet proizvod iz jutarnjeg presjeka 2,20 × 2,31 = 5,082. Betmonitor 2,23 × 2,32 = 5,1736.",
+      "source": "https://www.betmonitor.com/odds-comparison/football/today"
+    },
+    "excluded_fixtures": {
+      "1873748": "Meč je već počeo",
+      "1918633": "Meč je već počeo i termin je prije 14:00",
+      "1918637": "Meč je već počeo i termin je prije 14:00",
+      "1918638": "20 minuta ili manje do početka"
+    }
+  },
+  "source_fingerprint": "d92e2dabcd6f8a57d81fa43e874383ee7e2cf28b5ed656735a454897227bfef6"
 }
