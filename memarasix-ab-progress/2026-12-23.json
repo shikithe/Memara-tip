@@ -1,7 +1,7 @@
 {
   "date": "2026-12-23",
-  "updated_at_utc": "2026-12-23T13:26:48.820Z",
-  "phase": "manual_public_verification",
+  "updated_at_utc": "2026-12-23T13:28:23.130Z",
+  "phase": "completed",
   "inputs": {
     "offer_commit": "39195607d94ecf424e06acaa47fea29f20588239",
     "analysis_commit": "2619921bd2eb32099024a42cc57f846a0f11901a",
@@ -137,14 +137,10 @@
     "B_valid": 0,
     "exclusion": "Svih sedam utakmica pripada egipatskoj, tuniskoj ili iranskoj ligi, koje nisu podržane postojećim izdavačem. Dva iranska meča počela su i prije 14:00 po BiH."
   },
-  "lease": {
-    "id": "manual-20261223-20261223132010238-fm9s9x2q",
-    "expires_at_utc": "2026-12-23T13:56:48.820Z"
-  },
   "manual_publication": {
     "date": "2026-12-23",
     "mode": "one_day_user_requested",
-    "status": "github_verified_pages_pending",
+    "status": "public_verified",
     "approval_commit": "4cf8c7b517904a06ed7a0e7c6ee27460877e2b9c",
     "workflow_run": 51343359483,
     "published_at_utc": "2026-12-23T13:26:01.926808+00:00",
@@ -234,6 +230,15 @@
         "1918637": "Meč je već počeo i termin je prije 14:00",
         "1918638": "20 minuta ili manje do početka"
       }
+    },
+    "public_verification": {
+      "checked_at_utc": "2026-12-23T13:28:09.327743+00:00",
+      "urls": [
+        "https://shikithe.github.io/Memara-tip/data.json",
+        "https://shikithe.github.io/Memara-tip/live-scores.json"
+      ],
+      "state": "scheduled",
+      "bank_after": 253.37
     }
   }
 }
