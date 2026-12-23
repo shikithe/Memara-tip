@@ -4,6 +4,8 @@ on:
     branches: [main]
     paths:
       - 'memarasix_espn_ab_publish.py'
+      - 'memarasix_football_c.py'
+      - '.github/workflows/memarasix-scheduled-publication.yml'
       - 'test_memarasix_espn_ab_publish.py'
       - 'sync_live_scores.py'
       - 'football_scores_livescore.py'
@@ -11,6 +13,7 @@ on:
       - 'settle_virtual_tickets.py'
       - 'tests/test_football_live_scores.py'
       - 'tests/test_virtual_settlement.py'
+      - 'tests/test_football_c.py'
       - '.github/workflows/memarasix-football-contract-tests.yml'
   workflow_dispatch:
 permissions:
@@ -29,3 +32,4 @@ jobs:
           python -m unittest -v test_memarasix_espn_ab_publish.py
           python -m unittest discover -s tests -p test_football_live_scores.py -v
           python -m unittest discover -s tests -p test_virtual_settlement.py -v
+          python -m unittest discover -s tests -p test_football_c.py -v

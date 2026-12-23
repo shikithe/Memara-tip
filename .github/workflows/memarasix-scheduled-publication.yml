@@ -1,9 +1,9 @@
-name: MemaraSix publish exclusively after independent AI approval
+name: MemaraSix C — Four football matches over 1.5
 on:
   push:
     branches: [main]
     paths:
-      - 'memarasix-1455-approved.json'
+      - 'memarasix-football-c-approved.json'
   workflow_dispatch:
 # No cron. Publishing starts when the analyst commits an approved ticket.
 # A manual dispatch is a recovery option, but the same approval guards apply.
@@ -24,32 +24,37 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
-      - name: Validate approved file and completed ListaSix receipt
-        run: |
-          set -euo pipefail
-          python3 memarasix_approval_gate.py --require-publishable
-      - name: Run technical publication regression tests
-        run: |
-          python3 -m unittest -v test_memarasix_publication_gate.py test_memarasix_verified_quotes.py.py
-          python3 -m unittest discover -s tests -p 'test_ai_event_approval_gate.py' -v
-          python3 -m unittest discover -s tests -p 'test_memarasix_scout_six_gate.py' -v
-      - name: Reject A/B unless ALL ESPN fixtures have six probability estimates and each approved leg is the TOP market
-        run: python3 memarasix_scout_six_gate.py
-      - name: Validate and publish independently AI-approved A/B/C
-        run: python3 memarasix_1455_publish.py
-      - name: Commit only publisher-owned audit and tickets
+      - name: Verify football C selection, publication and settlement
+        run: python3 -m unittest discover -s tests -p 'test_football_c.py' -v
+      - name: Publish approved football C against the latest ledger
+        id: publish
         run: |
           set -euo pipefail
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -- data.json memarasix-1455-audit.json
-          if ! git diff --cached --quiet; then
-            git commit -m "MemaraSix: publish after AI approval [skip ci]"
-            git pull --rebase origin main
-            git push origin HEAD:main
-          fi
+          for attempt in 1 2 3; do
+            git fetch --no-tags origin main
+            git switch --detach FETCH_HEAD
+            python3 memarasix_football_c.py
+            status=$(jq -er '.status' memarasix-football-c-audit.json)
+            git add -- data.json memarasix-football-c-audit.json
+            if ! git diff --cached --quiet; then
+              git commit -m "MemaraSix: football C publication result [skip ci]"
+            fi
+            if git push origin HEAD:main; then
+              if [ "$status" = blocked ]; then
+                jq -r '.reason' memarasix-football-c-audit.json >&2
+                exit 1
+              fi
+              echo "publication_status=$status" >> "$GITHUB_OUTPUT"
+              exit 0
+            fi
+            sleep "$attempt"
+          done
+          echo "Unable to save the football C result to main" >&2
+          exit 1
       - name: Dispatch live score/clock tracking immediately after publication
-        if: success()
+        if: success() && steps.publish.outputs.publication_status == 'published'
         continue-on-error: true
         env:
           GH_TOKEN: ${{ github.token }}

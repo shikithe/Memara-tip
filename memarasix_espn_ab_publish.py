@@ -73,9 +73,9 @@ def validate_leg(match, tid, now, approved_at, start, end):
             raise ValueError("this league is not tracked by LiveScore")
         if match.get("event_id") is not None and str(match["event_id"]) != event_id:
             raise ValueError("event_id does not match the LiveScore fixture ID")
-    if match.get("pick") not in MARKETS[tid]:
+    if match.get("pick") not in ({"2+"} if tid == "C" else MARKETS[tid]):
         raise ValueError(f"invalid market for ticket {tid}")
-    if match["league"] == "uefa.europa.conf" and match.get("pick") not in {"3+", "GG"}:
+    if tid != "C" and match["league"] == "uefa.europa.conf" and match.get("pick") not in {"3+", "GG"}:
         raise ValueError("invalid market for UEFA Conference League: only 3+ and GG")
     kickoff = utc(match.get("start_utc") or match.get("datetime"))
     if not start <= kickoff < end:
@@ -86,7 +86,7 @@ def validate_leg(match, tid, now, approved_at, start, end):
         raise ValueError("kickoff must be at or after 14:00 Europe/Sarajevo")
 
     price = number(match.get("odd"))
-    if not Decimal(1) < price <= Decimal(3):
+    if price <= 1 or (tid != "C" and price > 3):
         raise ValueError("invalid decimal odds for a 2.00–3.00 double")
     source = urlparse(match.get("source") or "")
     if source.scheme not in ("http", "https") or not source.hostname:
@@ -114,6 +114,11 @@ def validate_leg(match, tid, now, approved_at, start, end):
     else:
         raise ValueError("unknown odds type")
     return dict(match, odds_type=odds_type), price
+
+def daily_limits(opening_bank):
+    daily_cap = (opening_bank * Decimal("0.10")).quantize(CENT, rounding=ROUND_FLOOR)
+    c_reserve = (opening_bank * Decimal("0.015")).quantize(CENT, rounding=ROUND_CEILING)
+    return daily_cap, c_reserve
 
 def verify(approval, feed, current, now):
     """Validate the approval contract without depending on the legacy feed."""
@@ -202,10 +207,9 @@ def publish(root=Path("."), now=None, feed=None):
     balance = number(current["bank_after"])
     if opening_bank <= 0 or balance <= 0:
         raise ValueError("invalid bank")
-    # The user's bank rule reserves 1.5% of STARTING daily bank for NBA C.
+    # The user's bank rule reserves 1.5% of the starting daily bank for C.
     # A/B may spend at most 8.5% together; never absorb C's reserve.
-    daily_cap = (opening_bank * Decimal("0.10")).quantize(CENT, rounding=ROUND_FLOOR)
-    nba_reserve = (opening_bank * Decimal("0.015")).quantize(CENT, rounding=ROUND_CEILING)
+    daily_cap, nba_reserve = daily_limits(opening_bank)
     football_budget = max(Decimal(0), daily_cap - nba_reserve)
     spent = sum((number(t.get("stake", 0)) for t in existing), Decimal(0))
     spent_ab = sum((number(t.get("stake", 0)) for t in existing if t.get("id") in MARKETS), Decimal(0))

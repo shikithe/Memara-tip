@@ -7,18 +7,20 @@ ROOT=Path(__file__).resolve().parents[1]
 
 class SingleApprovalWriterTests(unittest.TestCase):
     def test_event_sync_does_not_generate_approvals(self):
-        text=(ROOT/".github/workflows/listasix-sync.yml").read_text()
+        self.assertFalse((ROOT/".github/workflows/listasix-sync.yml").exists())
+        text=(ROOT/"legacy-workflows/2026-12-06/listasix-sync.yml").read_text()
         self.assertNotIn("python3 memarasix_auto_approval.py", text)
         self.assertNotIn("git add -- memarasix-1455-approved.json", text)
         self.assertNotIn("run: python3 memarasix_1455_publish.py", text)
         self.assertIn("AI_REVIEW_CAN_BEGIN_AFTER_CONFIRMED_SYNC", text)
 
-    def test_approval_event_publisher_cannot_auto_select(self):
+    def test_c_publisher_requires_the_separate_football_approval_file(self):
         text=(ROOT/".github/workflows/memarasix-scheduled-publication.yml").read_text()
         self.assertNotIn("python memarasix_auto_approval.py", text)
         self.assertNotIn("git add -- memarasix-1455-audit.json data.json memarasix-1455-approved.json", text)
-        self.assertIn("python3 memarasix_1455_publish.py", text)
-        self.assertIn("memarasix-1455-approved.json", text)
+        self.assertIn("python3 memarasix_football_c.py", text)
+        self.assertIn("memarasix-football-c-approved.json", text)
+        self.assertNotIn("memarasix-1455-approved.json", text)
         self.assertNotIn("  schedule:", text)
 
     def test_stats_script_is_research_only(self):
