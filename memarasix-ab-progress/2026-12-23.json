@@ -1,7 +1,7 @@
 {
   "date": "2026-12-23",
-  "updated_at_utc": "2026-12-23T11:59:52.556Z",
-  "phase": "eligibility_check",
+  "updated_at_utc": "2026-12-23T12:00:28.786Z",
+  "phase": "completed",
   "inputs": {
     "offer_commit": "39195607d94ecf424e06acaa47fea29f20588239",
     "analysis_commit": "2619921bd2eb32099024a42cc57f846a0f11901a",
@@ -28,11 +28,113 @@
       "uefa.europa.conf"
     ]
   },
-  "lease": {
-    "id": "scheduled-20261223-1300-adae8ffd",
-    "expires_at_utc": "2026-12-23T12:29:52.556Z"
-  },
   "publication": {
-    "status": "checking"
+    "status": "no_eligible_fixtures",
+    "A": {
+      "status": "no_valid_combination"
+    },
+    "B": {
+      "status": "no_valid_combination"
+    },
+    "approval_submitted": false,
+    "verified_at_utc": "2026-12-23T12:00:28.786Z",
+    "public_headline": "Čeka se današnja ponuda",
+    "public_data_blob": "d9d59b73ea7b474363435672bb1cde2861cff33a",
+    "public_live_blob": "86f1ee29e544beec2610b59be681e9f6f832cba1",
+    "ledger_bank": 269.94,
+    "ledger_daily_stake": 0,
+    "sources": [
+      "https://shikithe.github.io/Memara-tip/data.json",
+      "https://shikithe.github.io/Memara-tip/live-scores.json"
+    ]
+  },
+  "fixtures": {
+    "livescore:1857579": {
+      "match": "Al Masry – El Gouna",
+      "league": "EGIPAT – PREMIER LEAGUE",
+      "kickoff_local": "2026-12-23T16:00:00+01:00",
+      "source": "https://www.livescore.mobi/football/egypt/premier-league/al-masry-vs-el-gounah/1857579/?tz=1",
+      "analysis_status": "official_published",
+      "status": "excluded",
+      "reasons": [
+        "Liga nije na spisku koji postojeći izdavač prihvata za tikete A/B."
+      ]
+    },
+    "livescore:1857578": {
+      "match": "Smouha – Pyramids",
+      "league": "EGIPAT – PREMIER LEAGUE",
+      "kickoff_local": "2026-12-23T19:00:00+01:00",
+      "source": "https://www.livescore.mobi/football/egypt/premier-league/smouha-sc-vs-pyramids-fc/1857578/?tz=1",
+      "analysis_status": "official_published",
+      "status": "excluded",
+      "reasons": [
+        "Liga nije na spisku koji postojeći izdavač prihvata za tikete A/B."
+      ]
+    },
+    "livescore:1857582": {
+      "match": "Zamalek – Tala’ea El Gaish",
+      "league": "EGIPAT – PREMIER LEAGUE",
+      "kickoff_local": "2026-12-23T19:00:00+01:00",
+      "source": "https://www.livescore.mobi/football/egypt/premier-league/el-zamalek-vs-el-geish/1857582/?tz=1",
+      "analysis_status": "official_published",
+      "status": "excluded",
+      "reasons": [
+        "Liga nije na spisku koji postojeći izdavač prihvata za tikete A/B."
+      ]
+    },
+    "livescore:1873748": {
+      "match": "AS La Marsa – Club Africain",
+      "league": "TUNIS – LIGUE PROFESSIONNELLE 1",
+      "kickoff_local": "2026-12-23T14:00:00+01:00",
+      "source": "https://www.livescore.mobi/football/tunisia/ligue-i/avenir-de-la-marsa-vs-club-africain/1873748/?tz=1",
+      "analysis_status": "official_published",
+      "status": "excluded",
+      "reasons": [
+        "Liga nije na spisku koji postojeći izdavač prihvata za tikete A/B."
+      ]
+    },
+    "livescore:1918637": {
+      "match": "Mes Shahr Babak – Esteghlal Khuzestan",
+      "league": "IRAN – PERSIAN GULF PRO LEAGUE",
+      "kickoff_local": "2026-12-23T12:30:00+01:00",
+      "source": "https://www.livescore.mobi/football/iran/persian-gulf-pro-league/mes-shahr-babak-vs-esteghlal-khuzestan/1918637/?tz=1",
+      "analysis_status": "official_published",
+      "status": "excluded",
+      "reasons": [
+        "Liga nije na spisku koji postojeći izdavač prihvata za tikete A/B.",
+        "Početak prije 14:00 po BiH, meč je i bio u toku prema LiveScoreu pri provjeri."
+      ]
+    },
+    "livescore:1918633": {
+      "match": "Malavan – Esteghlal Tehran",
+      "league": "IRAN – PERSIAN GULF PRO LEAGUE",
+      "kickoff_local": "2026-12-23T12:45:00+01:00",
+      "source": "https://www.livescore.mobi/football/iran/persian-gulf-pro-league/malavan-vs-esteghlal/1918633/?tz=1",
+      "analysis_status": "official_published",
+      "status": "excluded",
+      "reasons": [
+        "Liga nije na spisku koji postojeći izdavač prihvata za tikete A/B.",
+        "Početak prije 14:00 po BiH, meč je i bio u toku prema LiveScoreu pri provjeri."
+      ]
+    },
+    "livescore:1918638": {
+      "match": "Aluminium Arak – Tractor",
+      "league": "IRAN – PERSIAN GULF PRO LEAGUE",
+      "kickoff_local": "2026-12-23T14:30:00+01:00",
+      "source": "https://www.livescore.mobi/football/iran/persian-gulf-pro-league/aluminium-arak-vs-tractor-fc/1918638/?tz=1",
+      "analysis_status": "official_published",
+      "status": "excluded",
+      "reasons": [
+        "Liga nije na spisku koji postojeći izdavač prihvata za tikete A/B."
+      ]
+    }
+  },
+  "comparison": {
+    "confirmed_offer": 7,
+    "official_analyses": 7,
+    "eligible": 0,
+    "A_valid": 0,
+    "B_valid": 0,
+    "exclusion": "Svih sedam utakmica pripada egipatskoj, tuniskoj ili iranskoj ligi, koje nisu podržane postojećim izdavačem. Dva iranska meča počela su i prije 14:00 po BiH."
   }
 }
