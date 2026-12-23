@@ -1,8 +1,35 @@
 {
   "date": "2026-12-23",
-  "updated_at_utc": "2026-12-23T13:09:10.368629+00:00",
+  "updated_at_utc": "2026-12-23T13:26:16.724390+00:00",
   "source": "espn-public-unofficial",
   "errors_count": 0,
-  "matches": [],
+  "matches": [
+    {
+      "ticket": "A",
+      "index": 0,
+      "home": "Al Masry",
+      "away": "El Gounah",
+      "state": "scheduled",
+      "fixture_id": "livescore:football:egy.1:1857579",
+      "source": "livescore-public",
+      "event_id": "1857579",
+      "league": "egy.1",
+      "minute": null,
+      "observed_at_utc": "2026-12-23T13:26:16.724390+00:00"
+    },
+    {
+      "ticket": "A",
+      "index": 1,
+      "home": "Smouha SC",
+      "away": "Pyramids FC",
+      "state": "scheduled",
+      "fixture_id": "livescore:football:egy.1:1857578",
+      "source": "livescore-public",
+      "event_id": "1857578",
+      "league": "egy.1",
+      "minute": null,
+      "observed_at_utc": "2026-12-23T13:26:16.724390+00:00"
+    }
+  ],
   "bank_unchanged": true
 }
