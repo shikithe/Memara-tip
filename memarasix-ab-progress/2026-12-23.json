@@ -1,7 +1,7 @@
 {
   "date": "2026-12-23",
-  "updated_at_utc": "2026-12-23T13:20:10.238Z",
-  "phase": "manual_review",
+  "updated_at_utc": "2026-12-23T13:26:48.820Z",
+  "phase": "manual_public_verification",
   "inputs": {
     "offer_commit": "39195607d94ecf424e06acaa47fea29f20588239",
     "analysis_commit": "2619921bd2eb32099024a42cc57f846a0f11901a",
@@ -139,6 +139,101 @@
   },
   "lease": {
     "id": "manual-20261223-20261223132010238-fm9s9x2q",
-    "expires_at_utc": "2026-12-23T13:50:10.238Z"
+    "expires_at_utc": "2026-12-23T13:56:48.820Z"
+  },
+  "manual_publication": {
+    "date": "2026-12-23",
+    "mode": "one_day_user_requested",
+    "status": "github_verified_pages_pending",
+    "approval_commit": "4cf8c7b517904a06ed7a0e7c6ee27460877e2b9c",
+    "workflow_run": 51343359483,
+    "published_at_utc": "2026-12-23T13:26:01.926808+00:00",
+    "A": {
+      "status": "published",
+      "stake": 16.57,
+      "combined_odds": 2.5281,
+      "matches": [
+        {
+          "fixture_id": "livescore:football:egy.1:1857579",
+          "match": "Al Masry - El Gounah",
+          "pick": "1",
+          "odd": 1.59
+        },
+        {
+          "fixture_id": "livescore:football:egy.1:1857578",
+          "match": "Smouha SC - Pyramids FC",
+          "pick": "2",
+          "odd": 1.59
+        }
+      ]
+    },
+    "B": {
+      "status": "no_valid_combination",
+      "stake": 0,
+      "reason": "Nijedna od tri predmeč kombinacije dva tržišta 3+ nije u rasponu 2,00–3,00."
+    },
+    "bank_before": 269.94,
+    "bank_after_stakes": 253.37,
+    "reserved_nba_c_budget": 4.05,
+    "data_blob": "bdab02352f1259ba0b644f2f9dcc779055352c81",
+    "live_blob": "cf550e3cd6164efa83644b8c0f6d776cde51cd5f",
+    "tracked_matches": [
+      {
+        "fixture_id": "livescore:football:egy.1:1857579",
+        "event_id": "1857579",
+        "state": "scheduled",
+        "source": "livescore-public"
+      },
+      {
+        "fixture_id": "livescore:football:egy.1:1857578",
+        "event_id": "1857578",
+        "state": "scheduled",
+        "source": "livescore-public"
+      }
+    ],
+    "comparison": {
+      "checked_at_utc": "2026-12-23T13:21:02.663Z",
+      "eligible_fixture_count": 3,
+      "market_combinations_reviewed_A": 75,
+      "valid_combinations_A": 3,
+      "market_combinations_reviewed_B": 3,
+      "valid_combinations_B": 0,
+      "ranked_A": [
+        {
+          "matches": [
+            "Al Masry 1",
+            "Pyramids FC 2"
+          ],
+          "combined_odds": 2.5281,
+          "independent_pct": 28.55
+        },
+        {
+          "matches": [
+            "Pyramids FC 2",
+            "Zamalek 1"
+          ],
+          "combined_odds": 2.9256,
+          "independent_pct": 24.4388
+        },
+        {
+          "matches": [
+            "Al Masry 1",
+            "Zamalek 1"
+          ],
+          "combined_odds": 2.9256,
+          "independent_pct": 21.4
+        }
+      ],
+      "B": {
+        "reason": "Tri para su iznad 3,00. Najniži 1xBet proizvod iz jutarnjeg presjeka 2,20 × 2,31 = 5,082. Betmonitor 2,23 × 2,32 = 5,1736.",
+        "source": "https://www.betmonitor.com/odds-comparison/football/today"
+      },
+      "excluded_fixtures": {
+        "1873748": "Meč je već počeo",
+        "1918633": "Meč je već počeo i termin je prije 14:00",
+        "1918637": "Meč je već počeo i termin je prije 14:00",
+        "1918638": "20 minuta ili manje do početka"
+      }
+    }
   }
 }
