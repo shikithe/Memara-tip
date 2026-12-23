@@ -1,11 +1,16 @@
+Traceback (most recent call last):
+  File "/tmp/d23/analyse.py", line 9, in <module>
+    assert offer==Path('offer.txt').read_text() and offer.splitlines()[1]==f'Datum: {MEET}'
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
 DNEVNA ANALIZA UTAKMICA
-Datum: 2026-12-22
+Datum: 2026-12-23
 Vrijeme: Europe/Sarajevo (CET)
-Provjera ponude: 2026-12-22 12:04:19 CET
-Stanje analize: 2026-12-22 12:09:45 CET
-15 takmičenja | 2 utakmice | 2 zvaničnih analiza
-Bez objavljenog bloka: 0
-Commit ponude: 48d4361cfb2ff0c741a189d12dbadcdac49f30a1
+Provjera ponude: 2026-12-23 12:05:50 CET
+Stanje analize: 2026-12-23 12:09:37 CET
+20 takmičenja | 7 utakmica | 3 zvaničnih analiza
+Bez objavljenog bloka: 4
+Commit ponude: 39195607d94ecf424e06acaa47fea29f20588239
 
 PREGLED PO TAKMIČENJIMA
 
@@ -30,16 +35,8 @@ Utakmice 0 | Zvanične analize 0 | Otvorene 0
 1/X/2: 0 | GG: 0 | 3+: 0
 
 06. PORTUGAL – PRIMEIRA LIGA
-Utakmice 2 | Zvanične analize 2 | Otvorene 0
-1/X/2: 2 | GG: 2 | 3+: 2
-1. SC Braga – Académico de Viseu (19:45)
-Zvanična analiza | 1/X/2, GG, 3+
-Otvoreno: potvrđene postave i izbor drugog stopera Brage (Arrey-Mbi ili Bajrami) /
-ukupan broj svih šuteva u istom sezonskom presjeku, uz dostupne šuteve u okvir.
-2. Sporting CP – Estoril Praia (21:45)
-Zvanična analiza | 1/X/2, GG, 3+
-Otvoreno: potvrđene postave i status Tsounguija u prvih 11 / ukupan broj svih šuteva
-u istom sezonskom presjeku, uz dostupne šuteve u okvir.
+Utakmice 0 | Zvanične analize 0 | Otvorene 0
+1/X/2: 0 | GG: 0 | 3+: 0
 
 07. NIZOZEMSKA – EREDIVISIE
 Utakmice 0 | Zvanične analize 0 | Otvorene 0
@@ -77,477 +74,577 @@ Utakmice 0 | Zvanične analize 0 | Otvorene 0
 Utakmice 0 | Zvanične analize 0 | Otvorene 0
 1/X/2: 0 | GG: 0 | 3+: 0
 
+16. IZRAEL – PREMIER LEAGUE
+Utakmice 0 | Zvanične analize 0 | Otvorene 0
+1/X/2: 0 | GG: 0 | 3+: 0
+
+17. EGIPAT – PREMIER LEAGUE
+Utakmice 3 | Zvanične analize 3 | Otvorene 0
+1/X/2: 3 | GG: 3 | 3+: 3
+1. Al Masry – El Gouna (16:00)
+Zvanična analiza | 1/X/2, GG, 3+
+Otvoreno: FairXG projekcija / potvrđene startne postave / ukupan broj pokušaja
+šuta / konačna potvrda i potpuni bilten za obje ekipe.
+2. Smouha – Pyramids (19:00)
+Zvanična analiza | 1/X/2, GG, 3+
+Otvoreno: FairXG projekcija / potvrđene startne postave / ukupan broj pokušaja
+šuta / konačna potvrda i potpuni bilten za obje ekipe.
+3. Zamalek – Tala’ea El Gaish (19:00)
+Zvanična analiza | 1/X/2, GG, 3+
+Otvoreno: FairXG projekcija / potvrđene startne postave / ukupan broj pokušaja
+šuta / konačna potvrda i potpuni bilten za obje ekipe.
+
+18. TUNIS – LIGUE PROFESSIONNELLE 1
+Utakmice 1 | Zvanične analize 0 | Otvorene 1
+1/X/2: 0 | GG: 0 | 3+: 0
+1. AS La Marsa – Club Africain (14:00)
+Otvoreno | detaljni blok u izradi.
+Čeka se provjera kadra, forme, statistike, konteksta i procjena tržišta.
+
+19. SAUDIJSKA ARABIJA – SAUDI PRO LEAGUE
+Utakmice 0 | Zvanične analize 0 | Otvorene 0
+1/X/2: 0 | GG: 0 | 3+: 0
+
+20. IRAN – PERSIAN GULF PRO LEAGUE
+Utakmice 3 | Zvanične analize 0 | Otvorene 3
+1/X/2: 0 | GG: 0 | 3+: 0
+1. Mes Shahr Babak – Esteghlal Khuzestan (12:30)
+Otvoreno | detaljni blok u izradi.
+Čeka se provjera kadra, forme, statistike, konteksta i procjena tržišta.
+2. Malavan – Esteghlal Tehran (12:45)
+Otvoreno | detaljni blok u izradi.
+Čeka se provjera kadra, forme, statistike, konteksta i procjena tržišta.
+3. Aluminium Arak – Tractor (14:30)
+Otvoreno | detaljni blok u izradi.
+Čeka se provjera kadra, forme, statistike, konteksta i procjena tržišta.
+
 DETALJNE ANALIZE I IZVORI RASPOREDA
 
 ENGLESKA – PREMIER LEAGUE
 Izvori rasporeda:
-https://www.livescore.mobi/football/2026-12-22/?tz=1
-https://tipsterarea.com/matches/date-22-12-2026
-https://www.premierleague.com/en/matches/premier-league/2026-27
+https://www.livescore.mobi/football/2026-12-23/?tz=1
+https://tipsterarea.com/matches/date-23-12-2026
 https://www.premierleague.com/en/news/4743152
+https://www.premierleague.com/en/matches/premier-league/2026-27
 
 Za ovaj dan nema mečeva na programu u ovoj ligi.
 
 ITALIJA – SERIE A
 Izvori rasporeda:
-https://www.livescore.mobi/football/2026-12-22/?tz=1
-https://tipsterarea.com/matches/date-22-12-2026
+https://www.livescore.mobi/football/2026-12-23/?tz=1
+https://tipsterarea.com/matches/date-23-12-2026
 https://www.legaseriea.it/serie-a/calendario-risultati
 https://www.legaseriea.it/serie-a/news/le-designazioni-arbitrali-della-16a
-https://www.legaseriea.it/supercoppa/news/la-ea-sports-fc-supercup-2026-2027
+https://www.legaseriea.it/serie-a/news/le-designazioni-arbitrali-della-17a
 
 Za ovaj dan nema mečeva na programu u ovoj ligi.
 
 ŠPANIJA – LA LIGA
 Izvori rasporeda:
-https://www.livescore.mobi/football/2026-12-22/?tz=1
-https://tipsterarea.com/matches/date-22-12-2026
+https://www.livescore.mobi/football/2026-12-23/?tz=1
+https://tipsterarea.com/matches/date-23-12-2026
 
 Za ovaj dan nema mečeva na programu u ovoj ligi.
 
 NJEMAČKA – BUNDESLIGA
 Izvori rasporeda:
-https://www.livescore.mobi/football/2026-12-22/?tz=1
-https://tipsterarea.com/matches/date-22-12-2026
+https://www.livescore.mobi/football/2026-12-23/?tz=1
+https://tipsterarea.com/matches/date-23-12-2026
 
 Za ovaj dan nema mečeva na programu u ovoj ligi.
 
 FRANCUSKA – LIGUE 1
 Izvori rasporeda:
-https://www.livescore.mobi/football/2026-12-22/?tz=1
-https://tipsterarea.com/matches/date-22-12-2026
+https://www.livescore.mobi/football/2026-12-23/?tz=1
+https://tipsterarea.com/matches/date-23-12-2026
 
 Za ovaj dan nema mečeva na programu u ovoj ligi.
 
 PORTUGAL – PRIMEIRA LIGA
 Izvori rasporeda:
-https://www.livescore.mobi/football/2026-12-22/?tz=1
-https://tipsterarea.com/matches/date-22-12-2026
-https://www.ligaportugal.pt/backoffice/assets/Comunicado_Oficial_n_129_Marcacao_de_jogos_das_Jornadas_15_a_18_da_Liga_Portugal_Betclic_a62896679c.pdf
-https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/scoreboard?dates=20261222
+https://www.livescore.mobi/football/2026-12-23/?tz=1
+https://tipsterarea.com/matches/date-23-12-2026
 
-1. SC Braga – Académico de Viseu
-19:45 po BiH | Liga Portugal, 15. kolo
-Provjera kadra i očekivanih postava: 2026-12-22 12:03:38 CET
-Provjera ligaških podataka: 2026-12-22 12:05:14 CET
-Provjera FairXG: 2026-12-22 12:03:26 CET
-Provjera kvota: 2026-12-22 12:03:38 CET
-
-ČINJENICE | IZOSTANCI, STATUS KADRA I POSTAVE
-Braga: povrijeđeni Adrian Barišić, Gustaf Lagerbielke, Sikou Niakaté, Tommy Marqués
-i Jonas Wind. Flashscore navodi povratak Gabri Martíneza poslije suspenzije.
-Académico: kapiten Luís Silva suspendovan. Bruno Pinheiro je potvrdio izostanak Huga
-Gambora (teška povreda desnog koljena, operacija). Miguel Ángel Brau i Bouldini su
-još van opcija, a Rúben Pereira radi na povratku i još nije na raspolaganju prema
-predmeč izvještaju.
-Potvrđene startne postave još nisu objavljene. Očekivane (FotMob):
-Braga (4-2-3-1) | trener: Franclim Carvalho
-Bernardo Fontes, Víctor Gómez, Sergio Barcia, Bright Arrey-Mbi, Diogo Travassos,
-João Moutinho, Jean-Baptiste Gorby, Gabriel Silva, Ricardo Horta, Pau Víctor, Jovan
-Milošević
-Académico Viseu (4-2-3-1) | trener: Bruno Pinheiro
-Ewerton, Tomás Domingos, Anthony Correia, Nikolaos Michelis, Gu Costa, Soufiane
-Messeguem, André Ceitil, João Guilherme, Cihan Kahraman, Álvaro Zamora, André Clóvis
-Flashscore očekuje Bajramija i Gabri Martíneza umjesto Arrey-Mbija i Gabriela Silve.
-Ostale razlike u poretku napadačkih pozicija zavise od izvora.
-
-POSLJEDNJIH PET TAKMIČARSKIH NASTUPA
-Braga
-17.12.2026 | UEFA Konferencijska liga
-  Braga 4–2 Egnatia
-14.12.2026 | Liga Portugal
-  Benfica 3–2 Braga
-10.12.2026 | UEFA Konferencijska liga
-  Brann 1–0 Braga
-05.12.2026 | Liga Portugal
-  Braga 3–2 Arouca
-30.11.2026 | Liga Portugal
-  Casa Pia AC 1–1 Braga
-Učinak: 5 mečeva, 2P–1N–2I, golovi 10:9, GG 4/5, 3+ 3/5.
-
-Académico Viseu
-11.12.2026 | Liga Portugal
-  Académico Viseu 1–1 Arouca
-06.12.2026 | Liga Portugal
-  Famalicão 3–1 Académico Viseu
-28.11.2026 | Liga Portugal
-  Académico Viseu 1–2 Alverca
-08.11.2026 | Liga Portugal
-  Nacional 1–0 Académico Viseu
-01.11.2026 | Liga Portugal
-  Académico Viseu 2–1 Rio Ave
-Učinak: 5 mečeva, 1P–1N–3I, golovi 5:8, GG 4/5, 3+ 3/5.
-
-DOMAĆIN KOD KUĆE / GOST U GOSTIMA (LIGA)
-Braga: 6 mečeva, 4P–0N–2I, golovi 10-7, 12 bodova.
-Posljednjih pet na istom terenu: 5 mečeva, 3P–0N–2I, golovi 9:7, GG 3/5, 3+ 4/5.
-05.12.2026 | Liga Portugal
-  Braga 3–2 Arouca
-01.11.2026 | Liga Portugal
-  Braga 3–0 Famalicão
-19.10.2026 | Liga Portugal
-  Braga 1–2 Gil Vicente
-09.10.2026 | Liga Portugal
-  Braga 1–3 Sporting CP
-14.09.2026 | Liga Portugal
-  Braga 1–0 Estoril
-
-Académico Viseu: 7 mečeva, 3P–2N–2I, golovi 10-9, 11 bodova.
-Posljednjih pet na istom terenu: 5 mečeva, 3P–0N–2I, golovi 6:5, GG 2/5, 3+ 2/5.
-06.12.2026 | Liga Portugal
-  Famalicão 3–1 Académico Viseu
-08.11.2026 | Liga Portugal
-  Nacional 1–0 Académico Viseu
-25.10.2026 | Liga Portugal
-  Sporting CP 1–2 Académico Viseu
-20.09.2026 | Liga Portugal
-  Estrela da Amadora 0–2 Académico Viseu
-06.09.2026 | Liga Portugal
-  Gil Vicente 0–1 Académico Viseu
-
-POSLJEDNJIH PET TAKMIČARSKIH MEĐUSOBNIH DUELA
-17.10.2015 | Taça de Portugal | Académico de Viseu 0–3 SC Braga
-05.03.1989 | I Divisão | Académico de Viseu 1–5 SC Braga
-11.01.1989 | Taça de Portugal | SC Braga 3–0 Académico de Viseu
-16.10.1988 | I Divisão | SC Braga 0–1 Académico de Viseu
-28.02.1982 | I Divisão | SC Braga 5–0 Académico de Viseu
-Liga Portugal navodi 14 takmičarskih duela ukupno (9 pobjeda Brage, 3 remija, 2
-pobjede Académica). U ovom poređenju stari dueli nisu ulaz u model.
-
-TABELA, xG/xGA I ŠUTEVI
-Braga: 7. mjesto, 21 bodova iz 14 mečeva, 6P–3N–5I, golovi 19-17.
-xG/xGA 21,56/14,74 ukupno; 1,54/1,05 po meču. U okvir 4,2 šuteva po meču, 36 velikih
-prilika ukupno, posjed 56,9%.
-Académico Viseu: 8. mjesto, 21 bodova iz 14 mečeva, 6P–3N–5I, golovi 18-19.
-xG/xGA 17,30/24,39 ukupno; 1,24/1,74 po meču. U okvir 3,8 šuteva po meču, 27 velikih
-prilika ukupno, posjed 47,3%.
-
-SUDIJA, ODMOR, PUT I VRIJEME
-João António Ferreira Gonçalves (imenovan kao João Gonçalves, FotMob prikazuje João
-Ferreira). U FotMob ligaškom uzorku 36 mečeva, 5,28 žutih i 25,58 prekršaja po meču,
-6 crvenih i 15 penala ukupno. Period uzorka nije naveden.
-Braga: 4,9 dana od prethodnog početka, 3 takmičarskih nastupa u prethodnih 14 dana.
-Académico Viseu: 10,9 dana od prethodnog početka, 1 takmičarskih nastupa u
-prethodnih 14 dana.
-Gostovanje: približno 110 km vazdušnom linijom između stadiona. Plan prevoza nije
-potvrđen. FotMob prognoza: 9 °C, vjetar 2 m/s, padavine 7%.
-
-PROCJENA | TAKTIKA, MOTIVACIJA I UTICAJ IZOSTANAKA
-Braga u 4-2-3-1 može preko Moutinha i Gorbyja zadržati posjed i tražiti Hortu u
-međuprostoru. Povratak Gabri Martíneza širi prijetnju po lijevom boku. Académico
-može braniti u kompaktnom bloku pa izlaziti na Andréa Clóvisa, uz podršku Kahramana
-i Zamore.
-Barišić i Lagerbielke mijenjaju stoperski par. FotMob očekuje Barciju i Arrey-Mbija,
-a Flashscore Barciju i Bajramija. Promjena može ostaviti prostor za gostujuću
-tranziciju i podržava GG scenario. Niakatéov izostanak sužava rotaciju. Windov
-izostanak smanjuje zamjene za Miloševića u završnici.
-Gost bez kapitena Luísa Silve vjerovatno ubacuje Ceitila uz Messeguema. Uz Gamborov
-izostanak, praćenje Hortinih utrčavanja i odbrana prekida ostaju izazov. Ako gost
-uspori posjed i Braga ne poentira rano, moguća je niska ukupna realizacija. Domaćin
-se bodovno želi odvojiti od izjednačenog gosta. Gosti su odmorniji i Pinheiro
-najavljuje prilagođavanje kad se otvori prostor.
-
-VJEROVATNOĆE I ULAZI
-FairXG 1/X/2 (tržišno korigovano): 68,0% / 19,0% / 13,0%.
-FairXG gol-model 1/X/2: 53,0% / 25,0% / 22,0%.
-FairXG 1/X/2 uz probnu kadrovsku korekciju: 50,0% / 26,0% / 24,0%.
-FairXG xG 1,69 / 1,01 | GG 52,0% | 3+ 51,0%.
-Kvote 1/X/2: 1,44 / 4,74 / 7,85 (1xBet preko Verdict Football).
-Kvote GG: 1,90 | 3+: 1,76 (isti izvor).
-Presjek stranice 10:45:06 CET; vrijeme unosa bookmakera nije navedeno.
-Tržište bez marže 1/X/2: 67,2% / 20,4% / 12,3%.
-Tržište bez marže: GG 48,6% | 3+ 55,1%.
-Nezavisno 1/X/2: 44,5% / 24,7% / 30,7%.
-Nezavisno: GG 57,0% | 3+ 54,0%.
-Tržište bez marže: recipročne kvote normalizovane unutar 1/X/2, GG da/ne i
-više/manje od 2,5. FairXG gol-model i tržišno korigovana vrijednost prikazani su
-odvojeno.
-Nezavisni Poisson: odvojene distribucije za golove oba tima. λ je ponderisani
-prosjek napada ekipe i odbrane protivnika: golovi na relevantnom terenu 55%,
-sezonski ligaški xG/xGA 30%, forma zadnjih pet takmičarskih mečeva 15%. Za
-komponentu forme doprinos pojedinačnog tima po meču ograničen je na četiri gola kako
-ekstreman rezultat ne bi preuzeo procjenu. Izostanci su objašnjeni scenarijima bez
-dodatne proizvoljne numeričke korekcije.
-Ulazi domaći/gost: teren 1,48/1,30, xG/xGA 1,64/1,14, forma 1,80/1,40. Nezavisni λ
-domaći/gost 1,57/1,27.
-Odstupanja od FairXG gol-modela: 1 -8,5 pp, X -0,3 pp, 2 8,7 pp, GG 5,0 pp, 3+ 3,0
-pp. Domaći i gostujući rezultati daju Académicu komponentu od 1,30 gola, a forma
-1,40. Zato je njegov nezavisni λ 1,27 prema FairXG 1,01, dok je Bragin λ 1,57 prema
-1,69. To objašnjava nižu vjerovatnoću domaće pobjede i višu za GG. Izostanci i odmor
-ostaju zasebni taktički faktori.
-
-OTVORENE STAVKE
-- potvrđene postave i izbor drugog stopera Brage (Arrey-Mbi ili Bajrami)
-- ukupan broj svih šuteva u istom sezonskom presjeku, uz dostupne šuteve u okvir
-
-Izvori za ovaj meč:
-https://www.livescore.mobi/football/portugal/primeira-liga/sc-braga-vs-academico-viseu/1816486/?tz=1
-https://tipsterarea.com/match/sc-braga-academico-de-viseu-primeira-liga-portugal-960904
-https://verdict.football/predictions/portugal/liga-portugal/sc-braga-vs-academico-viseu-2026-12-22/
-https://www.fotmob.com/matches/academico-viseu-vs-braga/1789id
-https://fairxg.com/sport/football/match/sp-braga-vs-academico-viseu
-https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/scoreboard?dates=20261222
-https://www.ligaportugal.pt/competicao/911/liga-portugal-betclic/20262027/nomeacoes
-https://www.ligaportugal.pt/backoffice/assets/SC_Braga_Academico_Jornada_15_48b99efbb2.pdf
-https://scbraga.pt/pt/news/franclim-carvalho%3A-%22adversario-dificil-mas-totalmente-focados-em-vencer%22
-https://www.flashscore.pt/noticias/futebol-liga-portugal-betclic-sc-braga-academico-de-viseu-onde-ver-antevisao-onzes-provaveis-e-odds/pOfQtZOH/
-https://diadejogo.pt/noticias/bruno-pinheiro-sc-braga-e-um-dos-grandes-2026-12-21
-https://academicodeviseu.pt/noticias.php
-https://www.fotmob.com/leagues/61/stats/liga-portugal
-https://data.fotmob.com/stats/61/season/40067/expected_goals_team.json
-https://data.fotmob.com/stats/61/season/40067/expected_goals_conceded_team.json
-https://data.fotmob.com/stats/61/season/40067/ontarget_scoring_att_team.json
-https://data.fotmob.com/stats/61/season/40067/possession_percentage_team.json
-https://data.fotmob.com/stats/61/season/40067/big_chance_team.json
-https://www.fotmob.com/teams/10264/fixtures
-https://www.fotmob.com/teams/10264/table
-https://www.fotmob.com/teams/1786/fixtures
-https://www.fotmob.com/teams/1786/table
-https://www.bdfutbol.com/en/r/r611928.html
-
-2. Sporting CP – Estoril Praia
-21:45 po BiH | Liga Portugal, 15. kolo
-Provjera kadra i očekivanih postava: 2026-12-22 12:03:38 CET
-Provjera ligaških podataka: 2026-12-22 12:05:14 CET
-Provjera FairXG: 2026-12-22 12:05:13 CET
-Provjera kvota: 2026-12-22 12:02:51 CET
-
-ČINJENICE | IZOSTANCI, STATUS KADRA I POSTAVE
-Sporting: Maxi Araújo propušta meč zbog petog žutog kartona. Nuno Santos je van
-kadra. Raniji trening izvještaj vodio ga je kao povrijeđenog, a A Bola je 21.12.
-izvijestila da je objavio kraj igračke karijere. Luis Suárez je prema FairXG-u
-dostupan nakon odmora u kupu.
-Estoril: Fabrício Garcia i Isra Salazar su u predmeč evidenciji povreda (FotMob i
-FairXG). João Gião je potvrdio povratak stopera Antefa Tsounguija poslije
-suspenzije. Njegov start ostaje otvoren.
-Potvrđene startne postave još nisu objavljene. Očekivane (FotMob):
-Sporting CP (4-2-3-1) | trener: Paulo Fonseca
-Kaique Pereira, Iván Fresneda, Eduardo Felicíssimo, Gonçalo Inácio, Georgios
-Vagiannidis, Sergi Altimira, Silas Andersen, Luís Guilherme, Rodrigo Zalazar, Flávio
-Gonçalves, Luis Suárez
-Estoril (3-4-2-1) | trener: João Gião
-Martin Turk, Stélios Andreou, Ferro, Samuel Amissah, Ricard Sánchez, Jordan
-Holsgrove, Tiago Brito, Axel Camblan, Rafik Guitane, João Carvalho, Yanis Begraoui
-
-POSLJEDNJIH PET TAKMIČARSKIH NASTUPA
-Sporting CP
-16.12.2026 | Taça de Portugal
-  Sporting CP 7–1 Atlético
-12.12.2026 | Liga Portugal
-  Gil Vicente 0–4 Sporting CP
-08.12.2026 | UEFA Liga šampiona
-  Roma 0–0 Sporting CP
-04.12.2026 | Liga Portugal
-  Sporting CP 3–2 Marítimo
-29.11.2026 | Liga Portugal
-  FC Porto 2–0 Sporting CP
-Učinak: 5 mečeva, 3P–1N–1I, golovi 14:5, GG 2/5, 3+ 3/5.
-
-Estoril
-12.12.2026 | Liga Portugal
-  Estoril 2–0 Santa Clara
-06.12.2026 | Liga Portugal
-  Estoril 0–0 Vitória de Guimarães
-29.11.2026 | Liga Portugal
-  Gil Vicente 4–1 Estoril
-21.11.2026 | Taça de Portugal
-  Estoril 2–3 Felgueiras 1932
-31.10.2026 | Liga Portugal
-  FC Porto 4–0 Estoril
-Učinak: 5 mečeva, 1P–1N–3I, golovi 5:11, GG 2/5, 3+ 3/5.
-
-DOMAĆIN KOD KUĆE / GOST U GOSTIMA (LIGA)
-Sporting CP: 7 mečeva, 5P–1N–1I, golovi 15-9, 16 bodova.
-Posljednjih pet na istom terenu: 5 mečeva, 3P–1N–1I, golovi 9:6, GG 3/5, 3+ 3/5.
-04.12.2026 | Liga Portugal
-  Sporting CP 3–2 Marítimo
-07.11.2026 | Liga Portugal
-  Sporting CP 1–0 Moreirense
-25.10.2026 | Liga Portugal
-  Sporting CP 1–2 Académico Viseu
-19.09.2026 | Liga Portugal
-  Sporting CP 2–2 Arouca
-05.09.2026 | Liga Portugal
-  Sporting CP 2–0 Nacional
-
-Estoril: 6 mečeva, 0P–0N–6I, golovi 3-15, 0 bodova.
-Posljednjih pet na istom terenu: 5 mečeva, 0P–0N–5I, golovi 3:13, GG 3/5, 3+ 4/5.
-29.11.2026 | Liga Portugal
-  Gil Vicente 4–1 Estoril
-31.10.2026 | Liga Portugal
-  FC Porto 4–0 Estoril
-10.10.2026 | Liga Portugal
-  Académico Viseu 2–1 Estoril
-14.09.2026 | Liga Portugal
-  Braga 1–0 Estoril
-31.08.2026 | Liga Portugal
-  Benfica 2–1 Estoril
-
-POSLJEDNJIH PET TAKMIČARSKIH MEĐUSOBNIH DUELA
-27.02.2026 | Liga Portugal
-  Sporting CP 3–0 Estoril
-27.09.2025 | Liga Portugal
-  Estoril 0–1 Sporting CP
-03.03.2025 | Liga Portugal
-  Sporting CP 3–1 Estoril
-27.09.2024 | Liga Portugal
-  Estoril 0–3 Sporting CP
-11.05.2024 | Liga Portugal
-  Estoril 0–1 Sporting CP
-Sporting je dobio svih pet. Liga Portugal bilježi deset uzastopnih pobjeda Sportinga
-u međusobnim mečevima kroz takmičenja. Niz nije ulaz u model.
-
-TABELA, xG/xGA I ŠUTEVI
-Sporting CP: 3. mjesto, 30 bodova iz 14 mečeva, 9P–3N–2I, golovi 31-15.
-xG/xGA 27,10/14,32 ukupno; 1,94/1,02 po meču. U okvir 6,1 šuteva po meču, 44 velikih
-prilika ukupno, posjed 62,5%.
-Estoril: 18. mjesto, 6 bodova iz 13 mečeva, 1P–3N–9I, golovi 8-23.
-xG/xGA 13,32/21,90 ukupno; 1,02/1,68 po meču. U okvir 4,3 šuteva po meču, 22 velikih
-prilika ukupno, posjed 45,4%.
-
-SUDIJA, ODMOR, PUT I VRIJEME
-David Rafael Oliveira da Silva (David Silva). U FotMob ligaškom uzorku 32 mečeva,
-6,22 žutih i 28,97 prekršaja po meču, 6 crvenih i 7 penala ukupno. Period uzorka
-nije naveden.
-Sporting CP: 6,0 dana od prethodnog početka, 2 takmičarskih nastupa u prethodnih 14
-dana.
-Estoril: 10,2 dana od prethodnog početka, 1 takmičarskih nastupa u prethodnih 14
-dana.
-Gostovanje: približno 22 km vazdušnom linijom između stadiona. Plan prevoza nije
-potvrđen. FotMob prognoza: 13 °C, vjetar 4 m/s, padavine 4%.
-
-PROCJENA | TAKTIKA, MOTIVACIJA I UTICAJ IZOSTANAKA
-Paulo Fonseca ima 4-2-3-1 s Altimirom i Andersenom dublje, Zalazarom između linija i
-Luisom Suárezom u završnici. Sporting može držati visok posjed, povući Estorilove
-bočne igrače i zatim tražiti ulaske krila u kazneni prostor.
-Maxijeva suspenzija i nedostupnost Nuna Santosa sužavaju lijevu stranu. Vagiannidis
-u projekciji pokriva taj bok. Ako nudi manje prirodne širine, Sporting može više
-napadati kroz Zalazara i desni bok. To prvenstveno mijenja put do drugog i trećeg
-gola.
-Estorilova projekcija 3-4-2-1 ostavlja Guitaneu i Joãu Carvalhu opciju za tranziciju
-prema Begraouiju. Povratak Tsounguija proširuje opcije u zadnjoj liniji. Bez Garcije
-i Salazara manje je svježih opcija u završnici. Estoril je trebao prvi gostujući
-bod, a Sporting je branio mjesto u vrhu. Ako gost duboko zaštiti sredinu, 3+ može
-zavisiti samo od domaće realizacije.
-
-VJEROVATNOĆE I ULAZI
-FairXG 1/X/2 (tržišno korigovano): 83,0% / 11,0% / 6,0%.
-FairXG gol-model 1/X/2: 74,0% / 16,0% / 10,0%.
-FairXG 1/X/2 uz probnu kadrovsku korekciju: 74,0% / 16,0% / 10,0%.
-FairXG xG 2,52 / 0,82 | GG 52,0% | 3+ 65,0%.
-Kvote 1/X/2: 1,18 / 8,55 / 14,60 (1xBet preko Verdict Football).
-Kvote GG: 1,83 | 3+: 1,36 (isti izvor).
-Presjek stranice 10:45:06 CET; vrijeme unosa bookmakera nije navedeno.
-Tržište bez marže 1/X/2: 82,0% / 11,3% / 6,6%.
-Tržište bez marže: GG 50,5% | 3+ 69,1%.
-Nezavisno 1/X/2: 64,9% / 19,6% / 15,5%.
-Nezavisno: GG 54,1% | 3+ 59,8%.
-Tržište bez marže: recipročne kvote normalizovane unutar 1/X/2, GG da/ne i
-više/manje od 2,5. FairXG gol-model i tržišno korigovana vrijednost prikazani su
-odvojeno.
-Nezavisni Poisson: odvojene distribucije za golove oba tima. λ je ponderisani
-prosjek napada ekipe i odbrane protivnika: golovi na relevantnom terenu 55%,
-sezonski ligaški xG/xGA 30%, forma zadnjih pet takmičarskih mečeva 15%. Za
-komponentu forme doprinos pojedinačnog tima po meču ograničen je na četiri gola kako
-ekstreman rezultat ne bi preuzeo procjenu. Izostanci su objašnjeni scenarijima bez
-dodatne proizvoljne numeričke korekcije.
-Ulazi domaći/gost: teren 2,32/0,89, xG/xGA 1,81/1,02, forma 2,20/1,00. Nezavisni λ
-domaći/gost 2,15/0,95.
-Odstupanja od FairXG gol-modela: 1 -9,1 pp, X 3,6 pp, 2 5,5 pp, GG 2,1 pp, 3+ -5,2
-pp. Terenski prosjek i sezonski xG/xGA spuštaju domaći λ na 2,15 prema FairXG 2,52.
-Gost ima samo 3 gola u 6 gostovanja, ali komponenta xG/xGA zadržava nezavisni
-gostujući λ na 0,95 prema FairXG 0,82. U zbiru je manje očekivanih golova, uz nešto
-ravnomjerniju raspodjelu i nešto viši GG.
-
-OTVORENE STAVKE
-- potvrđene postave i status Tsounguija u prvih 11
-- ukupan broj svih šuteva u istom sezonskom presjeku, uz dostupne šuteve u okvir
-
-Izvori za ovaj meč:
-https://www.livescore.mobi/football/portugal/primeira-liga/sporting-cp-vs-estoril/1816497/?tz=1
-https://tipsterarea.com/match/sporting-cp-estoril-praia-primeira-liga-portugal-960905
-https://verdict.football/predictions/portugal/liga-portugal/sporting-cp-vs-estoril-2026-12-22/
-https://www.fotmob.com/matches/estoril-vs-sporting-cp/2kbscf
-https://fairxg.com/sport/football/match/sp-lisbon-vs-estoril
-https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/scoreboard?dates=20261222
-https://www.ligaportugal.pt/competicao/911/liga-portugal-betclic/20262027/nomeacoes
-https://www.ligaportugal.pt/backoffice/assets/Sporting_CP_Estoril_Praia_Jornada_15_29325b6dd9.pdf
-https://www.flashscore.pt/noticias/sporting-prepara-estoril-com-uma-baixa-e-uma-ausencia/l41Jdk1B/
-https://estorilpraia.pt/blog/joao-giao-estamos-mais-confiantes-e-mais-preparados
-https://www.fotmob.com/leagues/61/stats/liga-portugal
-https://data.fotmob.com/stats/61/season/40067/expected_goals_team.json
-https://data.fotmob.com/stats/61/season/40067/expected_goals_conceded_team.json
-https://data.fotmob.com/stats/61/season/40067/ontarget_scoring_att_team.json
-https://data.fotmob.com/stats/61/season/40067/possession_percentage_team.json
-https://data.fotmob.com/stats/61/season/40067/big_chance_team.json
-https://www.fotmob.com/teams/9768/fixtures
-https://www.fotmob.com/teams/9768/table
-https://www.fotmob.com/teams/7842/fixtures
-https://www.fotmob.com/teams/7842/table
-https://www.abola.pt/noticias/sem-perder-tempo-nuno-santos-segue-ruben-amorim-e-ja-prepara-o-futuro-como-treinador-2026122113245982960
+Za ovaj dan nema mečeva na programu u ovoj ligi.
 
 NIZOZEMSKA – EREDIVISIE
 Izvori rasporeda:
-https://www.livescore.mobi/football/2026-12-22/?tz=1
-https://tipsterarea.com/matches/date-22-12-2026
+https://www.livescore.mobi/football/2026-12-23/?tz=1
+https://tipsterarea.com/matches/date-23-12-2026
 
 Za ovaj dan nema mečeva na programu u ovoj ligi.
 
 BELGIJA – PRO LEAGUE
 Izvori rasporeda:
-https://www.livescore.mobi/football/2026-12-22/?tz=1
-https://tipsterarea.com/matches/date-22-12-2026
+https://www.livescore.mobi/football/2026-12-23/?tz=1
+https://tipsterarea.com/matches/date-23-12-2026
 
 Za ovaj dan nema mečeva na programu u ovoj ligi.
 
 POLJSKA – EKSTRAKLASA
 Izvori rasporeda:
-https://www.livescore.mobi/football/2026-12-22/?tz=1
-https://tipsterarea.com/matches/date-22-12-2026
+https://www.livescore.mobi/football/2026-12-23/?tz=1
+https://tipsterarea.com/matches/date-23-12-2026
 
 Za ovaj dan nema mečeva na programu u ovoj ligi.
 
 SLOVAČKA – SUPER LIGA
 Izvori rasporeda:
-https://www.livescore.mobi/football/2026-12-22/?tz=1
-https://tipsterarea.com/matches/date-22-12-2026
+https://www.livescore.mobi/football/2026-12-23/?tz=1
+https://tipsterarea.com/matches/date-23-12-2026
 
 Za ovaj dan nema mečeva na programu u ovoj ligi.
 
 SRBIJA – SUPERLIGA
 Izvori rasporeda:
-https://www.livescore.mobi/football/2026-12-22/?tz=1
-https://tipsterarea.com/matches/date-22-12-2026
+https://www.livescore.mobi/football/2026-12-23/?tz=1
+https://tipsterarea.com/matches/date-23-12-2026
 
 Za ovaj dan nema mečeva na programu u ovoj ligi.
 
 TURSKA – SÜPER LIG
 Izvori rasporeda:
-https://www.livescore.mobi/football/2026-12-22/?tz=1
-https://tipsterarea.com/matches/date-22-12-2026
+https://www.livescore.mobi/football/2026-12-23/?tz=1
+https://tipsterarea.com/matches/date-23-12-2026
 
 Za ovaj dan nema mečeva na programu u ovoj ligi.
 
 UEFA – LIGA ŠAMPIONA
 Izvori rasporeda:
-https://www.livescore.mobi/football/2026-12-22/?tz=1
-https://tipsterarea.com/matches/date-22-12-2026
+https://www.livescore.mobi/football/2026-12-23/?tz=1
+https://tipsterarea.com/matches/date-23-12-2026
 https://www.uefa.com/match-calendar/
 
 Za ovaj dan nema mečeva na programu u ovoj ligi.
 
 UEFA – LIGA EVROPE
 Izvori rasporeda:
-https://www.livescore.mobi/football/2026-12-22/?tz=1
-https://tipsterarea.com/matches/date-22-12-2026
+https://www.livescore.mobi/football/2026-12-23/?tz=1
+https://tipsterarea.com/matches/date-23-12-2026
 https://www.uefa.com/match-calendar/
 
 Za ovaj dan nema mečeva na programu u ovoj ligi.
 
 UEFA – KONFERENCIJSKA LIGA
 Izvori rasporeda:
-https://www.livescore.mobi/football/2026-12-22/?tz=1
-https://tipsterarea.com/matches/date-22-12-2026
+https://www.livescore.mobi/football/2026-12-23/?tz=1
+https://tipsterarea.com/matches/date-23-12-2026
 https://www.uefa.com/match-calendar/
 
 Za ovaj dan nema mečeva na programu u ovoj ligi.
+
+IZRAEL – PREMIER LEAGUE
+Izvori rasporeda:
+https://www.livescore.mobi/football/2026-12-23/?tz=1
+https://tipsterarea.com/matches/date-23-12-2026
+https://www.livescore.com/en/football/israel/premier-league/
+
+Za ovaj dan nema mečeva na programu u ovoj ligi.
+
+EGIPAT – PREMIER LEAGUE
+Izvori rasporeda:
+https://www.livescore.mobi/football/2026-12-23/?tz=1
+https://tipsterarea.com/matches/date-23-12-2026
+https://darbah.com/en/league/egyptian-premier-league/fixtures/
+
+1. Al Masry – El Gouna
+16:00 po BiH | Premier League, kolo 12
+Provjera bloka: 2026-12-23 12:09:37 CET
+FotMob meč: 12:04:48 CET | TipsterArea: 12:04:02 CET
+
+ČINJENICE | KADAR I POSTAVE
+FotMob vodi Hassana Alija i Salaha Mohsena kao povrijeđene, Mostafu Metaweu kao
+suspendovanog, a Ahmeda Zakija kao povrijeđenog. Posebna klupska potvrda kadra
+nije pronađena.
+Zadnje startne postave (FotMob), potvrda za ovaj meč se čeka.
+Al Masry SC (4-3-3): Mohamed Seha, Karim El Eraki, Baher El Mohamady, Mohamed
+Hashem, Khaled Sobhy, Ahmed El Armouty, Mohamed Makhlouf, Ameed Sawafta,
+Abderrahim Deghmoum, Mounder Temine, Abdellah Ziani.
+El Gouna FC (4-2-3-1): Ahmed Masoud, Ali El Zahdi, Saber El Shimi, Alpha Turay,
+Ahmed Belia, Nour El Sayed, Belal El Sayed, Mohamed Reda, Michael Egbemba, Ahmed
+Gamal, Islam Hesham.
+Treneri prema klupskim profilima i lokalnoj najavi: Nabil Kouki / Alaa Abdelaal.
+
+POSLJEDNJIH PET TAKMIČARSKIH NASTUPA
+Al Masry SC
+16.12.2026 | Premier League | Al Masry SC 2–2 Ghazl Al Mahalla
+09.12.2026 | Premier League | Zamalek SC 1–1 Al Masry SC
+24.11.2026 | Premier League | Al Masry SC 2–0 Asyut Petroleum
+19.11.2026 | Cup | Al Masry SC 3–0 Asyut Petroleum
+07.11.2026 | Cup | Al Masry SC 2–1 Misr Lel Makkasa SC
+Učinak: 3P–2N–0I, golovi 10:4, GG 3/5, 3+ 3/5.
+
+El Gouna FC
+15.12.2026 | Premier League | El Gouna FC 1–1 Abo Qir Semad
+08.12.2026 | Premier League | National Bank 3–0 El Gouna FC
+02.12.2026 | League Cup Grp. C | El Gouna FC 0–2 Al Sharkeyah-ENPPI
+23.11.2026 | Premier League | El Gouna FC 1–2 Zamalek SC
+18.11.2026 | Cup | El Gouna FC 0–1 Al Ittihad Alexandria (produžeci)
+Učinak: 0P–1N–4I, golovi 2:9, GG 2/5, 3+ 2/5.
+
+DOMAĆIN KOD KUĆE / GOST U GOSTIMA (LIGA)
+Al Masry SC: 6 utakmica, 2P–2N–2I, golovi 6-6, 8 bodova.
+16.12.2026 | Premier League | Al Masry SC 2–2 Ghazl Al Mahalla
+24.11.2026 | Premier League | Al Masry SC 2–0 Asyut Petroleum
+19.10.2026 | Premier League | Al Masry SC 1–1 Abo Qir Semad
+15.09.2026 | Premier League | Al Masry SC 0–2 Al Ittihad Alexandria
+31.08.2026 | Premier League | Al Masry SC 0–1 Pyramids FC
+El Gouna FC: 5 utakmica, 0P–2N–3I, golovi 3-8, 2 bodova.
+08.12.2026 | Premier League | National Bank 3–0 El Gouna FC
+30.10.2026 | Premier League | Asyut Petroleum 1–1 El Gouna FC
+13.10.2026 | Premier League | Al Ittihad Alexandria 2–1 El Gouna FC
+09.09.2026 | Premier League | Pyramids FC 1–0 El Gouna FC
+28.08.2026 | Premier League | Olympic El Qanah FC 1–1 El Gouna FC
+
+POSLJEDNJIH PET TAKMIČARSKIH H2H
+30.03.2026 | League Cup | Al Masry SC 2–2 El Gouna FC
+26.03.2026 | League Cup | El Gouna FC 0–2 Al Masry SC
+10.03.2026 | Premier League | El Gouna FC 1–0 Al Masry SC
+09.11.2024 | Premier League | Al Masry SC 0–0 El Gouna FC
+01.07.2024 | Premier League | Al Masry SC 2–1 El Gouna FC
+
+TABELA, xG/xGA I ŠUTEVI
+Al Masry SC: 12. mjesto, 14 bodova iz 11 utakmica, golovi 13-13, 3P–5N–3I.
+Sezonski xG/xGA 13,66/10,52, po utakmici 1,24/0,96.
+šutevi u okvir po utakmici 3,7.
+El Gouna FC: 20. mjesto, 4 bodova iz 11 utakmica, golovi 7-17, 0P–4N–7I.
+Sezonski xG/xGA 10,62/13,97, po utakmici 0,97/1,27.
+šutevi u okvir po utakmici 3,8.
+
+SUDIJA, ODMOR, PUT I USLOVI
+Sudija: Ibrahim Mohamed (FotMob).
+Ligaški uzorak FotMob-a: 28 utakmica, 4.89 žutih po meču, 27.04 prekršaja po meču,
+2 crvenih ukupno, 7 penala ukupno.
+Al Masry SC: 6,9 dana od prethodnog meča, 2 takmičarskih nastupa u prethodnih 14
+dana.
+El Gouna FC: 8,0 dana od prethodnog meča, 1 takmičarskih nastupa u prethodnih 14
+dana.
+New Suez Stadium. Od stadiona gosta do mjesta meča približno 309 km vazdušnom
+linijom. Plan puta nije potvrđen.
+FotMob prognoza: 22 °C, vjetar 3 m/s, vjerovatnoća padavina 0%.
+
+PROCJENA | TAKTIKA I EFEKTI KADRA
+Bez Salaha Mohsena Al Masry ima manje dubine u špicu. Ako Nabil Kouki zadrži
+sličnu strukturu kao u zadnjoj postavi, presing i ubacivanja iz drugog plana mogu
+nadoknaditi dio tereta. El Gouna bez Metawee ima manje opcija pri rotaciji.
+Kompaktan gostujući blok može usporiti domaćina i povećati udio remija, posebno
+bez ranog gola.
+
+VJEROVATNOĆE, KVOTE I MODELI
+FairXG gol-model: nije pronađena projekcija za ovaj meč i datum.
+Kvote 1/X/2: 1,54 / 3,52 / 5,78 (1xBet).
+Kvote GG: 2,21 | 3+: 2,20 (TipsterArea, 1xBet).
+Tržište bez marže 1/X/2: 58,7% / 25,7% / 15,6%.
+Tržište bez marže GG / 3+: 41,7% / 41,6%.
+Nezavisno 1/X/2: 50,0% / 27,7% / 22,3%.
+Nezavisno GG / 3+: 41,8% / 37,6%.
+Raniji predmeč presjek kvota: 23.12.2026 08:06 (zona izvora nije navedena).
+Tržište je normalizovani recipročni faktor iz sve tri 1/X/2 i obje strane binarnih
+tržišta.
+Nezavisni model: Poisson, sa odvojenim distribucijama za golove timova. U λ ulaze
+golovi na relevantnom terenu 55%, sezonski xG/xGA 30% i posljednjih pet
+takmičarskih nastupa 15%. U svakoj komponenti uprosječeni su napad tima i odbrana
+protivnika. U novijoj formi pojedinačni rezultat je ograničen na četiri gola po
+timu. Izostanci su kvalitativni scenariji.
+Ulazi domaći/gost: teren 1,30/0,80, sezona 1,26/0,96, forma 1,90/0,60, λ
+1,38/0,82.
+Najveće odstupanje prema tržištu je 1 (-8,7 pp). Nezavisna raspodjela zasniva se
+na dosadašnjem gol-učinku i broju prilika gdje su dostupne, uz više težine
+stvarnom domaćem i gostujućem uzorku. Kvota ne ulazi u nezavisni model.
+
+OTVORENE STAVKE
+FairXG projekcija / potvrđene startne postave / ukupan broj pokušaja šuta /
+konačna potvrda i potpuni bilten za obje ekipe
+
+Izvori za ovaj meč:
+https://www.livescore.mobi/football/egypt/premier-league/al-masry-vs-el-gounah/1857579/?tz=1
+https://tipsterarea.com/match/al-masry-port-said-el-gouna-premier-league-egypt-960947
+https://www.fotmob.com/matches/al-masry-sc-vs-el-gouna-fc/i0fuwzx
+https://fairxg.com/predictions/today/football
+https://darbah.com/en/league/egyptian-premier-league/fixtures/
+https://www.fotmob.com/teams/101762/fixtures
+https://www.fotmob.com/teams/178268/fixtures
+https://data.fotmob.com/stats/519/season/1000000504/ontarget_scoring_att_team.json
+
+2. Smouha – Pyramids
+19:00 po BiH | Premier League, kolo 12
+Provjera bloka: 2026-12-23 12:09:37 CET
+FotMob meč: 12:04:48 CET | TipsterArea: 12:04:02 CET
+
+ČINJENICE | KADAR I POSTAVE
+Al-Ahram potvrđuje suspenzije Mahmouda Mareija i Ahmeda Samyja te nedostupnost
+Mohanada Lasheena, Odeha Fakhouryja, Osame Galala i Mohameda Hamdyja. Khaled Awad,
+Nadhir Benbouali i Mahmoud Zalaka ponovo su dostupni prema istom izvještaju.
+FotMob još vodi Awada kao povrijeđenog. Prednost je data novijem izvještaju, uz
+konačnu potvrdu pri objavi sastava.
+Zadnje startne postave (FotMob), potvrda za ovaj meč se čeka.
+Smouha SC (4-1-4-1): Hussein Taimour, Hesham Hafez, Clément Niyigena, Mohamed
+Desouki, Abdel Rahman Amer, Amr El Sisi, Khaled El Ghandour, Fady Farid, Ahmed El
+Nadry, Samir Fekri, Pape Badji.
+Pyramids FC (4-2-3-1): Ahmed El Shenawy, Mohamed Chibi, Mahmoud Marei, Ahmed Samy,
+Karim Hafez, Walid El Karti, Mohanad Lasheen, Mostafa Fathi, Nasser Maher,
+AbdelRahman Magdi, Mostafa Ziko.
+Treneri prema klupskim profilima i lokalnoj najavi: Ahmed Abdul Aziz / Rhulani
+Mokwena.
+
+POSLJEDNJIH PET TAKMIČARSKIH NASTUPA
+Smouha SC
+14.12.2026 | Premier League | Smouha SC 1–0 Zamalek SC
+10.12.2026 | Premier League | Abo Qir Semad 1–0 Smouha SC
+01.12.2026 | League Cup Grp. B | National Bank 1–1 Smouha SC
+24.11.2026 | Premier League | Smouha SC 1–1 National Bank
+19.11.2026 | Cup | ZED FC 1–0 Smouha SC (produžeci)
+Učinak: 1P–2N–2I, golovi 3:4, GG 2/5, 3+ 0/5.
+
+Pyramids FC
+18.12.2026 | CAF Champions League Grp. D | Pyramids FC 1–1 Al Hilal Omdurman
+14.12.2026 | Premier League | Pyramids FC 2–0 National Bank
+10.12.2026 | Premier League | Suez Petrojet 0–2 Pyramids FC
+06.12.2026 | CAF Champions League Grp. D | Horoya AC 0–3 Pyramids FC
+01.12.2026 | League Cup Grp. B | Pyramids FC 4–2 Modern Sport FC
+Učinak: 4P–1N–0I, golovi 12:3, GG 2/5, 3+ 2/5.
+
+DOMAĆIN KOD KUĆE / GOST U GOSTIMA (LIGA)
+Smouha SC: 5 utakmica, 2P–2N–1I, golovi 3-3, 8 bodova.
+14.12.2026 | Premier League | Smouha SC 1–0 Zamalek SC
+24.11.2026 | Premier League | Smouha SC 1–1 National Bank
+12.10.2026 | Premier League | Smouha SC 1–0 Ghazl Al Mahalla
+08.09.2026 | Premier League | Smouha SC 0–2 Ceramica Cleopatra
+26.08.2026 | Premier League | Smouha SC 0–0 Asyut Petroleum
+Pyramids FC: 6 utakmica, 6P–0N–0I, golovi 14-2, 18 bodova.
+10.12.2026 | Premier League | Suez Petrojet 0–2 Pyramids FC
+23.11.2026 | Premier League | Al Ahly SC 0–2 Pyramids FC
+20.10.2026 | Premier League | Tala'ea El Gaish 1–4 Pyramids FC
+17.09.2026 | Premier League | Al Sharkeyah-ENPPI 1–2 Pyramids FC
+31.08.2026 | Premier League | Al Masry SC 0–1 Pyramids FC
+
+POSLJEDNJIH PET TAKMIČARSKIH H2H
+03.11.2026 | League Cup Grp. B | Smouha SC 0–1 Pyramids FC
+20.05.2026 | Premier League Championship Group | Pyramids FC 2–1 Smouha SC
+04.02.2026 | Premier League | Smouha SC 2–1 Pyramids FC
+07.02.2025 | Premier League | Smouha SC 0–1 Pyramids FC
+02.07.2024 | Premier League | Smouha SC 2–3 Pyramids FC
+
+TABELA, xG/xGA I ŠUTEVI
+Smouha SC: 11. mjesto, 15 bodova iz 11 utakmica, golovi 7-7, 4P–3N–4I.
+Sezonski xG/xGA 8,82/9,37, po utakmici 0,80/0,85.
+šutevi u okvir po utakmici 2,5.
+Pyramids FC: 1. mjesto, 33 bodova iz 11 utakmica, golovi 25-4, 11P–0N–0I.
+Sezonski xG/xGA 16,44/8,32, po utakmici 1,49/0,76.
+šutevi u okvir po utakmici 5,1.
+
+SUDIJA, ODMOR, PUT I USLOVI
+Sudija: Hamadah El Kalawy (FotMob).
+Ligaški uzorak FotMob-a: 19 utakmica, 3.16 žutih po meču, 25 prekršaja po meču, 3
+crvenih ukupno, 13 penala ukupno.
+Smouha SC: 9,1 dana od prethodnog meča, 2 takmičarskih nastupa u prethodnih 14
+dana.
+Pyramids FC: 5,1 dana od prethodnog meča, 3 takmičarskih nastupa u prethodnih 14
+dana.
+Borg El Arab Stadium. Od stadiona gosta do mjesta meča približno 192 km vazdušnom
+linijom. Plan puta nije potvrđen.
+FotMob prognoza: 15 °C, vjetar 2 m/s, vjerovatnoća padavina 1%.
+
+PROCJENA | TAKTIKA I EFEKTI KADRA
+Na osnovu prethodnih postava, Smouha može čekati prijelaz nakon dubokog bloka.
+Dvije suspenzije stopera Pyramidsa i povreda Galala sužavaju izbore za centralnu
+odbranu i ostavljaju put do gola domaćina. Lasheenov izostanak može otežati
+kontrolu drugog posjeda. Povratak Benboulija daje Rhulaniju Mokweni špica za
+završnicu, što može pomoći pritisku na dubok blok. Pyramids brani vrh tabele.
+
+VJEROVATNOĆE, KVOTE I MODELI
+FairXG gol-model: nije pronađena projekcija za ovaj meč i datum.
+Kvote 1/X/2: 6,25 / 3,52 / 1,51 (1xBet).
+Kvote GG: 2,32 | 3+: 2,31 (TipsterArea, 1xBet).
+Tržište bez marže 1/X/2: 14,5% / 25,7% / 59,9%.
+Tržište bez marže GG / 3+: 39,7% / 39,7%.
+Nezavisno 1/X/2: 15,4% / 27,5% / 57,1%.
+Nezavisno GG / 3+: 33,2% / 31,8%.
+Raniji predmeč presjek kvota: 23.12.2026 08:06 (zona izvora nije navedena).
+Tržište je normalizovani recipročni faktor iz sve tri 1/X/2 i obje strane binarnih
+tržišta.
+Nezavisni model: Poisson, sa odvojenim distribucijama za golove timova. U λ ulaze
+golovi na relevantnom terenu 55%, sezonski xG/xGA 30% i posljednjih pet
+takmičarskih nastupa 15%. U svakoj komponenti uprosječeni su napad tima i odbrana
+protivnika. U novijoj formi pojedinačni rezultat je ograničen na četiri gola po
+timu. Izostanci su kvalitativni scenariji.
+Ulazi domaći/gost: teren 0,47/1,47, sezona 0,78/1,17, forma 0,60/1,60, λ
+0,58/1,40.
+Najveće odstupanje prema tržištu je 3+ (-7,9 pp). Nezavisna raspodjela zasniva se
+na dosadašnjem gol-učinku i broju prilika gdje su dostupne, uz više težine
+stvarnom domaćem i gostujućem uzorku. Kvota ne ulazi u nezavisni model.
+
+OTVORENE STAVKE
+FairXG projekcija / potvrđene startne postave / ukupan broj pokušaja šuta /
+konačna potvrda i potpuni bilten za obje ekipe
+
+Izvori za ovaj meč:
+https://www.livescore.mobi/football/egypt/premier-league/smouha-sc-vs-pyramids-fc/1857578/?tz=1
+https://tipsterarea.com/match/smouha-sc-pyramids-fc-premier-league-egypt-960949
+https://www.fotmob.com/matches/smouha-sc-vs-pyramids-fc/3c3hxfd4
+https://fairxg.com/predictions/today/football
+https://gate.ahram.org.eg/News/6037897.aspx
+https://darbah.com/en/league/egyptian-premier-league/fixtures/
+https://www.fotmob.com/teams/205189/fixtures
+https://www.fotmob.com/teams/517894/fixtures
+https://data.fotmob.com/stats/519/season/1000000504/ontarget_scoring_att_team.json
+
+3. Zamalek – Tala’ea El Gaish
+19:00 po BiH | Premier League, kolo 12
+Provjera bloka: 2026-12-23 12:09:37 CET
+FotMob meč: 12:04:48 CET | TipsterArea: 12:04:01 CET
+
+ČINJENICE | KADAR I POSTAVE
+Youm7 navodi povrede Ahmeda Fatouha, Adama Kaieda i Ahmeda El Jefalyja te
+izostanke Mohameda Sobhija, Hossama Ashrafa i Ahmeda Hossama po odluci stručnog
+štaba. FotMob još vodi Amra Nassera kao povrijeđenog, bez dodatne klupske potvrde.
+Ahram potkrepljuje izostanke Fatouha i Kaieda.
+Zadnje startne postave (FotMob), potvrda za ovaj meč se čeka.
+Zamalek SC (4-2-3-1): Mohamed Awad, Ahmed Fatouh, Mohamed Ismail, Mahmoud El
+Wensh, Omar Gaber, Mohamed Shehata, Abdalla El Said, Chico Banza, Oday Dabbagh,
+Ahmed Sherif, Mohamed Hamad.
+Tala'ea El Gaish (4-4-2): Omar Radwan, Zaghloul El Zoughbi, Momen Mahmoud, Mohamed
+Fathallah, Amro Tarek, Ahmed Abdel Rahman Zola, Mostafa Khawaga, Ahmed Tarek,
+Karim Tarek, Islam Mohareb, Ragab Omran.
+Youm7, očekivani Zamalek: Mohamed Awad, Omar Gaber, Mohamed Ismail, Mahmoud Hamdi
+El Wensh, Mahmoud Bentayg, Abdalla El Said, Mohamed El Sayed, Ahmed Rabie ili
+Mohamed Hamad, Chico Banza, Ahmed Sherif, Oday Dabbagh.
+Treneri prema klupskim profilima i lokalnoj najavi: Motamed Gamal / Gomaa
+Mashhour.
+
+POSLJEDNJIH PET TAKMIČARSKIH NASTUPA
+Zamalek SC
+19.12.2026 | CAF Champions League Grp. B | Zamalek SC 3–1 Young Africans
+14.12.2026 | Premier League | Smouha SC 1–0 Zamalek SC
+09.12.2026 | Premier League | Zamalek SC 1–1 Al Masry SC
+04.12.2026 | CAF Champions League Grp. B | MC Alger 0–1 Zamalek SC
+28.11.2026 | CAF Champions League Grp. B | Zamalek SC 1–0 Club Africain
+Učinak: 3P–1N–1I, golovi 6:3, GG 2/5, 3+ 1/5.
+
+Tala'ea El Gaish
+16.12.2026 | Premier League | Al Sharkeyah-ENPPI 1–0 Tala'ea El Gaish
+08.12.2026 | Premier League | Tala'ea El Gaish 1–1 Wadi Degla FC
+03.12.2026 | League Cup Grp. A | Tala'ea El Gaish 1–1 Al Ittihad Alexandria
+25.11.2026 | Premier League | Tala'ea El Gaish 0–0 Modern Sport FC
+08.11.2026 | Cup | Tala'ea El Gaish 0–1 Asyut Petroleum
+Učinak: 0P–3N–2I, golovi 2:4, GG 2/5, 3+ 0/5.
+
+DOMAĆIN KOD KUĆE / GOST U GOSTIMA (LIGA)
+Zamalek SC: 6 utakmica, 3P–2N–1I, golovi 7-5, 11 bodova.
+09.12.2026 | Premier League | Zamalek SC 1–1 Al Masry SC
+28.10.2026 | Premier League | Zamalek SC 2–1 Al Mokawloon Al Arab
+11.10.2026 | Premier League | Zamalek SC 0–2 Al Ahly SC
+08.09.2026 | Premier League | Zamalek SC 2–0 Abo Qir Semad
+31.08.2026 | Premier League | Zamalek SC 2–1 Suez Petrojet
+Tala'ea El Gaish: 5 utakmica, 1P–2N–2I, golovi 4-7, 5 bodova.
+16.12.2026 | Premier League | Al Sharkeyah-ENPPI 1–0 Tala'ea El Gaish
+30.10.2026 | Premier League | Al Ittihad Alexandria 0–0 Tala'ea El Gaish
+13.10.2026 | Premier League | National Bank 3–0 Tala'ea El Gaish
+07.09.2026 | Premier League | Olympic El Qanah FC 1–1 Tala'ea El Gaish
+26.08.2026 | Premier League | Suez Petrojet 2–3 Tala'ea El Gaish
+
+POSLJEDNJIH PET TAKMIČARSKIH H2H
+02.11.2025 | Premier League | Zamalek SC 3–1 Tala'ea El Gaish
+24.12.2024 | Premier League | Tala'ea El Gaish 2–2 Zamalek SC
+21.08.2024 | Cup | Zamalek SC 1–1 Tala'ea El Gaish
+14.08.2024 | Premier League | Zamalek SC 1–3 Tala'ea El Gaish
+11.07.2024 | Premier League | Tala'ea El Gaish 1–2 Zamalek SC
+
+TABELA, xG/xGA I ŠUTEVI
+Zamalek SC: 3. mjesto, 23 bodova iz 11 utakmica, golovi 14-7, 7P–2N–2I.
+Sezonski xG/xGA 11,22/12,87, po utakmici 1,02/1,17.
+šutevi u okvir po utakmici 4,4.
+Tala'ea El Gaish: 16. mjesto, 10 bodova iz 11 utakmica, golovi 7-14, 2P–4N–5I.
+Sezonski xG/xGA 9,57/9,50, po utakmici 0,87/0,86.
+šutevi u okvir po utakmici 3,0.
+
+SUDIJA, ODMOR, PUT I USLOVI
+Sudija: Mohamed El Ghazi (FotMob).
+Ligaški uzorak FotMob-a: 24 utakmica, 4.79 žutih po meču, 26.21 prekršaja po meču,
+1 crvenih ukupno, 8 penala ukupno.
+Zamalek SC: 4,1 dana od prethodnog meča, 3 takmičarskih nastupa u prethodnih 14
+dana.
+Tala'ea El Gaish: 7,0 dana od prethodnog meča, 1 takmičarskih nastupa u prethodnih
+14 dana.
+Suez Canal Stadium. Od stadiona gosta do mjesta meča približno 111 km vazdušnom
+linijom. Plan puta nije potvrđen.
+FotMob prognoza: 19 °C, vjetar 4 m/s, vjerovatnoća padavina 0%.
+
+PROCJENA | TAKTIKA I EFEKTI KADRA
+Motamed Gamal prema lokalnim medijima može zadržati Bentayga na lijevom boku
+umjesto povrijeđenog Fatouha, vratiti Ahmeda Rabiea i u sredinu uvesti Mohameda El
+Sayeda. Krila Banza i Dabbagh daju opciju da se zaobiđe zbijena sredina. Odsustvo
+Fatouha i Kaieda ograničava kreaciju izvan centra, pa najveća nepoznanica za 3+
+ostaje brzina prvog gola. Zamalek traži odgovor poslije ligaškog poraza od Smouhe
+i prati priključak vrhu.
+
+VJEROVATNOĆE, KVOTE I MODELI
+FairXG gol-model: nije pronađena projekcija za ovaj meč i datum.
+Kvote 1/X/2: 1,80 / 3,14 / 4,31 (1xBet).
+Kvote GG: 2,12 | 3+: 2,36 (TipsterArea, 1xBet).
+Tržište bez marže 1/X/2: 50,2% / 28,8% / 21,0%.
+Tržište bez marže GG / 3+: 43,5% / 38,9%.
+Nezavisno 1/X/2: 42,8% / 30,6% / 26,6%.
+Nezavisno GG / 3+: 38,3% / 31,5%.
+Raniji predmeč presjek kvota: 23.12.2026 08:06 (zona izvora nije navedena).
+Tržište je normalizovani recipročni faktor iz sve tri 1/X/2 i obje strane binarnih
+tržišta.
+Nezavisni model: Poisson, sa odvojenim distribucijama za golove timova. U λ ulaze
+golovi na relevantnom terenu 55%, sezonski xG/xGA 30% i posljednjih pet
+takmičarskih nastupa 15%. U svakoj komponenti uprosječeni su napad tima i odbrana
+protivnika. U novijoj formi pojedinačni rezultat je ograničen na četiri gola po
+timu. Izostanci su kvalitativni scenariji.
+Ulazi domaći/gost: teren 1,28/0,82, sezona 0,94/1,02, forma 1,00/0,50, λ
+1,14/0,83.
+Najveće odstupanje prema tržištu je 1 (-7,5 pp). Nezavisna raspodjela zasniva se
+na dosadašnjem gol-učinku i broju prilika gdje su dostupne, uz više težine
+stvarnom domaćem i gostujućem uzorku. Kvota ne ulazi u nezavisni model.
+
+OTVORENE STAVKE
+FairXG projekcija / potvrđene startne postave / ukupan broj pokušaja šuta /
+konačna potvrda i potpuni bilten za obje ekipe
+
+Izvori za ovaj meč:
+https://www.livescore.mobi/football/egypt/premier-league/el-zamalek-vs-el-geish/1857582/?tz=1
+https://tipsterarea.com/match/zamalek-sc-tala-ea-el-gaish-premier-league-egypt-960948
+https://www.fotmob.com/matches/zamalek-sc-vs-talaea-el-gaish/7mxcjn6
+https://fairxg.com/predictions/today/football
+https://www.youm7.com/story/2026/12/23/%D9%81%D8%AA%D9%88%D8%AD-%D9%88%D8%AD%D8%B3%D8%A7%D9%85-%D8%A3%D8%B4%D8%B1%D9%81-%D8%B9%D9%84%D9%89-%D8%B1%D8%A3%D8%B3-%D8%BA%D9%8A%D8%A7%D8%A8%D8%A7%D8%AA-%D8%A7%D9%84%D8%B2%D9%85%D8%A7%D9%84%D9%83-%D9%81%D9%89-%D9%85%D9%88%D8%A7%D8%AC%D9%87%D8%A9-%D8%B7%D9%84%D8%A7%D8%A6%D8%B9/7665454
+https://www.youm7.com/story/2026/12/23/%D8%A7%D9%84%D8%AA%D8%B4%D9%83%D9%8A%D9%84-%D8%A7%D9%84%D9%85%D8%AA%D9%88%D9%82%D8%B9-%D9%84%D9%84%D8%B2%D9%85%D8%A7%D9%84%D9%83-%D8%A3%D9%85%D8%A7%D9%85-%D8%B7%D9%84%D8%A7%D8%A6%D8%B9-%D8%A7%D9%84%D8%AC%D9%8A%D8%B4-%D9%81%D9%89-%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D9%89-%D8%A7%D9%84%D9%84%D9%8A%D9%84%D8%A9/7664489
+https://french.ahram.org.eg/UI/Front/Inner.aspx?NewsContentID=97511
+https://darbah.com/en/league/egyptian-premier-league/fixtures/
+https://www.fotmob.com/teams/80591/fixtures
+https://www.fotmob.com/teams/101747/fixtures
+https://data.fotmob.com/stats/519/season/1000000504/ontarget_scoring_att_team.json
+
+TUNIS – LIGUE PROFESSIONNELLE 1
+Izvori rasporeda:
+https://www.livescore.mobi/football/2026-12-23/?tz=1
+https://tipsterarea.com/matches/date-23-12-2026
+https://clubafricain.com/news/01a29eb4-916a-7019-97b3-bbd149694d3a
+
+AS La Marsa – Club Africain: analiza u izradi.
+
+SAUDIJSKA ARABIJA – SAUDI PRO LEAGUE
+Izvori rasporeda:
+https://www.livescore.mobi/football/2026-12-23/?tz=1
+https://tipsterarea.com/matches/date-23-12-2026
+https://www.spl.com.sa/en/fixtures
+
+Za ovaj dan nema mečeva na programu u ovoj ligi.
+
+IRAN – PERSIAN GULF PRO LEAGUE
+Izvori rasporeda:
+https://www.livescore.mobi/football/2026-12-23/?tz=1
+https://tipsterarea.com/matches/date-23-12-2026
+https://iranproleague.net/iranian-leagues/iran-pro-league?filtersvar%5Bmday%5D=2158&option=com_joomsport&sid=76&task=calendar
+https://line-mesh.com/en/football-leagues/290/
+https://footbaliran.com/match-center
+https://namnak.com/iran-league-new-match-schedule.p126532
+https://vista.ir/t/23/%D8%A2%D8%BA%D8%A7%D8%B2%2B%D9%84%DB%8C%DA%AF%2B%D8%A8%D8%B1%D8%AA%D8%B1%2B%D9%81%D9%88%D8%AA%D8%A8%D8%A7%D9%84
+
+Mes Shahr Babak – Esteghlal Khuzestan: analiza u izradi.
+
+Malavan – Esteghlal Tehran: analiza u izradi.
+
+Aluminium Arak – Tractor: analiza u izradi.
