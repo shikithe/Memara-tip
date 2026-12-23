@@ -6,8 +6,8 @@
   "daily_stake": 16.57,
   "bank_after": 253.37,
   "bank_after_stakes": 253.37,
-  "provisional": true,
-  "settled": false,
+  "provisional": false,
+  "settled": true,
   "odds_verified": false,
   "tickets": [
     {
@@ -180,7 +180,9 @@
             "https://www.fotmob.com/matches/al-masry-sc-vs-el-gouna-fc/i0fuwzx",
             "https://epicbet.com/en/sports/football/egypt/egypt-premier-league",
             "https://raw.githubusercontent.com/shikithe/Memara-tip/2619921bd2eb32099024a42cc57f846a0f11901a/analiza-utakmica.txt"
-          ]
+          ],
+          "result_status": "pogođen",
+          "final_score": "5:2"
         },
         {
           "fixture_id": "livescore:football:egy.1:1857578",
@@ -357,16 +359,19 @@
             "https://epicbet.com/en/sports/football/egypt/egypt-premier-league",
             "https://raw.githubusercontent.com/shikithe/Memara-tip/2619921bd2eb32099024a42cc57f846a0f11901a/analiza-utakmica.txt",
             "https://gate.ahram.org.eg/News/6037897.aspx"
-          ]
+          ],
+          "result_status": "promašen",
+          "final_score": "0:0"
         }
       ],
       "stake": 16.57,
-      "status": "objavljen",
-      "payout": 0
+      "status": "izgubljen",
+      "payout": 0.0,
+      "settled_at_utc": "2026-12-23T20:04:43.801072+00:00"
     }
   ],
   "total_payout": 0.0,
-  "net_change": null,
+  "net_change": -16.57,
   "analysis_status": "MemaraSix A/B · nezavisna analiza fudbalske ponude",
   "selection_method": "MemaraSix A/B · FairXG i alternativni izvori",
   "published_at_utc": "2026-12-23T13:26:01.926808+00:00",
