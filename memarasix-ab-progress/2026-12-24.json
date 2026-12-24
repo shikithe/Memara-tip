@@ -1,8 +1,8 @@
 {
   "date": "2026-12-24",
-  "updated_at_utc": "2026-12-24T12:01:04Z",
-  "phase": "fixture_verification",
-  "next_step": "Provjera takmičenja, termina i svježih kvota",
+  "updated_at_utc": "2026-12-24T12:05:54Z",
+  "phase": "ready_for_publication",
+  "next_step": "Provjeriti rezervaciju i evidenciju banke, te predati A izdavaču",
   "source_files": {
     "offer_blob": "d013c654cb1bd63ea74af29fbd1d3e24c5ca1cbc",
     "analysis_blob": "994d7ace2493b4e83fe6a6e712dbf94b27c6e024",
@@ -164,7 +164,7 @@
   "groups": [
     {
       "id": 1,
-      "status": "in_progress",
+      "status": "complete",
       "fixtures": [
         "1857583",
         "1857584",
@@ -181,9 +181,11 @@
       "home": "Al-Ittihad Alexandria",
       "away": "ZED FC",
       "section": "EGIPAT – PREMIER LEAGUE",
-      "status": "pending",
+      "status": "partial",
       "sources": [
-        "https://tipsterarea.com/match/al-ittihad-alexandria-zed-fc-premier-league-egypt-961016"
+        "https://tipsterarea.com/match/al-ittihad-alexandria-zed-fc-premier-league-egypt-961016",
+        "https://prod-public-api.livescore.com/v1/api/app/date/soccer/20261224/0?countryCode=GB",
+        "https://www.fotmob.com/en-GB/matches/al-ittihad-alexandria-vs-zed-fc/30jmqwyw"
       ],
       "odds": {
         "1/X/2": "3.40 / 2.54 / 2.40 (1xBet · TipsterArea)",
@@ -191,15 +193,101 @@
         "3+ (više od 2,5)": "2.43 (1xBet · TipsterArea)"
       },
       "local_start": "16:00",
-      "event_id": "1857583"
+      "event_id": "1857583",
+      "official_analysis": "complete",
+      "league": "egy.1",
+      "fixture_id": "livescore:football:egy.1:1857583",
+      "start_utc": "2026-12-24T15:00:00Z",
+      "livescore_status": "NS",
+      "checked_at_utc": "2026-12-24T12:05:54Z",
+      "eligible": true,
+      "selection_reason": "Cijene za tržišta s najvišom procjenom ovoga meča ne spajaju se u 2,00–3,00. Druga valjana tržišta imaju nižu zajedničku procjenu od odabranog para.",
+      "key_news": "FotMob kao povrijeđene vodi Mohameda Mostafu Mida i Wajdija Nabhana. Posljednjih 11 iz izvora nije potvrđena postava.",
+      "candidates": [
+        {
+          "market": "1",
+          "independent_probability_pct": 31.7,
+          "fairxg_probability_pct": null,
+          "has_valid_A": false,
+          "has_valid_B": false
+        },
+        {
+          "market": "2",
+          "independent_probability_pct": 39.6,
+          "fairxg_probability_pct": null,
+          "has_valid_A": false,
+          "has_valid_B": false
+        },
+        {
+          "market": "X",
+          "independent_probability_pct": 28.7,
+          "fairxg_probability_pct": null,
+          "has_valid_A": false,
+          "has_valid_B": false
+        },
+        {
+          "market": "GG",
+          "independent_probability_pct": 45.3,
+          "fairxg_probability_pct": null,
+          "has_valid_A": true,
+          "has_valid_B": false
+        },
+        {
+          "market": "3+",
+          "independent_probability_pct": 38.9,
+          "fairxg_probability_pct": null,
+          "has_valid_A": false,
+          "has_valid_B": false
+        }
+      ],
+      "quotes_by_market": {
+        "1": {
+          "1xbet": "3.40",
+          "bet-at-home": "3.35",
+          "bwin": "3.10",
+          "unibet": "3.10"
+        },
+        "2": {
+          "1xbet": "2.40",
+          "bet-at-home": "2.40",
+          "bwin": "2.30",
+          "unibet": "2.50"
+        },
+        "X": {
+          "1xbet": "2.54",
+          "bet-at-home": "2.65",
+          "bwin": "2.75",
+          "unibet": "2.75"
+        },
+        "GG": {
+          "1xbet": "2.03",
+          "bet-at-home": "2.10",
+          "bwin": "2.05",
+          "unibet": "2.10"
+        },
+        "3+": {
+          "1xbet": "2.43",
+          "bwin": "2.55",
+          "unibet": "2.75"
+        }
+      },
+      "alternative_quote_sources": [],
+      "quote_snapshot": "24.12.2026. 08:06 prema TipsterArea; zona nije objavljena",
+      "outstanding": [
+        "FairXG pre-match model",
+        "potpuni klupski bilteni i potvrđene postave"
+      ]
     },
     "1857584": {
       "home": "Ceramica Cleopatra",
       "away": "Al Ahly",
       "section": "EGIPAT – PREMIER LEAGUE",
-      "status": "pending",
+      "status": "partial",
       "sources": [
-        "https://tipsterarea.com/match/ceramica-cleopatra-al-ahly-cairo-premier-league-egypt-961017"
+        "https://tipsterarea.com/match/ceramica-cleopatra-al-ahly-cairo-premier-league-egypt-961017",
+        "https://prod-public-api.livescore.com/v1/api/app/date/soccer/20261224/0?countryCode=GB",
+        "https://www.alahlyegypt.com/en/news/article/preview-al-ahly-aim-to-strengthen-league-campaign-against-ceramica-cleopatra",
+        "https://www.flashscore.com/match/football/al-ahly-EPsYDm4A/ceramica-cleopatra-ATasWtPS/?mid=hISCkUQN"
       ],
       "odds": {
         "1/X/2": "4.87 / 3.40 / 1.65 (1xBet · TipsterArea)",
@@ -207,15 +295,114 @@
         "3+ (više od 2,5)": "1.92 (1xBet · TipsterArea)"
       },
       "local_start": "19:00",
-      "event_id": "1857584"
+      "event_id": "1857584",
+      "official_analysis": "complete",
+      "league": "egy.1",
+      "fixture_id": "livescore:football:egy.1:1857584",
+      "start_utc": "2026-12-24T18:00:00Z",
+      "livescore_status": "NS",
+      "checked_at_utc": "2026-12-24T12:05:54Z",
+      "eligible": true,
+      "selection_reason": "Pobjeda Al Ahlyja i GG su razmatrani. Mogući parovi daju nižu zajedničku procjenu od odabranog para. Potvrđeni izostanak Emama Ashoura dodaje rizik napadačkoj progresiji Al Ahlyja.",
+      "key_news": "Službeni spisak Al Ahlyja potvrđuje izostanak Emama Ashoura, povratak Mahmouda Salaha i prisustvo Afshae i Tawfika Mohameda uprkos oznakama u FotMobu. FotMob navodi i Amra El Gazara i Youssefa Belammarija kao povrijeđene, bez klupske potvrde razloga.",
+      "candidates": [
+        {
+          "market": "1",
+          "independent_probability_pct": 28.7,
+          "fairxg_probability_pct": null,
+          "has_valid_A": false,
+          "has_valid_B": false
+        },
+        {
+          "market": "2",
+          "independent_probability_pct": 42.3,
+          "fairxg_probability_pct": null,
+          "has_valid_A": true,
+          "has_valid_B": false
+        },
+        {
+          "market": "X",
+          "independent_probability_pct": 29,
+          "fairxg_probability_pct": null,
+          "has_valid_A": false,
+          "has_valid_B": false
+        },
+        {
+          "market": "GG",
+          "independent_probability_pct": 43.2,
+          "fairxg_probability_pct": null,
+          "has_valid_A": true,
+          "has_valid_B": false
+        },
+        {
+          "market": "3+",
+          "independent_probability_pct": 36.9,
+          "fairxg_probability_pct": null,
+          "has_valid_A": true,
+          "has_valid_B": false
+        }
+      ],
+      "quotes_by_market": {
+        "1": {
+          "1xbet": "4.87",
+          "bet-at-home": "4.60",
+          "betfair": "4.75",
+          "bwin": "4.40",
+          "unibet": "4.40"
+        },
+        "2": {
+          "1xbet": "1.65",
+          "bet-at-home": "1.70",
+          "betfair": "1.75",
+          "bwin": "1.68",
+          "unibet": "1.75"
+        },
+        "X": {
+          "1xbet": "3.40",
+          "bet-at-home": "3.40",
+          "betfair": "3.50",
+          "bwin": "3.30",
+          "unibet": "3.50"
+        },
+        "GG": {
+          "1xbet": "1.86",
+          "bet-at-home": "1.90",
+          "betfair": "1.80",
+          "bwin": "1.88",
+          "unibet": "1.83"
+        },
+        "3+": {
+          "1xbet": "1.92",
+          "betfair": "1.91",
+          "bwin": "1.95",
+          "unibet": "1.98",
+          "Betfair Sportsbook": "1.95"
+        }
+      },
+      "alternative_quote_sources": [
+        [
+          "3+",
+          "Betfair Sportsbook",
+          "1.95",
+          "https://www.betfair.com/betting/football/egyptian-premier/ceramica-cleopatra-v-al-ahly-cairo/e-36449211"
+        ]
+      ],
+      "quote_snapshot": "24.12.2026. 08:06 prema TipsterArea; zona nije objavljena",
+      "outstanding": [
+        "FairXG pre-match model",
+        "potpuni klupski bilteni i potvrđene postave"
+      ]
     },
     "1857586": {
       "home": "Petrojet",
       "away": "Modern Sport FC",
       "section": "EGIPAT – PREMIER LEAGUE",
-      "status": "pending",
+      "status": "partial",
       "sources": [
-        "https://tipsterarea.com/match/petrojet-suez-modern-sport-fc-premier-league-egypt-961018"
+        "https://tipsterarea.com/match/petrojet-suez-modern-sport-fc-premier-league-egypt-961018",
+        "https://prod-public-api.livescore.com/v1/api/app/date/soccer/20261224/0?countryCode=GB",
+        "https://www.fotmob.com/matches/suez-petrojet-vs-modern-sport-fc/565e0agb",
+        "https://www.flashscore.com/match/football/modern-sport-KCzFp0OB/petrojet-0ImETQmG/summary/lineups/"
       ],
       "odds": {
         "1/X/2": "2.94 / 2.85 / 2.41 (1xBet · TipsterArea)",
@@ -223,15 +410,149 @@
         "3+ (više od 2,5)": "2.24 (1xBet · TipsterArea)"
       },
       "local_start": "19:00",
-      "event_id": "1857586"
+      "event_id": "1857586",
+      "official_analysis": "complete",
+      "league": "egy.1",
+      "fixture_id": "livescore:football:egy.1:1857586",
+      "start_utc": "2026-12-24T18:00:00Z",
+      "livescore_status": "NS",
+      "checked_at_utc": "2026-12-24T12:05:54Z",
+      "eligible": true,
+      "selection_reason": "GG odabran za A. Tržište 3+ ima najvišu nezavisnu procjenu među dostupnim opcijama za B, ali nijedan proizvod 3+ sa drugim mečem nije do 3,00.",
+      "key_news": "FotMob prijavljuje Barakata Haggaga. Potvrđene postave nisu dostupne u pregledanim izvorima.",
+      "candidates": [
+        {
+          "market": "1",
+          "independent_probability_pct": 28.7,
+          "fairxg_probability_pct": null,
+          "has_valid_A": false,
+          "has_valid_B": false
+        },
+        {
+          "market": "2",
+          "independent_probability_pct": 45.6,
+          "fairxg_probability_pct": null,
+          "has_valid_A": false,
+          "has_valid_B": false
+        },
+        {
+          "market": "X",
+          "independent_probability_pct": 25.6,
+          "fairxg_probability_pct": null,
+          "has_valid_A": false,
+          "has_valid_B": false
+        },
+        {
+          "market": "GG",
+          "independent_probability_pct": 52.8,
+          "fairxg_probability_pct": null,
+          "has_valid_A": true,
+          "has_valid_B": false
+        },
+        {
+          "market": "3+",
+          "independent_probability_pct": 49.1,
+          "fairxg_probability_pct": null,
+          "has_valid_A": true,
+          "has_valid_B": false
+        }
+      ],
+      "quotes_by_market": {
+        "1": {
+          "1xbet": "2.94",
+          "bet-at-home": "2.90",
+          "betfair": "3.00",
+          "bwin": "2.75",
+          "unibet": "2.70",
+          "Coral": "2.625"
+        },
+        "2": {
+          "1xbet": "2.41",
+          "bet-at-home": "2.45",
+          "betfair": "2.45",
+          "bwin": "2.35",
+          "unibet": "2.60",
+          "Coral": "2.50"
+        },
+        "X": {
+          "1xbet": "2.85",
+          "bet-at-home": "2.95",
+          "betfair": "3.00",
+          "bwin": "3.00",
+          "unibet": "3.00",
+          "Coral": "3.00"
+        },
+        "GG": {
+          "1xbet": "1.91",
+          "bet-at-home": "1.95",
+          "betfair": "1.85",
+          "bwin": "1.95",
+          "unibet": "1.90",
+          "Coral": "2.00"
+        },
+        "3+": {
+          "1xbet": "2.24",
+          "betfair": "2.25",
+          "bwin": "2.30",
+          "unibet": "2.32",
+          "Slott": "2.36",
+          "BetVictor": "2.29"
+        }
+      },
+      "alternative_quote_sources": [
+        [
+          "1",
+          "Coral",
+          "2.625",
+          "https://www.coral.co.uk/en/sports/event/football/football-egypt/egyptian-premier-league/petrojet-fc-v-modern-sport-fc/48442806"
+        ],
+        [
+          "X",
+          "Coral",
+          "3.00",
+          "https://www.coral.co.uk/en/sports/event/football/football-egypt/egyptian-premier-league/petrojet-fc-v-modern-sport-fc/48442806"
+        ],
+        [
+          "2",
+          "Coral",
+          "2.50",
+          "https://www.coral.co.uk/en/sports/event/football/football-egypt/egyptian-premier-league/petrojet-fc-v-modern-sport-fc/48442806"
+        ],
+        [
+          "GG",
+          "Coral",
+          "2.00",
+          "https://www.coral.co.uk/en/sports/event/football/football-egypt/egyptian-premier-league/petrojet-fc-v-modern-sport-fc/48442806"
+        ],
+        [
+          "3+",
+          "Slott",
+          "2.36",
+          "https://slott.com/bets/soccer/egypt/egypt-premier-league/1970324854743342-petrojet-modern-sport"
+        ],
+        [
+          "3+",
+          "BetVictor",
+          "2.29",
+          "https://www.betting-tips.co/match/football/petrojet-09619-vs-modern-sport-033184/"
+        ]
+      ],
+      "quote_snapshot": "24.12.2026. 08:06 prema TipsterArea; zona nije objavljena",
+      "outstanding": [
+        "FairXG pre-match model",
+        "potpuni klupski bilteni i potvrđene postave"
+      ]
     },
     "1873743": {
       "home": "Olympique de Beja",
       "away": "CS Sfaxien",
       "section": "TUNIS – LIGUE PROFESSIONNELLE 1",
-      "status": "pending",
+      "status": "partial",
       "sources": [
-        "https://tipsterarea.com/match/olympique-beja-cs-sfaxien-sfax-ligue-professionnelle-1-tunisia-961031"
+        "https://tipsterarea.com/match/olympique-beja-cs-sfaxien-sfax-ligue-professionnelle-1-tunisia-961031",
+        "https://prod-public-api.livescore.com/v1/api/app/date/soccer/20261224/0?countryCode=GB",
+        "https://www.flashscore.com/match/football/cs-sfaxien-2BJIkFqL/olympique-beja-Kp7Wrii1/",
+        "https://www.fotmob.com/matches/olympique-de-beja-vs-cs-sfaxien/9ku6pp1"
       ],
       "odds": {
         "1/X/2": "4.13 / 2.89 / 1.92 (1xBet · TipsterArea)",
@@ -239,15 +560,94 @@
         "3+ (više od 2,5)": "2.43 (1xBet · TipsterArea)"
       },
       "local_start": "14:00",
-      "event_id": "1873743"
+      "event_id": "1873743",
+      "official_analysis": "complete",
+      "league": "tun.1",
+      "fixture_id": "livescore:football:tun.1:1873743",
+      "start_utc": "2026-12-24T13:00:00Z",
+      "livescore_status": "NS",
+      "checked_at_utc": "2026-12-24T12:05:54Z",
+      "eligible": true,
+      "selection_reason": "Pobjeda Sfaxiena procijenjena na 42,6%. Dostupni parovi s njom unutar limita imaju nižu zajedničku procjenu. Potvrđeni XI i puni bilteni nisu pronađeni.",
+      "key_news": "Nema potvrđenog punog spiska povreda i suspenzija, niti potvrđenih XI u pregledanim izvorima.",
+      "candidates": [
+        {
+          "market": "1",
+          "independent_probability_pct": 28.5,
+          "fairxg_probability_pct": null,
+          "has_valid_A": false,
+          "has_valid_B": false
+        },
+        {
+          "market": "2",
+          "independent_probability_pct": 42.6,
+          "fairxg_probability_pct": null,
+          "has_valid_A": true,
+          "has_valid_B": false
+        },
+        {
+          "market": "X",
+          "independent_probability_pct": 29,
+          "fairxg_probability_pct": null,
+          "has_valid_A": false,
+          "has_valid_B": false
+        },
+        {
+          "market": "GG",
+          "independent_probability_pct": 43.2,
+          "fairxg_probability_pct": null,
+          "has_valid_A": true,
+          "has_valid_B": false
+        },
+        {
+          "market": "3+",
+          "independent_probability_pct": 37,
+          "fairxg_probability_pct": null,
+          "has_valid_A": false,
+          "has_valid_B": false
+        }
+      ],
+      "quotes_by_market": {
+        "1": {
+          "1xbet": "4.13",
+          "bet-at-home": "3.75",
+          "bwin": "3.75"
+        },
+        "2": {
+          "1xbet": "1.92",
+          "bet-at-home": "1.93",
+          "bwin": "1.95"
+        },
+        "X": {
+          "1xbet": "2.89",
+          "bet-at-home": "2.85",
+          "bwin": "2.87"
+        },
+        "GG": {
+          "1xbet": "2.13",
+          "bet-at-home": "2.10",
+          "bwin": "2.20"
+        },
+        "3+": {
+          "1xbet": "2.43",
+          "bwin": "2.55"
+        }
+      },
+      "alternative_quote_sources": [],
+      "quote_snapshot": "24.12.2026. 08:06 prema TipsterArea; zona nije objavljena",
+      "outstanding": [
+        "FairXG pre-match model",
+        "potpuni klupski bilteni i potvrđene postave"
+      ]
     },
     "1918632": {
       "home": "Zob Ahan",
       "away": "Kheybar Khorramabad",
       "section": "IRAN – PERSIAN GULF PRO LEAGUE",
-      "status": "pending",
+      "status": "complete",
       "sources": [
-        "https://tipsterarea.com/match/zob-ahan-isfahan-kheybar-khorramabad-pro-league-iran-961023"
+        "https://tipsterarea.com/match/zob-ahan-isfahan-kheybar-khorramabad-pro-league-iran-961023",
+        "https://prod-public-api.livescore.com/v1/api/app/date/soccer/20261224/0?countryCode=GB"
       ],
       "odds": {
         "1/X/2": "2.21 / 2.70 / 3.48 (1xBet · TipsterArea)",
@@ -255,15 +655,33 @@
         "3+ (više od 2,5)": "2.65 (1xBet · TipsterArea)"
       },
       "local_start": "12:30",
-      "event_id": "1918632"
+      "event_id": "1918632",
+      "official_analysis": "complete",
+      "league": "irn.1",
+      "fixture_id": "livescore:football:irn.1:1918632",
+      "start_utc": "2026-12-24T11:30:00Z",
+      "livescore_status": "27'",
+      "checked_at_utc": "2026-12-24T12:05:54Z",
+      "eligible": false,
+      "selection_reason": "Termin 12:30 po BiH je prije 14:00. Meč je već počeo prema LiveScoreu.",
+      "key_news": null,
+      "candidates": [],
+      "quotes_by_market": null,
+      "alternative_quote_sources": [],
+      "quote_snapshot": "24.12.2026. 08:06 prema TipsterArea; zona nije objavljena",
+      "outstanding": []
     },
     "1918634": {
       "home": "Paykan",
       "away": "Sepahan",
       "section": "IRAN – PERSIAN GULF PRO LEAGUE",
-      "status": "pending",
+      "status": "partial",
       "sources": [
-        "https://tipsterarea.com/match/paykan-tehran-sepahan-isfahan-pro-league-iran-961024"
+        "https://tipsterarea.com/match/paykan-tehran-sepahan-isfahan-pro-league-iran-961024",
+        "https://prod-public-api.livescore.com/v1/api/app/date/soccer/20261224/0?countryCode=GB",
+        "https://www.sofascore.com/football/match/paykan-sepahanc/tkdstyE",
+        "https://www.fotmob.com/en-GB/matches/sepahan-vs-paykan/9hjbles",
+        "https://wona.ir/news/29tlhvjvo1/"
       ],
       "odds": {
         "1/X/2": "8.20 / 4.34 / 1.32 (1xBet · TipsterArea)",
@@ -271,15 +689,109 @@
         "3+ (više od 2,5)": "1.91 (1xBet · TipsterArea)"
       },
       "local_start": "14:00",
-      "event_id": "1918634"
+      "event_id": "1918634",
+      "official_analysis": "complete",
+      "league": "irn.1",
+      "fixture_id": "livescore:football:irn.1:1918634",
+      "start_utc": "2026-12-24T13:00:00Z",
+      "livescore_status": "NS",
+      "checked_at_utc": "2026-12-24T12:05:54Z",
+      "eligible": true,
+      "selection_reason": "Pobjeda Sepahana odabrana za A. Rizik čine Paykanov učinak kod kuće, nepostojanje uporedivog xG i još nepotvrđeni XI.",
+      "key_news": "Mashregh News navodi da je Paykanov odbrambeni igrač Saeb Mohebi suspendovan. Sepahan nema suspendovanih prema istom izvoru. Objavljeni su očekivani XI. Zvanični sastavi i sistemi povreda još nisu potvrđeni.",
+      "candidates": [
+        {
+          "market": "1",
+          "independent_probability_pct": 29.4,
+          "fairxg_probability_pct": null,
+          "has_valid_A": false,
+          "has_valid_B": false
+        },
+        {
+          "market": "2",
+          "independent_probability_pct": 40.8,
+          "fairxg_probability_pct": null,
+          "has_valid_A": true,
+          "has_valid_B": false
+        },
+        {
+          "market": "X",
+          "independent_probability_pct": 29.8,
+          "fairxg_probability_pct": null,
+          "has_valid_A": false,
+          "has_valid_B": false
+        },
+        {
+          "market": "GG",
+          "independent_probability_pct": 41.6,
+          "fairxg_probability_pct": null,
+          "has_valid_A": false,
+          "has_valid_B": false
+        },
+        {
+          "market": "3+",
+          "independent_probability_pct": 34.8,
+          "fairxg_probability_pct": null,
+          "has_valid_A": false,
+          "has_valid_B": false
+        }
+      ],
+      "quotes_by_market": {
+        "1": {
+          "1xbet": "8.20",
+          "bet-at-home": "5.75",
+          "bwin": "5.75"
+        },
+        "2": {
+          "1xbet": "1.32",
+          "bet-at-home": "1.50",
+          "bwin": "1.53"
+        },
+        "X": {
+          "1xbet": "4.34",
+          "bet-at-home": "3.60",
+          "bwin": "3.70"
+        },
+        "GG": {
+          "1xbet": "2.22",
+          "bet-at-home": "2.00",
+          "bwin": "2.10",
+          "Gamwiz": "2.12"
+        },
+        "3+": {
+          "1xbet": "1.91",
+          "bwin": "2.05",
+          "Gamwiz": "2.11"
+        }
+      },
+      "alternative_quote_sources": [
+        [
+          "3+",
+          "Gamwiz",
+          "2.11",
+          "https://gamwiz.eu/sportsbook/football/iran-persian-gulf-pro-league/paykan-vs-sepahan/24/12/2026"
+        ],
+        [
+          "GG",
+          "Gamwiz",
+          "2.12",
+          "https://gamwiz.eu/sportsbook/football/iran-persian-gulf-pro-league/paykan-vs-sepahan/24/12/2026"
+        ]
+      ],
+      "quote_snapshot": "24.12.2026. 08:06 prema TipsterArea; zona nije objavljena",
+      "outstanding": [
+        "FairXG pre-match model",
+        "potpuni klupski bilteni i potvrđene postave"
+      ]
     },
     "1918643": {
       "home": "Fajr Sepasi",
       "away": "Shams Azar Qazvin",
       "section": "IRAN – PERSIAN GULF PRO LEAGUE",
-      "status": "pending",
+      "status": "complete",
       "sources": [
-        "https://tipsterarea.com/match/fajr-sepasi-shiraz-shams-azar-qazvin-pro-league-iran-961022"
+        "https://tipsterarea.com/match/fajr-sepasi-shiraz-shams-azar-qazvin-pro-league-iran-961022",
+        "https://prod-public-api.livescore.com/v1/api/app/date/soccer/20261224/0?countryCode=GB"
       ],
       "odds": {
         "1/X/2": "1.50 / 3.45 / 6.53 (1xBet · TipsterArea)",
@@ -287,16 +799,59 @@
         "3+ (više od 2,5)": "2.56 (1xBet · TipsterArea)"
       },
       "local_start": "12:30",
-      "event_id": "1918643"
+      "event_id": "1918643",
+      "official_analysis": "complete",
+      "league": "irn.1",
+      "fixture_id": "livescore:football:irn.1:1918643",
+      "start_utc": "2026-12-24T11:30:00Z",
+      "livescore_status": "28'",
+      "checked_at_utc": "2026-12-24T12:05:54Z",
+      "eligible": false,
+      "selection_reason": "Termin 12:30 po BiH je prije 14:00. Meč je već počeo prema LiveScoreu.",
+      "key_news": null,
+      "candidates": [],
+      "quotes_by_market": null,
+      "alternative_quote_sources": [],
+      "quote_snapshot": "24.12.2026. 08:06 prema TipsterArea; zona nije objavljena",
+      "outstanding": []
     }
   },
   "publication": {
-    "status": "researching",
-    "A": "pending",
-    "B": "pending"
+    "status": "ready",
+    "A": {
+      "status": "selected",
+      "combined_odds": 2.9835,
+      "fixture_ids": [
+        "livescore:football:egy.1:1857586",
+        "livescore:football:irn.1:1918634"
+      ]
+    },
+    "B": {
+      "status": "no_valid_combination",
+      "reason": "Sve provjerene kombinacije 3+ na različitim mečevima prelaze 3,00. Najniži proizvod 1,91 × 1,91 = 3,6481."
+    }
   },
   "lease": {
     "id": "ab-6dbfb72e-9454-8333-83a4-ea978854027f",
-    "expires_at_utc": "2026-12-24T12:31:04.000Z"
+    "expires_at_utc": "2026-12-24T12:35:54.000Z"
+  },
+  "comparison": {
+    "eligible_matches": 5,
+    "A": {
+      "considered_market_pairs": 250,
+      "considered_quote_pairs": 4239,
+      "valid_market_pairs": 8,
+      "valid_quote_pairs": 79,
+      "min_quote_product": 2.178
+    },
+    "B": {
+      "considered_market_pairs": 10,
+      "considered_quote_pairs": 139,
+      "valid_market_pairs": 0,
+      "valid_quote_pairs": 0,
+      "min_quote_product": 3.6481
+    },
+    "B_reason": "Sve provjerene kombinacije 3+ na različitim mečevima prelaze 3,00. Najniži proizvod 1,91 × 1,91 = 3,6481.",
+    "progress": "https://github.com/shikithe/Memara-tip/blob/main/memarasix-ab-progress/2026-12-24.json"
   }
 }
