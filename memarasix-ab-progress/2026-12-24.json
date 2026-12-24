@@ -1,8 +1,8 @@
 {
   "date": "2026-12-24",
-  "updated_at_utc": "2026-12-24T12:05:54Z",
-  "phase": "ready_for_publication",
-  "next_step": "Provjeriti rezervaciju i evidenciju banke, te predati A izdavaču",
+  "updated_at_utc": "2026-12-24T12:07:28Z",
+  "phase": "published_github",
+  "next_step": "Provjeri javne podatke i praćenje na GitHub Pages",
   "source_files": {
     "offer_blob": "d013c654cb1bd63ea74af29fbd1d3e24c5ca1cbc",
     "analysis_blob": "994d7ace2493b4e83fe6a6e712dbf94b27c6e024",
@@ -817,23 +817,83 @@
     }
   },
   "publication": {
-    "status": "ready",
+    "status": "github_confirmed_pages_pending",
     "A": {
-      "status": "selected",
+      "status": "github_published",
       "combined_odds": 2.9835,
       "fixture_ids": [
         "livescore:football:egy.1:1857586",
         "livescore:football:irn.1:1918634"
-      ]
+      ],
+      "published_at_utc": "2026-12-24T12:06:26.016611+00:00",
+      "verified_at_utc": "2026-12-24T12:07:28Z",
+      "approval_commit": "6bde63c6bbe808da9e1590dcd92831cbfb9c704e",
+      "publisher_run_id": 51581465243,
+      "stake": 15.54,
+      "bank_before": 253.37,
+      "bank_after_stakes": 237.83,
+      "c_reserve": 3.81,
+      "data_blob": "8ae02dfe04330ff23bf0a7270751c96c0ba33000",
+      "live_blob": "d8e2e27adcda955dbc708d0abd57e656ba474f88",
+      "audit_blob": "d698e999398af3ff91d937cb89435aa73e265a58",
+      "matches": [
+        {
+          "fixture_id": "livescore:football:egy.1:1857586",
+          "home": "Petrojet",
+          "away": "Modern Sport FC",
+          "pick": "GG",
+          "odd": 1.95,
+          "start_utc": "2026-12-24T18:00:00+00:00",
+          "exact": true,
+          "tracked": true,
+          "track": {
+            "ticket": "A",
+            "index": 0,
+            "home": "Petrojet",
+            "away": "Modern Sport FC",
+            "state": "scheduled",
+            "fixture_id": "livescore:football:egy.1:1857586",
+            "source": "livescore-public",
+            "event_id": "1857586",
+            "league": "egy.1",
+            "minute": null,
+            "observed_at_utc": "2026-12-24T12:06:43.050824+00:00"
+          }
+        },
+        {
+          "fixture_id": "livescore:football:irn.1:1918634",
+          "home": "Paykan",
+          "away": "Sepahan",
+          "pick": "2",
+          "odd": 1.53,
+          "start_utc": "2026-12-24T13:00:00+00:00",
+          "exact": true,
+          "tracked": true,
+          "track": {
+            "ticket": "A",
+            "index": 1,
+            "home": "Paykan",
+            "away": "Sepahan",
+            "state": "scheduled",
+            "fixture_id": "livescore:football:irn.1:1918634",
+            "source": "livescore-public",
+            "event_id": "1918634",
+            "league": "irn.1",
+            "minute": null,
+            "observed_at_utc": "2026-12-24T12:06:43.050824+00:00"
+          }
+        }
+      ],
+      "pages_confirmed": false
     },
     "B": {
-      "status": "no_valid_combination",
+      "status": "not_published_no_valid_combination",
       "reason": "Sve provjerene kombinacije 3+ na različitim mečevima prelaze 3,00. Najniži proizvod 1,91 × 1,91 = 3,6481."
     }
   },
   "lease": {
     "id": "ab-6dbfb72e-9454-8333-83a4-ea978854027f",
-    "expires_at_utc": "2026-12-24T12:35:54.000Z"
+    "expires_at_utc": "2026-12-24T12:37:28.000Z"
   },
   "comparison": {
     "eligible_matches": 5,
