@@ -19883,5 +19883,393 @@
       "B": ""
     },
     "odds_verification_note": "Vrsta i izvor kvote navedeni su uz svaki virtuelni tip."
+  },
+  {
+    "date": "2026-12-23",
+    "published": "23.12.2026. u 14:26 (Europe/Sarajevo)",
+    "publication_type": "independent_ai_fairxg_direct_github_publisher",
+    "bank_before": 269.94,
+    "daily_stake": 16.57,
+    "bank_after": 253.37,
+    "bank_after_stakes": 253.37,
+    "provisional": false,
+    "settled": true,
+    "odds_verified": false,
+    "tickets": [
+      {
+        "id": "A",
+        "label": "FIXEVI",
+        "combined_odds": 2.5281,
+        "joint_probability_pct_if_independent": 28.55,
+        "analysis": "Najviša nezavisna procjena među tri kombinacije koje ispunjavaju kvotu 2,00–3,00. Oba meča su iz egipatske prve lige. Procjena od 28,55% je ispod praga pokrića kombinovane kvote od oko 39,6%.",
+        "matches": [
+          {
+            "fixture_id": "livescore:football:egy.1:1857579",
+            "league": "egy.1",
+            "home": "Al Masry",
+            "away": "El Gounah",
+            "match": "Al Masry - El Gounah",
+            "sport": "football",
+            "start_utc": "2026-12-23T15:00:00Z",
+            "pick": "1",
+            "odd": 1.59,
+            "odds_type": "bookmaker",
+            "bookmaker": "Epicbet",
+            "source": "https://epicbet.com/en/sports/football/egypt/egypt-premier-league",
+            "quote_checked_at_utc": "2026-12-23T13:21:02.663Z",
+            "quote_snapshot": "Javni predmeč prikaz Epicbeta. Nije vidljiv trenutak posljednje izmjene cijene.",
+            "fairxg_probability_pct": null,
+            "independent_probability_pct": 50,
+            "final_probability_pct": 50,
+            "market_probability_pct": 58.7,
+            "analysis": "Al Masry je bez poraza u posljednjih pet nastupa. El Gounah u pet ligaških gostovanja nema pobjedu i postigao je tri gola. Al Masry je kod kuće ostvario dvije pobjede u šest ligaških mečeva. Povrede Hassana Alija i Salaha Mohsena sužavaju opcije u stvaranju i završavanju napada. Nezavisni model 50% i normalizovano tržište 58.7%.",
+            "research": {
+              "summary": "Al Masry je bez poraza u posljednjih pet nastupa. El Gounah u pet ligaških gostovanja nema pobjedu i postigao je tri gola.",
+              "pros": [
+                "Al Masry je bez poraza u posljednjih pet nastupa. El Gounah u pet ligaških gostovanja nema pobjedu i postigao je tri gola."
+              ],
+              "risks": [
+                "Al Masry je kod kuće ostvario dvije pobjede u šest ligaških mečeva. Povrede Hassana Alija i Salaha Mohsena sužavaju opcije u stvaranju i završavanju napada."
+              ],
+              "conclusion": "Izabran u kombinaciji A s najvišom procjenom prolaznosti među današnjim valjanim parovima. FairXG projekcija nije pronađena.",
+              "injuries": "FotMob vodi Alija i Mohsena kao povrijeđene. Gosti su bez suspendovanog Metawee i povrijeđenog Zakija, što im smanjuje izbor u oba smjera. Sastavi se još čekaju.",
+              "form": {
+                "home": [
+                  {
+                    "date": "2026-12-16",
+                    "opponent": "Ghazl Al Mahalla",
+                    "competition": "Premier League",
+                    "venue": "home",
+                    "gf": 2,
+                    "ga": 2
+                  },
+                  {
+                    "date": "2026-12-09",
+                    "opponent": "Zamalek SC",
+                    "competition": "Premier League",
+                    "venue": "away",
+                    "gf": 1,
+                    "ga": 1
+                  },
+                  {
+                    "date": "2026-11-24",
+                    "opponent": "Asyut Petroleum",
+                    "competition": "Premier League",
+                    "venue": "home",
+                    "gf": 2,
+                    "ga": 0
+                  },
+                  {
+                    "date": "2026-11-19",
+                    "opponent": "Asyut Petroleum",
+                    "competition": "Cup",
+                    "venue": "home",
+                    "gf": 3,
+                    "ga": 0
+                  },
+                  {
+                    "date": "2026-11-07",
+                    "opponent": "Misr Lel Makkasa SC",
+                    "competition": "Cup",
+                    "venue": "home",
+                    "gf": 2,
+                    "ga": 1
+                  }
+                ],
+                "away": [
+                  {
+                    "date": "2026-12-15",
+                    "opponent": "Abo Qir Semad",
+                    "competition": "Premier League",
+                    "venue": "home",
+                    "gf": 1,
+                    "ga": 1
+                  },
+                  {
+                    "date": "2026-12-08",
+                    "opponent": "National Bank",
+                    "competition": "Premier League",
+                    "venue": "away",
+                    "gf": 0,
+                    "ga": 3
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "opponent": "Al Sharkeyah-ENPPI",
+                    "competition": "League Cup Grp. C",
+                    "venue": "home",
+                    "gf": 0,
+                    "ga": 2
+                  },
+                  {
+                    "date": "2026-11-23",
+                    "opponent": "Zamalek SC",
+                    "competition": "Premier League",
+                    "venue": "home",
+                    "gf": 1,
+                    "ga": 2
+                  },
+                  {
+                    "date": "2026-11-18",
+                    "opponent": "Al Ittihad Alexandria",
+                    "competition": "Cup",
+                    "venue": "home",
+                    "gf": 0,
+                    "ga": 1,
+                    "note": "Rezultat uključuje produžetke."
+                  }
+                ]
+              },
+              "absences": {
+                "home": [
+                  {
+                    "player": "Hassan Ali",
+                    "status": "povreda"
+                  },
+                  {
+                    "player": "Salah Mohsen",
+                    "status": "povreda"
+                  }
+                ],
+                "away": [
+                  {
+                    "player": "Mostafa Metawea",
+                    "status": "suspenzija"
+                  },
+                  {
+                    "player": "Ahmed Zaki",
+                    "status": "povreda"
+                  }
+                ]
+              },
+              "sources": [
+                [
+                  "LiveScore",
+                  "https://www.livescore.mobi/football/egypt/premier-league/al-masry-vs-el-gounah/1857579/?tz=1"
+                ],
+                [
+                  "FotMob",
+                  "https://www.fotmob.com/matches/al-masry-sc-vs-el-gouna-fc/i0fuwzx"
+                ],
+                [
+                  "Epicbet",
+                  "https://epicbet.com/en/sports/football/egypt/egypt-premier-league"
+                ],
+                [
+                  "Dnevna analiza",
+                  "https://raw.githubusercontent.com/shikithe/Memara-tip/2619921bd2eb32099024a42cc57f846a0f11901a/analiza-utakmica.txt"
+                ]
+              ]
+            },
+            "research_sources": [
+              "https://www.livescore.mobi/football/egypt/premier-league/al-masry-vs-el-gounah/1857579/?tz=1",
+              "https://www.fotmob.com/matches/al-masry-sc-vs-el-gouna-fc/i0fuwzx",
+              "https://epicbet.com/en/sports/football/egypt/egypt-premier-league",
+              "https://raw.githubusercontent.com/shikithe/Memara-tip/2619921bd2eb32099024a42cc57f846a0f11901a/analiza-utakmica.txt"
+            ],
+            "result_status": "pogođen",
+            "final_score": "5:2"
+          },
+          {
+            "fixture_id": "livescore:football:egy.1:1857578",
+            "league": "egy.1",
+            "home": "Smouha SC",
+            "away": "Pyramids FC",
+            "match": "Smouha SC - Pyramids FC",
+            "sport": "football",
+            "start_utc": "2026-12-23T18:00:00Z",
+            "pick": "2",
+            "odd": 1.59,
+            "odds_type": "bookmaker",
+            "bookmaker": "Epicbet",
+            "source": "https://epicbet.com/en/sports/football/egypt/egypt-premier-league",
+            "quote_checked_at_utc": "2026-12-23T13:21:02.663Z",
+            "quote_snapshot": "Javni predmeč prikaz Epicbeta. Nije vidljiv trenutak posljednje izmjene cijene.",
+            "fairxg_probability_pct": null,
+            "independent_probability_pct": 57.1,
+            "final_probability_pct": 57.1,
+            "market_probability_pct": 58.7,
+            "analysis": "Pyramids je dobio svih šest ligaških gostovanja uz golove 14:2. Smouha je u pet ligaških domaćih utakmica postigla tri gola. Suspenzije Mareija i Samyja te izostanak Galala slabe centralnu odbranu. Smouha može braniti duboko i otežati rani gostujući gol. Nezavisni model 57.1% i normalizovano tržište 58.7%.",
+            "research": {
+              "summary": "Pyramids je dobio svih šest ligaških gostovanja uz golove 14:2. Smouha je u pet ligaških domaćih utakmica postigla tri gola.",
+              "pros": [
+                "Pyramids je dobio svih šest ligaških gostovanja uz golove 14:2. Smouha je u pet ligaških domaćih utakmica postigla tri gola."
+              ],
+              "risks": [
+                "Suspenzije Mareija i Samyja te izostanak Galala slabe centralnu odbranu. Smouha može braniti duboko i otežati rani gostujući gol."
+              ],
+              "conclusion": "Izabran u kombinaciji A s najvišom procjenom prolaznosti među današnjim valjanim parovima. FairXG projekcija nije pronađena.",
+              "injuries": "Al-Ahram potvrđuje dva suspendovana stopera i probleme Lasheena, Fakhouryja, Galala i Hamdyja. Povratak Benboualija nudi opciju protiv dubokog bloka. Al-Ahram i FotMob se razlikuju oko Awada. Konačni sastavi se čekaju. Za Smouhu nema potvrđenog klupskog biltena.",
+              "form": {
+                "home": [
+                  {
+                    "date": "2026-12-14",
+                    "opponent": "Zamalek SC",
+                    "competition": "Premier League",
+                    "venue": "home",
+                    "gf": 1,
+                    "ga": 0
+                  },
+                  {
+                    "date": "2026-12-10",
+                    "opponent": "Abo Qir Semad",
+                    "competition": "Premier League",
+                    "venue": "away",
+                    "gf": 0,
+                    "ga": 1
+                  },
+                  {
+                    "date": "2026-12-01",
+                    "opponent": "National Bank",
+                    "competition": "League Cup Grp. B",
+                    "venue": "away",
+                    "gf": 1,
+                    "ga": 1
+                  },
+                  {
+                    "date": "2026-11-24",
+                    "opponent": "National Bank",
+                    "competition": "Premier League",
+                    "venue": "home",
+                    "gf": 1,
+                    "ga": 1
+                  },
+                  {
+                    "date": "2026-11-19",
+                    "opponent": "ZED FC",
+                    "competition": "Cup",
+                    "venue": "away",
+                    "gf": 0,
+                    "ga": 1,
+                    "note": "Rezultat uključuje produžetke."
+                  }
+                ],
+                "away": [
+                  {
+                    "date": "2026-12-18",
+                    "opponent": "Al Hilal Omdurman",
+                    "competition": "CAF Champions League Grp. D",
+                    "venue": "home",
+                    "gf": 1,
+                    "ga": 1
+                  },
+                  {
+                    "date": "2026-12-14",
+                    "opponent": "National Bank",
+                    "competition": "Premier League",
+                    "venue": "home",
+                    "gf": 2,
+                    "ga": 0
+                  },
+                  {
+                    "date": "2026-12-10",
+                    "opponent": "Suez Petrojet",
+                    "competition": "Premier League",
+                    "venue": "away",
+                    "gf": 2,
+                    "ga": 0
+                  },
+                  {
+                    "date": "2026-12-06",
+                    "opponent": "Horoya AC",
+                    "competition": "CAF Champions League Grp. D",
+                    "venue": "away",
+                    "gf": 3,
+                    "ga": 0
+                  },
+                  {
+                    "date": "2026-12-01",
+                    "opponent": "Modern Sport FC",
+                    "competition": "League Cup Grp. B",
+                    "venue": "home",
+                    "gf": 4,
+                    "ga": 2
+                  }
+                ]
+              },
+              "absences": {
+                "home": [],
+                "away": [
+                  {
+                    "player": "Mahmoud Marei",
+                    "status": "suspenzija"
+                  },
+                  {
+                    "player": "Ahmed Samy",
+                    "status": "suspenzija"
+                  },
+                  {
+                    "player": "Mohanad Lasheen",
+                    "status": "povreda leđa"
+                  },
+                  {
+                    "player": "Odeh Fakhoury",
+                    "status": "povreda skočnog zgloba"
+                  },
+                  {
+                    "player": "Osama Galal",
+                    "status": "oporavak nakon loma noge"
+                  },
+                  {
+                    "player": "Mohamed Hamdy",
+                    "status": "oporavak nakon povrede koljena"
+                  }
+                ]
+              },
+              "sources": [
+                [
+                  "LiveScore",
+                  "https://www.livescore.mobi/football/egypt/premier-league/smouha-sc-vs-pyramids-fc/1857578/?tz=1"
+                ],
+                [
+                  "FotMob",
+                  "https://www.fotmob.com/matches/smouha-sc-vs-pyramids-fc/3c3hxfd4"
+                ],
+                [
+                  "Epicbet",
+                  "https://epicbet.com/en/sports/football/egypt/egypt-premier-league"
+                ],
+                [
+                  "Dnevna analiza",
+                  "https://raw.githubusercontent.com/shikithe/Memara-tip/2619921bd2eb32099024a42cc57f846a0f11901a/analiza-utakmica.txt"
+                ],
+                [
+                  "Al-Ahram",
+                  "https://gate.ahram.org.eg/News/6037897.aspx"
+                ]
+              ]
+            },
+            "research_sources": [
+              "https://www.livescore.mobi/football/egypt/premier-league/smouha-sc-vs-pyramids-fc/1857578/?tz=1",
+              "https://www.fotmob.com/matches/smouha-sc-vs-pyramids-fc/3c3hxfd4",
+              "https://epicbet.com/en/sports/football/egypt/egypt-premier-league",
+              "https://raw.githubusercontent.com/shikithe/Memara-tip/2619921bd2eb32099024a42cc57f846a0f11901a/analiza-utakmica.txt",
+              "https://gate.ahram.org.eg/News/6037897.aspx"
+            ],
+            "result_status": "promašen",
+            "final_score": "0:0"
+          }
+        ],
+        "stake": 16.57,
+        "status": "izgubljen",
+        "payout": 0.0,
+        "settled_at_utc": "2026-12-23T20:04:43.801072+00:00"
+      }
+    ],
+    "total_payout": 0.0,
+    "net_change": -16.57,
+    "analysis_status": "MemaraSix A/B · nezavisna analiza fudbalske ponude",
+    "selection_method": "MemaraSix A/B · FairXG i alternativni izvori",
+    "published_at_utc": "2026-12-23T13:26:01.926808+00:00",
+    "daily_budget": 26.99,
+    "football_ab_budget": 22.94,
+    "reserved_nba_c_budget": 4.05,
+    "pending_ticket_statuses": {
+      "A": "objavljen"
+    },
+    "pending_ticket_reasons": {
+      "A": ""
+    },
+    "odds_verification_note": "Vrsta i izvor kvote navedeni su uz svaki virtuelni tip."
   }
 ]
