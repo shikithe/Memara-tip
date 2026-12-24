@@ -1,8 +1,8 @@
 {
   "date": "2026-12-24",
-  "updated_at_utc": "2026-12-24T12:07:28Z",
-  "phase": "published_github",
-  "next_step": "Provjeri javne podatke i praćenje na GitHub Pages",
+  "updated_at_utc": "2026-12-24T12:08:42Z",
+  "phase": "complete",
+  "next_step": "Praćenje rezultata preuzima postojeći sistem",
   "source_files": {
     "offer_blob": "d013c654cb1bd63ea74af29fbd1d3e24c5ca1cbc",
     "analysis_blob": "994d7ace2493b4e83fe6a6e712dbf94b27c6e024",
@@ -817,9 +817,9 @@
     }
   },
   "publication": {
-    "status": "github_confirmed_pages_pending",
+    "status": "verified_publication_A_only",
     "A": {
-      "status": "github_published",
+      "status": "published_and_public",
       "combined_odds": 2.9835,
       "fixture_ids": [
         "livescore:football:egy.1:1857586",
@@ -884,16 +884,16 @@
           }
         }
       ],
-      "pages_confirmed": false
+      "pages_confirmed": true,
+      "public_confirmed_at_utc": "2026-12-24T12:08:42Z",
+      "pages_commit": "58ae0623d4ca13116c4a53e30996551a431d0403",
+      "pages_data": "https://shikithe.github.io/Memara-tip/data.json",
+      "pages_live": "https://shikithe.github.io/Memara-tip/live-scores.json"
     },
     "B": {
       "status": "not_published_no_valid_combination",
       "reason": "Sve provjerene kombinacije 3+ na različitim mečevima prelaze 3,00. Najniži proizvod 1,91 × 1,91 = 3,6481."
     }
-  },
-  "lease": {
-    "id": "ab-6dbfb72e-9454-8333-83a4-ea978854027f",
-    "expires_at_utc": "2026-12-24T12:37:28.000Z"
   },
   "comparison": {
     "eligible_matches": 5,
