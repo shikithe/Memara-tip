@@ -1,8 +1,35 @@
 {
   "date": "2026-12-24",
-  "updated_at_utc": "2026-12-24T06:47:34.991335+00:00",
+  "updated_at_utc": "2026-12-24T12:06:43.050824+00:00",
   "source": "espn-public-unofficial",
   "errors_count": 0,
-  "matches": [],
+  "matches": [
+    {
+      "ticket": "A",
+      "index": 0,
+      "home": "Petrojet",
+      "away": "Modern Sport FC",
+      "state": "scheduled",
+      "fixture_id": "livescore:football:egy.1:1857586",
+      "source": "livescore-public",
+      "event_id": "1857586",
+      "league": "egy.1",
+      "minute": null,
+      "observed_at_utc": "2026-12-24T12:06:43.050824+00:00"
+    },
+    {
+      "ticket": "A",
+      "index": 1,
+      "home": "Paykan",
+      "away": "Sepahan",
+      "state": "scheduled",
+      "fixture_id": "livescore:football:irn.1:1918634",
+      "source": "livescore-public",
+      "event_id": "1918634",
+      "league": "irn.1",
+      "minute": null,
+      "observed_at_utc": "2026-12-24T12:06:43.050824+00:00"
+    }
+  ],
   "bank_unchanged": true
 }
