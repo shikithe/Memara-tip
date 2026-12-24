@@ -6,8 +6,8 @@
   "daily_stake": 15.54,
   "bank_after": 237.83,
   "bank_after_stakes": 237.83,
-  "provisional": true,
-  "settled": false,
+  "provisional": false,
+  "settled": true,
   "odds_verified": false,
   "tickets": [
     {
@@ -215,7 +215,9 @@
             "https://data.fotmob.com/stats/519/season/1000000504/expected_goals_conceded_team.json",
             "https://data.fotmob.com/stats/519/season/1000000504/ontarget_scoring_att_team.json",
             "https://fairxg.com/predictions/today/football"
-          ]
+          ],
+          "result_status": "promašen",
+          "final_score": "0:1"
         },
         {
           "fixture_id": "livescore:football:irn.1:1918634",
@@ -429,16 +431,19 @@
             "https://footystats.org/clubs/paykan-fc-11479",
             "https://footystats.org/clubs/foolad-mobarakeh-sepahan-sc-11481",
             "https://fairxg.com/predictions/today/football"
-          ]
+          ],
+          "result_status": "promašen",
+          "final_score": "0:0"
         }
       ],
       "stake": 15.54,
-      "status": "objavljen",
-      "payout": 0
+      "status": "izgubljen",
+      "payout": 0.0,
+      "settled_at_utc": "2026-12-24T20:06:17.250271+00:00"
     }
   ],
   "total_payout": 0.0,
-  "net_change": null,
+  "net_change": -15.54,
   "analysis_status": "MemaraSix A/B · nezavisna analiza fudbalske ponude",
   "selection_method": "MemaraSix A/B · FairXG i alternativni izvori",
   "published_at_utc": "2026-12-24T12:06:26.016611+00:00",
