@@ -104,7 +104,13 @@ function scoreLine(m,live){
   if(m.final_score)return '<div class="finalscore">Konačno: '+esc(m.final_score)+'</div>';
   if(live?.state==='postponed')return '<div class="kickoff">Utakmica je odgođena</div>';
   if(live?.state==='cancelled')return '<div class="kickoff">Utakmica je poništena</div>';
-  if(live?.state==='scheduled')return '<div class="kickoff">Termin potvrđen · čeka se početak</div>';
+  if(live?.state==='scheduled'){
+    const start=Date.parse(m.start_utc||m.datetime||m.start_sarajevo||'');
+    const label=Number.isFinite(start)&&Date.now()>=start
+      ? 'Prošao je zakazani početak · čeka se potvrda rezultata'
+      : 'Termin potvrđen · čeka se početak';
+    return '<div class="kickoff">'+label+'</div>';
+  }
   if(live?.state==='unverified')return '<div class="kickoff">Praćenje rezultata još nije potvrđeno</div>';
   if(!live||!live.score)return '';
   const minute=live.minute?esc(live.minute)+"′":"";
@@ -299,7 +305,15 @@ async function loadScores(){
     liveScores=snapshot;
     if(currentData)render(currentData,false,'out');
     const updated=new Intl.DateTimeFormat('bs-BA',{timeZone:'Europe/Sarajevo',hour:'2-digit',minute:'2-digit',hour12:false}).format(new Date(score.updated_at_utc));
-    showRefreshStatus('Automatsko praćenje je aktivno · GitHub osvežen u '+updated);
+    const needsUpdate=score.matches.some(item=>['live','stale'].includes(item.state))||
+      (currentData?.date===score.date&&currentData.tickets.some(ticket=>(ticket.matches||[]).some((leg,index)=>{
+        const start=Date.parse(leg.start_utc||leg.datetime||leg.start_sarajevo||'');
+        return Number.isFinite(start)&&Date.now()>=start&&
+          !['final','postponed','cancelled'].includes(scoreFor(ticket,leg,index,currentData)?.state);
+      })));
+    showRefreshStatus(needsUpdate&&Date.now()-stamp>7*60000
+      ? 'Podaci o rezultatima kasne · posljednje GitHub očitavanje u '+updated
+      : 'Posljednje GitHub očitavanje u '+updated);
   }catch(e){
     if(liveScores)liveScores={...liveScores,matches:liveScores.matches.map(x=>x.sport==='basketball'&&x.state==='live'?{...x,state:'stale'}:x)};
     if(currentData)render(currentData,false,'out');
@@ -552,7 +566,7 @@ document.addEventListener('visibilitychange',()=>{if(!document.hidden)pollPublis
 window.addEventListener('pageshow',()=>pollPublishedScores(true));
 window.addEventListener('focus',()=>pollPublishedScores());
 window.addEventListener('online',()=>pollPublishedScores(true));
-function refreshClock(){return new Intl.DateTimeFormat("bs-BA",{timeZone:"Europe/Berlin",day:"2-digit",month:"2-digit",year:"numeric",hour:"2-digit",minute:"2-digit",second:"2-digit",hour12:false}).format(new Date())}function showRefreshStatus(message){document.getElementById("refreshStatus").textContent=message+" · "+refreshClock()+" (Njemačka / BiH)"}function goToPageTop(){document.documentElement.scrollTop=0;document.body.scrollTop=0;window.scrollTo(0,0);requestAnimationFrame(()=>{document.documentElement.scrollTop=0;document.body.scrollTop=0;window.scrollTo(0,0)})}async function refreshActiveTab(){showRefreshStatus("Osvježavanje u toku");const archive=!document.getElementById("archivePanel").hidden;if(archive){const ok=await loadArchive();showRefreshStatus(ok?"Arhiva osvježena":"Greška pri osvježavanju arhive");goToPageTop();return}document.getElementById("loading").textContent="Osvježavanje ponude…";try{const d=await fetchLiveJson("./data.json?v="+Date.now());currentData=d;render(d);await loadScores();showRefreshStatus("Ponuda i rezultati osvježeni");goToPageTop()}catch(e){document.getElementById("loading").textContent="Nije uspjelo osvježavanje. Prikazani su prethodni podaci.";if(!currentData)render(fallback,true);showRefreshStatus("Greška pri osvježavanju ponude");goToPageTop()}}function refreshSiteVersion(){
+function refreshClock(){return new Intl.DateTimeFormat("bs-BA",{timeZone:"Europe/Berlin",day:"2-digit",month:"2-digit",year:"numeric",hour:"2-digit",minute:"2-digit",second:"2-digit",hour12:false}).format(new Date())}function showRefreshStatus(message){document.getElementById("refreshStatus").textContent=message+" · "+refreshClock()+" (Njemačka / BiH)"}function goToPageTop(){document.documentElement.scrollTop=0;document.body.scrollTop=0;window.scrollTo(0,0);requestAnimationFrame(()=>{document.documentElement.scrollTop=0;document.body.scrollTop=0;window.scrollTo(0,0)})}async function refreshActiveTab(){showRefreshStatus("Osvježavanje u toku");const archive=!document.getElementById("archivePanel").hidden;if(archive){const ok=await loadArchive();showRefreshStatus(ok?"Arhiva osvježena":"Greška pri osvježavanju arhive");goToPageTop();return}document.getElementById("loading").textContent="Osvježavanje ponude…";try{const d=await fetchLiveJson("./data.json?v="+Date.now());currentData=d;render(d);await loadScores();goToPageTop()}catch(e){document.getElementById("loading").textContent="Nije uspjelo osvježavanje. Prikazani su prethodni podaci.";if(!currentData)render(fallback,true);showRefreshStatus("Greška pri osvježavanju ponude");goToPageTop()}}function refreshSiteVersion(){
   // On iOS Home Screen, replacing the same-origin document reloads updated
   // HTML/CSS/JS, whereas refreshing JSON alone leaves old JavaScript running.
   const button=document.getElementById('refreshButton');
