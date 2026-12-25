@@ -1,8 +1,8 @@
 {
   "date": "2026-12-25",
-  "updated_at_utc": "2026-12-25T12:08:43Z",
-  "phase": "ready_for_publication",
-  "next_step": "Ponovo provjeriti stanje i predati A",
+  "updated_at_utc": "2026-12-25T12:10:01Z",
+  "phase": "published_github",
+  "next_step": "Potvrdi javni prikaz i praćenje",
   "source_files": {
     "offer_blob": "4174c31d4873d31a4d3428319747cce7e97a7bd3",
     "analysis_blob": "141ed0f144c3dfecf0d864fd307cca4914ce99d4",
@@ -474,20 +474,76 @@
     }
   },
   "publication": {
-    "status": "ready",
+    "status": "github_confirmed_pages_pending",
     "A": {
-      "status": "selected",
+      "status": "github_published",
       "combined_odds": 2.9725,
-      "probability_pct": 18.924
+      "probability_pct": 18.924,
+      "published_at_utc": "2026-12-25T12:09:09.273711+00:00",
+      "approval_commit": "11e9f96016e0dedd65decbef419edecbfd992314",
+      "publisher_run_id": 51782716030,
+      "stake": 14.6,
+      "bank_before": 237.83,
+      "bank_after_stakes": 223.23,
+      "c_reserve": 3.57,
+      "matches": [
+        {
+          "fixture_id": "livescore:football:tun.1:1873795",
+          "home": "Stade Tunisien",
+          "away": "Js Omrane",
+          "pick": "1",
+          "odd": 1.45,
+          "start_utc": "2026-12-25T13:00:00+00:00",
+          "exact": true,
+          "track": {
+            "ticket": "A",
+            "index": 0,
+            "home": "Stade Tunisien",
+            "away": "Js Omrane",
+            "state": "scheduled",
+            "fixture_id": "livescore:football:tun.1:1873795",
+            "source": "livescore-public",
+            "event_id": "1873795",
+            "league": "tun.1",
+            "minute": null,
+            "observed_at_utc": "2026-12-25T12:09:23.510398+00:00"
+          }
+        },
+        {
+          "fixture_id": "livescore:football:irn.1:1918640",
+          "home": "Foolad Khuzestan",
+          "away": "Gol Gohar",
+          "pick": "1",
+          "odd": 2.05,
+          "start_utc": "2026-12-25T13:30:00+00:00",
+          "exact": true,
+          "track": {
+            "ticket": "A",
+            "index": 1,
+            "home": "Foolad Khuzestan",
+            "away": "Gol Gohar",
+            "state": "scheduled",
+            "fixture_id": "livescore:football:irn.1:1918640",
+            "source": "livescore-public",
+            "event_id": "1918640",
+            "league": "irn.1",
+            "minute": null,
+            "observed_at_utc": "2026-12-25T12:09:23.510398+00:00"
+          }
+        }
+      ],
+      "data_blob": "36ef80db56ed62c025f103c0bbda6f2372c4603d",
+      "live_blob": "4e635d4d049547cf567c9a8ba179de49d8247f27",
+      "audit_blob": "5dc8d5df15e687d8b8b27089ccb5ed3d0e092d26"
     },
     "B": {
-      "status": "no_valid_combination",
+      "status": "not_published_no_valid_combination",
       "reason": "Sve provjerene kombinacije dva različita 3+ meča premašuju 3,00. Najniži proizvod 2,30 × 2,80 = 6,44."
     }
   },
   "lease": {
     "id": "ab-d4911eb5-ef74-832b-9284-7fa773d07db6",
-    "expires_at_utc": "2026-12-25T12:38:43.000Z"
+    "expires_at_utc": "2026-12-25T12:40:01.000Z"
   },
   "comparison": {
     "A": {
