@@ -6,8 +6,8 @@
   "daily_stake": 14.6,
   "bank_after": 223.23,
   "bank_after_stakes": 223.23,
-  "provisional": true,
-  "settled": false,
+  "provisional": false,
+  "settled": true,
   "odds_verified": false,
   "tickets": [
     {
@@ -238,7 +238,9 @@
             "https://www.spl.com.sa/en/fixtures",
             "https://www.spl.com.sa/en/news/rsl-schedule-2026-27",
             "https://fairxg.com/predictions/today/football"
-          ]
+          ],
+          "result_status": "pogođen",
+          "final_score": "1:0"
         },
         {
           "home": "Foolad Khuzestan",
@@ -442,17 +444,20 @@
             "https://www.tasnimnews.ir/fa/news/1405/10/04/3780135/%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3-%DA%86%D8%A7%D8%AF%D8%B1%D9%85%D9%84%D9%88-%D8%A8%D9%87-%DB%8C%D8%A7%D8%AF-%D8%AA%D9%88%D8%B1%D9%86%D9%85%D9%86%D8%AA-%D8%B3%D8%B1-%DA%A9%D8%A7%D8%B1%DB%8C-%D9%81%D9%88%D9%84%D8%A7%D8%AF-%D8%A8%D9%87-%D8%A8%D8%B1%D8%AF-%D8%A8%D8%B1%D9%85%DB%8C-%DA%AF%D8%B1%D8%AF%D8%AF",
             "https://www.kickzone.ir/fa/posts/2454218-%D8%B1%D8%AD%D9%85%D8%AA%DB%8C-%D9%87%DB%8C%DA%86-%D9%85%D8%B4%DA%A9%D9%84%DB%8C-%D8%A8%D8%A7-%D8%A7%D9%85%DB%8C%D8%AF-%D8%B9%D8%A7%D9%84%DB%8C%D8%B4%D8%A7%D9%87-%D9%88%D8%AC%D9%88%D8%AF-%D9%86%D8%AF%D8%A7%D8%B1%D8%AF",
             "https://fairxg.com/predictions/today/football"
-          ]
+          ],
+          "result_status": "promašen",
+          "final_score": "0:0"
         }
       ],
       "analysis": "Najveća nezavisna procjena među valjanim kombinacijama. Rizik remija je prisutan u oba meča i pojedinačne procjene su niže od tržišnih. Odvojene lige i utakmice, zajednička procjena računa se proizvodom uz pretpostavku nezavisnosti.",
       "stake": 14.6,
-      "status": "objavljen",
-      "payout": 0
+      "status": "izgubljen",
+      "payout": 0.0,
+      "settled_at_utc": "2026-12-25T16:54:36.410442+00:00"
     }
   ],
   "total_payout": 0.0,
-  "net_change": null,
+  "net_change": -14.6,
   "analysis_status": "MemaraSix A/B · nezavisna analiza fudbalske ponude",
   "selection_method": "MemaraSix A/B · FairXG i alternativni izvori",
   "published_at_utc": "2026-12-25T12:09:09.273711+00:00",
