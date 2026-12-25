@@ -1,8 +1,8 @@
 {
   "date": "2026-12-25",
-  "updated_at_utc": "2026-12-25T12:06:00Z",
-  "phase": "fixture_verification",
-  "next_step": "Provjera termina, tržišta, sastava i izostanaka",
+  "updated_at_utc": "2026-12-25T12:08:43Z",
+  "phase": "ready_for_publication",
+  "next_step": "Ponovo provjeriti stanje i predati A",
   "source_files": {
     "offer_blob": "4174c31d4873d31a4d3428319747cce7e97a7bd3",
     "analysis_blob": "141ed0f144c3dfecf0d864fd307cca4914ce99d4",
@@ -164,7 +164,7 @@
   "groups": [
     {
       "id": 1,
-      "status": "in_progress",
+      "status": "complete",
       "fixtures": [
         "1873794",
         "1873795",
@@ -181,11 +181,84 @@
       "section": "TUNIS – LIGUE PROFESSIONNELLE 1",
       "event_id": "1873794",
       "local_start": "14:00",
-      "status": "pending",
+      "status": "partial",
       "sources": [
         "https://tipsterarea.com/match/ca-bizertin-bizerte-ps-sakiet-eddaier-ligue-professionnelle-1-tunisia-961063",
         "https://www.livescore.mobi/football/tunisia/ligue-i/ca-bizertin-vs-ps-sakiet-eddaier/1873794/?tz=1",
-        "https://www.fotmob.com/en-GB/matches/ca-bizertin-vs-ps-sakiet-eddaier/w9x2tos6"
+        "https://www.fotmob.com/en-GB/matches/ca-bizertin-vs-ps-sakiet-eddaier/w9x2tos6",
+        "https://data.fotmob.com/historic/544/season/1000000678/table.fot.gz",
+        "https://www.fotmob.com/teams/102107/fixtures",
+        "https://www.fotmob.com/teams/2147000/fixtures",
+        "https://footystats.org/clubs/ca-bizertin-4048",
+        "https://footystats.org/clubs/progres-sportif-de-sakiet-eddaier-712989",
+        "https://www.tunisienumerique.com/ligue-1-pro-designation-des-arbitres-de-la-12eme-journee/",
+        "https://divagandoonline.com/partidos/ca-bizertin-v-ps-sakiet-eddaier-2026-12-25-8j251mh/",
+        "https://gioscore.com/football/match/ca-bizertin-progres-sakiet-eddaier/19120630",
+        "https://sports.bzzoiro.com/matches/657162/",
+        "https://stadiro.com/matches/tunisia/ligue-professionnelle-1/2026-12-25/ca-bizertin-v-ps-sakiet-eddaier/",
+        "https://fairxg.com/predictions/today/football",
+        "https://prod-public-api.livescore.com/v1/api/app/date/soccer/20261225/0?countryCode=GB",
+        "https://1xbet.mobi/en/line/football/3007247-tunisia-ligue-1"
+      ],
+      "start_utc": "2026-12-25T13:00:00+00:00",
+      "league": "tun.1",
+      "fixture_id": "livescore:football:tun.1:1873794",
+      "latest_status": "NS",
+      "official_analysis": "complete",
+      "checked_at_utc": "2026-12-25T12:08:43Z",
+      "eligible": true,
+      "selection_reason": "Nijedno dozvoljeno tržište ovog meča nema proizvod od 2,00 do 3,00 uz dostupan drugi meč. Najjeftinija provjerena pobjeda Bizertina 2,23 i najniža pobjeda Stadea 1,42 daju 3,1666.",
+      "lineup_and_absence_review": "FotMob nema potvrđenih sastava ni imenovanih izostanaka. Bzzoiro daje očekivani raspored 4-3-3, bez potvrđenih XI.",
+      "market_review": {
+        "price_snapshot": "TipsterArea 08:05 po prikazu izvora, bez objavljene zone; aktuelna stranica 1xBet daje dopunski presjek sa neobjavljenim vremenom formiranja cijena.",
+        "available_quotes": {
+          "1": {
+            "1xbet": "2.37",
+            "bet-at-home": "2.45",
+            "betfair": "2.50",
+            "bwin": "2.40",
+            "unibet": "2.23"
+          },
+          "2": {
+            "1xbet": "3.41",
+            "bet-at-home": "3.25",
+            "betfair": "3.30",
+            "bwin": "3.10",
+            "unibet": "3.30"
+          },
+          "X": {
+            "1xbet": "2.32",
+            "bet-at-home": "2.40",
+            "betfair": "2.45",
+            "bwin": "2.55",
+            "unibet": "2.75"
+          },
+          "GG": {
+            "1xbet": "2.47",
+            "bet-at-home": "2.30",
+            "betfair": "2.30",
+            "bwin": "2.55",
+            "unibet": "2.30"
+          },
+          "3+": {
+            "1xbet": "3.28",
+            "betfair": "3.30",
+            "bwin": "3.50",
+            "unibet": "2.80"
+          }
+        },
+        "independent_probability_pct": {
+          "1": 42.7,
+          "2": 24.6,
+          "X": 32.7,
+          "GG": 33,
+          "3+": 25.7
+        },
+        "fairxg_probability_pct": null
+      },
+      "outstanding": [
+        "FairXG bez projekcije",
+        "potvrđeni sastavi i potpuni klupski bilteni"
       ]
     },
     "1873795": {
@@ -194,11 +267,85 @@
       "section": "TUNIS – LIGUE PROFESSIONNELLE 1",
       "event_id": "1873795",
       "local_start": "14:00",
-      "status": "pending",
+      "status": "partial",
       "sources": [
         "https://tipsterarea.com/match/stade-tunisien-tunis-js-el-omrane-ligue-professionnelle-1-tunisia-961064",
         "https://www.livescore.mobi/football/tunisia/ligue-i/stade-tunisien-vs-js-omrane/1873795/?tz=1",
-        "https://www.fotmob.com/ar/matches/stade-tunisien-vs-js-omrane/k0ptneuf"
+        "https://www.fotmob.com/ar/matches/stade-tunisien-vs-js-omrane/k0ptneuf",
+        "https://data.fotmob.com/historic/544/season/1000000678/table.fot.gz",
+        "https://www.fotmob.com/teams/102116/fixtures",
+        "https://www.fotmob.com/teams/1669235/fixtures",
+        "https://footystats.org/clubs/stade-tunisien-4046",
+        "https://footystats.org/clubs/jeunesse-sportive-omrane-708699",
+        "https://www.tunisienumerique.com/ligue-1-pro-designation-des-arbitres-de-la-12eme-journee/",
+        "https://www.mightytips.com/football-predictions/stade-tunisien-vs-js-omrane-prediction-25-12-2026/",
+        "https://www.foot-direct.com/equipe/stade-tunisien",
+        "https://fairxg.com/predictions/today/football",
+        "https://www.livescore.mobi/football/2026-12-25/?tz=1",
+        "https://tipsterarea.com/matches/date-25-12-2026",
+        "https://www.spl.com.sa/en/fixtures",
+        "https://www.spl.com.sa/en/news/rsl-schedule-2026-27",
+        "https://prod-public-api.livescore.com/v1/api/app/date/soccer/20261225/0?countryCode=GB",
+        "https://1xbet.mobi/en/line/football/3007247-tunisia-ligue-1"
+      ],
+      "start_utc": "2026-12-25T13:00:00+00:00",
+      "league": "tun.1",
+      "fixture_id": "livescore:football:tun.1:1873795",
+      "latest_status": "NS",
+      "official_analysis": "complete",
+      "checked_at_utc": "2026-12-25T12:08:43Z",
+      "eligible": true,
+      "selection_reason": "Domaća pobjeda je izabrana u jedinoj valjanoj kombinaciji tržišta za A. Ostala tržišta su iznad limita u svim provjerenim kombinacijama.",
+      "lineup_and_absence_review": "Nema novih potvrđenih izostanaka u FotMobu. MightyTips daje očekivane XI. Belhaj je u očekivanom sastavu.",
+      "market_review": {
+        "price_snapshot": "TipsterArea 08:05 po prikazu izvora, bez objavljene zone; aktuelna stranica 1xBet daje dopunski presjek sa neobjavljenim vremenom formiranja cijena.",
+        "available_quotes": {
+          "1": {
+            "1xbet": "1.45",
+            "bet-at-home": "1.43",
+            "betfair": "1.44",
+            "bwin": "1.44",
+            "unibet": "1.42"
+          },
+          "2": {
+            "1xbet": "7.55",
+            "bet-at-home": "6.75",
+            "betfair": "7.00",
+            "bwin": "6.50",
+            "unibet": "7.50"
+          },
+          "X": {
+            "1xbet": "3.48",
+            "bet-at-home": "3.60",
+            "betfair": "3.70",
+            "bwin": "3.70",
+            "unibet": "3.65"
+          },
+          "GG": {
+            "1xbet": "2.50",
+            "bet-at-home": "2.35",
+            "betfair": "2.50",
+            "bwin": "2.60"
+          },
+          "3+": {
+            "1xbet": "2.36",
+            "betfair": "2.38",
+            "bwin": "2.37",
+            "unibet": "2.30"
+          }
+        },
+        "independent_probability_pct": {
+          "1": 49.8,
+          "2": 21.9,
+          "X": 28.3,
+          "GG": 39.9,
+          "3+": 35.4
+        },
+        "fairxg_probability_pct": null
+      },
+      "outstanding": [
+        "FairXG bez projekcije",
+        "potvrđeni sastavi i potpuni klupski bilteni"
       ]
     },
     "1918636": {
@@ -207,12 +354,24 @@
       "section": "IRAN – PERSIAN GULF PRO LEAGUE",
       "event_id": "1918636",
       "local_start": "13:45",
-      "status": "pending",
+      "status": "complete",
       "sources": [
         "https://tipsterarea.com/match/persepolis-tehran-chadormalou-ardakan-pro-league-iran-961053",
         "https://www.livescore.mobi/football/iran/persian-gulf-pro-league/persepolis-vs-chadormalu-yazd/1918636/?tz=1",
-        "https://www.fotmob.com/matches/persepolis-vs-chadormalu-ardakan-sc/ebjey805"
-      ]
+        "https://www.fotmob.com/matches/persepolis-vs-chadormalu-ardakan-sc/ebjey805",
+        "https://prod-public-api.livescore.com/v1/api/app/date/soccer/20261225/0?countryCode=GB"
+      ],
+      "start_utc": "2026-12-25T12:45:00+00:00",
+      "league": "irn.1",
+      "fixture_id": "livescore:football:irn.1:1918636",
+      "latest_status": "NS",
+      "official_analysis": "complete",
+      "checked_at_utc": "2026-12-25T12:08:43Z",
+      "eligible": false,
+      "selection_reason": "Termin 13:45, prije 14:00. LiveScore potvrđuje termin.",
+      "lineup_and_absence_review": null,
+      "market_review": null,
+      "outstanding": []
     },
     "1918640": {
       "home": "Foolad Khuzestan",
@@ -220,11 +379,72 @@
       "section": "IRAN – PERSIAN GULF PRO LEAGUE",
       "event_id": "1918640",
       "local_start": "14:30",
-      "status": "pending",
+      "status": "partial",
       "sources": [
         "https://tipsterarea.com/match/foolad-khuzestan-ahvaz-gol-gohar-sirjan-pro-league-iran-961054",
         "https://www.livescore.mobi/football/iran/persian-gulf-pro-league/foolad-khuzestan-vs-gol-gohar/1918640/?tz=1",
-        "https://www.fotmob.com/matches/foolad-khuzestan-vs-gol-gohar/1sgzpbcr"
+        "https://www.fotmob.com/matches/foolad-khuzestan-vs-gol-gohar/1sgzpbcr",
+        "https://data.fotmob.com/historic/523/season/1000000471/table.fot.gz",
+        "https://www.fotmob.com/teams/139914/fixtures",
+        "https://www.fotmob.com/teams/389880/fixtures",
+        "https://footystats.org/clubs/foolad-khuzestan-fc-11480",
+        "https://footystats.org/clubs/gol-gohar-fc-sirjan-11489",
+        "https://purson.ir/fa/content/1626545/%D8%AF%D8%A7%D9%88%D8%B1%D8%A7%D9%86-%D8%AF%DB%8C%D8%AF%D8%A7%D8%B1%D9%87%D8%A7%DB%8C-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84-%D9%88-%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3-%D9%87%D9%81%D8%AA%D9%87-%D9%87%D9%81%D8%AF%D9%87%D9%85-%D9%85%D8%B4%D8%AE%D8%B5",
+        "https://www.tasnimnews.ir/fa/news/1405/10/04/3780135/%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3-%DA%86%D8%A7%D8%AF%D8%B1%D9%85%D9%84%D9%88-%D8%A8%D9%87-%DB%8C%D8%A7%D8%AF-%D8%AA%D9%88%D8%B1%D9%86%D9%85%D9%86%D8%AA-%D8%B3%D8%B1-%DA%A9%D8%A7%D8%B1%DB%8C-%D9%81%D9%88%D9%84%D8%A7%D8%AF-%D8%A8%D9%87-%D8%A8%D8%B1%D8%AF-%D8%A8%D8%B1%D9%85%DB%8C-%DA%AF%D8%B1%D8%AF%D8%AF",
+        "https://www.kickzone.ir/fa/posts/2454218-%D8%B1%D8%AD%D9%85%D8%AA%DB%8C-%D9%87%DB%8C%DA%86-%D9%85%D8%B4%DA%A9%D9%84%DB%8C-%D8%A8%D8%A7-%D8%A7%D9%85%DB%8C%D8%AF-%D8%B9%D8%A7%D9%84%DB%8C%D8%B4%D8%A7%D9%87-%D9%88%D8%AC%D9%88%D8%AF-%D9%86%D8%AF%D8%A7%D8%B1%D8%AF",
+        "https://fairxg.com/predictions/today/football",
+        "https://prod-public-api.livescore.com/v1/api/app/date/soccer/20261225/0?countryCode=GB",
+        "https://1xbet.mobi/en/line/football/32887-iran-pro-league/401413835-foolad-khuzestan-gol-gohar"
+      ],
+      "start_utc": "2026-12-25T13:30:00+00:00",
+      "league": "irn.1",
+      "fixture_id": "livescore:football:irn.1:1918640",
+      "latest_status": "NS",
+      "official_analysis": "complete",
+      "checked_at_utc": "2026-12-25T12:08:43Z",
+      "eligible": true,
+      "selection_reason": "Domaća pobjeda je izabrana u jedinoj valjanoj kombinaciji tržišta za A. Ostala tržišta su iznad limita u svim provjerenim kombinacijama.",
+      "lineup_and_absence_review": "FotMob nema objavljenih XI ni imenovanih izostanaka. Predmeč izjava Rahmatija ne potvrđuje izostanak Alishaha.",
+      "market_review": {
+        "price_snapshot": "TipsterArea 08:05 po prikazu izvora, bez objavljene zone; aktuelna stranica 1xBet daje dopunski presjek sa neobjavljenim vremenom formiranja cijena.",
+        "available_quotes": {
+          "1": {
+            "1xbet": "2.05",
+            "bet-at-home": "2.00",
+            "bwin": "2.05"
+          },
+          "2": {
+            "1xbet": "3.68",
+            "bet-at-home": "3.70",
+            "bwin": "3.80"
+          },
+          "X": {
+            "1xbet": "2.88",
+            "bet-at-home": "2.85",
+            "bwin": "2.90"
+          },
+          "GG": {
+            "1xbet": "2.34",
+            "bet-at-home": "2.25",
+            "bwin": "2.35"
+          },
+          "3+": {
+            "1xbet": "2.83",
+            "bwin": "2.85"
+          }
+        },
+        "independent_probability_pct": {
+          "1": 38,
+          "2": 28.3,
+          "X": 33.7,
+          "GG": 32.7,
+          "3+": 24.5
+        },
+        "fairxg_probability_pct": null
+      },
+      "outstanding": [
+        "FairXG bez projekcije",
+        "potvrđeni sastavi i potpuni klupski bilteni"
       ]
     },
     "1918644": {
@@ -233,21 +453,63 @@
       "section": "IRAN – PERSIAN GULF PRO LEAGUE",
       "event_id": "1918644",
       "local_start": "12:30",
-      "status": "pending",
+      "status": "complete",
       "sources": [
         "https://tipsterarea.com/match/nassaji-mazandaran-sanat-naft-abadan-pro-league-iran-961052",
         "https://www.livescore.mobi/football/iran/persian-gulf-pro-league/nassaji-mazandaran-fc-vs-sanat-naft-abadan/1918644/?tz=1",
-        "https://www.fotmob.com/en-GB/matches/sanat-naft-abadan-vs-nassaji-mazandaran-fc/1k0izq14"
-      ]
+        "https://www.fotmob.com/en-GB/matches/sanat-naft-abadan-vs-nassaji-mazandaran-fc/1k0izq14",
+        "https://prod-public-api.livescore.com/v1/api/app/date/soccer/20261225/0?countryCode=GB"
+      ],
+      "start_utc": "2026-12-25T11:30:00+00:00",
+      "league": "irn.1",
+      "fixture_id": "livescore:football:irn.1:1918644",
+      "latest_status": "7'",
+      "official_analysis": "complete",
+      "checked_at_utc": "2026-12-25T12:08:43Z",
+      "eligible": false,
+      "selection_reason": "Termin 12:30, prije 14:00. LiveScore potvrđuje da se utakmica već igra.",
+      "lineup_and_absence_review": null,
+      "market_review": null,
+      "outstanding": []
     }
   },
   "publication": {
-    "status": "researching",
-    "A": "pending",
-    "B": "pending"
+    "status": "ready",
+    "A": {
+      "status": "selected",
+      "combined_odds": 2.9725,
+      "probability_pct": 18.924
+    },
+    "B": {
+      "status": "no_valid_combination",
+      "reason": "Sve provjerene kombinacije dva različita 3+ meča premašuju 3,00. Najniži proizvod 2,30 × 2,80 = 6,44."
+    }
   },
   "lease": {
     "id": "ab-d4911eb5-ef74-832b-9284-7fa773d07db6",
-    "expires_at_utc": "2026-12-25T12:36:00.000Z"
+    "expires_at_utc": "2026-12-25T12:38:43.000Z"
+  },
+  "comparison": {
+    "A": {
+      "market_pairs_reviewed": 75,
+      "quote_pairs_reviewed": 1210,
+      "valid_market_pairs": 1,
+      "valid_quote_pairs": 15,
+      "min_quote_product": 2.84
+    },
+    "B": {
+      "market_pairs_reviewed": 3,
+      "quote_pairs_reviewed": 32,
+      "valid_market_pairs": 0,
+      "valid_quote_pairs": 0,
+      "min_quote_product": 6.44
+    },
+    "eligible_matches": 3,
+    "reason_B": "Sve provjerene kombinacije dva različita 3+ meča premašuju 3,00. Najniži proizvod 2,30 × 2,80 = 6,44.",
+    "additional_checks": [
+      "https://www.sportytrader.com/en/odds/stade-tunisien-js-omrane-9206337/",
+      "https://www.sportytrader.com/en/odds/foolad-khuzestan-gol-gohar-8972027/",
+      "https://soccerbets.com/match/tunisia/ligue-professionnelle-1/ca-bizertin-vs-ps-sakiet-eddaier/ntn6qb5nbr4o"
+    ]
   }
 }
