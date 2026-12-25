@@ -1,453 +1,466 @@
 {
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "approval_source": "chatgpt_ai_analyst",
   "publication_allowed": true,
   "publication_mode": "scheduled_1300",
-  "model": "Nezavisni Poisson iz prvog zvaničnog presjeka, 55% teren, 30% sezonski xG/xGA ili ligaški golovi kad xG nije dostupan, 15% posljednjih pet regularnih susreta. FairXG ne prikazuje projekcije za ove parove. Izostanci su kvalitativni. Zajednička procjena je proizvod pojedinačnih procjena.",
+  "model": "Nezavisni Poisson iz prvih zvaničnih analiza, 55% teren, 30% sezonski xG/xGA ili golovi ako xG nije dostupan, 15% posljednjih pet regularnih susreta. FairXG nema projekcije. Izostanci su kvalitativni.",
   "tickets": [
     {
       "id": "A",
       "label": "FIXEVI",
-      "combined_odds": 2.9835,
-      "joint_probability_pct_if_independent": 21.5424,
-      "analysis": "Od 8 valjanih kombinacija različitih tržišta, ova ima najveću procijenjenu prolaznost, 21,54% uz pretpostavku nezavisnosti. Mečevi su iz različitih liga i nemaju zajednički rezultatni uslov. Obje cijene su raniji bwin predmeč presjek, ponovo pročitan prije objave. Ni procjena utakmice ni tržišna vjerovatnoća nisu FairXG podaci.",
+      "combined_odds": 2.9725,
+      "joint_probability_pct_if_independent": 18.924,
       "matches": [
         {
-          "fixture_id": "livescore:football:egy.1:1857586",
-          "event_id": "1857586",
-          "league": "egy.1",
+          "home": "Stade Tunisien",
+          "away": "Js Omrane",
+          "start_utc": "2026-12-25T13:00:00+00:00",
+          "league": "tun.1",
+          "fixture_id": "livescore:football:tun.1:1873795",
+          "event_id": "1873795",
           "sport": "football",
-          "home": "Petrojet",
-          "away": "Modern Sport FC",
-          "match": "Petrojet – Modern Sport FC",
-          "start_utc": "2026-12-24T18:00:00+00:00",
-          "pick": "GG",
-          "odd": 1.95,
+          "match": "Stade Tunisien – Js Omrane",
+          "pick": "1",
+          "odd": 1.45,
           "odds_type": "bookmaker",
-          "bookmaker": "bwin",
-          "source": "https://tipsterarea.com/match/petrojet-suez-modern-sport-fc-premier-league-egypt-961018",
-          "quote_checked_at_utc": "2026-12-24T12:01:21.365381+00:00",
-          "quote_snapshot": "Raniji predmeč presjek 24.12.2026. 08:06 po prikazu izvora. Zona izvora nije navedena.",
+          "bookmaker": "1xBet",
+          "source": "https://1xbet.mobi/en/line/football/3007247-tunisia-ligue-1",
+          "quote_checked_at_utc": "2026-12-25T12:08:16.481083+00:00",
+          "quote_snapshot": "Direktna stranica provjerena 25.12.2026. Vrijeme nastanka prikazane cijene nije objavljeno. Ista vrijednost u ranijem TipsterArea presjeku 08:05 bez navedene zone.",
           "fairxg_probability_pct": null,
-          "independent_probability_pct": 52.8,
-          "final_probability_pct": 52.8,
-          "market_probability_pct": 47.3,
-          "analysis": "Dokumentovani Poisson daje GG 52,8% pri λ 1,14 i 1,50. Potencijalni izostanak je kvalitativni faktor. Bwin 1,95 je raniji predmeč presjek. Coral na svojoj stranici prikazuje 2,00 uz neobjavljeno vrijeme presjeka.",
+          "independent_probability_pct": 49.8,
+          "final_probability_pct": 49.8,
+          "market_probability_pct": 62.2,
+          "analysis": "Model daje 49,8% za pobjedu Stadea pri λ 1,33 i 0,78. Tržišni udio bez marže je 62,2%. Razlika prati skromnu domaću produkciju i rizik remija u meču s malo golova.",
           "research": {
-            "summary": "Petrojet je kod kuće u ligi dao 7 i primio 9 golova u pet utakmica. Modern je u šest gostovanja dao 8 i primio 7. FotMob sezonski xG iznosi 12,70 i 14,40, xGA 16,10 i 10,10.",
+            "summary": "Stade Tunisien je kod kuće neporažen u pet ligaških mečeva (3P, 2N; 6:3). JS Omrane nije pobijedio na pet gostovanja (0P, 2N, 3I; 3:8).",
             "pros": [
-              "Obje ekipe dale su gol u oba posljednja ligaška međusobna susreta (1:1).",
-              "Modern je u prethodnom gostovanju dobio Al Mokawloon 3:1, a Petrojet je davao 1,4 gola po domaćem ligaškom susretu."
+              "Stade je primio tri gola u pet domaćih mečeva.",
+              "Omrane je dao tri gola na pet gostovanja."
             ],
             "risks": [
-              "Petrojet u tri od posljednja četiri takmičarska meča nije dao gol.",
-              "Potvrđeni današnji sastavi i potpuni bilten Moderne nisu objavljeni u provjerenim izvorima."
+              "Stade je kod kuće postigao tek 1,2 gola po meču; uži blok može sačuvati remi.",
+              "Stade nije dobio nijedan od četiri dostupna međusobna ligaška duela."
             ],
-            "conclusion": "Dokumentovani Poisson daje GG 52,8% pri λ 1,14 i 1,50. Potencijalni izostanak je kvalitativni faktor. Bwin 1,95 je raniji predmeč presjek. Coral na svojoj stranici prikazuje 2,00 uz neobjavljeno vrijeme presjeka.",
-            "injuries": "FotMob prijavljuje povredu stopera Barakata Haggaga. Ako izostane, Petrojetu se može otežati odbrana tranzicije i povećati šansa Modernovog gola. Uticaj na Petrojetov gol nije kvantifikovan.",
-            "absences": {
-              "home": [
-                {
-                  "player": "Barakat Haggag",
-                  "status": "povreda prema FotMobu"
-                }
-              ],
-              "away": []
-            },
+            "injuries": "U osvježenim izvorima nema potvrđenih imenovanih povreda ili suspenzija ni službenih XI. Predmeč projekcija stavlja Oudaya Belhaja u startnih 11 Omranea. Njegov eventualni izostanak smanjio bi prijetnju gostiju u tranziciji, ali nema potvrde da izostaje.",
+            "conclusion": "Model daje 49,8% za pobjedu Stadea pri λ 1,33 i 0,78. Tržišni udio bez marže je 62,2%. Razlika prati skromnu domaću produkciju i rizik remija u meču s malo golova.",
             "form": {
               "home": [
                 {
-                  "date": "2026-12-14",
-                  "competition": "Premier League",
-                  "opponent": "ZED FC",
+                  "date": "2026-12-20",
+                  "competition": "Ligue I",
+                  "opponent": "Etoile du Sahel",
                   "venue": "away",
-                  "gf": 2,
-                  "ga": 5
+                  "gf": 1,
+                  "ga": 1
                 },
                 {
-                  "date": "2026-12-10",
-                  "competition": "Premier League",
-                  "opponent": "Pyramids FC",
+                  "date": "2026-12-13",
+                  "competition": "Ligue I",
+                  "opponent": "Espérance",
                   "venue": "home",
-                  "gf": 0,
-                  "ga": 2
+                  "gf": 1,
+                  "ga": 1
                 },
                 {
-                  "date": "2026-12-02",
-                  "competition": "League Cup Grp. D",
-                  "opponent": "Abo Qir Semad",
-                  "venue": "home",
-                  "gf": 0,
-                  "ga": 2
-                },
-                {
-                  "date": "2026-11-25",
-                  "competition": "Premier League",
-                  "opponent": "Ghazl Al Mahalla",
+                  "date": "2026-11-28",
+                  "competition": "Ligue I",
+                  "opponent": "PS Sakiet Eddaïer",
                   "venue": "away",
-                  "gf": 0,
-                  "ga": 2
+                  "gf": 1,
+                  "ga": 0
                 },
                 {
-                  "date": "2026-11-08",
-                  "competition": "Cup",
-                  "opponent": "Delphi SC",
+                  "date": "2026-11-21",
+                  "competition": "Ligue I",
+                  "opponent": "CA Bizertin",
+                  "venue": "home",
+                  "gf": 1,
+                  "ga": 0
+                },
+                {
+                  "date": "2026-11-03",
+                  "competition": "Ligue I",
+                  "opponent": "Club Africain",
                   "venue": "home",
                   "gf": 2,
-                  "ga": 0,
-                  "note": "Konačni rezultat uključuje produžeci."
+                  "ga": 1
                 }
               ],
               "away": [
                 {
-                  "date": "2026-12-16",
-                  "competition": "Premier League",
-                  "opponent": "Al Mokawloon Al Arab",
-                  "venue": "away",
-                  "gf": 3,
-                  "ga": 1
-                },
-                {
-                  "date": "2026-12-09",
-                  "competition": "Premier League",
-                  "opponent": "Olympic El Qanah FC",
+                  "date": "2026-12-20",
+                  "competition": "Ligue I",
+                  "opponent": "ES Hamam Sousse",
                   "venue": "home",
-                  "gf": 0,
-                  "ga": 0
-                },
-                {
-                  "date": "2026-12-01",
-                  "competition": "League Cup Grp. B",
-                  "opponent": "Pyramids FC",
-                  "venue": "away",
                   "gf": 2,
-                  "ga": 4
+                  "ga": 1
                 },
                 {
-                  "date": "2026-11-25",
-                  "competition": "Premier League",
-                  "opponent": "Tala'ea El Gaish",
+                  "date": "2026-12-12",
+                  "competition": "Ligue I",
+                  "opponent": "Club Africain",
                   "venue": "away",
                   "gf": 0,
-                  "ga": 0
+                  "ga": 2
                 },
                 {
-                  "date": "2026-11-08",
-                  "competition": "Cup",
-                  "opponent": "Olympic El Qanah FC",
+                  "date": "2026-11-29",
+                  "competition": "Ligue I",
+                  "opponent": "US Monastir",
                   "venue": "home",
                   "gf": 0,
-                  "ga": 1
+                  "ga": 2
+                },
+                {
+                  "date": "2026-11-21",
+                  "competition": "Ligue I",
+                  "opponent": "CS Sfaxien",
+                  "venue": "away",
+                  "gf": 1,
+                  "ga": 2
+                },
+                {
+                  "date": "2026-10-23",
+                  "competition": "Ligue I",
+                  "opponent": "Olympique de Béja",
+                  "venue": "home",
+                  "gf": 0,
+                  "ga": 0
                 }
               ]
             },
+            "absences": {
+              "home": [],
+              "away": []
+            },
             "sources": [
               [
-                "LiveScore, događaj 1857586",
-                "https://prod-public-api.livescore.com/v1/api/app/date/soccer/20261224/0?countryCode=GB"
+                "1xBet, javna predmeč cijena",
+                "https://1xbet.mobi/en/line/football/3007247-tunisia-ligue-1"
               ],
               [
-                "TipsterArea, bwin predmeč",
-                "https://tipsterarea.com/match/petrojet-suez-modern-sport-fc-premier-league-egypt-961018"
+                "LiveScore, identitet i početak",
+                "https://prod-public-api.livescore.com/v1/api/app/date/soccer/20261225/0?countryCode=GB"
               ],
               [
-                "Službeni presjek MemaraSix",
-                "https://raw.githubusercontent.com/shikithe/Memara-tip/be7695637bab00bba69cb63d40f05d4fe57107d0/analiza-utakmica.txt"
+                "Prva zvanična analiza",
+                "https://raw.githubusercontent.com/shikithe/Memara-tip/c47dcb511e378651c459e4fe333a2ae7a2ffb323/analiza-utakmica.txt"
               ],
               [
-                "Flashscore, stanja postava",
-                "https://www.flashscore.com/match/football/modern-sport-KCzFp0OB/petrojet-0ImETQmG/summary/lineups/"
+                "TipsterArea, raniji presjek",
+                "https://tipsterarea.com/match/stade-tunisien-tunis-js-el-omrane-ligue-professionnelle-1-tunisia-961064"
               ],
               [
-                "Coral, nezavisna provjera GG",
-                "https://www.coral.co.uk/en/sports/event/football/football-egypt/egyptian-premier-league/petrojet-fc-v-modern-sport-fc/48442806"
+                "FotMob, meč ili forma",
+                "https://www.fotmob.com/ar/matches/stade-tunisien-vs-js-omrane/k0ptneuf"
               ],
               [
-                "FotMob, meč, forma i sezona",
-                "https://www.fotmob.com/matches/suez-petrojet-vs-modern-sport-fc/565e0agb"
+                "Izvor analize i kadra",
+                "https://www.livescore.mobi/football/tunisia/ligue-i/stade-tunisien-vs-js-omrane/1873795/?tz=1"
               ],
               [
-                "FotMob, meč, forma i sezona",
-                "https://data.fotmob.com/historic/519/season/1000000504/stage/1000001827/table.fot.gz"
+                "FotMob, meč ili forma",
+                "https://data.fotmob.com/historic/544/season/1000000678/table.fot.gz"
               ],
               [
-                "FotMob, meč, forma i sezona",
-                "https://www.fotmob.com/teams/103017/fixtures"
+                "FotMob, meč ili forma",
+                "https://www.fotmob.com/teams/102116/fixtures"
               ],
               [
-                "FotMob, meč, forma i sezona",
-                "https://www.fotmob.com/teams/797212/fixtures"
+                "FotMob, meč ili forma",
+                "https://www.fotmob.com/teams/1669235/fixtures"
               ],
               [
-                "FotMob, meč, forma i sezona",
-                "https://data.fotmob.com/stats/519/season/1000000504/expected_goals_team.json"
+                "Izvor analize i kadra",
+                "https://footystats.org/clubs/stade-tunisien-4046"
               ],
               [
-                "FotMob, meč, forma i sezona",
-                "https://data.fotmob.com/stats/519/season/1000000504/expected_goals_conceded_team.json"
+                "Izvor analize i kadra",
+                "https://footystats.org/clubs/jeunesse-sportive-omrane-708699"
               ],
               [
-                "FotMob, meč, forma i sezona",
-                "https://data.fotmob.com/stats/519/season/1000000504/ontarget_scoring_att_team.json"
+                "Izvor analize i kadra",
+                "https://www.tunisienumerique.com/ligue-1-pro-designation-des-arbitres-de-la-12eme-journee/"
               ],
               [
-                "FairXG, pregled pokrivenosti",
+                "Izvor analize i kadra",
+                "https://www.mightytips.com/football-predictions/stade-tunisien-vs-js-omrane-prediction-25-12-2026/"
+              ],
+              [
+                "Izvor analize i kadra",
+                "https://www.foot-direct.com/equipe/stade-tunisien"
+              ],
+              [
+                "Izvor analize i kadra",
+                "https://www.livescore.mobi/football/2026-12-25/?tz=1"
+              ],
+              [
+                "Izvor analize i kadra",
+                "https://tipsterarea.com/matches/date-25-12-2026"
+              ],
+              [
+                "Izvor analize i kadra",
+                "https://www.spl.com.sa/en/fixtures"
+              ],
+              [
+                "Izvor analize i kadra",
+                "https://www.spl.com.sa/en/news/rsl-schedule-2026-27"
+              ],
+              [
+                "FairXG, provjera dostupnosti",
                 "https://fairxg.com/predictions/today/football"
               ]
             ]
           },
           "research_sources": [
-            "https://prod-public-api.livescore.com/v1/api/app/date/soccer/20261224/0?countryCode=GB",
-            "https://tipsterarea.com/match/petrojet-suez-modern-sport-fc-premier-league-egypt-961018",
-            "https://raw.githubusercontent.com/shikithe/Memara-tip/be7695637bab00bba69cb63d40f05d4fe57107d0/analiza-utakmica.txt",
-            "https://www.flashscore.com/match/football/modern-sport-KCzFp0OB/petrojet-0ImETQmG/summary/lineups/",
-            "https://www.coral.co.uk/en/sports/event/football/football-egypt/egyptian-premier-league/petrojet-fc-v-modern-sport-fc/48442806",
-            "https://www.fotmob.com/matches/suez-petrojet-vs-modern-sport-fc/565e0agb",
-            "https://data.fotmob.com/historic/519/season/1000000504/stage/1000001827/table.fot.gz",
-            "https://www.fotmob.com/teams/103017/fixtures",
-            "https://www.fotmob.com/teams/797212/fixtures",
-            "https://data.fotmob.com/stats/519/season/1000000504/expected_goals_team.json",
-            "https://data.fotmob.com/stats/519/season/1000000504/expected_goals_conceded_team.json",
-            "https://data.fotmob.com/stats/519/season/1000000504/ontarget_scoring_att_team.json",
+            "https://1xbet.mobi/en/line/football/3007247-tunisia-ligue-1",
+            "https://prod-public-api.livescore.com/v1/api/app/date/soccer/20261225/0?countryCode=GB",
+            "https://raw.githubusercontent.com/shikithe/Memara-tip/c47dcb511e378651c459e4fe333a2ae7a2ffb323/analiza-utakmica.txt",
+            "https://tipsterarea.com/match/stade-tunisien-tunis-js-el-omrane-ligue-professionnelle-1-tunisia-961064",
+            "https://www.fotmob.com/ar/matches/stade-tunisien-vs-js-omrane/k0ptneuf",
+            "https://www.livescore.mobi/football/tunisia/ligue-i/stade-tunisien-vs-js-omrane/1873795/?tz=1",
+            "https://data.fotmob.com/historic/544/season/1000000678/table.fot.gz",
+            "https://www.fotmob.com/teams/102116/fixtures",
+            "https://www.fotmob.com/teams/1669235/fixtures",
+            "https://footystats.org/clubs/stade-tunisien-4046",
+            "https://footystats.org/clubs/jeunesse-sportive-omrane-708699",
+            "https://www.tunisienumerique.com/ligue-1-pro-designation-des-arbitres-de-la-12eme-journee/",
+            "https://www.mightytips.com/football-predictions/stade-tunisien-vs-js-omrane-prediction-25-12-2026/",
+            "https://www.foot-direct.com/equipe/stade-tunisien",
+            "https://www.livescore.mobi/football/2026-12-25/?tz=1",
+            "https://tipsterarea.com/matches/date-25-12-2026",
+            "https://www.spl.com.sa/en/fixtures",
+            "https://www.spl.com.sa/en/news/rsl-schedule-2026-27",
             "https://fairxg.com/predictions/today/football"
           ]
         },
         {
-          "fixture_id": "livescore:football:irn.1:1918634",
-          "event_id": "1918634",
+          "home": "Foolad Khuzestan",
+          "away": "Gol Gohar",
+          "start_utc": "2026-12-25T13:30:00+00:00",
           "league": "irn.1",
+          "fixture_id": "livescore:football:irn.1:1918640",
+          "event_id": "1918640",
           "sport": "football",
-          "home": "Paykan",
-          "away": "Sepahan",
-          "match": "Paykan – Sepahan",
-          "start_utc": "2026-12-24T13:00:00+00:00",
-          "pick": "2",
-          "odd": 1.53,
+          "match": "Foolad Khuzestan – Gol Gohar",
+          "pick": "1",
+          "odd": 2.05,
           "odds_type": "bookmaker",
-          "bookmaker": "bwin",
-          "source": "https://tipsterarea.com/match/paykan-tehran-sepahan-isfahan-pro-league-iran-961024",
-          "quote_checked_at_utc": "2026-12-24T12:01:21.365381+00:00",
-          "quote_snapshot": "Raniji predmeč presjek 24.12.2026. 08:06 po prikazu izvora. Zona izvora nije navedena.",
+          "bookmaker": "1xBet",
+          "source": "https://1xbet.mobi/en/line/football/32887-iran-pro-league/401413835-foolad-khuzestan-gol-gohar",
+          "quote_checked_at_utc": "2026-12-25T12:08:16.481083+00:00",
+          "quote_snapshot": "Direktna stranica provjerena 25.12.2026. Vrijeme nastanka prikazane cijene nije objavljeno. Ista vrijednost u ranijem TipsterArea presjeku 08:05 bez navedene zone.",
           "fairxg_probability_pct": null,
-          "independent_probability_pct": 40.8,
-          "final_probability_pct": 40.8,
-          "market_probability_pct": 59.54,
-          "analysis": "Nezavisni Poisson daje Sepahanu 40,8% pri λ 0,93 i 1,16. Konzervativna procjena čuva učinak Paykanove domaće odbrane i ne uračunava posebnu brojčanu korekciju za Mohebija. Dobitna je samo pobjeda Sepahana u regularnom vremenu.",
+          "independent_probability_pct": 38,
+          "final_probability_pct": 38,
+          "market_probability_pct": 44.1,
+          "analysis": "Model daje 38,0% za pobjedu Foolada pri λ 0,94 i 0,77. Tržišni udio bez marže je oko 44,1%. Niz remija i ograničena produkcija spuštaju procjenu pobjede.",
           "research": {
-            "summary": "Sepahan je četvrti sa 30 bodova i 31 golom. Paykan je dvanaesti sa 17 bodova, uz 5:3 golova i šest remija iz sedam domaćih ligaških mečeva.",
+            "summary": "Foolad je kod kuće neporažen (3P, 5N; 7:4 u osam ligaških mečeva). Gol Gohar ima 3P, 2N, 3I i 8:9 u osam gostovanja.",
             "pros": [
-              "Sepahan je dao 31 gol u sezoni, a Paykan 14. Kasra Taheri, sa devet ligaških golova prema Mashregh Newsu, uvršten je u očekivani sastav.",
-              "Gosti su pobijedili u tri od pet međusobnih susreta u objavljenom uzorku."
+              "Četiri primljena gola u osam domaćih mečeva daju Fooladu stabilnu odbrambenu osnovu.",
+              "Rahmati je naveo da bi ovo bio osmi meč Gol Gohara u mjesec dana."
             ],
             "risks": [
-              "Sepahan je dao 9 golova u 8 gostovanja, a Paykan kod kuće nije izgubio.",
-              "Nema vjerodostojne sezonske xG pokrivenosti i potvrđene postave nisu pronađene. Razlika prema tržištu smanjuje povjerenje u tačnu procjenu."
+              "Foolad je remizirao svih pet posljednjih ligaških mečeva i kod kuće postiže manje od gola po susretu.",
+              "Uporediva sezonska xG statistika i potvrđene postave nisu dostupne u provjerenim izvorima."
             ],
-            "conclusion": "Nezavisni Poisson daje Sepahanu 40,8% pri λ 0,93 i 1,16. Konzervativna procjena čuva učinak Paykanove domaće odbrane i ne uračunava posebnu brojčanu korekciju za Mohebija. Dobitna je samo pobjeda Sepahana u regularnom vremenu.",
-            "injuries": "Mashregh News navodi suspenziju Paykanovog odbrambenog igrača Saeba Mohebija i da Sepahan nema suspendovanih. Mohebijev izostanak može pomoći Sepahanovom napadu ako domaćin izgubi uigranost. Potvrđena zamjena i popis povreda nisu dostupni.",
-            "absences": {
-              "home": [
-                {
-                  "player": "Saeb Mohebi",
-                  "status": "suspenzija prema predmeču Mashregh Newsa"
-                }
-              ],
-              "away": []
-            },
+            "injuries": "Rahmati je govorio o oporavku povrijeđenih bez pojedinačnog spiska i nije potvrdio izostanak Omida Alishaha. U provjerenim izvorima nema imenovanih potvrđenih izostanaka. Rotacija može uticati na pritisak i završnicu, bez posebne modelske korekcije.",
+            "conclusion": "Model daje 38,0% za pobjedu Foolada pri λ 0,94 i 0,77. Tržišni udio bez marže je oko 44,1%. Niz remija i ograničena produkcija spuštaju procjenu pobjede.",
             "form": {
               "home": [
                 {
                   "date": "2026-12-18",
                   "competition": "Persian Gulf",
-                  "opponent": "Chadormalu Ardakan SC",
-                  "venue": "away",
-                  "gf": 2,
-                  "ga": 2
-                },
-                {
-                  "date": "2026-12-04",
-                  "competition": "Persian Gulf",
-                  "opponent": "Aluminium",
+                  "opponent": "Esteghlal Kh",
                   "venue": "away",
                   "gf": 1,
                   "ga": 1
                 },
                 {
-                  "date": "2026-11-27",
+                  "date": "2026-12-02",
                   "competition": "Persian Gulf",
-                  "opponent": "Foolad",
+                  "opponent": "Tractor",
                   "venue": "home",
                   "gf": 0,
                   "ga": 0
                 },
                 {
-                  "date": "2026-11-20",
+                  "date": "2026-11-27",
                   "competition": "Persian Gulf",
-                  "opponent": "Persepolis",
+                  "opponent": "Paykan",
                   "venue": "away",
                   "gf": 0,
-                  "ga": 3
-                },
-                {
-                  "date": "2026-11-07",
-                  "competition": "Persian Gulf",
-                  "opponent": "Nassaji",
-                  "venue": "home",
-                  "gf": 1,
-                  "ga": 1
-                }
-              ],
-              "away": [
-                {
-                  "date": "2026-12-17",
-                  "competition": "Persian Gulf",
-                  "opponent": "Aluminium",
-                  "venue": "home",
-                  "gf": 0,
-                  "ga": 1
-                },
-                {
-                  "date": "2026-12-04",
-                  "competition": "Persian Gulf",
-                  "opponent": "Persepolis",
-                  "venue": "away",
-                  "gf": 1,
-                  "ga": 3
-                },
-                {
-                  "date": "2026-11-28",
-                  "competition": "Persian Gulf",
-                  "opponent": "Nassaji",
-                  "venue": "home",
-                  "gf": 5,
-                  "ga": 1
+                  "ga": 0
                 },
                 {
                   "date": "2026-11-21",
                   "competition": "Persian Gulf",
-                  "opponent": "Foolad",
-                  "venue": "away",
+                  "opponent": "Sepahan",
+                  "venue": "home",
                   "gf": 2,
                   "ga": 2
                 },
                 {
                   "date": "2026-11-06",
                   "competition": "Persian Gulf",
-                  "opponent": "Malavan",
+                  "opponent": "Chadormalu Ardakan SC",
+                  "venue": "away",
+                  "gf": 1,
+                  "ga": 1
+                }
+              ],
+              "away": [
+                {
+                  "date": "2026-12-19",
+                  "competition": "Persian Gulf",
+                  "opponent": "Persepolis",
                   "venue": "home",
-                  "gf": 4,
+                  "gf": 0,
+                  "ga": 1
+                },
+                {
+                  "date": "2026-12-14",
+                  "competition": "Persian Gulf",
+                  "opponent": "Sanat-Naft",
+                  "venue": "away",
+                  "gf": 2,
+                  "ga": 1
+                },
+                {
+                  "date": "2026-12-09",
+                  "competition": "AFC Champions League Two",
+                  "opponent": "Muharraq",
+                  "venue": "home",
+                  "gf": 0,
                   "ga": 0
+                },
+                {
+                  "date": "2026-12-04",
+                  "competition": "Persian Gulf",
+                  "opponent": "Mes Shahr Babak",
+                  "venue": "away",
+                  "gf": 1,
+                  "ga": 1
+                },
+                {
+                  "date": "2026-11-30",
+                  "competition": "Persian Gulf",
+                  "opponent": "Fajr Sepasi",
+                  "venue": "home",
+                  "gf": 1,
+                  "ga": 1
                 }
               ]
             },
+            "absences": {
+              "home": [],
+              "away": []
+            },
             "sources": [
               [
-                "LiveScore, događaj 1918634",
-                "https://prod-public-api.livescore.com/v1/api/app/date/soccer/20261224/0?countryCode=GB"
+                "1xBet, javna predmeč cijena",
+                "https://1xbet.mobi/en/line/football/32887-iran-pro-league/401413835-foolad-khuzestan-gol-gohar"
               ],
               [
-                "TipsterArea, bwin predmeč",
-                "https://tipsterarea.com/match/paykan-tehran-sepahan-isfahan-pro-league-iran-961024"
+                "LiveScore, identitet i početak",
+                "https://prod-public-api.livescore.com/v1/api/app/date/soccer/20261225/0?countryCode=GB"
               ],
               [
-                "Službeni presjek MemaraSix",
-                "https://raw.githubusercontent.com/shikithe/Memara-tip/be7695637bab00bba69cb63d40f05d4fe57107d0/analiza-utakmica.txt"
+                "Prva zvanična analiza",
+                "https://raw.githubusercontent.com/shikithe/Memara-tip/c47dcb511e378651c459e4fe333a2ae7a2ffb323/analiza-utakmica.txt"
               ],
               [
-                "Mashregh News preko Wona, suspendovani igrač i očekivani XI",
-                "https://wona.ir/news/29tlhvjvo1/"
+                "TipsterArea, raniji presjek",
+                "https://tipsterarea.com/match/foolad-khuzestan-ahvaz-gol-gohar-sirjan-pro-league-iran-961054"
               ],
               [
-                "Sofascore, termin i identitet",
-                "https://www.sofascore.com/football/match/paykan-sepahanc/tkdstyE"
+                "FotMob, meč ili forma",
+                "https://www.fotmob.com/matches/foolad-khuzestan-vs-gol-gohar/1sgzpbcr"
               ],
               [
-                "Sofascore, pozicija Saeba Mohebija",
-                "https://www.sofascore.com/football/player/saeb-mohebi/828246"
+                "Izvor analize i kadra",
+                "https://www.livescore.mobi/football/iran/persian-gulf-pro-league/foolad-khuzestan-vs-gol-gohar/1918640/?tz=1"
               ],
               [
-                "SportyTrader, tržište 1/X/2",
-                "https://www.sportytrader.com/en/odds/peykan-foolad-mobarake-sepahan-8972023/"
-              ],
-              [
-                "FotMob, meč, forma i sezona",
-                "https://www.fotmob.com/en-GB/matches/sepahan-vs-paykan/9hjbles"
-              ],
-              [
-                "FotMob, meč, forma i sezona",
+                "FotMob, meč ili forma",
                 "https://data.fotmob.com/historic/523/season/1000000471/table.fot.gz"
               ],
               [
-                "Izvor dnevne analize",
-                "https://purson.ir/fa/content/1626545/"
+                "FotMob, meč ili forma",
+                "https://www.fotmob.com/teams/139914/fixtures"
               ],
               [
-                "Izvor dnevne analize",
-                "https://champslig.com/fixtures/paykan-vs-sepahan-24122026"
+                "FotMob, meč ili forma",
+                "https://www.fotmob.com/teams/389880/fixtures"
               ],
               [
-                "FotMob, meč, forma i sezona",
-                "https://www.fotmob.com/teams/101619/fixtures"
+                "Izvor analize i kadra",
+                "https://footystats.org/clubs/foolad-khuzestan-fc-11480"
               ],
               [
-                "FotMob, meč, forma i sezona",
-                "https://www.fotmob.com/teams/101611/fixtures"
+                "Izvor analize i kadra",
+                "https://footystats.org/clubs/gol-gohar-fc-sirjan-11489"
               ],
               [
-                "Izvor dnevne analize",
-                "https://footystats.org/clubs/paykan-fc-11479"
+                "Izvor analize i kadra",
+                "https://purson.ir/fa/content/1626545/%D8%AF%D8%A7%D9%88%D8%B1%D8%A7%D9%86-%D8%AF%DB%8C%D8%AF%D8%A7%D8%B1%D9%87%D8%A7%DB%8C-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84-%D9%88-%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3-%D9%87%D9%81%D8%AA%D9%87-%D9%87%D9%81%D8%AF%D9%87%D9%85-%D9%85%D8%B4%D8%AE%D8%B5"
               ],
               [
-                "Izvor dnevne analize",
-                "https://footystats.org/clubs/foolad-mobarakeh-sepahan-sc-11481"
+                "Izvor analize i kadra",
+                "https://www.tasnimnews.ir/fa/news/1405/10/04/3780135/%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3-%DA%86%D8%A7%D8%AF%D8%B1%D9%85%D9%84%D9%88-%D8%A8%D9%87-%DB%8C%D8%A7%D8%AF-%D8%AA%D9%88%D8%B1%D9%86%D9%85%D9%86%D8%AA-%D8%B3%D8%B1-%DA%A9%D8%A7%D8%B1%DB%8C-%D9%81%D9%88%D9%84%D8%A7%D8%AF-%D8%A8%D9%87-%D8%A8%D8%B1%D8%AF-%D8%A8%D8%B1%D9%85%DB%8C-%DA%AF%D8%B1%D8%AF%D8%AF"
               ],
               [
-                "FairXG, pregled pokrivenosti",
+                "Izvor analize i kadra",
+                "https://www.kickzone.ir/fa/posts/2454218-%D8%B1%D8%AD%D9%85%D8%AA%DB%8C-%D9%87%DB%8C%DA%86-%D9%85%D8%B4%DA%A9%D9%84%DB%8C-%D8%A8%D8%A7-%D8%A7%D9%85%DB%8C%D8%AF-%D8%B9%D8%A7%D9%84%DB%8C%D8%B4%D8%A7%D9%87-%D9%88%D8%AC%D9%88%D8%AF-%D9%86%D8%AF%D8%A7%D8%B1%D8%AF"
+              ],
+              [
+                "FairXG, provjera dostupnosti",
                 "https://fairxg.com/predictions/today/football"
               ]
             ]
           },
           "research_sources": [
-            "https://prod-public-api.livescore.com/v1/api/app/date/soccer/20261224/0?countryCode=GB",
-            "https://tipsterarea.com/match/paykan-tehran-sepahan-isfahan-pro-league-iran-961024",
-            "https://raw.githubusercontent.com/shikithe/Memara-tip/be7695637bab00bba69cb63d40f05d4fe57107d0/analiza-utakmica.txt",
-            "https://wona.ir/news/29tlhvjvo1/",
-            "https://www.sofascore.com/football/match/paykan-sepahanc/tkdstyE",
-            "https://www.sofascore.com/football/player/saeb-mohebi/828246",
-            "https://www.sportytrader.com/en/odds/peykan-foolad-mobarake-sepahan-8972023/",
-            "https://www.fotmob.com/en-GB/matches/sepahan-vs-paykan/9hjbles",
+            "https://1xbet.mobi/en/line/football/32887-iran-pro-league/401413835-foolad-khuzestan-gol-gohar",
+            "https://prod-public-api.livescore.com/v1/api/app/date/soccer/20261225/0?countryCode=GB",
+            "https://raw.githubusercontent.com/shikithe/Memara-tip/c47dcb511e378651c459e4fe333a2ae7a2ffb323/analiza-utakmica.txt",
+            "https://tipsterarea.com/match/foolad-khuzestan-ahvaz-gol-gohar-sirjan-pro-league-iran-961054",
+            "https://www.fotmob.com/matches/foolad-khuzestan-vs-gol-gohar/1sgzpbcr",
+            "https://www.livescore.mobi/football/iran/persian-gulf-pro-league/foolad-khuzestan-vs-gol-gohar/1918640/?tz=1",
             "https://data.fotmob.com/historic/523/season/1000000471/table.fot.gz",
-            "https://purson.ir/fa/content/1626545/",
-            "https://champslig.com/fixtures/paykan-vs-sepahan-24122026",
-            "https://www.fotmob.com/teams/101619/fixtures",
-            "https://www.fotmob.com/teams/101611/fixtures",
-            "https://footystats.org/clubs/paykan-fc-11479",
-            "https://footystats.org/clubs/foolad-mobarakeh-sepahan-sc-11481",
+            "https://www.fotmob.com/teams/139914/fixtures",
+            "https://www.fotmob.com/teams/389880/fixtures",
+            "https://footystats.org/clubs/foolad-khuzestan-fc-11480",
+            "https://footystats.org/clubs/gol-gohar-fc-sirjan-11489",
+            "https://purson.ir/fa/content/1626545/%D8%AF%D8%A7%D9%88%D8%B1%D8%A7%D9%86-%D8%AF%DB%8C%D8%AF%D8%A7%D8%B1%D9%87%D8%A7%DB%8C-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84-%D9%88-%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3-%D9%87%D9%81%D8%AA%D9%87-%D9%87%D9%81%D8%AF%D9%87%D9%85-%D9%85%D8%B4%D8%AE%D8%B5",
+            "https://www.tasnimnews.ir/fa/news/1405/10/04/3780135/%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3-%DA%86%D8%A7%D8%AF%D8%B1%D9%85%D9%84%D9%88-%D8%A8%D9%87-%DB%8C%D8%A7%D8%AF-%D8%AA%D9%88%D8%B1%D9%86%D9%85%D9%86%D8%AA-%D8%B3%D8%B1-%DA%A9%D8%A7%D8%B1%DB%8C-%D9%81%D9%88%D9%84%D8%A7%D8%AF-%D8%A8%D9%87-%D8%A8%D8%B1%D8%AF-%D8%A8%D8%B1%D9%85%DB%8C-%DA%AF%D8%B1%D8%AF%D8%AF",
+            "https://www.kickzone.ir/fa/posts/2454218-%D8%B1%D8%AD%D9%85%D8%AA%DB%8C-%D9%87%DB%8C%DA%86-%D9%85%D8%B4%DA%A9%D9%84%DB%8C-%D8%A8%D8%A7-%D8%A7%D9%85%DB%8C%D8%AF-%D8%B9%D8%A7%D9%84%DB%8C%D8%B4%D8%A7%D9%87-%D9%88%D8%AC%D9%88%D8%AF-%D9%86%D8%AF%D8%A7%D8%B1%D8%AF",
             "https://fairxg.com/predictions/today/football"
           ]
         }
-      ]
+      ],
+      "analysis": "Najveća nezavisna procjena među valjanim kombinacijama. Rizik remija je prisutan u oba meča i pojedinačne procjene su niže od tržišnih. Odvojene lige i utakmice, zajednička procjena računa se proizvodom uz pretpostavku nezavisnosti."
     }
   ],
   "comparison": {
-    "eligible_matches": 5,
     "A": {
-      "considered_market_pairs": 250,
-      "considered_quote_pairs": 4239,
-      "valid_market_pairs": 8,
-      "valid_quote_pairs": 79,
-      "min_quote_product": 2.178
+      "market_pairs_reviewed": 75,
+      "quote_pairs_reviewed": 1210,
+      "valid_market_pairs": 1,
+      "valid_quote_pairs": 15,
+      "min_quote_product": 2.84
     },
     "B": {
-      "considered_market_pairs": 10,
-      "considered_quote_pairs": 139,
+      "market_pairs_reviewed": 3,
+      "quote_pairs_reviewed": 32,
       "valid_market_pairs": 0,
       "valid_quote_pairs": 0,
-      "min_quote_product": 3.6481
+      "min_quote_product": 6.44
     },
-    "B_reason": "Sve provjerene kombinacije 3+ na različitim mečevima prelaze 3,00. Najniži proizvod 1,91 × 1,91 = 3,6481.",
-    "progress": "https://github.com/shikithe/Memara-tip/blob/main/memarasix-ab-progress/2026-12-24.json"
+    "eligible_matches": 3,
+    "reason_B": "Sve provjerene kombinacije dva različita 3+ meča premašuju 3,00. Najniži proizvod 2,30 × 2,80 = 6,44."
   },
-  "approved_at_utc": "2026-12-24T12:06:11Z",
-  "source_fingerprint": "742cabc58ca9066d8f6ea59c8dc9e21b8f2acf6ee22f366948e0eeded832374f"
+  "approved_at_utc": "2026-12-25T12:08:55Z",
+  "source_fingerprint": "e16549f22bb616313980aea01984a1eda78bd395df3a621b54b3cd52fe7de8bf"
 }
