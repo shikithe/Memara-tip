@@ -1,8 +1,8 @@
 {
   "date": "2026-12-25",
-  "updated_at_utc": "2026-12-25T12:10:01Z",
-  "phase": "published_github",
-  "next_step": "Potvrdi javni prikaz i praćenje",
+  "updated_at_utc": "2026-12-25T12:11:03Z",
+  "phase": "complete",
+  "next_step": "Praćenje mečeva preuzima postojeći sistem",
   "source_files": {
     "offer_blob": "4174c31d4873d31a4d3428319747cce7e97a7bd3",
     "analysis_blob": "141ed0f144c3dfecf0d864fd307cca4914ce99d4",
@@ -474,9 +474,9 @@
     }
   },
   "publication": {
-    "status": "github_confirmed_pages_pending",
+    "status": "verified_publication_A_only",
     "A": {
-      "status": "github_published",
+      "status": "published_and_public",
       "combined_odds": 2.9725,
       "probability_pct": 18.924,
       "published_at_utc": "2026-12-25T12:09:09.273711+00:00",
@@ -534,16 +534,17 @@
       ],
       "data_blob": "36ef80db56ed62c025f103c0bbda6f2372c4603d",
       "live_blob": "4e635d4d049547cf567c9a8ba179de49d8247f27",
-      "audit_blob": "5dc8d5df15e687d8b8b27089ccb5ed3d0e092d26"
+      "audit_blob": "5dc8d5df15e687d8b8b27089ccb5ed3d0e092d26",
+      "pages_confirmed": true,
+      "public_confirmed_at_utc": "2026-12-25T12:11:03Z",
+      "pages_commit": "983a6291033a50445705e987a11b9c10ed4a7d19",
+      "pages_data": "https://shikithe.github.io/Memara-tip/data.json",
+      "pages_live": "https://shikithe.github.io/Memara-tip/live-scores.json"
     },
     "B": {
       "status": "not_published_no_valid_combination",
       "reason": "Sve provjerene kombinacije dva različita 3+ meča premašuju 3,00. Najniži proizvod 2,30 × 2,80 = 6,44."
     }
-  },
-  "lease": {
-    "id": "ab-d4911eb5-ef74-832b-9284-7fa773d07db6",
-    "expires_at_utc": "2026-12-25T12:40:01.000Z"
   },
   "comparison": {
     "A": {
