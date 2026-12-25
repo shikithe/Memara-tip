@@ -87,7 +87,7 @@ def validate_leg(match, tid, now, approved_at, start, end):
 
     price = number(match.get("odd"))
     if price <= 1 or (tid != "C" and price > 3):
-        raise ValueError("invalid decimal odds for a 2.00–3.00 double")
+        raise ValueError("invalid decimal odds")
     source = urlparse(match.get("source") or "")
     if source.scheme not in ("http", "https") or not source.hostname:
         raise ValueError("missing quote source URL")
@@ -176,11 +176,23 @@ def verify(approval, feed, current, now):
             used.update(keys)
             matches.append(match)
             combined *= price
-        if not Decimal(2) <= combined <= Decimal(3):
-            raise ValueError("combined odds must be between 2.00 and 3.00")
+        low, high = (Decimal("1.70"), Decimal("2.00")) if tid == "A" else (Decimal("2.00"), Decimal("3.00"))
+        if not low <= combined <= high:
+            raise ValueError(f"combined odds must be between {low} and {high} for {tid}")
+        if any(m["odds_type"] != "bookmaker" for m in matches):
+            raise ValueError("A/B require actual bookmaker prices")
+        if len({m["bookmaker"].strip().casefold() for m in matches}) != 1:
+            raise ValueError("both legs must use the same bookmaker")
+        for m in matches:
+            if number(m["final_probability_pct"]) * number(m["odd"]) <= 100:
+                raise ValueError("each leg must exceed its break-even probability")
+        joint_pct = number(matches[0]["final_probability_pct"]) * number(matches[1]["final_probability_pct"]) / 100
+        if joint_pct * combined <= 100:
+            raise ValueError("ticket must exceed its break-even probability")
         if abs(number(ticket.get("combined_odds")) - combined) > CENT / 2:
             raise ValueError("submitted combined odds do not match the two legs")
         item = dict(ticket, matches=matches, combined_odds=float(combined))
+        item["joint_probability_pct_if_independent"] = float(joint_pct)
         item.pop("odds", None)
         item.setdefault("label", {"A": "FIXEVI", "B": "GOLOVI 3+"}[tid])
         selections.append(item)
