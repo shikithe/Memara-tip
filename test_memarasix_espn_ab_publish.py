@@ -28,12 +28,12 @@ def leg(ident, home, away, pick, odd):
         "pick": pick, "odd": odd, "odds_type": "bookmaker",
         "bookmaker": "Public price reference", "source": "https://example.org/quote",
         "quote_checked_at_utc": "2026-11-21T09:55:00Z",
-        "final_probability_pct": 67, "analysis": "Confirmed form and risks.",
+        "final_probability_pct": 81, "analysis": "Confirmed form and risks.",
     }
 
 
-A = {"id": "A", "analysis": "Independent scouting", "combined_odds": 2.4,
-     "matches": [leg(1, "Alpha", "Beta", "1", 1.5), leg(2, "Gamma", "Delta", "GG", 1.6)]}
+A = {"id": "A", "analysis": "Independent scouting", "combined_odds": 1.89,
+     "matches": [leg(1, "Alpha", "Beta", "1", 1.35), leg(2, "Gamma", "Delta", "GG", 1.4)]}
 B = {"id": "B", "analysis": "Independent goals analysis", "combined_odds": 2.475,
      "matches": [leg(3, "Dynamo", "City", "3+", 1.5), leg(4, "Town", "Forest", "3+", 1.65)]}
 APPROVAL = {"date":DAY,"feed_generated_at_utc":STAMP,
@@ -93,10 +93,38 @@ class ESPNABTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "unsupported league"):
             verify(altered, None, CURRENT, NOW)
 
+    def test_exact_limits_and_leg_thresholds(self):
+        for i, other, prices in [(0, 1.25, [1.35999, 1.36, 1.6, 1.60001]),
+                                 (1, 1.6, [1.24999, 1.25, 1.875, 1.87501])]:
+            for j, price in enumerate(prices):
+                ap = copy.deepcopy(APPROVAL)
+                ticket = ap["tickets"][i]
+                ticket["matches"][0]["odd"] = other
+                ticket["matches"][1]["odd"] = price
+                ticket["combined_odds"] = round(other * price, 2)
+                if j in (0, 3):
+                    with self.assertRaisesRegex(ValueError, "combined odds must"):
+                        verify(ap, None, CURRENT, NOW)
+                else:
+                    self.assertEqual(len(verify(ap, None, CURRENT, NOW)), 2)
+            ap = copy.deepcopy(APPROVAL)
+            leg1 = ap["tickets"][i]["matches"][0]
+            leg1["odd"] = 1.25
+            ap["tickets"][i]["combined_odds"] = 1.75 if i == 0 else 2.0625
+            for pct in (79.99, 80):
+                leg1["final_probability_pct"] = pct
+                with self.assertRaisesRegex(ValueError, "each leg"):
+                    verify(ap, None, CURRENT, NOW)
+            leg1["final_probability_pct"] = 80.01
+            self.assertEqual(len(verify(ap, None, CURRENT, NOW)), 2)
+            leg1["bookmaker"] = "Another"
+            with self.assertRaisesRegex(ValueError, "same bookmaker"):
+                verify(ap, None, CURRENT, NOW)
+
     def test_two_tickets_without_kvoter(self):
         self.assertEqual([t["id"] for t in verify(APPROVAL, FEED, CURRENT, NOW)],["A","B"])
 
-    def test_fairxg_and_alternative_model_odds_without_bookmaker(self):
+    def test_rejects_fairxg_and_alternative_model_odds_without_bookmaker(self):
         altered = copy.deepcopy(APPROVAL)
         first, second = altered["tickets"][1]["matches"]
         first.update(odds_type="fairxg_fair", source="https://fairxg.com/match/example")
@@ -104,8 +132,8 @@ class ESPNABTests(unittest.TestCase):
                       probability_model="Documented alternative model")
         for match in (first, second):
             del match["bookmaker"]
-        result = verify(altered, None, CURRENT, NOW)
-        self.assertEqual([m["odds_type"] for m in result[1]["matches"]], ["fairxg_fair", "model_fair"])
+        with self.assertRaisesRegex(ValueError, "actual bookmaker"):
+            verify(altered, None, CURRENT, NOW)
         second["fair_probability_pct"] = 70
         with self.assertRaisesRegex(ValueError, "match its probability"):
             verify(altered, None, CURRENT, NOW)
