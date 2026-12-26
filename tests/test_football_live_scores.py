@@ -8,10 +8,49 @@ from unittest.mock import patch
 from football_identity import identity, norm
 from football_scores_livescore import extract as extract_livescore
 from settle_virtual_tickets import settle
-from sync_live_scores import extract, run
+from sync_live_scores import extract, run, check_pick
 
 
 class FootballLiveScoreTests(unittest.TestCase):
+    def test_double_chance_and_over_15_final_result_and_settlement(self):
+        cases = {"1X": (True, True, False, True), "X2": (False, True, True, True),
+                 "12": (True, False, True, False), "2+": (False, True, True, False)}
+        scorelines = [(1, 0), (1, 1), (0, 2), (0, 0)]
+        for pick, expected in cases.items():
+            for (home, away), won in zip(scorelines, expected):
+                with self.subTest(pick=pick, score=(home, away)), tempfile.TemporaryDirectory() as tmp:
+                    self.assertIs(check_pick(pick, home, away), won)
+                    now = datetime.now(timezone.utc).replace(microsecond=0)
+                    match = {"fixture_id": "espn:football:eng.1:1234",
+                             "start_utc": now.isoformat(), "league": "eng.1",
+                             "home": "Alpha", "away": "Beta", "pick": pick, "odd": 1.4}
+                    data = {"date": now.date().isoformat(), "bank_before": 100,
+                            "bank_after_stakes": 95, "bank_after": 95, "tickets": [
+                                {"id": "A", "status": "objavljen", "stake": 5,
+                                 "combined_odds": 1.4, "matches": [match]}]}
+                    event = {"id": "1234", "date": now.isoformat(),
+                             "status": {"period": 2, "type": {"state": "in", "shortDetail": "67'"}},
+                             "competitions": [{"competitors": [
+                                 {"homeAway": "home", "score": str(home), "team": {"name": "Alpha"}},
+                                 {"homeAway": "away", "score": str(away), "team": {"name": "Beta"}},
+                             ]}]}
+                    published, output = Path(tmp)/"data.json", Path(tmp)/"live.json"
+                    published.write_text(json.dumps(data), encoding="utf-8")
+                    with patch("sync_live_scores.fetch", return_value=[event]):
+                        run(published, output)
+                        row, = json.loads(output.read_text())["matches"]
+                        self.assertEqual(row["state"], "live")
+                        if pick != "2+":
+                            self.assertNotIn(row.get("result_status"), ("pogođen", "promašen"))
+                        event["status"] = {"period": 2, "type": {"state": "post", "completed": True}}
+                        run(published, output)
+                    snapshot = json.loads(output.read_text())
+                    booked, settled = settle(data, snapshot)
+                    self.assertEqual(settled, ["A"])
+                    self.assertEqual(booked["tickets"][0]["status"], "dobitan" if won else "izgubljen")
+                    self.assertEqual(booked["bank_after"], 102.0 if won else 95.0)
+                    self.assertEqual(settle(booked, snapshot), (booked, []))
+
     def test_salzburg_sparta_provider_aliases(self):
         self.assertEqual(norm('Red Bull Salzburg'), norm('FC Salzburg'))
         self.assertEqual(norm('RB Salzburg'), norm('Salzburg'))
