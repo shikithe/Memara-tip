@@ -2,7 +2,7 @@
 """Select and publish the daily virtual C ticket from reviewed football candidates."""
 from datetime import datetime, time, timedelta, timezone
 from decimal import Decimal
-from math import prod
+from math import comb, prod
 from pathlib import Path
 
 from football_identity import football_fixture
@@ -25,6 +25,13 @@ def select(approval, now):
     approved_at = utc(approval.get("approved_at_utc"))
     if not start <= approved_at <= now or not isinstance(approval.get("candidates"), list):
         raise ValueError("Invalid C approval timestamp or candidates")
+
+    # Limit the scheduled analyst's submission, not the time spent in the
+    # shared A/B queue. validate_leg rechecks kickoff at actual publication.
+    if approval.get("publication_mode") == "scheduled_1300":
+        opens = datetime.combine(local_date, time(13), SAR)
+        if not opens <= approved_at <= opens + timedelta(minutes=15):
+            raise ValueError("Scheduled C approval must be between 13:00 and 13:15 Europe/Sarajevo")
 
     candidates, rejected = [], []
     for index, leg in enumerate(approval["candidates"], start=1):
@@ -50,7 +57,9 @@ def select(approval, now):
         eligible.append(candidate)
         seen.update(keys)
 
-    audit = {"eligible_count": len(eligible), "rejected": rejected, "min_probability_pct": 30}
+    audit = {"eligible_count": len(eligible), "rejected": rejected, "min_probability_pct": 30,
+             "approved_at_utc": approved_at.isoformat(), "candidate_count": len(approval["candidates"]),
+             "combination_count": comb(len(eligible), LEG_COUNT)}
     if len(eligible) < LEG_COUNT:
         return None, dict(audit, status="skipped", reason="Manje od četiri provjerena meča za 2+.")
 
@@ -69,7 +78,8 @@ def select(approval, now):
     picked = min((fixed + tied[i:i + gap] for i in range(len(tied) - gap + 1)), key=odds_ratio)
     probability = prod(x[2] for x in picked)
     odds = prod(x[1] for x in picked)
-    audit.update(best_probability_pct=float(100 * probability), combined_odds=float(odds),
+    audit.update(best_probability_pct=float(100 * probability), best_probability_pct_exact=str(100 * probability),
+                 combined_odds=float(odds),
                  fixtures=[x[0]["fixture_id"] for x in picked])
     if probability < MIN_PROBABILITY:
         # Avoid rounding a rejected result up to the threshold in the UI.
