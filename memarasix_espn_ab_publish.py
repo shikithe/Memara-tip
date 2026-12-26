@@ -17,7 +17,7 @@ CENT = Decimal("0.01")
 LEAGUES = frozenset(("eng.1", "esp.1", "ger.1", "ita.1", "fra.1", "por.1",
                      "ned.1", "bel.1", "pol.1", "svk.1", "srb.1", "tur.1",
                      "uefa.champions", "uefa.europa", "uefa.europa.conf")) | DIRECT_LEAGUES
-MARKETS = {"A": {"1", "X", "2", "3+", "GG"}, "B": {"3+"}}
+MARKETS = {"A": {"1", "X", "2", "1X", "X2", "12", "2+", "3+", "GG"}, "B": {"3+"}}
 
 def utc(value):
     v = datetime.fromisoformat(str(value).replace("Z", "+00:00"))
