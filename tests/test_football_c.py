@@ -1,9 +1,10 @@
 import tempfile
 import unittest
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 from memarasix_daily_rollover import rollover
+import memarasix_espn_ab_publish as ab
 from memarasix_espn_ab_publish import read, write
 from memarasix_football_c import APPROVAL, publish, select
 from settle_virtual_tickets import settle
@@ -29,7 +30,75 @@ def approval(probabilities):
             "candidates": [candidate(i, p) for i, p in enumerate(probabilities)]}
 
 
+def scheduled_review(day=DAY, count=4):
+    local = datetime.fromisoformat(day).replace(hour=13, tzinfo=ab.SAR)
+    now = local.astimezone(timezone.utc)
+    review = approval([80] * count)
+    review.update(date=day, publication_mode="scheduled_1300", approved_at_utc=now.isoformat())
+    for row in review["candidates"]:
+        row.update(start_utc=(now + timedelta(hours=1)).isoformat(),
+                   quote_checked_at_utc=(now - timedelta(minutes=1)).isoformat())
+    return now, review
+
+
 class FootballCTests(unittest.TestCase):
+    def test_scheduled_1400_kickoff_in_winter_and_summer(self):
+        for day in ("2026-12-27", "2027-07-01"):
+            now, review = scheduled_review(day, 11)
+            review["candidates"][0]["start_utc"] = (now + timedelta(minutes=59)).isoformat()
+            for delay in (0, 15, 16, 39):
+                with self.subTest(day=day, delay=delay):
+                    ticket, audit = select(review, now + timedelta(minutes=delay))
+                    self.assertEqual(len(ticket["matches"]), 4)
+                    self.assertEqual((audit["candidate_count"], audit["eligible_count"],
+                                      audit["combination_count"]), (11, 10, 210))
+                    self.assertEqual(audit["approved_at_utc"], now.isoformat())
+                    self.assertAlmostEqual(float(audit["best_probability_pct_exact"]), 40.96)
+            for delay in (40, 45):
+                ticket, audit = select(review, now + timedelta(minutes=delay))
+                self.assertIsNone(ticket)
+                self.assertEqual(audit["combination_count"], 0)
+
+    def test_scheduled_submission_window_and_empty_pool(self):
+        now, review = scheduled_review(count=0)
+        for seconds in (-1, 0, 900, 901):
+            at = now + timedelta(seconds=seconds)
+            review["approved_at_utc"] = at.isoformat()
+            if seconds in (0, 900):
+                ticket, audit = select(review, at)
+                self.assertIsNone(ticket)
+                self.assertEqual((audit["status"], audit["combination_count"]), ("skipped", 0))
+            else:
+                with self.assertRaisesRegex(ValueError, "Scheduled C approval"):
+                    select(review, at)
+
+    def test_shared_ledger_in_both_publication_orders(self):
+        now, review = scheduled_review()
+        tickets = []
+        for tid, offset, price, pick in (("A", 20, 1.35, "1X"), ("B", 30, 1.5, "3+")):
+            matches = [dict(candidate(i, 85, price), pick=pick, start_utc=(now + timedelta(hours=2)).isoformat(),
+                            quote_checked_at_utc=now.isoformat()) for i in (offset, offset + 1)]
+            tickets.append(dict(id=tid, combined_odds=round(price ** 2, 4), analysis="Test only", matches=matches))
+        ab_review = dict(review, tickets=tickets)
+        del ab_review["candidates"]
+        for first, second in ((ab.publish, publish), (publish, ab.publish)):
+            with self.subTest(first=first.__module__), tempfile.TemporaryDirectory() as tmp:
+                root = Path(tmp)
+                write(root / "data.json", dict(date=DAY, bank_before=223.23, bank_after=223.23,
+                                               bank_after_stakes=223.23, tickets=[], settled=True))
+                write(root / APPROVAL, review)
+                write(root / ab.APPROVAL, ab_review)
+                for publisher in (first, second):
+                    self.assertEqual(publisher(root, now)["status"], "published")
+                after = read(root / "data.json")
+                self.assertCountEqual([t["id"] for t in after["tickets"]], ["A", "B", "C"])
+                self.assertEqual((after["daily_stake"], after["bank_after_stakes"], after["bank_after"]),
+                                 (22.32, 200.91, 200.91))
+                self.assertEqual(next(t["stake"] for t in after["tickets"] if t["id"] == "C"), 3.35)
+                for publisher in (first, second):
+                    self.assertEqual(publisher(root, now)["status"], "no_update")
+                self.assertEqual(read(root / "data.json"), after)
+
     def test_threshold_is_applied_to_exact_product(self):
         for probabilities, best, allowed in (
             ([75, 80, 50, 50], 15, False),
