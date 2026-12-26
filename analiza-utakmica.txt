@@ -2,10 +2,12 @@ DNEVNA ANALIZA UTAKMICA
 Datum: 2026-12-26
 Provjera: 2026-12-26 12:09:55 CET
 Europe/Sarajevo | 20 takmičenja | 14 utakmica
-Zvanične analize: 10/14 | Djelimične: 4/14
-Prvi predmeč presjek. Nema izrade tiketa.
+Zvanične analize: 12/14 | Djelimične: 2/14
+Prvi predmeč presjek sa označenim dopunama. Nema izrade tiketa.
+Dopuna: 2026-12-26 12:14:39 CET
 Pokrivenost označava dostupnu cijenu i model/tržišnu vjerovatnoću, ne preporuku.
 Ponuda provjerena: commit a4f3ada3b67f9838a0a0bf6e03be2ce29fc7d620
+Dopuna termina ponude: commit 68086b512755df67a427e808da18692373df7135
 Kvote su iz starog presjeka izvora (08:04).
 
 PREGLED PO LIGAMA
@@ -50,19 +52,19 @@ Za ovaj dan nema mečeva na programu u ovoj ligi.
 NIZOZEMSKA – EREDIVISIE | 0/0 zvaničnih
 Za ovaj dan nema mečeva na programu u ovoj ligi.
 
-BELGIJA – PRO LEAGUE | 3/5 zvaničnih
+BELGIJA – PRO LEAGUE | 5/5 zvaničnih
 Club Brugge – Charleroi: ZVANIČNA — prvi presjek
 Tržišta: 1, X, 2, 1X, X2, 12, GG, 2+, 3+
 Nedostaje: potvrđeni XI (nisu bili dostupni u presjeku); sudijska statistika; vremenska prognoza (nije utvrđen značajan uticaj); puni očekivani XI
-Kortrijk – Cercle Brugge: DJELIMIČNA — nije zvanična zbog nedovoljne provjere izostanaka
+Kortrijk – Cercle Brugge: ZVANIČNA — nakon dokumentovane dopune
 Tržišta: 1, X, 2, 1X, X2, 12, GG, 2+, 3+
-Nedostaje: potvrđeni XI (nisu bili dostupni u presjeku); sudijska statistika; vremenska prognoza (nije utvrđen značajan uticaj); puni očekivani XI; Kritično: verifikacija povreda/suspenzija oba kluba i njihove zamjene.
+Nedostaje: potvrđeni XI, konačan status spornih gostujućih igrača, sudijska statistika, vremenska prognoza; vidi dopunu.
 Oud-Heverlee Leuven – Westerlo: ZVANIČNA — prvi presjek
 Tržišta: 1, X, 2, 1X, X2, 12, GG, 2+, 3+
 Nedostaje: potvrđeni XI (nisu bili dostupni u presjeku); sudijska statistika; vremenska prognoza (nije utvrđen značajan uticaj); puni očekivani XI
-RAAL La Louviere – SK Beveren: DJELIMIČNA — nije zvanična zbog nedovoljne provjere izostanaka
+RAAL La Louviere – SK Beveren: ZVANIČNA — nakon dokumentovane dopune
 Tržišta: 1, X, 2, 1X, X2, 12, GG, 2+, 3+
-Nedostaje: potvrđeni XI (nisu bili dostupni u presjeku); sudijska statistika; vremenska prognoza (nije utvrđen značajan uticaj); puni očekivani XI; Kritično: svježi potvrđeni izostanci i zamjene oba kluba.; H2H samo 2 dostupnih takmičarskih duela
+Nedostaje: potvrđeni XI, individualna spremnost Kuavite, sudijska statistika, vremenska prognoza; H2H samo 2 dostupna.
 Standard Liege – Union Saint-Gilloise: ZVANIČNA — prvi presjek
 Tržišta: 1, X, 2, 1X, X2, 12, GG, 2+, 3+
 Nedostaje: potvrđeni XI (nisu bili dostupni u presjeku); sudijska statistika; vremenska prognoza (nije utvrđen značajan uticaj); puni očekivani XI
@@ -95,18 +97,19 @@ EGIPAT – PREMIER LEAGUE | 0/0 zvaničnih
 Za ovaj dan nema mečeva na programu u ovoj ligi.
 
 TUNIS – LIGUE PROFESSIONNELLE 1 | 0/2 zvaničnih
-ES Hammam-Sousse – AS La Marsa: DJELIMIČNA — nije zvanična zbog nedovoljne provjere izostanaka
+ES Hammam-Sousse – AS La Marsa: DJELIMIČNA — dopunjeni izostanci domaćina
 Tržišta: 1, X, 2, 1X, X2, 12, GG, 2+, 3+
-Nedostaje: potvrđeni XI (nisu bili dostupni u presjeku); sudijska statistika; vremenska prognoza (nije utvrđen značajan uticaj); puni očekivani XI; sezonski xG/xGA i šutevi; FairXG (alternativni model GF/GA u bloku); Kritično: povrede, suspenzije, postave, zamjene, sezonski xG/xGA/šutevi i FairXG.; H2H samo 4 dostupnih takmičarskih duela
-US Ben Guerdane – Esperance de Tunis: DJELIMIČNA — nije zvanična zbog nedovoljne provjere izostanaka
+Nedostaje: kompletan bilten oba kluba (posebno La Marsa), potvrđeni/očekivani XI, treneri, sezonski xG/xGA, šutevi, FairXG, sudijska statistika, vrijeme; H2H 4.
+US Ben Guerdane – Esperance de Tunis: DJELIMIČNA — termin dodatno potvrđen
 Tržišta: 1, X, 2, 1X, X2, 12, GG, 2+, 3+
-Nedostaje: potvrđeni XI (nisu bili dostupni u presjeku); sudijska statistika; vremenska prognoza (nije utvrđen značajan uticaj); sezonski xG/xGA i šutevi; FairXG (alternativni model GF/GA u bloku); Kritično: povrede, suspenzije, sastavi, sezonski xG/xGA/šutevi i FairXG. Rotacije.
+Nedostaje: pouzdani bilten izostanaka oba kluba, očekivani i potvrđeni XI Espérance, potvrda očekivanog XI domaćina, sezonski xG/xGA, šutevi, FairXG, sudijska statistika, vrijeme.
 
 SAUDIJSKA ARABIJA – SAUDI PRO LEAGUE | 0/0 zvaničnih
 Za ovaj dan nema mečeva na programu u ovoj ligi.
 
 IRAN – PERSIAN GULF PRO LEAGUE | 0/0 zvaničnih
 Za ovaj dan nema mečeva na programu u ovoj ligi.
+
 
 DETALJNE ANALIZE
 
@@ -767,7 +770,7 @@ https://prod-public-api.livescore.com/v1/api/app/date/soccer/20261226/0?countryC
 https://tipsterarea.com/matches/date-26-12-2026
 
 BELGIJA – PRO LEAGUE
-Broj utakmica: 5 | Broj zvaničnih analiza: 3
+Broj utakmica: 5 | Broj zvaničnih analiza: 5
 1. Club Brugge – Charleroi | 13:30 BiH
 ZVANIČNA — prvi presjek
 Provjera: 2026-12-26 12:09:55 CET
@@ -939,6 +942,38 @@ https://tendenzstats.com/en/ligas/pro-league/tiros
 https://www.walfoot.be/news/2026-12-22/voici-les-arbitres-de-la-16e-journee-de-jupiler-pro-league
 https://opstellingvandaag.nl/pro-league/kv-kortrijk-cercle-brugge-26-12-2026/
 
+DOPUNA — 2026-12-26 12:14:39 CET
+ZVANIČNA — prvi zvanični presjek nakon dopune.
+Kortrijk: trener Daniel Beichler, klub potvrđuje
+da Gunnarsson nije sasvim spreman (leđa);
+Vroninks trenira, Lambert se vratio na trening
+u srijedu. Trener ističe tranziciju.
+Očekivani (ne potvrđeni) XI prema OpstellingVandaag:
+Kortrijk: Ilić; Ndjeungoue, Murray-Campbell,
+Drouhin, Anderson; Roche, Dejaegere, Fofana,
+Masui, Campbell, Koyalipou.
+Cercle: Lienard; Kondo, Lincoln, Kakou, Magnée;
+Van der Bruggen, Le Roux, Herrmann, Ouattara,
+Akinsola, Ngoura.
+Izvor navodi Ambrosea van ekipe odlukom trenera,
+Campbell kao zamjenu; Vanzeir i Caicedo mogu izostati
+zbog umora, ali drugi izvor očekuje Caiceda.
+Status Manneha, Kouassija, Amanija, Adaramole
+nije jednoznačan ni u samoj najavi, ne tretira se
+kao potvrđena povreda. Coucke ranije povrijeđen,
+Lienard očekivan na golu.
+Procjena: umor napadača Cerclea i promjene u zadnjoj
+liniji mogu djelovati suprotno na GG/3+; bez sigurne
+kvantifikacije zadržavam raniji model i scenarije
+osjetljivosti. Izostanci nisu potvrda da tržište
+mora odstupiti od modela.
+Još nedostaju: potvrđeni XI, konačan status
+spornih gostujućih igrača, sudijska statistika.
+Izvori:
+https://www.kvk.be/nieuws/persconferentie-kvkcer/
+https://opstellingvandaag.nl/pro-league/kv-kortrijk-cercle-brugge-26-12-2026/
+https://www.fotmob.com/da/matches/kortrijk-vs-cercle-brugge/2ui216
+
 3. Oud-Heverlee Leuven – Westerlo | 18:15 BiH
 ZVANIČNA — prvi presjek
 Provjera: 2026-12-26 12:09:55 CET
@@ -1108,6 +1143,42 @@ https://www.dhnet.be/sports/football/division-1a/raal-la-louviere/2026/12/23/sve
 https://www.xglabfootball.com/en/matches/raal-la-louviere-sk-beveren-2026-12-26/
 https://tendenzstats.com/en/ligas/pro-league/tiros
 https://www.walfoot.be/news/2026-12-22/voici-les-arbitres-de-la-16e-journee-de-jupiler-pro-league
+
+DOPUNA — 2026-12-26 12:14:39 CET
+ZVANIČNA — prvi zvanični presjek nakon dopune.
+Beveren objavio spisak 25.12: Boone, Kuavita,
+Jans i Abrahams su u izboru, kao i Kaboré,
+Margaritha i Lokesa. Olatunji se vratio.
+Spisak nadjačava starije prijave odsutnosti,
+ali ne potvrđuje spremnost za start.
+Trener Sascha Kotysch; posljednjih 5 bez poraza.
+RAAL trener Sven Vandenbroeck naglašava
+odbrambenu koncentraciju; Beveren kontroliše posjed.
+Ito i Belkheir navedeni kao povrijeđeni kod RAAL,
+Najim kod Beverena prema FotMobu; Kuavita
+je u zvaničnom izboru uprkos starijoj prijavi.
+Očekivani XI (ne potvrđeni), OpstellingVandaag:
+RAAL (3-4-3): Peano; Lamego, Okou, Boukamir;
+Gillot, Coulibaly, Courcoul, Delos; Isah,
+Rousseau, Gruber.
+Beveren (4-3-3): Schenk; Janssens, Keller, Boone,
+Jans; Verschueren, Dewaele, Brüls; Margaritha,
+Kaboré, Lokesa.
+Procjena: povratak igrača u izbor Beverena
+smanjuje raniju neizvjesnost oko rotacije.
+Odbrambena organizacija i recentna forma
+gosta mogu ograničiti golove, pa se odstupanja
+AI modela od tržišta ne mogu smatrati prednošću
+bez kalibracije. Zadržavam izvorne procjene,
+ne uvodim neprovjerenu brojčanu korekciju.
+Nedostaju potvrđeni XI, individualna spremnost
+Kuavite, sudijska statistika.
+Izvori:
+https://www.skbeveren.be/nieuws/voorbeschouwing-selectie-raal-la-louviere---sk-beveren
+https://www.raal.be/event/jpl-md16-raal-sk-beveren/
+https://www.fotmob.com/matches/sk-beveren-vs-raal-la-louviere/9m2dbut9
+https://opstellingvandaag.nl/pro-league/raal-la-louviere-sk-beveren-26-12-2026/
+https://www.antennecentre.tv/sport/raal-les-loups-veulent-cloturer-lannee-2026-en-beaute/30901
 
 5. Standard Liege – Union Saint-Gilloise | 20:45 BiH
 ZVANIČNA — prvi presjek
@@ -1351,6 +1422,21 @@ https://www.webmanagercenter.com/2026/12/24/579944/football-ligue-1-12e-journee-
 https://www.kawarji.com/actu-104943-ligue-1-j12-un-choc-entre-l-us-ben-guerdane-et-l-esperance-de-tunis-pour-la-tete-du-classement-general-au-programme-de-samedi.html
 https://www.lapresse.tn/2026/12/26/ligue-1-lesperance-en-deplacement-a-ben-guerdane-la-marsa-defie-hammam-sousse-horaires-et-chaines-de-retransmission/
 
+DOPUNA — 2026-12-26 12:14:39 CET
+DJELIMIČNA — dopunjeni izostanci domaćina.
+Diwan FM 25.12. izvještava da kapiten Mosab Sassi
+ne igra zbog suspenzije poslije crvenog kartona.
+Golman Charafeddine Nasrili očekuje prvi start
+umjesto Mohameda Aminea Hazguija.
+Procjena: gubitak kapitena i promjena golmana
+mogu destabilizovati organizaciju domaćina;
+smjer uticaja na GG/3+ nije dovoljno potkrijepljen.
+Model se ne mijenja bez podataka o zamjeni
+kapitena i stanju kod La Marse. Ostaje djelimično.
+Izvori:
+https://diwanfm.net/news/أخبار-الرياضة/أمل-حمام-سوسة:-مصعب-ساسي-يغيب-عن-مواجهة-مستقبل-المرسى
+https://www.fotmob.com/fr/matches/avenir-de-la-marsa-vs-es-hamam-sousse/ecp525w
+
 2. US Ben Guerdane – Esperance de Tunis | 14:00 BiH
 DJELIMIČNA — nije zvanična zbog nedovoljne provjere izostanaka
 Provjera: 2026-12-26 12:09:55 CET
@@ -1425,6 +1511,19 @@ https://www.kawarji.com/actu-104912-ligue-1-les-arbitres-des-matches-de-la-12eme
 https://www.webmanagercenter.com/2026/12/24/579944/football-ligue-1-12e-journee-designation-des-arbitres/
 https://www.kawarji.com/actu-104943-ligue-1-j12-un-choc-entre-l-us-ben-guerdane-et-l-esperance-de-tunis-pour-la-tete-du-classement-general-au-programme-de-samedi.html
 https://esperance-de-tunis.com/fr/actualite/2026/12/25/usbg-est-vers-un-sommet-pour-la-premiere-place
+
+DOPUNA — 2026-12-26 12:14:39 CET
+DJELIMIČNA — dodatno potvrđen termin.
+Espérance 24.12. tražila pomjeranje na 27.12,
+ali klupska objava od 25.12. potvrđuje termin
+26.12. u 14:00. Nema potvrđenog odgađanja.
+Sudija Bassem Belaïd potvrđen klupskim izvorom.
+Pouzdani konačni bilten povreda i suspenzija
+oba kluba nije pronađen. Ne korigujem model
+na osnovu nagađanja o rotacijama.
+Izvori:
+https://esperance-de-tunis.com/fr/actualite/2026/12/24/demande-de-report-du-match-de-l-esperance-face-a-l-us-ben-guerdane
+https://esperance-de-tunis.com/fr/actualite/2026/12/25/bassem-belaid-arbitrera-usbg-est
 
 Izvori rasporeda:
 https://prod-public-api.livescore.com/v1/api/app/date/soccer/20261226/0?countryCode=GB
