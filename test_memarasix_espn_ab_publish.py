@@ -48,7 +48,7 @@ class ESPNABTests(unittest.TestCase):
         for league, event_id in (("isr.1", "1800696"), ("egy.1", "1857579"),
                                  ("tun.1", "1873748"), ("ksa.1", "1845663"),
                                  ("irn.1", "1918637")):
-            for pick in ("1", "X", "2", "3+", "GG"):
+            for pick in ("1", "X", "2", "1X", "X2", "12", "2+", "3+", "GG"):
                 with self.subTest(league=league, pick=pick):
                     approval = copy.deepcopy(APPROVAL)
                     first = approval["tickets"][0]["matches"][0]
@@ -74,7 +74,7 @@ class ESPNABTests(unittest.TestCase):
 
     def test_new_competitions_and_conference_market_restrictions(self):
         for league in ("tur.1", "uefa.champions", "uefa.europa", "uefa.europa.conf"):
-            for pick in ("1", "X", "2", "3+", "GG"):
+            for pick in ("1", "X", "2", "1X", "X2", "12", "2+", "3+", "GG"):
                 with self.subTest(league=league, pick=pick):
                     altered = copy.deepcopy(APPROVAL)
                     altered["tickets"][0]["matches"][0].update(league=league, pick=pick)
@@ -92,6 +92,22 @@ class ESPNABTests(unittest.TestCase):
         altered["tickets"][0]["matches"][0].update(league="eng.2")
         with self.assertRaisesRegex(ValueError, "unsupported league"):
             verify(altered, None, CURRENT, NOW)
+
+    def test_new_markets_are_a_only_and_require_adequate_probability(self):
+        for pick in ("1X", "X2", "12", "2+"):
+            with self.subTest(pick=pick):
+                approval = copy.deepcopy(APPROVAL)
+                leg = approval["tickets"][0]["matches"][0]
+                leg["pick"] = pick
+                leg["final_probability_pct"] = 75
+                self.assertEqual(verify(approval, None, CURRENT, NOW)[0]["matches"][0]["pick"], pick)
+                leg["final_probability_pct"] = 74
+                with self.assertRaisesRegex(ValueError, "each leg"):
+                    verify(approval, None, CURRENT, NOW)
+                leg["final_probability_pct"] = 75
+                approval["tickets"][1]["matches"][0]["pick"] = pick
+                with self.assertRaisesRegex(ValueError, "invalid market"):
+                    verify(approval, None, CURRENT, NOW)
 
     def test_exact_limits_and_leg_thresholds(self):
         for i, other, prices in [(0, 1.25, [1.35999, 1.36, 1.6, 1.60001]),
