@@ -1,11 +1,2070 @@
 {
  "date": "2026-12-27",
  "fixtures": {},
- "lease": {
-  "id": "manual-20261227-1798381281470",
-  "expires_at_utc": "2026-12-27T14:51:21.470Z"
+ "updated_at_utc": "2026-12-27T14:24:38.428Z",
+ "phase": "manual_publisher_verified",
+ "next_step": "Provjeri javni Pages i praćenje. Sutra redovni termini.",
+ "manual_run": {
+  "date": "2026-12-27",
+  "mode": "manual_user_requested",
+  "offer_blob": "4c828fcb79937b8bdd21bf3fae52e050fbf9b078",
+  "analysis_blob": "985c6da368fcc130e59b2838e023602732dde7c4",
+  "fixtures_total": 14,
+  "official_analyses": 14,
+  "eligible_live": 8,
+  "excluded_started": [
+   "Coventry - Chelsea",
+   "Anderlecht - Sint-Truiden",
+   "CS Sfaxien - ES Metlaoui",
+   "Club Africain - CS Hammam-Lif",
+   "ES Zarzis - Etoile du Sahel",
+   "US Monastir - Olympique Beja"
+  ],
+  "quote_source": "SingleBet public prematch named bookmaker + Fonbet direct feed; checked 15:18–15:19 BiH; unknown underlying update time",
+  "publisher_data_blob": "5cf09e22b72df36df6696d1106d9bb9b73703599",
+  "public_pages_at_checkpoint": "yet to refresh",
+  "bank_before": 223.23,
+  "bank_after": 214.61,
+  "approval_commit": "49a8c39c670f5a6a3cebcc05a815beed94084c7a",
+  "eligible_count": 8,
+  "combination_count": 70,
+  "probability_pct": 47.29812472456484,
+  "min_probability_pct": 30,
+  "candidates": [
+   {
+    "fixture_id": "espn:football:eng.1:401879195",
+    "league": "eng.1",
+    "home": "Manchester United",
+    "away": "Nottingham Forest",
+    "start_utc": "2026-12-27T16:30:00+00:00",
+    "event_id": "401879195",
+    "sport": "football",
+    "match": "Manchester United - Nottingham Forest",
+    "pick": "2+",
+    "odd": 1.21,
+    "odds_type": "bookmaker",
+    "bookmaker": "Betano",
+    "source": "https://www.singlebet.net/odds/manchester-utd-vs-nottingham-2026-12-27-3868969/",
+    "quote_checked_at_utc": "2026-12-27T14:18:04.130049+00:00",
+    "quote_snapshot": {
+     "market_state": "public prematch",
+     "source_update_time": "unknown",
+     "live_id": "1793716",
+     "live_status": "NS",
+     "checked_at_utc": "2026-12-27T14:19:22.344265+00:00"
+    },
+    "independent_probability_pct": 85.77121946805443,
+    "market_probability_pct": 78.62190812720848,
+    "final_probability_pct": 85.77121946805443,
+    "analysis": "United je posljednji i pod pritiskom da krene visoko. Velik broj šuteva ne daje isti broj golova. Forest može prepustiti posjed i napasti prostor iza bekova. Domaća odbrana sa 2,29 primljenih po utakmici objašnjava veće povjerenje modela u goste. Shaw uz Maguirea i manjak defanzivnih veznih povećavaju prostor za Gibbs-Whitea. Delap pokriva izostanak Wooda. Povratak Murilla i zamjena Šeška pokretljivijim Cunhom smanjuju prednost domaćina u skoku. Spuštam domaći napad i dižem gostujući, najviše utiče na X2 i GG. Predmeč izvori kadra ponovo učitani; službeni sastav nije potvrđen u dostupnom presjeku. Nezavisna Poisson 85.7712%, FairXG 80.0000%, tržište bez marže 78.6219%. C koristi isključivo nezavisnu procjenu 85.7712%, ne tržišnu. 2+ = 1 − exp(−λ)(1+λ). λ H/A: 1.5872/1.8535. (zaokruženi prikaz zvaničnog modela).",
+    "research_sources": [
+     "https://www.singlebet.net/odds/manchester-utd-vs-nottingham-2026-12-27-3868969/",
+     "https://raw.githubusercontent.com/shikithe/Memara-tip/iphone-downloads/analiza-utakmica.txt",
+     "https://tipsterarea.com/match/manchester-united-nottingham-premier-league-england-961198",
+     "https://prod-public-api.livescore.com/v1/api/app/scoreboard/soccer/1793716?countryCode=GB",
+     "https://www.xglabfootball.com/en/matches/manchester-united-nottingham-forest-2026-12-27/",
+     "https://api.open-meteo.com/v1/forecast?latitude=53.463&longitude=-2.29&hourly=temperature_2m,precipitation,wind_speed_10m,wind_gusts_10m&timezone=Europe%2FSarajevo&start_date=2026-12-27&end_date=2026-12-27",
+     "https://tendenzstats.com/en/ligas/premier-league/tiros",
+     "https://www.premierleague.com/ar/news/4777690/premier-league-referee-appointments-matchweek-17-officials",
+     "https://www.theyshoot.com/stats/premier-league/referees/",
+     "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261227",
+     "https://fairxg.com/sport/football/match/man-united-vs-nott-m-forest",
+     "https://www.espn.com/soccer/story/_/id/50877353/manchester-united-vs-nottingham-forest-team-news-injury-updates",
+     "https://www.sportsmole.co.uk/football/man-utd/injury-news/news/poch-confirms-six-absences-as-united-crisis-bites_611859.html",
+     "https://www.sportsmole.co.uk/football/man-utd/preview/man-utd-vs-nottm-forest-prediction-team-news-lineups_611802.html",
+     "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=401879195"
+    ],
+    "research": {
+     "summary": "United je posljednji i pod pritiskom da krene visoko. Velik broj šuteva ne daje isti broj golova. Forest može prepustiti posjed i napasti prostor iza bekova. Domaća odbrana sa 2,29 primljenih po utakmici objašnjava veće povjerenje modela u goste.",
+     "pros": [
+      "Shaw uz Maguirea i manjak defanzivnih veznih povećavaju prostor za Gibbs-Whitea. Delap pokriva izostanak Wooda. Povratak Murilla i zamjena Šeška pokretljivijim Cunhom smanjuju prednost domaćina u skoku. Spuštam domaći napad i dižem gostujući, najviše utiče na X2 i GG.",
+      "Nezavisna Poisson 85.7712%, FairXG 80.0000%, tržište bez marže 78.6219%. C koristi isključivo nezavisnu procjenu 85.7712%, ne tržišnu. 2+ = 1 − exp(−λ)(1+λ). λ H/A: 1.5872/1.8535. (zaokruženi prikaz zvaničnog modela)."
+     ],
+     "risks": [
+      "Rani gol mijenja ritam. Ako Forest sa tri štopera zatvori sredinu, remi ostaje realan, uz manju šansu za 3+.",
+      "Predmeč izvori kadra ponovo učitani; službeni sastav nije potvrđen u dostupnom presjeku.",
+      "Poisson i kombinovanje vjerovatnoća nisu garancija."
+     ],
+     "injuries": "United bez Martíneza, De Ligta, Yora, Balebe, Ugartea i Šeška. Mbeumo je trenirao poslije problema sa stopalom. Forest bez Wooda i Savone, McAtee i Domínguez upitni. Murillo se vraća nakon suspenzije, Delap je spreman. Shaw uz Maguirea i manjak defanzivnih veznih povećavaju prostor za Gibbs-Whitea. Delap pokriva izostanak Wooda. Povratak Murilla i zamjena Šeška pokretljivijim Cunhom smanjuju prednost domaćina u skoku. Spuštam domaći napad i dižem gostujući, najviše utiče na X2 i GG. Predmeč izvori kadra ponovo učitani; službeni sastav nije potvrđen u dostupnom presjeku.",
+     "conclusion": "Nezavisna Poisson 85.7712%, FairXG 80.0000%, tržište bez marže 78.6219%. C koristi isključivo nezavisnu procjenu 85.7712%, ne tržišnu. 2+ = 1 − exp(−λ)(1+λ). λ H/A: 1.5872/1.8535. (zaokruženi prikaz zvaničnog modela).",
+     "form": {
+      "home": [
+       {
+        "date": "2026-12-20",
+        "opponent": "Arsenal",
+        "competition": "Premier League",
+        "venue": "away",
+        "gf": 2,
+        "ga": 3
+       },
+       {
+        "date": "2026-12-13",
+        "opponent": "Crystal Palace",
+        "competition": "Premier League",
+        "venue": "away",
+        "gf": 1,
+        "ga": 2
+       },
+       {
+        "date": "2026-12-08",
+        "opponent": "RB Leipzig",
+        "competition": "ChL Group",
+        "venue": "home",
+        "gf": 1,
+        "ga": 1
+       },
+       {
+        "date": "2026-12-05",
+        "opponent": "Coventry",
+        "competition": "Premier League",
+        "venue": "home",
+        "gf": 3,
+        "ga": 1
+       },
+       {
+        "date": "2026-12-02",
+        "opponent": "Newcastle",
+        "competition": "Premier League",
+        "venue": "away",
+        "gf": 1,
+        "ga": 2
+       }
+      ],
+      "away": [
+       {
+        "date": "2026-12-20",
+        "opponent": "Everton",
+        "competition": "Premier League",
+        "venue": "home",
+        "gf": 2,
+        "ga": 1
+       },
+       {
+        "date": "2026-12-13",
+        "opponent": "Sunderland",
+        "competition": "Premier League",
+        "venue": "away",
+        "gf": 2,
+        "ga": 2
+       },
+       {
+        "date": "2026-12-05",
+        "opponent": "Brighton",
+        "competition": "Premier League",
+        "venue": "home",
+        "gf": 0,
+        "ga": 0
+       },
+       {
+        "date": "2026-12-02",
+        "opponent": "Hull City",
+        "competition": "Premier League",
+        "venue": "away",
+        "gf": 1,
+        "ga": 1
+       },
+       {
+        "date": "2026-11-27",
+        "opponent": "Chelsea",
+        "competition": "Premier League",
+        "venue": "home",
+        "gf": 3,
+        "ga": 2
+       }
+      ]
+     },
+     "absences": {
+      "home": [
+       {
+        "player": "Lisandro Martínez",
+        "status": "povreda; trener ga isključio"
+       },
+       {
+        "player": "Matthijs de Ligt",
+        "status": "povreda; trener ga isključio"
+       },
+       {
+        "player": "Leny Yoro",
+        "status": "povreda"
+       },
+       {
+        "player": "Carlos Baleba",
+        "status": "povreda"
+       },
+       {
+        "player": "Manuel Ugarte",
+        "status": "povreda"
+       },
+       {
+        "player": "Benjamin Šeško",
+        "status": "povreda"
+       },
+       {
+        "player": "Bryan Mbeumo",
+        "status": "upitan, trenirao"
+       }
+      ],
+      "away": [
+       {
+        "player": "Chris Wood",
+        "status": "povreda"
+       },
+       {
+        "player": "Nicolò Savona",
+        "status": "povreda"
+       },
+       {
+        "player": "James McAtee",
+        "status": "upitan"
+       },
+       {
+        "player": "Nicolás Domínguez",
+        "status": "upitan"
+       }
+      ]
+     },
+     "sources": [
+      [
+       "Aktuelna predmeč cijena Betano",
+       "https://www.singlebet.net/odds/manchester-utd-vs-nottingham-2026-12-27-3868969/"
+      ],
+      [
+       "Zvanični dnevni TXT",
+       "https://raw.githubusercontent.com/shikithe/Memara-tip/iphone-downloads/analiza-utakmica.txt"
+      ],
+      [
+       "Prva analiza",
+       "https://tipsterarea.com/match/manchester-united-nottingham-premier-league-england-961198"
+      ],
+      [
+       "Ponovna provjera live-1793716",
+       "https://prod-public-api.livescore.com/v1/api/app/scoreboard/soccer/1793716?countryCode=GB"
+      ],
+      [
+       "Prva analiza",
+       "https://www.xglabfootball.com/en/matches/manchester-united-nottingham-forest-2026-12-27/"
+      ],
+      [
+       "Prva analiza",
+       "https://api.open-meteo.com/v1/forecast?latitude=53.463&longitude=-2.29&hourly=temperature_2m,precipitation,wind_speed_10m,wind_gusts_10m&timezone=Europe%2FSarajevo&start_date=2026-12-27&end_date=2026-12-27"
+      ],
+      [
+       "Prva analiza",
+       "https://tendenzstats.com/en/ligas/premier-league/tiros"
+      ],
+      [
+       "Prva analiza",
+       "https://www.premierleague.com/ar/news/4777690/premier-league-referee-appointments-matchweek-17-officials"
+      ],
+      [
+       "Prva analiza",
+       "https://www.theyshoot.com/stats/premier-league/referees/"
+      ],
+      [
+       "Prva analiza",
+       "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261227"
+      ],
+      [
+       "Ponovna provjera news-1793716-8",
+       "https://fairxg.com/sport/football/match/man-united-vs-nott-m-forest"
+      ],
+      [
+       "Ponovna provjera news-1793716-9",
+       "https://www.espn.com/soccer/story/_/id/50877353/manchester-united-vs-nottingham-forest-team-news-injury-updates"
+      ],
+      [
+       "Ponovna provjera news-1793716-10",
+       "https://www.sportsmole.co.uk/football/man-utd/injury-news/news/poch-confirms-six-absences-as-united-crisis-bites_611859.html"
+      ],
+      [
+       "Ponovna provjera news-1793716-11",
+       "https://www.sportsmole.co.uk/football/man-utd/preview/man-utd-vs-nottm-forest-prediction-team-news-lineups_611802.html"
+      ],
+      [
+       "Ponovna provjera espn-1793716",
+       "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=401879195"
+      ]
+     ]
+    },
+    "fairxg_probability_pct": 80,
+    "fairxg_source": "https://fairxg.com/sport/football/match/man-united-vs-nott-m-forest",
+    "goals_line": 1.5
+   },
+   {
+    "fixture_id": "espn:football:eng.1:401878735",
+    "league": "eng.1",
+    "home": "Crystal Palace",
+    "away": "Arsenal",
+    "start_utc": "2026-12-27T19:00:00+00:00",
+    "event_id": "401878735",
+    "sport": "football",
+    "match": "Crystal Palace - Arsenal",
+    "pick": "2+",
+    "odd": 1.2,
+    "odds_type": "bookmaker",
+    "bookmaker": "Betano",
+    "source": "https://www.singlebet.net/odds/crystal-palace-vs-arsenal-2026-12-27-3868964/",
+    "quote_checked_at_utc": "2026-12-27T14:18:03.885941+00:00",
+    "quote_snapshot": {
+     "market_state": "public prematch",
+     "source_update_time": "unknown",
+     "live_id": "1793711",
+     "live_status": "NS",
+     "checked_at_utc": "2026-12-27T14:19:22.334237+00:00"
+    },
+    "independent_probability_pct": 79.84065173487569,
+    "market_probability_pct": 79.3103448275862,
+    "final_probability_pct": 79.84065173487569,
+    "analysis": "Londonski derbi bez dugog puta. Lider može kontrolisati sredinu preko Ricea i Guimarãesa, dok Palace traži bodove za izlazak iz zone ispadanja. Samo 1,12 datih golova Arsenala na strani drži nezavisnu procjenu pobjede ispod tržišta uprkos slaboj odbrani domaćih. Nketiah umjesto Matete nudi kretanje, ali manje opcija za visoku loptu pod presingom. Spuštam domaće golove, posebno GG. Madueke može pokriti desnu stranu, a kadrovski problemi domaćina u zadnjoj liniji dijelom poništavaju gubitak Sake. Predmeč izvori kadra ponovo učitani; službeni sastav nije potvrđen u dostupnom presjeku. Nezavisna Poisson 79.8407%, FairXG 77.0000%, tržište bez marže 79.3103%. C koristi isključivo nezavisnu procjenu 79.8407%, ne tržišnu. 2+ = 1 − exp(−λ)(1+λ). λ H/A: 1.0863/1.8975. (zaokruženi prikaz zvaničnog modela).",
+    "research_sources": [
+     "https://www.singlebet.net/odds/crystal-palace-vs-arsenal-2026-12-27-3868964/",
+     "https://raw.githubusercontent.com/shikithe/Memara-tip/iphone-downloads/analiza-utakmica.txt",
+     "https://tipsterarea.com/match/crystal-palace-arsenal-premier-league-england-961199",
+     "https://prod-public-api.livescore.com/v1/api/app/scoreboard/soccer/1793711?countryCode=GB",
+     "https://www.xglabfootball.com/en/matches/crystal-palace-arsenal-2026-12-27/",
+     "https://api.open-meteo.com/v1/forecast?latitude=51.398&longitude=-0.085&hourly=temperature_2m,precipitation,wind_speed_10m,wind_gusts_10m&timezone=Europe%2FSarajevo&start_date=2026-12-27&end_date=2026-12-27",
+     "https://tendenzstats.com/en/ligas/premier-league/tiros",
+     "https://www.premierleague.com/ar/news/4777690/premier-league-referee-appointments-matchweek-17-officials",
+     "https://www.theyshoot.com/stats/premier-league/referees/",
+     "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261227",
+     "https://fairxg.com/sport/football/match/crystal-palace-vs-arsenal",
+     "https://sports.yahoo.com/soccer/articles/crystal-palace-v-arsenal-preview-210000838.html",
+     "https://www.dazn.com/en-US/news/soccer/crystal-palace-injury-update-premier-league-jean-philippe-mateta-arsenal/1ex7jz6z3w33518fw8ir97236h",
+     "https://www.thesportsbank.net/football/arsenal/saka-chilwell-mateta/",
+     "https://www.sportsmole.co.uk/football/arsenal/preview/crystal-palace-vs-arsenal-prediction-team-news-lineups_611801.html",
+     "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=401878735"
+    ],
+    "research": {
+     "summary": "Londonski derbi bez dugog puta. Lider može kontrolisati sredinu preko Ricea i Guimarãesa, dok Palace traži bodove za izlazak iz zone ispadanja. Samo 1,12 datih golova Arsenala na strani drži nezavisnu procjenu pobjede ispod tržišta uprkos slaboj odbrani domaćih.",
+     "pros": [
+      "Nketiah umjesto Matete nudi kretanje, ali manje opcija za visoku loptu pod presingom. Spuštam domaće golove, posebno GG. Madueke može pokriti desnu stranu, a kadrovski problemi domaćina u zadnjoj liniji dijelom poništavaju gubitak Sake.",
+      "Nezavisna Poisson 79.8407%, FairXG 77.0000%, tržište bez marže 79.3103%. C koristi isključivo nezavisnu procjenu 79.8407%, ne tržišnu. 2+ = 1 − exp(−λ)(1+λ). λ H/A: 1.0863/1.8975. (zaokruženi prikaz zvaničnog modela)."
+     ],
+     "risks": [
+      "Ako domaćin odbrani prvi sat dubokim blokom, rastu izgledi za remi i pada 3+. Obim rotacije gosta ostaje otvoren.",
+      "Predmeč izvori kadra ponovo učitani; službeni sastav nije potvrđen u dostupnom presjeku.",
+      "Poisson i kombinovanje vjerovatnoća nisu garancija."
+     ],
+     "injuries": "Palace bez Matete (zadnja loža), Chilwella i Sarra. Strand Larsen po izjavi trenera ne igra. Prijavljeni problemi Timbera, Ahanora, Doucouréa i Riada. Mitchell, Benítez i Canvot pod provjerom. Arsenal ne žuri sa povratkom Sake poslije povrede butine. Nketiah umjesto Matete nudi kretanje, ali manje opcija za visoku loptu pod presingom. Spuštam domaće golove, posebno GG. Madueke može pokriti desnu stranu, a kadrovski problemi domaćina u zadnjoj liniji dijelom poništavaju gubitak Sake. Predmeč izvori kadra ponovo učitani; službeni sastav nije potvrđen u dostupnom presjeku.",
+     "conclusion": "Nezavisna Poisson 79.8407%, FairXG 77.0000%, tržište bez marže 79.3103%. C koristi isključivo nezavisnu procjenu 79.8407%, ne tržišnu. 2+ = 1 − exp(−λ)(1+λ). λ H/A: 1.0863/1.8975. (zaokruženi prikaz zvaničnog modela).",
+     "form": {
+      "home": [
+       {
+        "date": "2026-12-20",
+        "opponent": "Sunderland",
+        "competition": "Premier League",
+        "venue": "away",
+        "gf": 2,
+        "ga": 2
+       },
+       {
+        "date": "2026-12-16",
+        "opponent": "Sunderland",
+        "competition": "EFL Cup",
+        "venue": "home",
+        "gf": 1,
+        "ga": 0
+       },
+       {
+        "date": "2026-12-13",
+        "opponent": "Manchester United",
+        "competition": "Premier League",
+        "venue": "home",
+        "gf": 2,
+        "ga": 1
+       },
+       {
+        "date": "2026-12-10",
+        "opponent": "Jagiellonia Bialystok",
+        "competition": "EL Group",
+        "venue": "away",
+        "gf": 2,
+        "ga": 2
+       },
+       {
+        "date": "2026-12-05",
+        "opponent": "Aston Villa",
+        "competition": "Premier League",
+        "venue": "away",
+        "gf": 3,
+        "ga": 3
+       }
+      ],
+      "away": [
+       {
+        "date": "2026-12-20",
+        "opponent": "Manchester United",
+        "competition": "Premier League",
+        "venue": "home",
+        "gf": 3,
+        "ga": 2
+       },
+       {
+        "date": "2026-12-13",
+        "opponent": "Bournemouth",
+        "competition": "Premier League",
+        "venue": "home",
+        "gf": 4,
+        "ga": 1
+       },
+       {
+        "date": "2026-12-09",
+        "opponent": "Real Madrid",
+        "competition": "ChL Group",
+        "venue": "home",
+        "gf": 2,
+        "ga": 4
+       },
+       {
+        "date": "2026-12-06",
+        "opponent": "Tottenham",
+        "competition": "Premier League",
+        "venue": "away",
+        "gf": 1,
+        "ga": 1
+       },
+       {
+        "date": "2026-12-02",
+        "opponent": "Brentford",
+        "competition": "Premier League",
+        "venue": "away",
+        "gf": 1,
+        "ga": 1
+       }
+      ]
+     },
+     "absences": {
+      "home": [
+       {
+        "player": "Jean-Philippe Mateta",
+        "status": "povreda"
+       },
+       {
+        "player": "Ben Chilwell",
+        "status": "povreda"
+       },
+       {
+        "player": "Ismaïla Sarr",
+        "status": "povreda"
+       },
+       {
+        "player": "Jørgen Strand Larsen",
+        "status": "izostanak prema treneru"
+       },
+       {
+        "player": "Timber",
+        "status": "upitan"
+       },
+       {
+        "player": "Ahanor",
+        "status": "povreda"
+       },
+       {
+        "player": "Cheick Doucouré",
+        "status": "povreda"
+       },
+       {
+        "player": "Chadi Riad",
+        "status": "povreda"
+       },
+       {
+        "player": "Tyrick Mitchell",
+        "status": "upitan"
+       },
+       {
+        "player": "Benítez",
+        "status": "upitan"
+       },
+       {
+        "player": "Canvot",
+        "status": "upitan"
+       }
+      ],
+      "away": [
+       {
+        "player": "Bukayo Saka",
+        "status": "povreda, povratak neizvjestan"
+       }
+      ]
+     },
+     "sources": [
+      [
+       "Aktuelna predmeč cijena Betano",
+       "https://www.singlebet.net/odds/crystal-palace-vs-arsenal-2026-12-27-3868964/"
+      ],
+      [
+       "Zvanični dnevni TXT",
+       "https://raw.githubusercontent.com/shikithe/Memara-tip/iphone-downloads/analiza-utakmica.txt"
+      ],
+      [
+       "Prva analiza",
+       "https://tipsterarea.com/match/crystal-palace-arsenal-premier-league-england-961199"
+      ],
+      [
+       "Ponovna provjera live-1793711",
+       "https://prod-public-api.livescore.com/v1/api/app/scoreboard/soccer/1793711?countryCode=GB"
+      ],
+      [
+       "Prva analiza",
+       "https://www.xglabfootball.com/en/matches/crystal-palace-arsenal-2026-12-27/"
+      ],
+      [
+       "Prva analiza",
+       "https://api.open-meteo.com/v1/forecast?latitude=51.398&longitude=-0.085&hourly=temperature_2m,precipitation,wind_speed_10m,wind_gusts_10m&timezone=Europe%2FSarajevo&start_date=2026-12-27&end_date=2026-12-27"
+      ],
+      [
+       "Prva analiza",
+       "https://tendenzstats.com/en/ligas/premier-league/tiros"
+      ],
+      [
+       "Prva analiza",
+       "https://www.premierleague.com/ar/news/4777690/premier-league-referee-appointments-matchweek-17-officials"
+      ],
+      [
+       "Prva analiza",
+       "https://www.theyshoot.com/stats/premier-league/referees/"
+      ],
+      [
+       "Prva analiza",
+       "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261227"
+      ],
+      [
+       "Ponovna provjera news-1793711-8",
+       "https://fairxg.com/sport/football/match/crystal-palace-vs-arsenal"
+      ],
+      [
+       "Prva analiza",
+       "https://sports.yahoo.com/soccer/articles/crystal-palace-v-arsenal-preview-210000838.html"
+      ],
+      [
+       "Ponovna provjera news-1793711-10",
+       "https://www.dazn.com/en-US/news/soccer/crystal-palace-injury-update-premier-league-jean-philippe-mateta-arsenal/1ex7jz6z3w33518fw8ir97236h"
+      ],
+      [
+       "Prva analiza",
+       "https://www.thesportsbank.net/football/arsenal/saka-chilwell-mateta/"
+      ],
+      [
+       "Ponovna provjera news-1793711-12",
+       "https://www.sportsmole.co.uk/football/arsenal/preview/crystal-palace-vs-arsenal-prediction-team-news-lineups_611801.html"
+      ],
+      [
+       "Ponovna provjera espn-1793711",
+       "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=401878735"
+      ]
+     ]
+    },
+    "fairxg_probability_pct": 77,
+    "fairxg_source": "https://fairxg.com/sport/football/match/crystal-palace-vs-arsenal",
+    "goals_line": 1.5
+   },
+   {
+    "fixture_id": "espn:football:por.1:401885351",
+    "league": "por.1",
+    "home": "Santa Clara",
+    "away": "Estrela",
+    "start_utc": "2026-12-27T15:30:00+00:00",
+    "event_id": "401885351",
+    "sport": "football",
+    "match": "Santa Clara - Estrela",
+    "pick": "2+",
+    "odd": 1.38,
+    "odds_type": "bookmaker",
+    "bookmaker": "Betano",
+    "source": "https://www.singlebet.net/odds/santa-clara-vs-estrela-2026-12-27-3887430/",
+    "quote_checked_at_utc": "2026-12-27T14:18:04.067127+00:00",
+    "quote_snapshot": {
+     "market_state": "public prematch",
+     "source_update_time": "unknown",
+     "live_id": "1816495",
+     "live_status": "NS",
+     "checked_at_utc": "2026-12-27T14:19:21.864969+00:00"
+    },
+    "independent_probability_pct": 74.50185128357232,
+    "market_probability_pct": 69.5364238410596,
+    "final_probability_pct": 74.50185128357232,
+    "analysis": "Domaćin čuva priključak vrhu. Gost putuje na Azore, ali prosječno daje 1,71 gol na strani. Zbog toga procjena GG nadmašuje konzervativniju projekciju FairXG. Četiri novija duela bez GG upozoravaju na spor početak i remi. Fernando je moguća zamjena za Paciênciju, uz manje sigurnosti na centaršutu. Jordan i Jansson moraju pokriti izostanak Douéa. Smanjujem oba napada zbog manje dubine na klupi i putovanja gostiju. Veći uticaj na 3+ nego na dvoznake. Predmeč izvori kadra ponovo učitani; službeni sastav nije potvrđen u dostupnom presjeku. Nezavisna Poisson 74.5019%, FairXG 70.0000%, tržište bez marže 69.5364%. C koristi isključivo nezavisnu procjenu 74.5019%, ne tržišnu. 2+ = 1 − exp(−λ)(1+λ). λ H/A: 1.4520/1.2135. (zaokruženi prikaz zvaničnog modela).",
+    "research_sources": [
+     "https://www.singlebet.net/odds/santa-clara-vs-estrela-2026-12-27-3887430/",
+     "https://raw.githubusercontent.com/shikithe/Memara-tip/iphone-downloads/analiza-utakmica.txt",
+     "https://tipsterarea.com/match/santa-clara-estrela-da-amadora-primeira-liga-portugal-961201",
+     "https://prod-public-api.livescore.com/v1/api/app/scoreboard/soccer/1816495?countryCode=GB",
+     "https://www.xglabfootball.com/en/matches/santa-clara-estrela-da-amadora-2026-12-27/",
+     "https://api.open-meteo.com/v1/forecast?latitude=37.76&longitude=-25.62&hourly=temperature_2m,precipitation,wind_speed_10m,wind_gusts_10m&timezone=Europe%2FSarajevo&start_date=2026-12-27&end_date=2026-12-27",
+     "https://ligaportugalstorage.blob.core.windows.net/backoffice/assets/Santa_Clara_Estrela_Amadora_Jornada_4_ef0d4a461f.pdf#page=2",
+     "https://tendenzstats.com/en/ligas/liga-portugal/tiros",
+     "https://errosdearbitragem.pt/arbitros/miguel-nogueira",
+     "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/scoreboard?dates=20261227",
+     "https://fairxg.com/sport/football/match/santa-clara-vs-estrela",
+     "https://www.sportsmole.co.uk/football/santa-clara/preview/santa-clara-vs-estrela-amadora-prediction-team-news-lineups_611809.html",
+     "https://portaldatv.com.br/santa-clara-x-estrela-da-amadora-27-12-onde-assistir-ao-duelo-com-o-estrela-invicto-ha-3-confrontos/",
+     "https://www.ligaportugal.pt/competicao/618/liga-portugal-betclic/20262027/nomeacoes",
+     "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/summary?event=401885351"
+    ],
+    "research": {
+     "summary": "Domaćin čuva priključak vrhu. Gost putuje na Azore, ali prosječno daje 1,71 gol na strani. Zbog toga procjena GG nadmašuje konzervativniju projekciju FairXG. Četiri novija duela bez GG upozoravaju na spor početak i remi.",
+     "pros": [
+      "Fernando je moguća zamjena za Paciênciju, uz manje sigurnosti na centaršutu. Jordan i Jansson moraju pokriti izostanak Douéa. Smanjujem oba napada zbog manje dubine na klupi i putovanja gostiju. Veći uticaj na 3+ nego na dvoznake.",
+      "Nezavisna Poisson 74.5019%, FairXG 70.0000%, tržište bez marže 69.5364%. C koristi isključivo nezavisnu procjenu 74.5019%, ne tržišnu. 2+ = 1 − exp(−λ)(1+λ). λ H/A: 1.4520/1.2135. (zaokruženi prikaz zvaničnog modela)."
+     ],
+     "risks": [
+      "Status Paciêncije i neslaganje izvora o oporavku Marcusa. Peti istorijski duel je iz ranije ere Estrele, bez težine u modelu.",
+      "Predmeč izvori kadra ponovo učitani; službeni sastav nije potvrđen u dostupnom presjeku.",
+      "Poisson i kombinovanje vjerovatnoća nisu garancija."
+     ],
+     "injuries": "Santa Clara bez Lucasa Soaresa i Tomása Araúja. Paciência je povrijeđen protiv Vitórije. Sports Mole ga izostavlja, Portal da TV predviđa nastup, pa ostaje upitan. Estrela bez suspendovanog Douéa. Scholze i Arévalo prijavljeni povrijeđeni, Marcus i Encada nisu sigurni. Fernando je moguća zamjena za Paciênciju, uz manje sigurnosti na centaršutu. Jordan i Jansson moraju pokriti izostanak Douéa. Smanjujem oba napada zbog manje dubine na klupi i putovanja gostiju. Veći uticaj na 3+ nego na dvoznake. Predmeč izvori kadra ponovo učitani; službeni sastav nije potvrđen u dostupnom presjeku.",
+     "conclusion": "Nezavisna Poisson 74.5019%, FairXG 70.0000%, tržište bez marže 69.5364%. C koristi isključivo nezavisnu procjenu 74.5019%, ne tržišnu. 2+ = 1 − exp(−λ)(1+λ). λ H/A: 1.4520/1.2135. (zaokruženi prikaz zvaničnog modela).",
+     "form": {
+      "home": [
+       {
+        "date": "2026-12-20",
+        "opponent": "Vitoria Guimaraes",
+        "competition": "Primeira Liga",
+        "venue": "home",
+        "gf": 1,
+        "ga": 1
+       },
+       {
+        "date": "2026-12-12",
+        "opponent": "Estoril Praia",
+        "competition": "Primeira Liga",
+        "venue": "away",
+        "gf": 0,
+        "ga": 2
+       },
+       {
+        "date": "2026-12-05",
+        "opponent": "Porto",
+        "competition": "Primeira Liga",
+        "venue": "home",
+        "gf": 2,
+        "ga": 2
+       },
+       {
+        "date": "2026-11-28",
+        "opponent": "Moreirense",
+        "competition": "Primeira Liga",
+        "venue": "away",
+        "gf": 2,
+        "ga": 0
+       },
+       {
+        "date": "2026-11-08",
+        "opponent": "Gil Vicente",
+        "competition": "Primeira Liga",
+        "venue": "home",
+        "gf": 1,
+        "ga": 2
+       }
+      ],
+      "away": [
+       {
+        "date": "2026-12-20",
+        "opponent": "Maritimo",
+        "competition": "Primeira Liga",
+        "venue": "home",
+        "gf": 1,
+        "ga": 1
+       },
+       {
+        "date": "2026-12-13",
+        "opponent": "Porto",
+        "competition": "Primeira Liga",
+        "venue": "away",
+        "gf": 2,
+        "ga": 3
+       },
+       {
+        "date": "2026-12-06",
+        "opponent": "Gil Vicente",
+        "competition": "Primeira Liga",
+        "venue": "home",
+        "gf": 1,
+        "ga": 0
+       },
+       {
+        "date": "2026-11-28",
+        "opponent": "Vitoria Guimaraes",
+        "competition": "Primeira Liga",
+        "venue": "away",
+        "gf": 1,
+        "ga": 1
+       },
+       {
+        "date": "2026-11-22",
+        "opponent": "Portimonense",
+        "competition": "Portuguese Cup",
+        "venue": "home",
+        "gf": 1,
+        "ga": 0
+       }
+      ]
+     },
+     "absences": {
+      "home": [
+       {
+        "player": "Lucas Soares",
+        "status": "izostanak"
+       },
+       {
+        "player": "Tomás Araújo",
+        "status": "izostanak"
+       },
+       {
+        "player": "Gonçalo Paciência",
+        "status": "upitan"
+       }
+      ],
+      "away": [
+       {
+        "player": "Doué",
+        "status": "suspenzija"
+       },
+       {
+        "player": "Scholze",
+        "status": "povreda"
+       },
+       {
+        "player": "Arévalo",
+        "status": "povreda"
+       },
+       {
+        "player": "Marcus",
+        "status": "upitan"
+       },
+       {
+        "player": "Encada",
+        "status": "upitan"
+       }
+      ]
+     },
+     "sources": [
+      [
+       "Aktuelna predmeč cijena Betano",
+       "https://www.singlebet.net/odds/santa-clara-vs-estrela-2026-12-27-3887430/"
+      ],
+      [
+       "Zvanični dnevni TXT",
+       "https://raw.githubusercontent.com/shikithe/Memara-tip/iphone-downloads/analiza-utakmica.txt"
+      ],
+      [
+       "Prva analiza",
+       "https://tipsterarea.com/match/santa-clara-estrela-da-amadora-primeira-liga-portugal-961201"
+      ],
+      [
+       "Ponovna provjera live-1816495",
+       "https://prod-public-api.livescore.com/v1/api/app/scoreboard/soccer/1816495?countryCode=GB"
+      ],
+      [
+       "Prva analiza",
+       "https://www.xglabfootball.com/en/matches/santa-clara-estrela-da-amadora-2026-12-27/"
+      ],
+      [
+       "Prva analiza",
+       "https://api.open-meteo.com/v1/forecast?latitude=37.76&longitude=-25.62&hourly=temperature_2m,precipitation,wind_speed_10m,wind_gusts_10m&timezone=Europe%2FSarajevo&start_date=2026-12-27&end_date=2026-12-27"
+      ],
+      [
+       "Prva analiza",
+       "https://ligaportugalstorage.blob.core.windows.net/backoffice/assets/Santa_Clara_Estrela_Amadora_Jornada_4_ef0d4a461f.pdf#page=2"
+      ],
+      [
+       "Prva analiza",
+       "https://tendenzstats.com/en/ligas/liga-portugal/tiros"
+      ],
+      [
+       "Prva analiza",
+       "https://errosdearbitragem.pt/arbitros/miguel-nogueira"
+      ],
+      [
+       "Prva analiza",
+       "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/scoreboard?dates=20261227"
+      ],
+      [
+       "Ponovna provjera news-1816495-8",
+       "https://fairxg.com/sport/football/match/santa-clara-vs-estrela"
+      ],
+      [
+       "Ponovna provjera news-1816495-9",
+       "https://www.sportsmole.co.uk/football/santa-clara/preview/santa-clara-vs-estrela-amadora-prediction-team-news-lineups_611809.html"
+      ],
+      [
+       "Ponovna provjera news-1816495-10",
+       "https://portaldatv.com.br/santa-clara-x-estrela-da-amadora-27-12-onde-assistir-ao-duelo-com-o-estrela-invicto-ha-3-confrontos/"
+      ],
+      [
+       "Prva analiza",
+       "https://www.ligaportugal.pt/competicao/618/liga-portugal-betclic/20262027/nomeacoes"
+      ],
+      [
+       "Ponovna provjera espn-1816495",
+       "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/summary?event=401885351"
+      ]
+     ]
+    },
+    "fairxg_probability_pct": 70,
+    "fairxg_source": "https://fairxg.com/sport/football/match/santa-clara-vs-estrela",
+    "goals_line": 1.5
+   },
+   {
+    "fixture_id": "espn:football:bel.1:401878905",
+    "league": "bel.1",
+    "home": "Racing Genk",
+    "away": "Lommel SK",
+    "start_utc": "2026-12-27T15:00:00+00:00",
+    "event_id": "401878905",
+    "sport": "football",
+    "match": "Racing Genk - Lommel SK",
+    "pick": "2+",
+    "odd": 1.13,
+    "odds_type": "bookmaker",
+    "bookmaker": "Betano",
+    "source": "https://www.singlebet.net/odds/genk-vs-lommel-sk-2026-12-27-3867363/",
+    "quote_checked_at_utc": "2026-12-27T14:18:04.107505+00:00",
+    "quote_snapshot": {
+     "market_state": "public prematch",
+     "source_update_time": "unknown",
+     "live_id": "1798214",
+     "live_status": "NS",
+     "checked_at_utc": "2026-12-27T14:19:25.472777+00:00"
+    },
+    "independent_probability_pct": 80.914614116258,
+    "market_probability_pct": 83.92603129445234,
+    "final_probability_pct": 80.914614116258,
+    "analysis": "Kratko putovanje i sedam dana odmora za oba kluba. Genk ima 16:6 kod kuće, ali Lommel samo jedan poraz i četiri remija na strani. Zato nezavisna procjena daje više prostora X2 od tržišne projekcije. Velik broj dozvoljenih šuteva ostaje glavni rizik za goste. Bibout ili Afriyie su opcije ako Durosinmi ne može početi. Spuštam golove domaćina zbog manjeg oslonca za centaršuteve Ita. Efekat je negativan na 1 i 3+. Nesigurnu vijest o odbrani gosta ne pretvaram u dodatne golove. ESPN potvrđen sastav: Aaron Bibout počinje, Rafiu Durosinmi i Noah Adedeji-Sternberg na klupi. Henry Oware na klupi Lom mela. Očekivani scenario napada ostaje isti. Nezavisna Poisson 80.9146%, FairXG 80.0000%, tržište bez marže 83.9260%. C koristi isključivo nezavisnu procjenu 80.9146%, ne tržišnu. 2+ = 1 − exp(−λ)(1+λ). λ H/A: 1.8786/1.1780. (zaokruženi prikaz zvaničnog modela).",
+    "research_sources": [
+     "https://www.singlebet.net/odds/genk-vs-lommel-sk-2026-12-27-3867363/",
+     "https://raw.githubusercontent.com/shikithe/Memara-tip/iphone-downloads/analiza-utakmica.txt",
+     "https://tipsterarea.com/match/genk-lommel-pro-league-belgium-961203",
+     "https://prod-public-api.livescore.com/v1/api/app/scoreboard/soccer/1798214?countryCode=GB",
+     "https://www.xglabfootball.com/en/matches/genk-lommel-2026-12-27/",
+     "https://api.open-meteo.com/v1/forecast?latitude=51&longitude=5.53&hourly=temperature_2m,precipitation,wind_speed_10m,wind_gusts_10m&timezone=Europe%2FSarajevo&start_date=2026-12-27&end_date=2026-12-27",
+     "https://tendenzstats.com/en/ligas/pro-league/tiros",
+     "https://www.walfoot.be/news/2026-12-22/voici-les-arbitres-de-la-16e-journee-de-jupiler-pro-league",
+     "https://balonario.com/en/referees/belgian-pro-league/",
+     "https://site.api.espn.com/apis/site/v2/sports/soccer/bel.1/scoreboard?dates=20261227",
+     "https://fairxg.com/sport/football/match/genk-vs-lommel-sk",
+     "https://soccernet.ng/2026/12/rafiu-durosinmi-genk-hamstring-charleroi-lommel-simons.html",
+     "https://voetbalfocus.be/simons-durosinmi-blessure-derby-lommel/",
+     "https://voetbalfocus.be/genk-lommel-simons-erenbjerg-durosinmi/",
+     "https://www.365scores.com/football/match/jupiler-pro-league-98/krc-genk-lommel-united-1177-1190-98",
+     "https://opstellingvandaag.nl/pro-league/",
+     "https://valuestats.com/en/referee/68187-simon-bourdeaud-hui",
+     "https://site.api.espn.com/apis/site/v2/sports/soccer/bel.1/summary?event=401878905"
+    ],
+    "research": {
+     "summary": "Kratko putovanje i sedam dana odmora za oba kluba. Genk ima 16:6 kod kuće, ali Lommel samo jedan poraz i četiri remija na strani. Zato nezavisna procjena daje više prostora X2 od tržišne projekcije. Velik broj dozvoljenih šuteva ostaje glavni rizik za goste.",
+     "pros": [
+      "Bibout ili Afriyie su opcije ako Durosinmi ne može početi. Spuštam golove domaćina zbog manjeg oslonca za centaršuteve Ita. Efekat je negativan na 1 i 3+. Nesigurnu vijest o odbrani gosta ne pretvaram u dodatne golove.",
+      "Nezavisna Poisson 80.9146%, FairXG 80.0000%, tržište bez marže 83.9260%. C koristi isključivo nezavisnu procjenu 80.9146%, ne tržišnu. 2+ = 1 − exp(−λ)(1+λ). λ H/A: 1.8786/1.1780. (zaokruženi prikaz zvaničnog modela)."
+     ],
+     "risks": [
+      "Minutaža Durosinmija može promijeniti odnos 1 i 1X. Oware i moguća rotacija u napadu ostaju otvoreni.",
+      "ESPN potvrđen sastav: Aaron Bibout počinje, Rafiu Durosinmi i Noah Adedeji-Sternberg na klupi. Henry Oware na klupi Lom mela. Očekivani scenario napada ostaje isti.",
+      "Poisson i kombinovanje vjerovatnoća nisu garancija."
+     ],
+     "injuries": "Durosinmi radi individualno poslije povrede zadnje lože. Simons nije potvrdio da može početi. Nejasan status Adedeji-Sternberga. Za Lommel se navode De Grand i Oware (zadnja loža), ali 365Scores uključuje Owarea na klupu. Nema potvrđene nove suspenzije. Bibout ili Afriyie su opcije ako Durosinmi ne može početi. Spuštam golove domaćina zbog manjeg oslonca za centaršuteve Ita. Efekat je negativan na 1 i 3+. Nesigurnu vijest o odbrani gosta ne pretvaram u dodatne golove. ESPN potvrđen sastav: Aaron Bibout počinje, Rafiu Durosinmi i Noah Adedeji-Sternberg na klupi. Henry Oware na klupi Lom mela. Očekivani scenario napada ostaje isti.",
+     "conclusion": "Nezavisna Poisson 80.9146%, FairXG 80.0000%, tržište bez marže 83.9260%. C koristi isključivo nezavisnu procjenu 80.9146%, ne tržišnu. 2+ = 1 − exp(−λ)(1+λ). λ H/A: 1.8786/1.1780. (zaokruženi prikaz zvaničnog modela).",
+     "form": {
+      "home": [
+       {
+        "date": "2026-12-19",
+        "opponent": "Charleroi",
+        "competition": "Pro League",
+        "venue": "away",
+        "gf": 3,
+        "ga": 2
+       },
+       {
+        "date": "2026-12-11",
+        "opponent": "Oud-Heverlee Leuven",
+        "competition": "Pro League",
+        "venue": "home",
+        "gf": 0,
+        "ga": 2
+       },
+       {
+        "date": "2026-12-05",
+        "opponent": "K Beerschot VA",
+        "competition": "Belgian Cup",
+        "venue": "away",
+        "gf": 4,
+        "ga": 0
+       },
+       {
+        "date": "2026-11-29",
+        "opponent": "Saint Truiden",
+        "competition": "Pro League",
+        "venue": "away",
+        "gf": 3,
+        "ga": 3
+       },
+       {
+        "date": "2026-11-21",
+        "opponent": "RAAL Louviere",
+        "competition": "Pro League",
+        "venue": "home",
+        "gf": 3,
+        "ga": 0
+       }
+      ],
+      "away": [
+       {
+        "date": "2026-12-19",
+        "opponent": "RAAL Louviere",
+        "competition": "Pro League",
+        "venue": "home",
+        "gf": 3,
+        "ga": 3
+       },
+       {
+        "date": "2026-12-12",
+        "opponent": "Kortrijk",
+        "competition": "Pro League",
+        "venue": "away",
+        "gf": 1,
+        "ga": 1
+       },
+       {
+        "date": "2026-11-28",
+        "opponent": "Zulte Waregem",
+        "competition": "Pro League",
+        "venue": "home",
+        "gf": 0,
+        "ga": 1
+       },
+       {
+        "date": "2026-11-22",
+        "opponent": "Standard Liege",
+        "competition": "Pro League",
+        "venue": "home",
+        "gf": 1,
+        "ga": 2
+       },
+       {
+        "date": "2026-11-07",
+        "opponent": "Royal Antwerp",
+        "competition": "Pro League",
+        "venue": "away",
+        "gf": 2,
+        "ga": 2
+       }
+      ]
+     },
+     "absences": {
+      "home": [
+       {
+        "player": "Rafiu Durosinmi",
+        "status": "oporavak, potvrđen na klupi"
+       },
+       {
+        "player": "Noah Adedeji-Sternberg",
+        "status": "potvrđen na klupi"
+       }
+      ],
+      "away": [
+       {
+        "player": "De Grand",
+        "status": "prijavljena povreda"
+       },
+       {
+        "player": "Henry Oware",
+        "status": "potvrđen na klupi"
+       }
+      ]
+     },
+     "sources": [
+      [
+       "Aktuelna predmeč cijena Betano",
+       "https://www.singlebet.net/odds/genk-vs-lommel-sk-2026-12-27-3867363/"
+      ],
+      [
+       "Zvanični dnevni TXT",
+       "https://raw.githubusercontent.com/shikithe/Memara-tip/iphone-downloads/analiza-utakmica.txt"
+      ],
+      [
+       "Prva analiza",
+       "https://tipsterarea.com/match/genk-lommel-pro-league-belgium-961203"
+      ],
+      [
+       "Ponovna provjera live-1798214",
+       "https://prod-public-api.livescore.com/v1/api/app/scoreboard/soccer/1798214?countryCode=GB"
+      ],
+      [
+       "Prva analiza",
+       "https://www.xglabfootball.com/en/matches/genk-lommel-2026-12-27/"
+      ],
+      [
+       "Prva analiza",
+       "https://api.open-meteo.com/v1/forecast?latitude=51&longitude=5.53&hourly=temperature_2m,precipitation,wind_speed_10m,wind_gusts_10m&timezone=Europe%2FSarajevo&start_date=2026-12-27&end_date=2026-12-27"
+      ],
+      [
+       "Prva analiza",
+       "https://tendenzstats.com/en/ligas/pro-league/tiros"
+      ],
+      [
+       "Prva analiza",
+       "https://www.walfoot.be/news/2026-12-22/voici-les-arbitres-de-la-16e-journee-de-jupiler-pro-league"
+      ],
+      [
+       "Prva analiza",
+       "https://balonario.com/en/referees/belgian-pro-league/"
+      ],
+      [
+       "Prva analiza",
+       "https://site.api.espn.com/apis/site/v2/sports/soccer/bel.1/scoreboard?dates=20261227"
+      ],
+      [
+       "Ponovna provjera news-1798214-8",
+       "https://fairxg.com/sport/football/match/genk-vs-lommel-sk"
+      ],
+      [
+       "Prva analiza",
+       "https://soccernet.ng/2026/12/rafiu-durosinmi-genk-hamstring-charleroi-lommel-simons.html"
+      ],
+      [
+       "Ponovna provjera news-1798214-10",
+       "https://voetbalfocus.be/simons-durosinmi-blessure-derby-lommel/"
+      ],
+      [
+       "Ponovna provjera news-1798214-11",
+       "https://voetbalfocus.be/genk-lommel-simons-erenbjerg-durosinmi/"
+      ],
+      [
+       "Ponovna provjera news-1798214-12",
+       "https://www.365scores.com/football/match/jupiler-pro-league-98/krc-genk-lommel-united-1177-1190-98"
+      ],
+      [
+       "Prva analiza",
+       "https://opstellingvandaag.nl/pro-league/"
+      ],
+      [
+       "Prva analiza",
+       "https://valuestats.com/en/referee/68187-simon-bourdeaud-hui"
+      ],
+      [
+       "Ponovna provjera espn-1798214",
+       "https://site.api.espn.com/apis/site/v2/sports/soccer/bel.1/summary?event=401878905"
+      ]
+     ]
+    },
+    "fairxg_probability_pct": 80,
+    "fairxg_source": "https://fairxg.com/sport/football/match/genk-vs-lommel-sk",
+    "goals_line": 1.5
+   },
+   {
+    "fixture_id": "espn:football:bel.1:401878904",
+    "league": "bel.1",
+    "home": "KAA Gent",
+    "away": "Antwerp",
+    "start_utc": "2026-12-27T17:30:00+00:00",
+    "event_id": "401878904",
+    "sport": "football",
+    "match": "KAA Gent - Antwerp",
+    "pick": "2+",
+    "odd": 1.24,
+    "odds_type": "bookmaker",
+    "bookmaker": "Betano",
+    "source": "https://www.singlebet.net/odds/gent-vs-antwerp-2026-12-27-3867364/",
+    "quote_checked_at_utc": "2026-12-27T14:18:04.061956+00:00",
+    "quote_snapshot": {
+     "market_state": "public prematch",
+     "source_update_time": "unknown",
+     "live_id": "1798216",
+     "live_status": "NS",
+     "checked_at_utc": "2026-12-27T14:19:25.485872+00:00"
+    },
+    "independent_probability_pct": 80.85066880553957,
+    "market_probability_pct": 76.99443413729128,
+    "final_probability_pct": 80.85066880553957,
+    "analysis": "Gent se želi vratiti poslije poraza i ostati pri vrhu. Kod kuće je neporažen uz 14:4, ali Antwerp ima dva dana više odmora. Defanzivni izostanci i gostujući xG ostavljaju mogućnost za GG uprkos malom broju golova koje Gent prima kod kuće. Fofana je opcija umjesto Vermeerena. Bez njegovog izlaska iz presinga Antwerp može gubiti lopte u sredini. Slabija dubina Genta i upitni Delorge ograničavaju domaće napade, pa zadržavam bazu za Gent i blago smanjujem gosta. Predmeč izvori kadra ponovo učitani; službeni sastav nije potvrđen u dostupnom presjeku. Nezavisna Poisson 80.8507%, FairXG 81.0000%, tržište bez marže 76.9944%. C koristi isključivo nezavisnu procjenu 80.8507%, ne tržišnu. 2+ = 1 − exp(−λ)(1+λ). λ H/A: 1.9217/1.1304. (zaokruženi prikaz zvaničnog modela).",
+    "research_sources": [
+     "https://www.singlebet.net/odds/gent-vs-antwerp-2026-12-27-3867364/",
+     "https://raw.githubusercontent.com/shikithe/Memara-tip/iphone-downloads/analiza-utakmica.txt",
+     "https://tipsterarea.com/match/kaa-gent-royal-antwerp-pro-league-belgium-961204",
+     "https://prod-public-api.livescore.com/v1/api/app/scoreboard/soccer/1798216?countryCode=GB",
+     "https://www.xglabfootball.com/en/matches/gent-royal-antwerp-2026-12-27/",
+     "https://api.open-meteo.com/v1/forecast?latitude=51.016&longitude=3.734&hourly=temperature_2m,precipitation,wind_speed_10m,wind_gusts_10m&timezone=Europe%2FSarajevo&start_date=2026-12-27&end_date=2026-12-27",
+     "https://tendenzstats.com/en/ligas/pro-league/tiros",
+     "https://www.walfoot.be/news/2026-12-22/voici-les-arbitres-de-la-16e-journee-de-jupiler-pro-league",
+     "https://balonario.com/en/referees/belgian-pro-league/",
+     "https://site.api.espn.com/apis/site/v2/sports/soccer/bel.1/scoreboard?dates=20261227",
+     "https://fairxg.com/sport/football/match/gent-vs-antwerp",
+     "https://www.voetbalprimeur.be/nieuws/2173897/de-mil-geeft-blessure-update-bij-kaa-gent-voor-duel-met-antwerp.html",
+     "https://voetbalfocus.be/kaa-gent-blessures-goore-delorge-antwerp/",
+     "https://voetbalfocus.be/kaa-gent-van-der-heyden-goore-training-antwerp/",
+     "https://injuriesandsuspensions.com/reports/first-division-a-injury-report-2026-12-27",
+     "https://www.nieuwskoppen.be/2026/12/25/de-cocktail-van-zinchenko-en-de-kerstmis-training-met-cadeau-dit-was-de-kersttoespraak-van-antwerp-interimcoach-jelle-coen-35871397/",
+     "https://www.bet-experts.nl/nieuws/gent-antwerp-voorspelling-wedtips",
+     "https://news.bet365.nl/nl-nl/article/gent-antwerp-wedtips-mogelijke-opstellingen-en-waar-te-kijken/2026122609012515043",
+     "https://site.api.espn.com/apis/site/v2/sports/soccer/bel.1/summary?event=401878904"
+    ],
+    "research": {
+     "summary": "Gent se želi vratiti poslije poraza i ostati pri vrhu. Kod kuće je neporažen uz 14:4, ali Antwerp ima dva dana više odmora. Defanzivni izostanci i gostujući xG ostavljaju mogućnost za GG uprkos malom broju golova koje Gent prima kod kuće.",
+     "pros": [
+      "Fofana je opcija umjesto Vermeerena. Bez njegovog izlaska iz presinga Antwerp može gubiti lopte u sredini. Slabija dubina Genta i upitni Delorge ograničavaju domaće napade, pa zadržavam bazu za Gent i blago smanjujem gosta.",
+      "Nezavisna Poisson 80.8507%, FairXG 81.0000%, tržište bez marže 76.9944%. C koristi isključivo nezavisnu procjenu 80.8507%, ne tržišnu. 2+ = 1 − exp(−λ)(1+λ). λ H/A: 1.9217/1.1304. (zaokruženi prikaz zvaničnog modela)."
+     ],
+     "risks": [
+      "Izostanak Delorgea dodatno bi smanjio kontrolu domaćina. Remi je veći rizik ako gosti izdrže uvodni presing.",
+      "Predmeč izvori kadra ponovo učitani; službeni sastav nije potvrđen u dostupnom presjeku.",
+      "Poisson i kombinovanje vjerovatnoća nisu garancija."
+     ],
+     "injuries": "Gent bez Burgessa, Ngoma, De Vliegera i Balikwishe. Van der Heyden je odslužio kaznu, ali je kao i Goore tek djelimično trenirao. Delorge je bio bolestan. Antwerp bez Hamdaouija i suspendovanog Arthura Vermeerena. Suspenziju potvrđuju izvještaj sa konferencije i evidencija izostanaka, iako ga neke prognoze stavljaju u prvi tim. Fofana je opcija umjesto Vermeerena. Bez njegovog izlaska iz presinga Antwerp može gubiti lopte u sredini. Slabija dubina Genta i upitni Delorge ograničavaju domaće napade, pa zadržavam bazu za Gent i blago smanjujem gosta. Predmeč izvori kadra ponovo učitani; službeni sastav nije potvrđen u dostupnom presjeku.",
+     "conclusion": "Nezavisna Poisson 80.8507%, FairXG 81.0000%, tržište bez marže 76.9944%. C koristi isključivo nezavisnu procjenu 80.8507%, ne tržišnu. 2+ = 1 − exp(−λ)(1+λ). λ H/A: 1.9217/1.1304. (zaokruženi prikaz zvaničnog modela).",
+     "form": {
+      "home": [
+       {
+        "date": "2026-12-20",
+        "opponent": "Westerlo",
+        "competition": "Pro League",
+        "venue": "away",
+        "gf": 2,
+        "ga": 3
+       },
+       {
+        "date": "2026-12-17",
+        "opponent": "Brann Bergen",
+        "competition": "CL Group",
+        "venue": "home",
+        "gf": 2,
+        "ga": 0
+       },
+       {
+        "date": "2026-12-13",
+        "opponent": "Saint Truiden",
+        "competition": "Pro League",
+        "venue": "home",
+        "gf": 2,
+        "ga": 2
+       },
+       {
+        "date": "2026-12-10",
+        "opponent": "Thun",
+        "competition": "CL Group",
+        "venue": "away",
+        "gf": 3,
+        "ga": 2
+       },
+       {
+        "date": "2026-11-29",
+        "opponent": "Union Saint-Gilloise",
+        "competition": "Pro League",
+        "venue": "away",
+        "gf": 1,
+        "ga": 3
+       }
+      ],
+      "away": [
+       {
+        "date": "2026-12-18",
+        "opponent": "Oud-Heverlee Leuven",
+        "competition": "Pro League",
+        "venue": "home",
+        "gf": 1,
+        "ga": 0
+       },
+       {
+        "date": "2026-12-12",
+        "opponent": "RAAL Louviere",
+        "competition": "Pro League",
+        "venue": "away",
+        "gf": 2,
+        "ga": 2
+       },
+       {
+        "date": "2026-12-06",
+        "opponent": "Oud-Heverlee Leuven",
+        "competition": "Belgian Cup",
+        "venue": "home",
+        "gf": 1,
+        "ga": 2
+       },
+       {
+        "date": "2026-11-29",
+        "opponent": "Anderlecht",
+        "competition": "Pro League",
+        "venue": "home",
+        "gf": 0,
+        "ga": 1
+       },
+       {
+        "date": "2026-11-21",
+        "opponent": "Zulte Waregem",
+        "competition": "Pro League",
+        "venue": "away",
+        "gf": 2,
+        "ga": 2
+       }
+      ]
+     },
+     "absences": {
+      "home": [
+       {
+        "player": "Burgess",
+        "status": "izostanak"
+       },
+       {
+        "player": "Ngom",
+        "status": "izostanak"
+       },
+       {
+        "player": "De Vlieger",
+        "status": "izostanak"
+       },
+       {
+        "player": "Balikwisha",
+        "status": "izostanak"
+       },
+       {
+        "player": "Siebe Van der Heyden",
+        "status": "upitan, trenirao"
+       },
+       {
+        "player": "Hyllarion Goore",
+        "status": "upitan, trenirao"
+       },
+       {
+        "player": "Delorge",
+        "status": "bolest, upitan"
+       }
+      ],
+      "away": [
+       {
+        "player": "Hamdaoui",
+        "status": "izostanak"
+       },
+       {
+        "player": "Arthur Vermeeren",
+        "status": "suspenzija"
+       }
+      ]
+     },
+     "sources": [
+      [
+       "Aktuelna predmeč cijena Betano",
+       "https://www.singlebet.net/odds/gent-vs-antwerp-2026-12-27-3867364/"
+      ],
+      [
+       "Zvanični dnevni TXT",
+       "https://raw.githubusercontent.com/shikithe/Memara-tip/iphone-downloads/analiza-utakmica.txt"
+      ],
+      [
+       "Prva analiza",
+       "https://tipsterarea.com/match/kaa-gent-royal-antwerp-pro-league-belgium-961204"
+      ],
+      [
+       "Ponovna provjera live-1798216",
+       "https://prod-public-api.livescore.com/v1/api/app/scoreboard/soccer/1798216?countryCode=GB"
+      ],
+      [
+       "Prva analiza",
+       "https://www.xglabfootball.com/en/matches/gent-royal-antwerp-2026-12-27/"
+      ],
+      [
+       "Prva analiza",
+       "https://api.open-meteo.com/v1/forecast?latitude=51.016&longitude=3.734&hourly=temperature_2m,precipitation,wind_speed_10m,wind_gusts_10m&timezone=Europe%2FSarajevo&start_date=2026-12-27&end_date=2026-12-27"
+      ],
+      [
+       "Prva analiza",
+       "https://tendenzstats.com/en/ligas/pro-league/tiros"
+      ],
+      [
+       "Prva analiza",
+       "https://www.walfoot.be/news/2026-12-22/voici-les-arbitres-de-la-16e-journee-de-jupiler-pro-league"
+      ],
+      [
+       "Prva analiza",
+       "https://balonario.com/en/referees/belgian-pro-league/"
+      ],
+      [
+       "Prva analiza",
+       "https://site.api.espn.com/apis/site/v2/sports/soccer/bel.1/scoreboard?dates=20261227"
+      ],
+      [
+       "Ponovna provjera news-1798216-8",
+       "https://fairxg.com/sport/football/match/gent-vs-antwerp"
+      ],
+      [
+       "Ponovna provjera news-1798216-9",
+       "https://www.voetbalprimeur.be/nieuws/2173897/de-mil-geeft-blessure-update-bij-kaa-gent-voor-duel-met-antwerp.html"
+      ],
+      [
+       "Ponovna provjera news-1798216-10",
+       "https://voetbalfocus.be/kaa-gent-blessures-goore-delorge-antwerp/"
+      ],
+      [
+       "Ponovna provjera news-1798216-11",
+       "https://voetbalfocus.be/kaa-gent-van-der-heyden-goore-training-antwerp/"
+      ],
+      [
+       "Prva analiza",
+       "https://injuriesandsuspensions.com/reports/first-division-a-injury-report-2026-12-27"
+      ],
+      [
+       "Prva analiza",
+       "https://www.nieuwskoppen.be/2026/12/25/de-cocktail-van-zinchenko-en-de-kerstmis-training-met-cadeau-dit-was-de-kersttoespraak-van-antwerp-interimcoach-jelle-coen-35871397/"
+      ],
+      [
+       "Prva analiza",
+       "https://www.bet-experts.nl/nieuws/gent-antwerp-voorspelling-wedtips"
+      ],
+      [
+       "Ponovna provjera news-1798216-15",
+       "https://news.bet365.nl/nl-nl/article/gent-antwerp-wedtips-mogelijke-opstellingen-en-waar-te-kijken/2026122609012515043"
+      ],
+      [
+       "Ponovna provjera espn-1798216",
+       "https://site.api.espn.com/apis/site/v2/sports/soccer/bel.1/summary?event=401878904"
+      ]
+     ]
+    },
+    "fairxg_probability_pct": 81,
+    "fairxg_source": "https://fairxg.com/sport/football/match/gent-vs-antwerp",
+    "goals_line": 1.5
+   },
+   {
+    "fixture_id": "espn:football:bel.1:401878900",
+    "league": "bel.1",
+    "home": "KV Mechelen",
+    "away": "Zulte-Waregem",
+    "start_utc": "2026-12-27T18:15:00+00:00",
+    "event_id": "401878900",
+    "sport": "football",
+    "match": "KV Mechelen - Zulte-Waregem",
+    "pick": "2+",
+    "odd": 1.26,
+    "odds_type": "bookmaker",
+    "bookmaker": "Betano",
+    "source": "https://www.singlebet.net/odds/kv-mechelen-vs-waregem-2026-12-27-3867366/",
+    "quote_checked_at_utc": "2026-12-27T14:18:04.052637+00:00",
+    "quote_snapshot": {
+     "market_state": "public prematch",
+     "source_update_time": "unknown",
+     "live_id": "1798217",
+     "live_status": "NS",
+     "checked_at_utc": "2026-12-27T14:19:25.430561+00:00"
+    },
+    "independent_probability_pct": 84.29304708314237,
+    "market_probability_pct": 75.34246575342466,
+    "final_probability_pct": 84.29304708314237,
+    "analysis": "Mechelen mora popravljati plasman. Poslije promjene trenera prioritet je odbrambena organizacija. Primljenih 20 golova na sedam domaćih utakmica povećava procjenu za 2 i 3+, dok samo devet pogodaka Zultea na osam gostovanja upozorava na precjenjivanje tog efekta. Bez Boersme je Lohunanu-Mbasi opcija kao jedini istureni igrač. Smanjujem domaći napad. Duge povrede u odbrani dijelom su već u podacima, pa ih dodatno ne uračunavam u korist Emente. Predmeč izvori kadra ponovo učitani; službeni sastav nije potvrđen u dostupnom presjeku. Nezavisna Poisson 84.2930%, FairXG 82.0000%, tržište bez marže 75.3425%. C koristi isključivo nezavisnu procjenu 84.2930%, ne tržišnu. 2+ = 1 − exp(−λ)(1+λ). λ H/A: 1.3534/1.9592. (zaokruženi prikaz zvaničnog modela).",
+    "research_sources": [
+     "https://www.singlebet.net/odds/kv-mechelen-vs-waregem-2026-12-27-3867366/",
+     "https://raw.githubusercontent.com/shikithe/Memara-tip/iphone-downloads/analiza-utakmica.txt",
+     "https://tipsterarea.com/match/mechelen-zulte-waregem-pro-league-belgium-961205",
+     "https://prod-public-api.livescore.com/v1/api/app/scoreboard/soccer/1798217?countryCode=GB",
+     "https://www.xglabfootball.com/en/matches/kv-mechelen-zulte-waregem-2026-12-27/",
+     "https://api.open-meteo.com/v1/forecast?latitude=51.04&longitude=4.484&hourly=temperature_2m,precipitation,wind_speed_10m,wind_gusts_10m&timezone=Europe%2FSarajevo&start_date=2026-12-27&end_date=2026-12-27",
+     "https://tendenzstats.com/en/ligas/pro-league/tiros",
+     "https://www.walfoot.be/news/2026-12-22/voici-les-arbitres-de-la-16e-journee-de-jupiler-pro-league",
+     "https://balonario.com/en/referees/belgian-pro-league/",
+     "https://site.api.espn.com/apis/site/v2/sports/soccer/bel.1/scoreboard?dates=20261227",
+     "https://fairxg.com/sport/football/match/mechelen-vs-waregem",
+     "https://www.bet-experts.nl/nieuws/kv-mechelen-zulte-waregem-voorspelling-wedtips",
+     "https://www.radioreflex.be/2026/12/24/kv-mechelen-trekt-met-hernieuwd-vertrouwen-naar-laatste-wedstrijd-van-het-jaar/",
+     "https://www.voetbalkrant.com/nieuws/2026-12-24/hollerbach-heeft-eisen-bij-kv-mechelen-dat-zou-vanzelfsprekend-moeten-zijn",
+     "https://esseveenieuws.be/wedstrijd/pro-league/mechelen-zulte-waregem/27-12-2026",
+     "https://news.bet365.nl/nl-nl/article/mechelen-zulte-waregem-opstellingen-voorspellingen-en-tv-zender/2026122412585120494",
+     "https://site.api.espn.com/apis/site/v2/sports/soccer/bel.1/summary?event=401878900"
+    ],
+    "research": {
+     "summary": "Mechelen mora popravljati plasman. Poslije promjene trenera prioritet je odbrambena organizacija. Primljenih 20 golova na sedam domaćih utakmica povećava procjenu za 2 i 3+, dok samo devet pogodaka Zultea na osam gostovanja upozorava na precjenjivanje tog efekta.",
+     "pros": [
+      "Bez Boersme je Lohunanu-Mbasi opcija kao jedini istureni igrač. Smanjujem domaći napad. Duge povrede u odbrani dijelom su već u podacima, pa ih dodatno ne uračunavam u korist Emente.",
+      "Nezavisna Poisson 84.2930%, FairXG 82.0000%, tržište bez marže 75.3425%. C koristi isključivo nezavisnu procjenu 84.2930%, ne tržišnu. 2+ = 1 − exp(−λ)(1+λ). λ H/A: 1.3534/1.9592. (zaokruženi prikaz zvaničnog modela)."
+     ],
+     "risks": [
+      "Najave predviđaju petoricu pozadi, ali Hollerbach je probao i četvoricu. Promjena sistema povećava neizvjesnost procjene GG.",
+      "Predmeč izvori kadra ponovo učitani; službeni sastav nije potvrđen u dostupnom presjeku.",
+      "Poisson i kombinovanje vjerovatnoća nisu garancija."
+     ],
+     "injuries": "Mechelen prijavljuje duže odsutne Ayodelea, Hjelda i Boersmu, te povrede Corbaniea i Decoenea. Hollerbach ne prijavljuje novu povredu. Za Zulte nema potvrđenih novih izostanaka ili kazni u pregledanim najavama. Bez Boersme je Lohunanu-Mbasi opcija kao jedini istureni igrač. Smanjujem domaći napad. Duge povrede u odbrani dijelom su već u podacima, pa ih dodatno ne uračunavam u korist Emente. Predmeč izvori kadra ponovo učitani; službeni sastav nije potvrđen u dostupnom presjeku.",
+     "conclusion": "Nezavisna Poisson 84.2930%, FairXG 82.0000%, tržište bez marže 75.3425%. C koristi isključivo nezavisnu procjenu 84.2930%, ne tržišnu. 2+ = 1 − exp(−λ)(1+λ). λ H/A: 1.3534/1.9592. (zaokruženi prikaz zvaničnog modela).",
+     "form": {
+      "home": [
+       {
+        "date": "2026-12-19",
+        "opponent": "SK Beveren",
+        "competition": "Pro League",
+        "venue": "away",
+        "gf": 1,
+        "ga": 1
+       },
+       {
+        "date": "2026-12-13",
+        "opponent": "Union Saint-Gilloise",
+        "competition": "Pro League",
+        "venue": "home",
+        "gf": 0,
+        "ga": 4
+       },
+       {
+        "date": "2026-11-28",
+        "opponent": "Cercle Brugge",
+        "competition": "Pro League",
+        "venue": "away",
+        "gf": 1,
+        "ga": 3
+       },
+       {
+        "date": "2026-11-21",
+        "opponent": "Club Brugge",
+        "competition": "Pro League",
+        "venue": "home",
+        "gf": 1,
+        "ga": 5
+       },
+       {
+        "date": "2026-11-07",
+        "opponent": "Oud-Heverlee Leuven",
+        "competition": "Pro League",
+        "venue": "away",
+        "gf": 0,
+        "ga": 2
+       }
+      ],
+      "away": [
+       {
+        "date": "2026-12-19",
+        "opponent": "Cercle Brugge",
+        "competition": "Pro League",
+        "venue": "away",
+        "gf": 3,
+        "ga": 3
+       },
+       {
+        "date": "2026-12-12",
+        "opponent": "Standard Liege",
+        "competition": "Pro League",
+        "venue": "home",
+        "gf": 4,
+        "ga": 2
+       },
+       {
+        "date": "2026-12-05",
+        "opponent": "Cercle Brugge",
+        "competition": "Belgian Cup",
+        "venue": "home",
+        "gf": 3,
+        "ga": 0
+       },
+       {
+        "date": "2026-11-28",
+        "opponent": "Lommel",
+        "competition": "Pro League",
+        "venue": "away",
+        "gf": 1,
+        "ga": 0
+       },
+       {
+        "date": "2026-11-21",
+        "opponent": "Royal Antwerp",
+        "competition": "Pro League",
+        "venue": "home",
+        "gf": 2,
+        "ga": 2
+       }
+      ]
+     },
+     "absences": {
+      "home": [
+       {
+        "player": "Adeshina Ayodele",
+        "status": "povreda"
+       },
+       {
+        "player": "Leo Hjelde",
+        "status": "povreda"
+       },
+       {
+        "player": "Boersma",
+        "status": "duži izostanak po presjeku"
+       },
+       {
+        "player": "Corbanie",
+        "status": "povreda"
+       },
+       {
+        "player": "Decoene",
+        "status": "povreda"
+       }
+      ],
+      "away": []
+     },
+     "sources": [
+      [
+       "Aktuelna predmeč cijena Betano",
+       "https://www.singlebet.net/odds/kv-mechelen-vs-waregem-2026-12-27-3867366/"
+      ],
+      [
+       "Zvanični dnevni TXT",
+       "https://raw.githubusercontent.com/shikithe/Memara-tip/iphone-downloads/analiza-utakmica.txt"
+      ],
+      [
+       "Prva analiza",
+       "https://tipsterarea.com/match/mechelen-zulte-waregem-pro-league-belgium-961205"
+      ],
+      [
+       "Ponovna provjera live-1798217",
+       "https://prod-public-api.livescore.com/v1/api/app/scoreboard/soccer/1798217?countryCode=GB"
+      ],
+      [
+       "Prva analiza",
+       "https://www.xglabfootball.com/en/matches/kv-mechelen-zulte-waregem-2026-12-27/"
+      ],
+      [
+       "Prva analiza",
+       "https://api.open-meteo.com/v1/forecast?latitude=51.04&longitude=4.484&hourly=temperature_2m,precipitation,wind_speed_10m,wind_gusts_10m&timezone=Europe%2FSarajevo&start_date=2026-12-27&end_date=2026-12-27"
+      ],
+      [
+       "Prva analiza",
+       "https://tendenzstats.com/en/ligas/pro-league/tiros"
+      ],
+      [
+       "Prva analiza",
+       "https://www.walfoot.be/news/2026-12-22/voici-les-arbitres-de-la-16e-journee-de-jupiler-pro-league"
+      ],
+      [
+       "Prva analiza",
+       "https://balonario.com/en/referees/belgian-pro-league/"
+      ],
+      [
+       "Prva analiza",
+       "https://site.api.espn.com/apis/site/v2/sports/soccer/bel.1/scoreboard?dates=20261227"
+      ],
+      [
+       "Ponovna provjera news-1798217-8",
+       "https://fairxg.com/sport/football/match/mechelen-vs-waregem"
+      ],
+      [
+       "Prva analiza",
+       "https://www.bet-experts.nl/nieuws/kv-mechelen-zulte-waregem-voorspelling-wedtips"
+      ],
+      [
+       "Prva analiza",
+       "https://www.radioreflex.be/2026/12/24/kv-mechelen-trekt-met-hernieuwd-vertrouwen-naar-laatste-wedstrijd-van-het-jaar/"
+      ],
+      [
+       "Ponovna provjera news-1798217-11",
+       "https://www.voetbalkrant.com/nieuws/2026-12-24/hollerbach-heeft-eisen-bij-kv-mechelen-dat-zou-vanzelfsprekend-moeten-zijn"
+      ],
+      [
+       "Prva analiza",
+       "https://esseveenieuws.be/wedstrijd/pro-league/mechelen-zulte-waregem/27-12-2026"
+      ],
+      [
+       "Ponovna provjera news-1798217-13",
+       "https://news.bet365.nl/nl-nl/article/mechelen-zulte-waregem-opstellingen-voorspellingen-en-tv-zender/2026122412585120494"
+      ],
+      [
+       "Ponovna provjera espn-1798217",
+       "https://site.api.espn.com/apis/site/v2/sports/soccer/bel.1/summary?event=401878900"
+      ]
+     ]
+    },
+    "fairxg_probability_pct": 82,
+    "fairxg_source": "https://fairxg.com/sport/football/match/mechelen-vs-waregem",
+    "goals_line": 1.5
+   },
+   {
+    "fixture_id": "livescore:football:egy.1:1857588",
+    "league": "egy.1",
+    "home": "ENPPI",
+    "away": "National Bank",
+    "start_utc": "2026-12-27T15:00:00+00:00",
+    "event_id": "1857588",
+    "sport": "football",
+    "match": "ENPPI - National Bank",
+    "pick": "2+",
+    "odd": 1.55,
+    "odds_type": "bookmaker",
+    "bookmaker": "Betano",
+    "source": "https://www.singlebet.net/odds/enppi-vs-national-bank-egypt-2026-12-27-3927422/",
+    "quote_checked_at_utc": "2026-12-27T14:18:03.818149+00:00",
+    "quote_snapshot": {
+     "market_state": "public prematch",
+     "source_update_time": "unknown",
+     "live_id": "1857588",
+     "live_status": "NS",
+     "checked_at_utc": "2026-12-27T14:19:28.047207+00:00"
+    },
+    "independent_probability_pct": 66.15335351579921,
+    "market_probability_pct": 60.256410256410255,
+    "final_probability_pct": 66.15335351579921,
+    "analysis": "Rivali su na bod razlike i oba su igrala prije pet dana. ENPPI je bez poraza u pet takmičarskih susreta. Gost u šest ligaških gostovanja ima samo tri pogotka, ali ima više šuteva i znatno niži sezonski xGA od domaćina. To umanjuje prednost 1 i povećava rizik remija u odnosu na zaključak iz same forme. Kalousha i El Khashab su opcije u sredini odbrane ENPPI-ja. Za goste su Medhat i El Gazar u najavi. Nema dokaza o novom gubitku startera, pa dugotrajne izostanke ne računam drugi put. Procjena GG više zavisi od učinka Rayana i Oufe nego od stare liste povreda. Predmeč izvori kadra ponovo učitani; službeni sastav nije potvrđen u dostupnom presjeku. FotMob označava da ENPPI nema nedostupnih igrača, raniji GioScore unos Mohameda Samira nije nova potvrda. Nezavisna Poisson 66.1534%, FairXG nedostupan, tržište bez marže 60.2564%. C koristi isključivo nezavisnu procjenu 66.1534%, ne tržišnu. 2+ = 1 − exp(−λ)(1+λ). λ H/A: 1.1550/1.1123. (zaokruženi prikaz zvaničnog modela).",
+    "research_sources": [
+     "https://www.singlebet.net/odds/enppi-vs-national-bank-egypt-2026-12-27-3927422/",
+     "https://raw.githubusercontent.com/shikithe/Memara-tip/iphone-downloads/analiza-utakmica.txt",
+     "https://tipsterarea.com/match/enppi-cairo-national-bank-sc-premier-league-egypt-961216",
+     "https://prod-public-api.livescore.com/v1/api/app/scoreboard/soccer/1857588?countryCode=GB",
+     "https://www.football-charts.com/leagues/egypt/premier-league/xg-table",
+     "https://api.open-meteo.com/v1/forecast?latitude=30.04&longitude=31.3&hourly=temperature_2m,precipitation,wind_speed_10m,wind_gusts_10m&timezone=Europe%2FSarajevo&start_date=2026-12-27&end_date=2026-12-27",
+     "https://footystats.org/egypt/egyptian-premier-league/shots",
+     "https://gioscore.com/football/injuries?league=830",
+     "https://www.efa.com.eg/ar/%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%AD%D9%83%D8%A7%D9%85-%D9%85%D8%A8%D8%A7%D8%B1%D8%A7%D8%AA%D9%8A-%D8%A7%D9%84%D8%A3%D8%AD%D8%AF-%D9%81%D9%8A-%D8%A7%D9%81%D8%AA%D8%AA%D8%A7%D8%AD-%D8%A7%D9%84%D8%AC%D9%88%D9%84%D8%A9-%D8%A7%D9%84%D8%AB%D8%A7%D9%84%D8%AB%D8%A9-%D8%B9%D8%B4%D8%B1%D8%A9-%D9%84%D8%AF%D9%88%D8%B1%D9%8A-ora/",
+     "https://www.filgoal.com/articles/544926/%D8%A8%D8%B9%D8%AF-%D8%BA%D9%8A%D8%A7%D8%A8-8-%D8%A3%D8%B4%D9%87%D8%B1-%D9%85%D8%B5%D8%B7%D9%81%D9%89-%D8%A7%D9%84%D8%B4%D9%87%D8%AF%D9%8A-%D8%AD%D9%83%D9%85%D8%A7-%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D8%A7%D8%A9-%D8%A5%D9%86%D8%A8%D9%8A-%D8%B6%D8%AF-%D8%A7%D9%84%D8%A8%D9%86%D9%83-%D8%A7%D9%84%D8%A3%D9%87%D9%84%D9%8A",
+     "https://fairxg.com/sport/football",
+     "https://www.365scores.com/football/match/premier-league-552/enppi-national-bank-of-egypt-8300-50527-552",
+     "https://www.fotmob.com/matches/al-sharkeyah-enppi-vs-national-bank/3z8xubk0"
+    ],
+    "research": {
+     "summary": "Rivali su na bod razlike i oba su igrala prije pet dana. ENPPI je bez poraza u pet takmičarskih susreta. Gost u šest ligaških gostovanja ima samo tri pogotka, ali ima više šuteva i znatno niži sezonski xGA od domaćina. To umanjuje prednost 1 i povećava rizik remija u odnosu na zaključak iz same forme.",
+     "pros": [
+      "Kalousha i El Khashab su opcije u sredini odbrane ENPPI-ja. Za goste su Medhat i El Gazar u najavi. Nema dokaza o novom gubitku startera, pa dugotrajne izostanke ne računam drugi put. Procjena GG više zavisi od učinka Rayana i Oufe nego od stare liste povreda.",
+      "Nezavisna Poisson 66.1534%, FairXG nedostupan, tržište bez marže 60.2564%. C koristi isključivo nezavisnu procjenu 66.1534%, ne tržišnu. 2+ = 1 − exp(−λ)(1+λ). λ H/A: 1.1550/1.1123. (zaokruženi prikaz zvaničnog modela)."
+     ],
+     "risks": [
+      "Podaci o povredama imaju nejednaku svježinu. Navale vjetra mogu poremetiti visoke lopte. Uz nizak gostujući prosjek prvi gol snažno utiče na GG i 3+.",
+      "Predmeč izvori kadra ponovo učitani; službeni sastav nije potvrđen u dostupnom presjeku. FotMob označava da ENPPI nema nedostupnih igrača, raniji GioScore unos Mohameda Samira nije nova potvrda.",
+      "Poisson i kombinovanje vjerovatnoća nisu garancija."
+     ],
+     "injuries": "GioScore još vodi stopera Mohameda Samira kao povrijeđenog zbog ukrštenog ligamenta. Unos je star i bez datuma povratka. Golman Abdelrahman Samir je drugi igrač. FotMob i 365Scores navode Rashada El Metwallyja (koljeno) kod National Banka. Nema pouzdane dodatne potvrde o suspenzijama. Kalousha i El Khashab su opcije u sredini odbrane ENPPI-ja. Za goste su Medhat i El Gazar u najavi. Nema dokaza o novom gubitku startera, pa dugotrajne izostanke ne računam drugi put. Procjena GG više zavisi od učinka Rayana i Oufe nego od stare liste povreda. Predmeč izvori kadra ponovo učitani; službeni sastav nije potvrđen u dostupnom presjeku. FotMob označava da ENPPI nema nedostupnih igrača, raniji GioScore unos Mohameda Samira nije nova potvrda.",
+     "conclusion": "Nezavisna Poisson 66.1534%, FairXG nedostupan, tržište bez marže 60.2564%. C koristi isključivo nezavisnu procjenu 66.1534%, ne tržišnu. 2+ = 1 − exp(−λ)(1+λ). λ H/A: 1.1550/1.1123. (zaokruženi prikaz zvaničnog modela).",
+     "form": {
+      "home": [
+       {
+        "date": "2026-12-22",
+        "opponent": "Asyut Petroleum",
+        "competition": "PL Group 1",
+        "venue": "away",
+        "gf": 2,
+        "ga": 1
+       },
+       {
+        "date": "2026-12-16",
+        "opponent": "Tala'ea El-Gaish",
+        "competition": "PL Group 1",
+        "venue": "home",
+        "gf": 1,
+        "ga": 0
+       },
+       {
+        "date": "2026-12-08",
+        "opponent": "Al Ittihad Alexandria",
+        "competition": "PL Group 1",
+        "venue": "away",
+        "gf": 2,
+        "ga": 2
+       },
+       {
+        "date": "2026-12-02",
+        "opponent": "El Gouna",
+        "competition": "League Cup",
+        "venue": "away",
+        "gf": 2,
+        "ga": 0
+       },
+       {
+        "date": "2026-11-25",
+        "opponent": "Ceramica Cl.",
+        "competition": "PL Group 1",
+        "venue": "home",
+        "gf": 1,
+        "ga": 0
+       }
+      ],
+      "away": [
+       {
+        "date": "2026-12-22",
+        "opponent": "El Qanah",
+        "competition": "PL Group 1",
+        "venue": "home",
+        "gf": 2,
+        "ga": 2
+       },
+       {
+        "date": "2026-12-14",
+        "opponent": "Pyramids FC",
+        "competition": "PL Group 1",
+        "venue": "away",
+        "gf": 0,
+        "ga": 2
+       },
+       {
+        "date": "2026-12-08",
+        "opponent": "El Gouna",
+        "competition": "PL Group 1",
+        "venue": "home",
+        "gf": 3,
+        "ga": 0
+       },
+       {
+        "date": "2026-12-01",
+        "opponent": "Smouha SC",
+        "competition": "League Cup",
+        "venue": "home",
+        "gf": 1,
+        "ga": 1
+       },
+       {
+        "date": "2026-11-24",
+        "opponent": "Smouha SC",
+        "competition": "PL Group 1",
+        "venue": "away",
+        "gf": 1,
+        "ga": 1
+       }
+      ]
+     },
+     "absences": {
+      "home": [
+       {
+        "player": "Mohamed Samir",
+        "status": "stari unos povrede, FotMob bez izostanaka"
+       }
+      ],
+      "away": [
+       {
+        "player": "Rashad El Metwally",
+        "status": "povreda, FotMob"
+       }
+      ]
+     },
+     "sources": [
+      [
+       "Aktuelna predmeč cijena Betano",
+       "https://www.singlebet.net/odds/enppi-vs-national-bank-egypt-2026-12-27-3927422/"
+      ],
+      [
+       "Zvanični dnevni TXT",
+       "https://raw.githubusercontent.com/shikithe/Memara-tip/iphone-downloads/analiza-utakmica.txt"
+      ],
+      [
+       "Prva analiza",
+       "https://tipsterarea.com/match/enppi-cairo-national-bank-sc-premier-league-egypt-961216"
+      ],
+      [
+       "Ponovna provjera live-1857588",
+       "https://prod-public-api.livescore.com/v1/api/app/scoreboard/soccer/1857588?countryCode=GB"
+      ],
+      [
+       "Prva analiza",
+       "https://www.football-charts.com/leagues/egypt/premier-league/xg-table"
+      ],
+      [
+       "Prva analiza",
+       "https://api.open-meteo.com/v1/forecast?latitude=30.04&longitude=31.3&hourly=temperature_2m,precipitation,wind_speed_10m,wind_gusts_10m&timezone=Europe%2FSarajevo&start_date=2026-12-27&end_date=2026-12-27"
+      ],
+      [
+       "Prva analiza",
+       "https://footystats.org/egypt/egyptian-premier-league/shots"
+      ],
+      [
+       "Ponovna provjera news-1857588-5",
+       "https://gioscore.com/football/injuries?league=830"
+      ],
+      [
+       "Prva analiza",
+       "https://www.efa.com.eg/ar/%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%AD%D9%83%D8%A7%D9%85-%D9%85%D8%A8%D8%A7%D8%B1%D8%A7%D8%AA%D9%8A-%D8%A7%D9%84%D8%A3%D8%AD%D8%AF-%D9%81%D9%8A-%D8%A7%D9%81%D8%AA%D8%AA%D8%A7%D8%AD-%D8%A7%D9%84%D8%AC%D9%88%D9%84%D8%A9-%D8%A7%D9%84%D8%AB%D8%A7%D9%84%D8%AB%D8%A9-%D8%B9%D8%B4%D8%B1%D8%A9-%D9%84%D8%AF%D9%88%D8%B1%D9%8A-ora/"
+      ],
+      [
+       "Prva analiza",
+       "https://www.filgoal.com/articles/544926/%D8%A8%D8%B9%D8%AF-%D8%BA%D9%8A%D8%A7%D8%A8-8-%D8%A3%D8%B4%D9%87%D8%B1-%D9%85%D8%B5%D8%B7%D9%81%D9%89-%D8%A7%D9%84%D8%B4%D9%87%D8%AF%D9%8A-%D8%AD%D9%83%D9%85%D8%A7-%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D8%A7%D8%A9-%D8%A5%D9%86%D8%A8%D9%8A-%D8%B6%D8%AF-%D8%A7%D9%84%D8%A8%D9%86%D9%83-%D8%A7%D9%84%D8%A3%D9%87%D9%84%D9%8A"
+      ],
+      [
+       "Prva analiza",
+       "https://fairxg.com/sport/football"
+      ],
+      [
+       "Ponovna provjera news-1857588-9",
+       "https://www.365scores.com/football/match/premier-league-552/enppi-national-bank-of-egypt-8300-50527-552"
+      ],
+      [
+       "Ponovna provjera news-1857588-10",
+       "https://www.fotmob.com/matches/al-sharkeyah-enppi-vs-national-bank/3z8xubk0"
+      ]
+     ]
+    },
+    "goals_line": 1.5
+   },
+   {
+    "fixture_id": "livescore:football:egy.1:1857599",
+    "league": "egy.1",
+    "home": "Pyramids FC",
+    "away": "El Zamalek",
+    "start_utc": "2026-12-27T18:00:00+00:00",
+    "event_id": "1857599",
+    "sport": "football",
+    "match": "Pyramids FC - El Zamalek",
+    "pick": "2+",
+    "odd": 1.34,
+    "odds_type": "bookmaker",
+    "bookmaker": "Betano",
+    "source": "https://www.singlebet.net/odds/pyramids-vs-zamalek-2026-12-27-3927426/",
+    "quote_checked_at_utc": "2026-12-27T14:18:04.138231+00:00",
+    "quote_snapshot": {
+     "market_state": "public prematch",
+     "source_update_time": "unknown",
+     "live_id": "1857599",
+     "live_status": "NS",
+     "checked_at_utc": "2026-12-27T14:19:28.101759+00:00"
+    },
+    "independent_probability_pct": 62.53645235835768,
+    "market_probability_pct": 69.12442396313364,
+    "final_probability_pct": 62.53645235835768,
+    "analysis": "Lider može povećati razliku prema trećeplasiranom. Domaćih 11:2 kod kuće naspram 7:2 gosta na strani upućuje na oprezan početak. Oba uzorka imaju samo po pet mečeva. Kod Pyramidsa je 25 ligaških golova znatno iznad 17,6 xG pa model ne prenosi taj nivo realizacije u cijelosti. Ahmed Hossam umjesto El Wensha mijenja uigranost odbrane. Izostanci Banze i Sherifa smanjuju opcije u tranziciji pa spuštam gostujući napad. Blago dižem domaći, ali oprezno zbog neizvjesnosti Lasheena i El Kartija. Najviše se mijenjaju 1 i GG. Predmeč izvori kadra ponovo učitani; službeni sastav nije potvrđen u dostupnom presjeku. FotMob i izvještaj o izostancima obnovljeni; El Karti ostaje označen kao povreda. Nezavisna Poisson 62.5365%, FairXG nedostupan, tržište bez marže 69.1244%. C koristi isključivo nezavisnu procjenu 62.5365%, ne tržišnu. 2+ = 1 − exp(−λ)(1+λ). λ H/A: 1.3299/0.7896. (zaokruženi prikaz zvaničnog modela).",
+    "research_sources": [
+     "https://www.singlebet.net/odds/pyramids-vs-zamalek-2026-12-27-3927426/",
+     "https://raw.githubusercontent.com/shikithe/Memara-tip/iphone-downloads/analiza-utakmica.txt",
+     "https://tipsterarea.com/match/pyramids-fc-zamalek-sc-premier-league-egypt-961217",
+     "https://prod-public-api.livescore.com/v1/api/app/scoreboard/soccer/1857599?countryCode=GB",
+     "https://www.football-charts.com/leagues/egypt/premier-league/xg-table",
+     "https://api.open-meteo.com/v1/forecast?latitude=30.02&longitude=31.37&hourly=temperature_2m,precipitation,wind_speed_10m,wind_gusts_10m&timezone=Europe%2FSarajevo&start_date=2026-12-27&end_date=2026-12-27",
+     "https://footystats.org/egypt/egyptian-premier-league/shots",
+     "https://gioscore.com/football/injuries?league=830",
+     "https://www.efa.com.eg/ar/%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%AD%D9%83%D8%A7%D9%85-%D9%85%D8%A8%D8%A7%D8%B1%D8%A7%D8%AA%D9%8A-%D8%A7%D9%84%D8%A3%D8%AD%D8%AF-%D9%81%D9%8A-%D8%A7%D9%81%D8%AA%D8%AA%D8%A7%D8%AD-%D8%A7%D9%84%D8%AC%D9%88%D9%84%D8%A9-%D8%A7%D9%84%D8%AB%D8%A7%D9%84%D8%AB%D8%A9-%D8%B9%D8%B4%D8%B1%D8%A9-%D9%84%D8%AF%D9%88%D8%B1%D9%8A-ora/",
+     "https://www.filgoal.com/articles/544926/%D8%A8%D8%B9%D8%AF-%D8%BA%D9%8A%D8%A7%D8%A8-8-%D8%A3%D8%B4%D9%87%D8%B1-%D9%85%D8%B5%D8%B7%D9%81%D9%89-%D8%A7%D9%84%D8%B4%D9%87%D8%AF%D9%8A-%D8%AD%D9%83%D9%85%D8%A7-%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D8%A7%D8%A9-%D8%A5%D9%86%D8%A8%D9%8A-%D8%B6%D8%AF-%D8%A7%D9%84%D8%A8%D9%86%D9%83-%D8%A7%D9%84%D8%A3%D9%87%D9%84%D9%8A",
+     "https://fairxg.com/sport/football",
+     "https://english.ahram.org.eg/UI/Front/Inner.aspx?NewsContentID=586749",
+     "https://stadelahly.cc/en/story/2200/",
+     "https://jadwallive.com/en/news/21919",
+     "https://www.fotmob.com/matches/zamalek-sc-vs-pyramids-fc/2a9v2el2",
+     "https://www.yallakora.com/egyptian-league/3031/news/579729/%D9%8A%D9%84%D8%A7-%D9%83%D9%88%D8%B1%D8%A9-%D9%8A%D9%83%D8%B4%D9%81-%D8%BA%D9%8A%D8%A7%D8%A8%D8%A7%D8%AA-%D8%A7%D9%84%D8%B2%D9%85%D8%A7%D9%84%D9%83-%D8%A3%D9%85%D8%A7%D9%85-%D8%A8%D9%8A%D8%B1%D8%A7%D9%85%D9%8A%D8%AF%D8%B2-%D9%88%D8%B9%D9%88%D8%AF%D8%A9-%D8%AB%D9%84%D8%A7%D8%AB%D9%8A",
+     "https://www.onsport.app/article/142092/%D8%AA%D8%B4%D9%83%D9%8A%D9%84-%D8%A7%D9%84%D8%B2%D9%85%D8%A7%D9%84%D9%83-%D8%A7%D9%84%D9%85%D8%AA%D9%88%D9%82%D8%B9-%D8%A3%D9%85%D8%A7%D9%85-%D8%A8%D9%8A%D8%B1%D8%A7%D9%85%D9%8A%D8%AF%D8%B2-%D9%81%D9%8A-%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D9%8A",
+     "https://betmines.com/football-referee-statistics/egypt/premier-league-830"
+    ],
+    "research": {
+     "summary": "Lider može povećati razliku prema trećeplasiranom. Domaćih 11:2 kod kuće naspram 7:2 gosta na strani upućuje na oprezan početak. Oba uzorka imaju samo po pet mečeva. Kod Pyramidsa je 25 ligaških golova znatno iznad 17,6 xG pa model ne prenosi taj nivo realizacije u cijelosti.",
+     "pros": [
+      "Ahmed Hossam umjesto El Wensha mijenja uigranost odbrane. Izostanci Banze i Sherifa smanjuju opcije u tranziciji pa spuštam gostujući napad. Blago dižem domaći, ali oprezno zbog neizvjesnosti Lasheena i El Kartija. Najviše se mijenjaju 1 i GG.",
+      "Nezavisna Poisson 62.5365%, FairXG nedostupan, tržište bez marže 69.1244%. C koristi isključivo nezavisnu procjenu 62.5365%, ne tržišnu. 2+ = 1 − exp(−λ)(1+λ). λ H/A: 1.3299/0.7896. (zaokruženi prikaz zvaničnog modela)."
+     ],
+     "risks": [
+      "Oba kluba igrala su 23.12. Povratak na spisak ne garantuje minutažu. Ako nema oba vezna igrača domaćih, remi postaje izgledniji, a manjak opcija Zamaleka može ograničiti 3+.",
+      "Predmeč izvori kadra ponovo učitani; službeni sastav nije potvrđen u dostupnom presjeku. FotMob i izvještaj o izostancima obnovljeni; El Karti ostaje označen kao povreda.",
+      "Poisson i kombinovanje vjerovatnoća nisu garancija."
+     ],
+     "injuries": "Pyramids: Galal i Benbouali na listi povrijeđenih. FotMob još navodi Fakhouryja, Lasheena i El Kartija te kaznu Ramadana Sobhija. Novija najava vraća Lasheena u konkurenciju, El Karti ostaje upitan. Zamalek: suspendovani Banza i Ahmed Sherif, povrijeđeni El Wensh, Fotouh, Adam Kayed i Amr Nasser. Sobhy izostavljen odlukom struke. U konkurenciji su opet Gaber, Ashraf i El Zenary. Ahmed Hossam umjesto El Wensha mijenja uigranost odbrane. Izostanci Banze i Sherifa smanjuju opcije u tranziciji pa spuštam gostujući napad. Blago dižem domaći, ali oprezno zbog neizvjesnosti Lasheena i El Kartija. Najviše se mijenjaju 1 i GG. Predmeč izvori kadra ponovo učitani; službeni sastav nije potvrđen u dostupnom presjeku. FotMob i izvještaj o izostancima obnovljeni; El Karti ostaje označen kao povreda.",
+     "conclusion": "Nezavisna Poisson 62.5365%, FairXG nedostupan, tržište bez marže 69.1244%. C koristi isključivo nezavisnu procjenu 62.5365%, ne tržišnu. 2+ = 1 − exp(−λ)(1+λ). λ H/A: 1.3299/0.7896. (zaokruženi prikaz zvaničnog modela).",
+     "form": {
+      "home": [
+       {
+        "date": "2026-12-23",
+        "opponent": "Smouha SC",
+        "competition": "PL Group 1",
+        "venue": "away",
+        "gf": 0,
+        "ga": 0
+       },
+       {
+        "date": "2026-12-18",
+        "opponent": "Al-Hilal Omd.",
+        "competition": "CAF Champ. League",
+        "venue": "home",
+        "gf": 1,
+        "ga": 1
+       },
+       {
+        "date": "2026-12-14",
+        "opponent": "National Bank",
+        "competition": "PL Group 1",
+        "venue": "home",
+        "gf": 2,
+        "ga": 0
+       },
+       {
+        "date": "2026-12-10",
+        "opponent": "Petrojet Suez",
+        "competition": "PL Group 1",
+        "venue": "away",
+        "gf": 2,
+        "ga": 0
+       },
+       {
+        "date": "2026-12-01",
+        "opponent": "Modern Sport FC",
+        "competition": "League Cup",
+        "venue": "home",
+        "gf": 4,
+        "ga": 2
+       }
+      ],
+      "away": [
+       {
+        "date": "2026-12-23",
+        "opponent": "Tala'ea El-Gaish",
+        "competition": "PL Group 1",
+        "venue": "home",
+        "gf": 1,
+        "ga": 0
+       },
+       {
+        "date": "2026-12-14",
+        "opponent": "Smouha SC",
+        "competition": "PL Group 1",
+        "venue": "away",
+        "gf": 0,
+        "ga": 1
+       },
+       {
+        "date": "2026-12-09",
+        "opponent": "Al Masry Port Said",
+        "competition": "PL Group 1",
+        "venue": "home",
+        "gf": 1,
+        "ga": 1
+       },
+       {
+        "date": "2026-12-04",
+        "opponent": "MC Alger",
+        "competition": "CAF Champ. League",
+        "venue": "away",
+        "gf": 1,
+        "ga": 0
+       },
+       {
+        "date": "2026-11-28",
+        "opponent": "Club Africain Tunis",
+        "competition": "CAF Champ. League",
+        "venue": "home",
+        "gf": 1,
+        "ga": 0
+       }
+      ]
+     },
+     "absences": {
+      "home": [
+       {
+        "player": "Galal",
+        "status": "povreda"
+       },
+       {
+        "player": "Benbouali",
+        "status": "povreda"
+       },
+       {
+        "player": "Odeh Fakhoury",
+        "status": "povreda"
+       },
+       {
+        "player": "Lasheen",
+        "status": "u konkurenciji, stanje nejasno"
+       },
+       {
+        "player": "Walid El Karti",
+        "status": "povreda / upitan"
+       },
+       {
+        "player": "Ramadan Sobhi",
+        "status": "suspenzija"
+       }
+      ],
+      "away": [
+       {
+        "player": "Banza",
+        "status": "suspenzija"
+       },
+       {
+        "player": "Ahmed Sherif",
+        "status": "suspenzija"
+       },
+       {
+        "player": "El Wensh",
+        "status": "povreda"
+       },
+       {
+        "player": "Fotouh",
+        "status": "povreda"
+       },
+       {
+        "player": "Adam Kayed",
+        "status": "povreda"
+       },
+       {
+        "player": "Amr Nasser",
+        "status": "povreda"
+       },
+       {
+        "player": "Sobhy",
+        "status": "odluka struke"
+       }
+      ]
+     },
+     "sources": [
+      [
+       "Aktuelna predmeč cijena Betano",
+       "https://www.singlebet.net/odds/pyramids-vs-zamalek-2026-12-27-3927426/"
+      ],
+      [
+       "Zvanični dnevni TXT",
+       "https://raw.githubusercontent.com/shikithe/Memara-tip/iphone-downloads/analiza-utakmica.txt"
+      ],
+      [
+       "Prva analiza",
+       "https://tipsterarea.com/match/pyramids-fc-zamalek-sc-premier-league-egypt-961217"
+      ],
+      [
+       "Ponovna provjera live-1857599",
+       "https://prod-public-api.livescore.com/v1/api/app/scoreboard/soccer/1857599?countryCode=GB"
+      ],
+      [
+       "Prva analiza",
+       "https://www.football-charts.com/leagues/egypt/premier-league/xg-table"
+      ],
+      [
+       "Prva analiza",
+       "https://api.open-meteo.com/v1/forecast?latitude=30.02&longitude=31.37&hourly=temperature_2m,precipitation,wind_speed_10m,wind_gusts_10m&timezone=Europe%2FSarajevo&start_date=2026-12-27&end_date=2026-12-27"
+      ],
+      [
+       "Prva analiza",
+       "https://footystats.org/egypt/egyptian-premier-league/shots"
+      ],
+      [
+       "Ponovna provjera news-1857599-5",
+       "https://gioscore.com/football/injuries?league=830"
+      ],
+      [
+       "Prva analiza",
+       "https://www.efa.com.eg/ar/%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%AD%D9%83%D8%A7%D9%85-%D9%85%D8%A8%D8%A7%D8%B1%D8%A7%D8%AA%D9%8A-%D8%A7%D9%84%D8%A3%D8%AD%D8%AF-%D9%81%D9%8A-%D8%A7%D9%81%D8%AA%D8%AA%D8%A7%D8%AD-%D8%A7%D9%84%D8%AC%D9%88%D9%84%D8%A9-%D8%A7%D9%84%D8%AB%D8%A7%D9%84%D8%AB%D8%A9-%D8%B9%D8%B4%D8%B1%D8%A9-%D9%84%D8%AF%D9%88%D8%B1%D9%8A-ora/"
+      ],
+      [
+       "Prva analiza",
+       "https://www.filgoal.com/articles/544926/%D8%A8%D8%B9%D8%AF-%D8%BA%D9%8A%D8%A7%D8%A8-8-%D8%A3%D8%B4%D9%87%D8%B1-%D9%85%D8%B5%D8%B7%D9%81%D9%89-%D8%A7%D9%84%D8%B4%D9%87%D8%AF%D9%8A-%D8%AD%D9%83%D9%85%D8%A7-%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D8%A7%D8%A9-%D8%A5%D9%86%D8%A8%D9%8A-%D8%B6%D8%AF-%D8%A7%D9%84%D8%A8%D9%86%D9%83-%D8%A7%D9%84%D8%A3%D9%87%D9%84%D9%8A"
+      ],
+      [
+       "Prva analiza",
+       "https://fairxg.com/sport/football"
+      ],
+      [
+       "Prva analiza",
+       "https://english.ahram.org.eg/UI/Front/Inner.aspx?NewsContentID=586749"
+      ],
+      [
+       "Prva analiza",
+       "https://stadelahly.cc/en/story/2200/"
+      ],
+      [
+       "Prva analiza",
+       "https://jadwallive.com/en/news/21919"
+      ],
+      [
+       "Ponovna provjera news-1857599-12",
+       "https://www.fotmob.com/matches/zamalek-sc-vs-pyramids-fc/2a9v2el2"
+      ],
+      [
+       "Ponovna provjera news-1857599-13",
+       "https://www.yallakora.com/egyptian-league/3031/news/579729/%D9%8A%D9%84%D8%A7-%D9%83%D9%88%D8%B1%D8%A9-%D9%8A%D9%83%D8%B4%D9%81-%D8%BA%D9%8A%D8%A7%D8%A8%D8%A7%D8%AA-%D8%A7%D9%84%D8%B2%D9%85%D8%A7%D9%84%D9%83-%D8%A3%D9%85%D8%A7%D9%85-%D8%A8%D9%8A%D8%B1%D8%A7%D9%85%D9%8A%D8%AF%D8%B2-%D9%88%D8%B9%D9%88%D8%AF%D8%A9-%D8%AB%D9%84%D8%A7%D8%AB%D9%8A"
+      ],
+      [
+       "Prva analiza",
+       "https://www.onsport.app/article/142092/%D8%AA%D8%B4%D9%83%D9%8A%D9%84-%D8%A7%D9%84%D8%B2%D9%85%D8%A7%D9%84%D9%83-%D8%A7%D9%84%D9%85%D8%AA%D9%88%D9%82%D8%B9-%D8%A3%D9%85%D8%A7%D9%85-%D8%A8%D9%8A%D8%B1%D8%A7%D9%85%D9%8A%D8%AF%D8%B2-%D9%81%D9%8A-%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D9%8A"
+      ],
+      [
+       "Prva analiza",
+       "https://betmines.com/football-referee-statistics/egypt/premier-league-830"
+      ]
+     ]
+    },
+    "goals_line": 1.5
+   }
+  ]
  },
- "updated_at_utc": "2026-12-27T14:21:21.470Z",
- "phase": "manual_selection",
- "next_step": "Današnji ručni zahtjev korisnika; svježe kvote i pregame status; bez izmjene sutrašnjeg termina."
+ "publication": {
+  "C": {
+   "status": "published",
+   "stake": 3.35,
+   "combined_odds": 2.13626952,
+   "published_at_utc": "2026-12-27T14:23:23.830804+00:00"
+  }
+ }
 }
