@@ -1,6 +1,6 @@
 {
   "date": "2026-12-27",
-  "updated_at_utc": "2026-12-27T14:23:55.311373+00:00",
+  "updated_at_utc": "2026-12-27T16:05:57.485872+00:00",
   "source": "espn-public-unofficial",
   "errors_count": 0,
   "matches": [
@@ -9,13 +9,15 @@
       "index": 0,
       "home": "Racing Genk",
       "away": "Lommel SK",
-      "state": "scheduled",
+      "state": "live",
       "fixture_id": "espn:football:bel.1:401878905",
       "source": "espn-public-unofficial",
       "event_id": "401878905",
       "league": "bel.1",
-      "minute": null,
-      "observed_at_utc": "2026-12-27T14:23:55.311373+00:00"
+      "minute": "45+5",
+      "observed_at_utc": "2026-12-27T16:05:57.485872+00:00",
+      "score": "0:0",
+      "match_phase": "half_time"
     },
     {
       "ticket": "C",
@@ -28,7 +30,7 @@
       "event_id": "401879195",
       "league": "eng.1",
       "minute": null,
-      "observed_at_utc": "2026-12-27T14:23:55.311373+00:00"
+      "observed_at_utc": "2026-12-27T16:05:57.485872+00:00"
     },
     {
       "ticket": "C",
@@ -41,7 +43,7 @@
       "event_id": "401878904",
       "league": "bel.1",
       "minute": null,
-      "observed_at_utc": "2026-12-27T14:23:55.311373+00:00"
+      "observed_at_utc": "2026-12-27T16:05:57.485872+00:00"
     },
     {
       "ticket": "C",
@@ -54,7 +56,7 @@
       "event_id": "401878900",
       "league": "bel.1",
       "minute": null,
-      "observed_at_utc": "2026-12-27T14:23:55.311373+00:00"
+      "observed_at_utc": "2026-12-27T16:05:57.485872+00:00"
     },
     {
       "ticket": "B",
@@ -67,7 +69,7 @@
       "event_id": "401879195",
       "league": "eng.1",
       "minute": null,
-      "observed_at_utc": "2026-12-27T14:23:55.311373+00:00"
+      "observed_at_utc": "2026-12-27T16:05:57.485872+00:00"
     },
     {
       "ticket": "B",
@@ -80,7 +82,7 @@
       "event_id": "401878900",
       "league": "bel.1",
       "minute": null,
-      "observed_at_utc": "2026-12-27T14:23:55.311373+00:00"
+      "observed_at_utc": "2026-12-27T16:05:57.485872+00:00"
     }
   ],
   "bank_unchanged": true
