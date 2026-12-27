@@ -8,6 +8,7 @@ The analyst must verify league, team identity, current open markets and news.
 import argparse
 import concurrent.futures as cf
 import datetime as dt
+import gzip
 from decimal import Decimal, InvalidOperation
 from html.parser import HTMLParser
 import json
@@ -126,11 +127,17 @@ class Page(HTMLParser):
     def text(self):
         return " ".join(" ".join(self.parts).split())
 
+def decode_body(raw):
+    # Some public feeds send gzip despite Accept-Encoding: identity.
+    if raw.startswith(b"\x1f\x8b"):
+        raw = gzip.decompress(raw)
+    return raw.decode("utf-8", errors="replace")
+
 def read_url(url):
     try:
         req = Request(url, headers={"User-Agent": "Mozilla/5.0", "Cache-Control": "no-cache", "Accept-Encoding": "identity"})
         with urlopen(req, timeout=12) as response:
-            body = response.read(25_000_000).decode("utf-8", errors="replace")
+            body = decode_body(response.read(25_000_000))
         return {"source": url, "checked_at_utc": dt.datetime.now(UTC).isoformat(), "body": body}
     except (OSError, ValueError) as e:
         return {"source": url, "checked_at_utc": dt.datetime.now(UTC).isoformat(), "error": str(e)}
