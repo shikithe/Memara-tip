@@ -1,8 +1,13 @@
 import datetime as dt
+import gzip
 import unittest
-from memarasix_quote_snapshot import offer_rows, date_ok, fon_rows, sb_quotes, sb_page_ok, Page, SAR, UTC
+from memarasix_quote_snapshot import offer_rows, date_ok, fon_rows, sb_quotes, sb_page_ok, Page, SAR, UTC, decode_body
 
 class QuoteSnapshotTests(unittest.TestCase):
+    def test_compressed_feed_despite_identity(self):
+        data=b'{"events": []}'
+        self.assertEqual(decode_body(gzip.compress(data)), data.decode())
+        self.assertEqual(decode_body(data), data.decode())
     def sample(self):
         return offer_rows("Datum: 2026-12-27\nENGLESKA – PREMIER LEAGUE\n1. Coventry – Chelsea\nPočetak: 15:00 BiH\nLiveScore ID: 123\n","2026-12-27")[0]
     def test_date_and_identity(self):
