@@ -48,7 +48,7 @@ class ESPNABTests(unittest.TestCase):
         for league, event_id in (("isr.1", "1800696"), ("egy.1", "1857579"),
                                  ("tun.1", "1873748"), ("ksa.1", "1845663"),
                                  ("irn.1", "1918637")):
-            for pick in ("1", "X", "2", "1X", "X2", "12", "2+", "3+", "GG"):
+            for pick in ("1", "X", "2", "1X", "X2", "2+", "3+", "GG"):
                 with self.subTest(league=league, pick=pick):
                     approval = copy.deepcopy(APPROVAL)
                     first = approval["tickets"][0]["matches"][0]
@@ -74,7 +74,7 @@ class ESPNABTests(unittest.TestCase):
 
     def test_new_competitions_and_conference_market_restrictions(self):
         for league in ("tur.1", "uefa.champions", "uefa.europa", "uefa.europa.conf"):
-            for pick in ("1", "X", "2", "1X", "X2", "12", "2+", "3+", "GG"):
+            for pick in ("1", "X", "2", "1X", "X2", "2+", "3+", "GG"):
                 with self.subTest(league=league, pick=pick):
                     altered = copy.deepcopy(APPROVAL)
                     altered["tickets"][0]["matches"][0].update(league=league, pick=pick)
@@ -94,7 +94,7 @@ class ESPNABTests(unittest.TestCase):
             verify(altered, None, CURRENT, NOW)
 
     def test_new_markets_are_a_only_and_require_adequate_probability(self):
-        for pick in ("1X", "X2", "12", "2+"):
+        for pick in ("1X", "X2", "2+"):
             with self.subTest(pick=pick):
                 approval = copy.deepcopy(APPROVAL)
                 leg = approval["tickets"][0]["matches"][0]
@@ -108,6 +108,35 @@ class ESPNABTests(unittest.TestCase):
                 approval["tickets"][1]["matches"][0]["pick"] = pick
                 with self.assertRaisesRegex(ValueError, "invalid market"):
                     verify(approval, None, CURRENT, NOW)
+
+    def test_no_draw_double_chance_is_rejected_for_new_a_even_with_positive_edge(self):
+        for league in ("eng.1", "tur.1", "uefa.europa.conf", "egy.1"):
+            with self.subTest(league=league):
+                approval = copy.deepcopy(APPROVAL)
+                match = approval["tickets"][0]["matches"][0]
+                match.update(pick="12", league=league, final_probability_pct=99)
+                if league == "egy.1":
+                    match["fixture_id"] = "livescore:football:egy.1:1857579"
+                with self.assertRaisesRegex(ValueError, "invalid market for ticket A"):
+                    verify(approval, None, CURRENT, NOW)
+
+    def test_rejecting_12_preserves_bank_and_existing_c_and_allows_b_separately(self):
+        with tempfile.TemporaryDirectory() as td:
+            root = Path(td)
+            c = {"id": "C", "stake": 3.0, "status": "objavljen"}
+            data = {"date": DAY, "settled": False, "bank_before": 200.0,
+                    "bank_after": 197.0, "bank_after_stakes": 197.0, "tickets": [c]}
+            write(root/"data.json", data)
+            approval = copy.deepcopy(APPROVAL)
+            approval["tickets"][0]["matches"][0].update(pick="12", final_probability_pct=99)
+            write(root/"memarasix-football-ai-approved.json", approval)
+            with self.assertRaisesRegex(ValueError, "invalid market for ticket A"):
+                publish(root, NOW)
+            self.assertEqual(read(root/"data.json"), data)
+            approval["tickets"] = [copy.deepcopy(B)]
+            write(root/"memarasix-football-ai-approved.json", approval)
+            self.assertEqual(publish(root, NOW)["tickets"], ["B"])
+            self.assertEqual(read(root/"data.json")["tickets"][0], c)
 
     def test_exact_limits_and_leg_thresholds(self):
         for i, other, prices in [(0, 1.25, [1.35999, 1.36, 1.6, 1.60001]),
