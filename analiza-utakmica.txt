@@ -1,8 +1,8 @@
 DNEVNA ANALIZA UTAKMICA
 Datum: 2026-12-27
-Europe/Sarajevo | 2026-12-27 12:05:43 CET
+Europe/Sarajevo | 2026-12-27 12:07:34 CET
 20 takmičenja | 14 potvrđenih utakmica
-Zvanične analize: 8/14 | Otvorene: 6
+Zvanične analize: 10/14 | Otvorene: 4
 Ponuda potvrđena, commit 4709665de190efaba2bde65f2130280579498961
 Pokrivenost = stvarna kvota, tržište bez marže i nezavisna procjena.
 12 je samo informativno. Redoslijed brojki je domaćin / gost.
@@ -77,13 +77,15 @@ Za ovaj dan nema mečeva na programu u ovoj ligi.
 IZRAEL – PREMIER LEAGUE | ukupno 0 | zvaničnih 0
 Za ovaj dan nema mečeva na programu u ovoj ligi.
 
-EGIPAT – PREMIER LEAGUE | ukupno 2 | zvaničnih 0
-ENPPI Cairo – National Bank SC | 16:00 | OTVORENA
-Kvote u ponudi. Čeka provjeru sastava, forme, H2H i procjena
-za 1/X/2, 1X/X2/12, GG, 2+ i 3+.
-Pyramids FC – Zamalek SC | 19:00 | OTVORENA
-Kvote u ponudi. Čeka provjeru sastava, forme, H2H i procjena
-za 1/X/2, 1X/X2/12, GG, 2+ i 3+.
+EGIPAT – PREMIER LEAGUE | ukupno 2 | zvaničnih 2
+ENPPI Cairo – National Bank SC | 16:00 | ZVANIČNA
+Obrađeno: 1/X/2, 1X/X2/12, GG, 2+, 3+
+Otvoreno: službeni sastavi, FairXG (zamjena je model ispod), potpuna statistika
+sudije
+Pyramids FC – Zamalek SC | 19:00 | ZVANIČNA
+Obrađeno: 1/X/2, 1X/X2/12, GG, 2+, 3+
+Otvoreno: službeni sastavi, FairXG (zamjena je model ispod), potpuna statistika
+sudije
 
 TUNIS – LIGUE PROFESSIONNELLE 1 | ukupno 4 | zvaničnih 0
 CS Sfaxien Sfax – ES Metlaoui | 14:00 | OTVORENA
@@ -1167,10 +1169,237 @@ https://prod-public-api.livescore.com/v1/api/app/date/soccer/20261227/0?countryC
 https://tipsterarea.com/matches/date-27-12-2026
 
 EGIPAT – PREMIER LEAGUE
-ENPPI Cairo – National Bank SC | obrada u toku
+1. ENPPI Cairo – National Bank SC | 16:00 BiH
+ZVANIČNA — prvi presjek
+Provjera: 2026-12-27 12:07:34 CET
+LiveScore ID: 1857588
+
+IZOSTANCI I SASTAVI
+GioScore još vodi stopera Mohameda Samira kao povrijeđenog zbog ukrštenog
+ligamenta. Unos je star i bez datuma povratka. Golman Abdelrahman Samir je
+drugi igrač. FotMob i 365Scores navode Rashada El Metwallyja (koljeno) kod
+National Banka. Nema pouzdane dodatne potvrde o suspenzijama.
+Treneri: Mohamed Barakat / Ayman El Ramadi
+Očekivane postave / opcije (procjena): ENPPI: Abdelrahman Samir, Hamdi Ibrahim,
+El Khashab, Kalousha, Sharkia, Ziad Kamal, El Nahas, Abdallah, Hawash, Mayhoub,
+Ghanem. National Bank: El Balouty, Dowidar, Meteb, El Gazar, Medhat,
+Abdelshafi, Bencharki, Rayan, Ceará, Hamed, Oufa.
+Potvrđene postave nisu dostupne u ovom presjeku.
+Uticaj (procjena): Kalousha i El Khashab su opcije u sredini odbrane ENPPI-ja.
+Za goste su Medhat i El Gazar u najavi. Nema dokaza o novom gubitku startera,
+pa dugotrajne izostanke ne računam drugi put. Procjena GG više zavisi od učinka
+Rayana i Oufe nego od stare liste povreda.
+
+POSLJEDNJIH PET — domaćin je lijevo
+ENPPI Cairo | 4P-1N-0I, golovi 8:3, GG 2/5, 2+ 3/5, 3+ 2/5
+22.12.2026 | PL Group 1 | Asyut Petroleum 1 - 2 ENPPI Cairo
+16.12.2026 | PL Group 1 | ENPPI Cairo 1 - 0 Tala'ea El-Gaish
+08.12.2026 | PL Group 1 | Al Ittihad Alexandria 2 - 2 ENPPI Cairo
+02.12.2026 | League Cup | El Gouna 0 - 2 ENPPI Cairo
+25.11.2026 | PL Group 1 | ENPPI Cairo 1 - 0 Ceramica Cl.
+Odmor: 5 kalendarskih dana od poslednjeg meča.
+National Bank SC | 1P-3N-1I, golovi 7:6, GG 3/5, 2+ 5/5, 3+ 2/5
+22.12.2026 | PL Group 1 | National Bank 2 - 2 El Qanah
+14.12.2026 | PL Group 1 | Pyramids FC 2 - 0 National Bank
+08.12.2026 | PL Group 1 | National Bank 3 - 0 El Gouna
+01.12.2026 | League Cup | National Bank 1 - 1 Smouha SC
+24.11.2026 | PL Group 1 | Smouha SC 1 - 1 National Bank
+Odmor: 5 kalendarskih dana od poslednjeg meča.
+
+H2H — zadnjih 5 takmičarskih duela (ne koristi se u modelu zbog promjena
+sastava/vremena).
+16.02.2026 | PL Group 1 | ENPPI Cairo 0 - 0 National Bank
+28.12.2025 | Egypt Cup | National Bank 0 - 0 ENPPI Cairo
+08.06.2025 | League Cup | ENPPI Cairo 1 - 2 National Bank
+04.06.2025 | League Cup | National Bank 2 - 1 ENPPI Cairo
+01.02.2025 | PL Group 1 | ENPPI Cairo 0 - 1 National Bank
+
+TABELA I FORMA KUĆI / U GOSTIMA
+ENPPI Cairo: 9. mjesto | 17 bodova | MP 12 | P-N-I 5-2-5 | golovi 17:19
+Kući: 3P-0N-3I | GF:GA 6:9 | prosjek 1.00:1.50 | GG 50%, 2+ 67%, 3+ 67%
+National Bank SC: 11. mjesto | 16 bodova | MP 12 | P-N-I 4-4-4 | golovi 15:14
+U gostima: 1P-2N-3I | GF:GA 3:7 | prosjek 0.50:1.17 | GG 33%, 2+ 67%, 3+ 0%
+Liga, xG/xGA po meču (Football Charts do 24.12., ukupno / 12): 1.36/1.33 i
+1.31/0.94.
+Šutevi po meču 12.6 / 15.3. U okvir 3.8 / 4.9.
+
+KONTEKST
+Rivali su na bod razlike i oba su igrala prije pet dana. ENPPI je bez poraza u
+pet takmičarskih susreta. Gost u šest ligaških gostovanja ima samo tri pogotka,
+ali ima više šuteva i znatno niži sezonski xGA od domaćina. To umanjuje
+prednost 1 i povećava rizik remija u odnosu na zaključak iz same forme.
+PL Group 1 je egipatska Premier League. FilGoal navodi prvo ligaško suđenje El
+Shahdyja poslije skoro osam mjeseci, bez dovoljno svježeg uzorka kartona.
+Oba tima igraju na području Kaira, nema dugog puta.
+Sudija: Mostafa El Shahdy.
+Open-Meteo, područje meča oko 16:00 BiH: 17.2 °C, 0.0 mm, vjetar 17.6 km/h,
+udari 49.0 km/h. Udari mogu otežati duge lopte.
+
+TRŽIŠTA I PROCJENE
+FairXG nedostupan za ovaj par. Alternativa je Poissonova procjena uz sezonske
+xG i rezultate ispod.
+Tržište bez marže, TipsterArea / 1xbet, STARI presjek 27.12.2026 04:01 (zona
+nepoznata). Normalizacija reciprociteta za 1/X/2, GG/NG, više/manje od 1,5 i
+2,5. Dvoznaci iz zbira ishoda.
+1 28.36% | X 33.14% | 2 38.50% | 1X 61.50% | X2 71.64% | 12 66.86% | GG 45.16%
+| 2+ 61.98% | 3+ 37.24%
+Nezavisna procjena: 50% liga kući/gost (GF i protivnički GA), 35% sezonski
+xG/xGA, 15% zadnjih pet takmičarskih GF/GA. Ulazi: teren 1.085/1.000, xG
+1.150/1.321, forma 1.400/1.000.
+Bazni λ domaćin/gost 1.1550/1.1123. Stručna korekcija prema izostancima i
+kontekstu ×1.00/×1.00, rezultat 1.1550/1.1123. Korekcije nisu statistički
+kalibrisane.
+1 36.76% | X 28.60% | 2 34.64% | 1X 65.36% | X2 63.24% | 12 71.40% | GG 45.97%
+| 2+ 66.15% | 3+ 39.53%
+Osjetljivost nezavisne procjene na +/-0.25 očekivanih golova svake ekipe
+(scenariji, ne interval pouzdanosti):
+1 24.9–49.7% | X 25.4–33.2% | 2 23.1–47.4% | 1X 52.6–76.9% | X2 50.3–75.1% | 12
+66.8–74.6% | GG 34.4–56.1% | 2+ 52.7–76.3% | 3+ 26.1–52.3%
+Razlika AI–FairXG: N/D.
+Razlika AI minus tržište (p.p.): 1 +8.4 | X -4.5 | 2 -3.9 | 1X +3.9 | X2 -8.4 |
+12 +4.5 | GG +0.8 | 2+ +4.2 | 3+ +2.3
+Najveća razlika prema tržištu: 1 (+8.4 pp). Model daje pola težine rezultatima
+na odgovarajućem terenu, a manje sezonskoj kvaliteti prilika. Gol-razlike mogu
+biti pod uticajem malog uzorka.
+Rizik: Podaci o povredama imaju nejednaku svježinu. Navale vjetra mogu
+poremetiti visoke lopte. Uz nizak gostujući prosjek prvi gol snažno utiče na GG
+i 3+.
+Otvoreno: službeni sastavi, FairXG (zamjena je model ispod), potpuna statistika
+sudije.
+
+IZVORI
 https://tipsterarea.com/match/enppi-cairo-national-bank-sc-premier-league-egypt-961216
-Pyramids FC – Zamalek SC | obrada u toku
+https://prod-public-api.livescore.com/v1/api/app/scoreboard/soccer/1857588?countryCode=GB
+https://www.football-charts.com/leagues/egypt/premier-league/xg-table
+https://api.open-meteo.com/v1/forecast?latitude=30.04&longitude=31.3&hourly=temperature_2m,precipitation,wind_speed_10m,wind_gusts_10m&timezone=Europe%2FSarajevo&start_date=2026-12-27&end_date=2026-12-27
+https://footystats.org/egypt/egyptian-premier-league/shots
+https://gioscore.com/football/injuries?league=830
+https://www.efa.com.eg/ar/%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%AD%D9%83%D8%A7%D9%85-%D9%85%D8%A8%D8%A7%D8%B1%D8%A7%D8%AA%D9%8A-%D8%A7%D9%84%D8%A3%D8%AD%D8%AF-%D9%81%D9%8A-%D8%A7%D9%81%D8%AA%D8%AA%D8%A7%D8%AD-%D8%A7%D9%84%D8%AC%D9%88%D9%84%D8%A9-%D8%A7%D9%84%D8%AB%D8%A7%D9%84%D8%AB%D8%A9-%D8%B9%D8%B4%D8%B1%D8%A9-%D9%84%D8%AF%D9%88%D8%B1%D9%8A-ora/
+https://www.filgoal.com/articles/544926/%D8%A8%D8%B9%D8%AF-%D8%BA%D9%8A%D8%A7%D8%A8-8-%D8%A3%D8%B4%D9%87%D8%B1-%D9%85%D8%B5%D8%B7%D9%81%D9%89-%D8%A7%D9%84%D8%B4%D9%87%D8%AF%D9%8A-%D8%AD%D9%83%D9%85%D8%A7-%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D8%A7%D8%A9-%D8%A5%D9%86%D8%A8%D9%8A-%D8%B6%D8%AF-%D8%A7%D9%84%D8%A8%D9%86%D9%83-%D8%A7%D9%84%D8%A3%D9%87%D9%84%D9%8A
+https://fairxg.com/sport/football
+https://www.365scores.com/football/match/premier-league-552/enppi-national-bank-of-egypt-8300-50527-552
+https://www.fotmob.com/matches/al-sharkeyah-enppi-vs-national-bank/3z8xubk0
+
+2. Pyramids FC – Zamalek SC | 19:00 BiH
+ZVANIČNA — prvi presjek
+Provjera: 2026-12-27 12:07:34 CET
+LiveScore ID: 1857599
+
+IZOSTANCI I SASTAVI
+Pyramids: Galal i Benbouali na listi povrijeđenih. FotMob još navodi
+Fakhouryja, Lasheena i El Kartija te kaznu Ramadana Sobhija. Novija najava
+vraća Lasheena u konkurenciju, El Karti ostaje upitan. Zamalek: suspendovani
+Banza i Ahmed Sherif, povrijeđeni El Wensh, Fotouh, Adam Kayed i Amr Nasser.
+Sobhy izostavljen odlukom struke. U konkurenciji su opet Gaber, Ashraf i El
+Zenary.
+Treneri: Rulani Mokwena / Moatamed Gamal (suspendovan, uz teren ga mijenja
+Ibrahim Salah)
+Očekivane postave / opcije (procjena): Pyramids: El Shenawy / El Shibi, Marei,
+Ahmed Samy, Karim Hafez / Saber, Lasheen / Maher, Fathi, Magdi / Zico ili
+Zalaka. Zamalek: Awad / Bentayg, Ismail, Ahmed Hossam, Gaber / Shehata, El
+Said, Rabie / Isho, Mansi, Dabbagh.
+Potvrđene postave nisu dostupne u ovom presjeku.
+Uticaj (procjena): Ahmed Hossam umjesto El Wensha mijenja uigranost odbrane.
+Izostanci Banze i Sherifa smanjuju opcije u tranziciji pa spuštam gostujući
+napad. Blago dižem domaći, ali oprezno zbog neizvjesnosti Lasheena i El
+Kartija. Najviše se mijenjaju 1 i GG.
+
+POSLJEDNJIH PET — domaćin je lijevo
+Pyramids FC | 3P-2N-0I, golovi 9:3, GG 2/5, 2+ 4/5, 3+ 1/5
+23.12.2026 | PL Group 1 | Smouha SC 0 - 0 Pyramids FC
+18.12.2026 | CAF Champ. League | Pyramids FC 1 - 1 Al-Hilal Omd.
+14.12.2026 | PL Group 1 | Pyramids FC 2 - 0 National Bank
+10.12.2026 | PL Group 1 | Petrojet Suez 0 - 2 Pyramids FC
+01.12.2026 | League Cup | Pyramids FC 4 - 2 Modern Sport FC
+Odmor: 4 kalendarskih dana od poslednjeg meča.
+Zamalek SC | 3P-1N-1I, golovi 4:2, GG 1/5, 2+ 1/5, 3+ 0/5
+23.12.2026 | PL Group 1 | Zamalek SC 1 - 0 Tala'ea El-Gaish
+14.12.2026 | PL Group 1 | Smouha SC 1 - 0 Zamalek SC
+09.12.2026 | PL Group 1 | Zamalek SC 1 - 1 Al Masry Port Said
+04.12.2026 | CAF Champ. League | MC Alger 0 - 1 Zamalek SC
+28.11.2026 | CAF Champ. League | Zamalek SC 1 - 0 Club Africain Tunis
+Odmor: 4 kalendarskih dana od poslednjeg meča.
+
+H2H — zadnjih 5 takmičarskih duela (ne koristi se u modelu zbog promjena
+sastava/vremena).
+23.04.2026 | Champ. Group | Zamalek SC 1 - 0 Pyramids FC
+01.03.2026 | PL Group 1 | Pyramids FC 0 - 1 Zamalek SC
+06.11.2025 | Super Cup | Zamalek SC 0 - 0 Pyramids FC
+05.06.2025 | Egypt Cup | Pyramids FC 1 - 1 Zamalek SC
+13.05.2025 | Champ. Group | Zamalek SC 0 - 1 Pyramids FC
+
+TABELA I FORMA KUĆI / U GOSTIMA
+Pyramids FC: 1. mjesto | 34 bodova | MP 12 | P-N-I 11-1-0 | golovi 25:4
+Kući: 5P-0N-0I | GF:GA 11:2 | prosjek 2.20:0.40 | GG 40%, 2+ 80%, 3+ 40%
+Zamalek SC: 3. mjesto | 26 bodova | MP 12 | P-N-I 8-2-2 | golovi 15:7
+U gostima: 4P-0N-1I | GF:GA 7:2 | prosjek 1.40:0.40 | GG 20%, 2+ 40%, 3+ 40%
+Liga, xG/xGA po meču (Football Charts do 24.12., ukupno / 12): 1.47/0.77 i
+1.07/1.18.
+Šutevi po meču 14.3 / 12.6. U okvir 4.9 / 4.3.
+
+KONTEKST
+Lider može povećati razliku prema trećeplasiranom. Domaćih 11:2 kod kuće
+naspram 7:2 gosta na strani upućuje na oprezan početak. Oba uzorka imaju samo
+po pet mečeva. Kod Pyramidsa je 25 ligaških golova znatno iznad 17,6 xG pa
+model ne prenosi taj nivo realizacije u cijelosti.
+Stadion 30 June Air Defence. PL Group 1 je egipatska Premier League, CAF je
+afrička Liga šampiona.
+Oba tima igraju na području Kaira, nema dugog puta.
+Sudija: Mahmoud Bassiouny, uzorak BetMines 8 utakmica, 3,75 žutih i 28 faulova
+po utakmici.
+Open-Meteo, područje meča oko 19:00 BiH: 14.1 °C, 0.0 mm, vjetar 19.4 km/h,
+udari 31.3 km/h. Bez vremenske korekcije.
+
+TRŽIŠTA I PROCJENE
+FairXG nedostupan za ovaj par. Alternativa je Poissonova procjena uz sezonske
+xG i rezultate ispod.
+Tržište bez marže, TipsterArea / 1xbet, STARI presjek 27.12.2026 04:01 (zona
+nepoznata). Normalizacija reciprociteta za 1/X/2, GG/NG, više/manje od 1,5 i
+2,5. Dvoznaci iz zbira ishoda.
+1 52.29% | X 27.92% | 2 19.79% | 1X 80.21% | X2 47.71% | 12 72.08% | GG 46.76%
+| 2+ 68.03% | 3+ 43.43%
+Nezavisna procjena: 50% liga kući/gost (GF i protivnički GA), 35% sezonski
+xG/xGA, 15% zadnjih pet takmičarskih GF/GA. Ulazi: teren 1.300/0.900, xG
+1.325/0.921, forma 1.100/0.700.
+Bazni λ domaćin/gost 1.2788/0.8773. Stručna korekcija prema izostancima i
+kontekstu ×1.04/×0.90, rezultat 1.3299/0.7896. Korekcije nisu statistički
+kalibrisane.
+1 49.45% | X 28.34% | 2 22.20% | 1X 77.80% | X2 50.55% | 12 71.66% | GG 40.15%
+| 2+ 62.54% | 3+ 35.56%
+Osjetljivost nezavisne procjene na +/-0.25 očekivanih golova svake ekipe
+(scenariji, ne interval pouzdanosti):
+1 36.1–62.9% | X 24.6–33.1% | 2 12.4–34.1% | 1X 65.9–87.6% | X2 37.1–63.9% | 12
+66.9–75.4% | GG 27.5–51.3% | 2+ 48.1–73.6% | 3+ 22.2–48.6%
+Razlika AI–FairXG: N/D.
+Razlika AI minus tržište (p.p.): 1 -2.8 | X +0.4 | 2 +2.4 | 1X -2.4 | X2 +2.8 |
+12 -0.4 | GG -6.6 | 2+ -5.5 | 3+ -7.9
+Najveća razlika prema tržištu: 3+ (-7.9 pp). Model daje pola težine rezultatima
+na odgovarajućem terenu, a manje sezonskoj kvaliteti prilika. Gol-razlike mogu
+biti pod uticajem malog uzorka.
+Rizik: Oba kluba igrala su 23.12. Povratak na spisak ne garantuje minutažu. Ako
+nema oba vezna igrača domaćih, remi postaje izgledniji, a manjak opcija
+Zamaleka može ograničiti 3+.
+Otvoreno: službeni sastavi, FairXG (zamjena je model ispod), potpuna statistika
+sudije.
+
+IZVORI
 https://tipsterarea.com/match/pyramids-fc-zamalek-sc-premier-league-egypt-961217
+https://prod-public-api.livescore.com/v1/api/app/scoreboard/soccer/1857599?countryCode=GB
+https://www.football-charts.com/leagues/egypt/premier-league/xg-table
+https://api.open-meteo.com/v1/forecast?latitude=30.02&longitude=31.37&hourly=temperature_2m,precipitation,wind_speed_10m,wind_gusts_10m&timezone=Europe%2FSarajevo&start_date=2026-12-27&end_date=2026-12-27
+https://footystats.org/egypt/egyptian-premier-league/shots
+https://gioscore.com/football/injuries?league=830
+https://www.efa.com.eg/ar/%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%AD%D9%83%D8%A7%D9%85-%D9%85%D8%A8%D8%A7%D8%B1%D8%A7%D8%AA%D9%8A-%D8%A7%D9%84%D8%A3%D8%AD%D8%AF-%D9%81%D9%8A-%D8%A7%D9%81%D8%AA%D8%AA%D8%A7%D8%AD-%D8%A7%D9%84%D8%AC%D9%88%D9%84%D8%A9-%D8%A7%D9%84%D8%AB%D8%A7%D9%84%D8%AB%D8%A9-%D8%B9%D8%B4%D8%B1%D8%A9-%D9%84%D8%AF%D9%88%D8%B1%D9%8A-ora/
+https://www.filgoal.com/articles/544926/%D8%A8%D8%B9%D8%AF-%D8%BA%D9%8A%D8%A7%D8%A8-8-%D8%A3%D8%B4%D9%87%D8%B1-%D9%85%D8%B5%D8%B7%D9%81%D9%89-%D8%A7%D9%84%D8%B4%D9%87%D8%AF%D9%8A-%D8%AD%D9%83%D9%85%D8%A7-%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D8%A7%D8%A9-%D8%A5%D9%86%D8%A8%D9%8A-%D8%B6%D8%AF-%D8%A7%D9%84%D8%A8%D9%86%D9%83-%D8%A7%D9%84%D8%A3%D9%87%D9%84%D9%8A
+https://fairxg.com/sport/football
+https://english.ahram.org.eg/UI/Front/Inner.aspx?NewsContentID=586749
+https://stadelahly.cc/en/story/2200/
+https://jadwallive.com/en/news/21919
+https://www.fotmob.com/matches/zamalek-sc-vs-pyramids-fc/2a9v2el2
+https://www.yallakora.com/egyptian-league/3031/news/579729/%D9%8A%D9%84%D8%A7-%D9%83%D9%88%D8%B1%D8%A9-%D9%8A%D9%83%D8%B4%D9%81-%D8%BA%D9%8A%D8%A7%D8%A8%D8%A7%D8%AA-%D8%A7%D9%84%D8%B2%D9%85%D8%A7%D9%84%D9%83-%D8%A3%D9%85%D8%A7%D9%85-%D8%A8%D9%8A%D8%B1%D8%A7%D9%85%D9%8A%D8%AF%D8%B2-%D9%88%D8%B9%D9%88%D8%AF%D8%A9-%D8%AB%D9%84%D8%A7%D8%AB%D9%8A
+https://www.onsport.app/article/142092/%D8%AA%D8%B4%D9%83%D9%8A%D9%84-%D8%A7%D9%84%D8%B2%D9%85%D8%A7%D9%84%D9%83-%D8%A7%D9%84%D9%85%D8%AA%D9%88%D9%82%D8%B9-%D8%A3%D9%85%D8%A7%D9%85-%D8%A8%D9%8A%D8%B1%D8%A7%D9%85%D9%8A%D8%AF%D8%B2-%D9%81%D9%8A-%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D9%8A
+https://betmines.com/football-referee-statistics/egypt/premier-league-830
+
 Izvori rasporeda:
 https://prod-public-api.livescore.com/v1/api/app/date/soccer/20261227/0?countryCode=GB
 https://tipsterarea.com/matches/date-27-12-2026
