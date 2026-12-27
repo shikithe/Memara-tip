@@ -6,8 +6,8 @@
   "daily_stake": 8.62,
   "bank_after": 214.61,
   "bank_after_stakes": 214.61,
-  "provisional": true,
-  "settled": false,
+  "provisional": false,
+  "settled": true,
   "odds_verified": false,
   "tickets": [
     {
@@ -258,7 +258,9 @@
           },
           "fairxg_probability_pct": 80,
           "fairxg_source": "https://fairxg.com/sport/football/match/genk-vs-lommel-sk",
-          "goals_line": 1.5
+          "goals_line": 1.5,
+          "result_status": "promašen",
+          "final_score": "0:1"
         },
         {
           "fixture_id": "espn:football:eng.1:401879195",
@@ -517,7 +519,9 @@
           },
           "fairxg_probability_pct": 80,
           "fairxg_source": "https://fairxg.com/sport/football/match/man-united-vs-nott-m-forest",
-          "goals_line": 1.5
+          "goals_line": 1.5,
+          "result_status": "pogođen",
+          "final_score": "2:0"
         },
         {
           "fixture_id": "espn:football:bel.1:401878904",
@@ -788,7 +792,9 @@
           },
           "fairxg_probability_pct": 81,
           "fairxg_source": "https://fairxg.com/sport/football/match/gent-vs-antwerp",
-          "goals_line": 1.5
+          "goals_line": 1.5,
+          "result_status": "pogođen",
+          "final_score": "3:0"
         },
         {
           "fixture_id": "espn:football:bel.1:401878900",
@@ -1032,16 +1038,19 @@
           },
           "fairxg_probability_pct": 82,
           "fairxg_source": "https://fairxg.com/sport/football/match/mechelen-vs-waregem",
-          "goals_line": 1.5
+          "goals_line": 1.5,
+          "result_status": "pogođen",
+          "final_score": "2:1"
         }
       ],
       "combined_odds": 2.13626952,
       "joint_probability_pct_if_independent": 47.29812472456484,
       "analysis": "Procjena za četiri meča s najmanje dva gola iznosi 47.30% uz pretpostavku nezavisnosti.",
       "stake": 3.35,
-      "status": "objavljen",
-      "payout": 0,
-      "published_at_utc": "2026-12-27T14:23:23.830804+00:00"
+      "status": "izgubljen",
+      "payout": 0.0,
+      "published_at_utc": "2026-12-27T14:23:23.830804+00:00",
+      "settled_at_utc": "2026-12-27T20:34:37.845976+00:00"
     },
     {
       "id": "B",
@@ -1305,7 +1314,9 @@
           },
           "fairxg_probability_pct": 56,
           "fairxg_source": "https://fairxg.com/sport/football/match/man-united-vs-nott-m-forest",
-          "pessimistic_probability_pct": 58.824934114999564
+          "pessimistic_probability_pct": 58.824934114999564,
+          "result_status": "promašen",
+          "final_score": "2:0"
         },
         {
           "fixture_id": "espn:football:bel.1:401878900",
@@ -1549,18 +1560,21 @@
           },
           "fairxg_probability_pct": 60,
           "fairxg_source": "https://fairxg.com/sport/football/match/mechelen-vs-waregem",
-          "pessimistic_probability_pct": 57.63080766271414
+          "pessimistic_probability_pct": 57.63080766271414,
+          "result_status": "pogođen",
+          "final_score": "2:1"
         }
       ],
       "joint_probability_pct_if_independent": 37.60627861102532,
       "label": "GOLOVI 3+",
       "stake": 5.27,
-      "status": "objavljen",
-      "payout": 0
+      "status": "izgubljen",
+      "payout": 0.0,
+      "settled_at_utc": "2026-12-27T20:34:37.845976+00:00"
     }
   ],
   "total_payout": 0.0,
-  "net_change": null,
+  "net_change": -8.62,
   "analysis_status": "MemaraSix A/B · nezavisna analiza fudbalske ponude",
   "selection_method": "MemaraSix A/B · FairXG i alternativni izvori",
   "daily_budget": 22.32,
