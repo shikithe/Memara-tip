@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-28",
+  "updated_at_utc": "2026-12-28T11:59:03Z",
+  "phase": "phase2_quote_refresh",
+  "next_step": "Provjera cijena i termina",
+  "league_coverage": {
+    "total": 20,
+    "fixtures": 7,
+    "official_analyses": 7,
+    "offer_sha": "aef65b583622b257eca67f1945d692c2476656ae",
+    "analysis_sha": "fde716d8892c409d21212dd99e150071523187f3"
+  },
+  "groups": [
+    {
+      "id": 1,
+      "status": "complete_phase1",
+      "count": 7
+    }
+  ],
+  "fixtures": {},
+  "publication": {
+    "A": {
+      "status": "pending"
+    },
+    "B": {
+      "status": "pending"
+    }
+  },
+  "lease": {
+    "id": "ab-0dcb18f0-add0-8327-8e66-cad635187343",
+    "expires_at_utc": "2026-12-28T12:29:03Z"
+  }
+}
