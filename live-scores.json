@@ -1,6 +1,6 @@
 {
   "date": "2026-12-29",
-  "updated_at_utc": "2026-12-29T12:03:29.119145+00:00",
+  "updated_at_utc": "2026-12-29T12:03:47.907237+00:00",
   "source": "espn-public-unofficial",
   "errors_count": 0,
   "matches": [
@@ -15,7 +15,7 @@
       "event_id": "401879186",
       "league": "eng.1",
       "minute": null,
-      "observed_at_utc": "2026-12-29T12:03:29.119145+00:00"
+      "observed_at_utc": "2026-12-29T12:03:47.907237+00:00"
     },
     {
       "ticket": "A",
@@ -28,7 +28,59 @@
       "event_id": "401885357",
       "league": "por.1",
       "minute": null,
-      "observed_at_utc": "2026-12-29T12:03:29.119145+00:00"
+      "observed_at_utc": "2026-12-29T12:03:47.907237+00:00"
+    },
+    {
+      "ticket": "C",
+      "index": 0,
+      "home": "Hapoel Petah Tikva",
+      "away": "Maccabi Haifa",
+      "state": "scheduled",
+      "fixture_id": "livescore:football:isr.1:1800726",
+      "source": "livescore-public",
+      "event_id": "1800726",
+      "league": "isr.1",
+      "minute": null,
+      "observed_at_utc": "2026-12-29T12:03:47.907237+00:00"
+    },
+    {
+      "ticket": "C",
+      "index": 1,
+      "home": "Casa Pia AC",
+      "away": "Famalicao",
+      "state": "scheduled",
+      "fixture_id": "espn:football:por.1:401885357",
+      "source": "espn-public-unofficial",
+      "event_id": "401885357",
+      "league": "por.1",
+      "minute": null,
+      "observed_at_utc": "2026-12-29T12:03:47.907237+00:00"
+    },
+    {
+      "ticket": "C",
+      "index": 2,
+      "home": "Everton",
+      "away": "Manchester City",
+      "state": "scheduled",
+      "fixture_id": "espn:football:eng.1:401879192",
+      "source": "espn-public-unofficial",
+      "event_id": "401879192",
+      "league": "eng.1",
+      "minute": null,
+      "observed_at_utc": "2026-12-29T12:03:47.907237+00:00"
+    },
+    {
+      "ticket": "C",
+      "index": 3,
+      "home": "Benfica",
+      "away": "Sporting CP",
+      "state": "scheduled",
+      "fixture_id": "espn:football:por.1:401885350",
+      "source": "espn-public-unofficial",
+      "event_id": "401885350",
+      "league": "por.1",
+      "minute": null,
+      "observed_at_utc": "2026-12-29T12:03:47.907237+00:00"
     }
   ],
   "bank_unchanged": true
