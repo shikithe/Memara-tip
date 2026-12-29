@@ -1,156 +1,146 @@
 {
-  "date": "2026-12-27",
+  "date": "2026-12-29",
   "approval_source": "chatgpt_ai_analyst",
   "publication_allowed": true,
-  "publication_mode": "manual_user_requested",
-  "publication_override": "user_requested_2026-12-27",
-  "approved_at_utc": "2026-12-27T14:23:07.815Z",
-  "source_fingerprint": "990537c2cc0a993916a3a1993b41bf135f926a3887245c33444f9a41bda43d72",
-  "model": "Nezavisna 50%, FairXG 30%, tržište 20%. Bez FairXG 60% nezavisna i 40% tržište. Bez 12.",
+  "publication_mode": "scheduled_1300",
+  "approved_at_utc": "2026-12-29T12:03:03Z",
   "tickets": [
     {
-      "id": "B",
-      "combined_odds": 2.97,
-      "analysis": "Današnji ručni izbor; Betano, zajednička procjena 37.6063% uz nezavisnost, pesimistična 33.9013%.",
+      "id": "A",
+      "combined_odds": 1.96,
+      "analysis": "Dva X2 pokrivaju remi. Prihvatljiv uz rizik, baza 52,264%, stres 47,783%.",
       "matches": [
         {
-          "fixture_id": "espn:football:eng.1:401879195",
+          "fixture_id": "espn:football:eng.1:401879186",
           "league": "eng.1",
-          "home": "Manchester United",
-          "away": "Nottingham Forest",
-          "start_utc": "2026-12-27T16:30:00+00:00",
-          "event_id": "401879195",
+          "home": "Tottenham Hotspur",
+          "away": "Brighton & Hove Albion",
+          "start_utc": "2026-12-29T19:30:00+00:00",
+          "event_id": "401879186",
           "sport": "football",
-          "match": "Manchester United - Nottingham Forest",
-          "pick": "3+",
-          "odd": 1.65,
+          "match": "Tottenham Hotspur - Brighton & Hove Albion",
+          "pick": "X2",
+          "odd": 1.4,
           "odds_type": "bookmaker",
-          "bookmaker": "Betano",
-          "source": "https://www.singlebet.net/odds/manchester-utd-vs-nottingham-2026-12-27-3868969/",
-          "quote_checked_at_utc": "2026-12-27T14:18:04.130049+00:00",
+          "bookmaker": "Spreadex",
+          "source": "https://myoddson.com/football/england/premier-league/tottenham-v-brighton/double-chance",
+          "quote_checked_at_utc": "2026-12-29T12:01:39.893217+00:00",
           "quote_snapshot": {
             "market_state": "public prematch",
             "source_update_time": "unknown",
-            "live_id": "1793716",
+            "live_id": "1793707",
             "live_status": "NS",
-            "checked_at_utc": "2026-12-27T14:19:22.344265+00:00"
+            "checked_at_utc": "2026-12-29T12:01:39.893217+00:00"
           },
-          "independent_probability_pct": 66.80490450490949,
-          "market_probability_pct": 58.22784810126582,
-          "final_probability_pct": 61.84802187270791,
-          "analysis": "United je posljednji i pod pritiskom da krene visoko. Velik broj šuteva ne daje isti broj golova. Forest može prepustiti posjed i napasti prostor iza bekova. Domaća odbrana sa 2,29 primljenih po utakmici objašnjava veće povjerenje modela u goste. Shaw uz Maguirea i manjak defanzivnih veznih povećavaju prostor za Gibbs-Whitea. Delap pokriva izostanak Wooda. Povratak Murilla i zamjena Šeška pokretljivijim Cunhom smanjuju prednost domaćina u skoku. Spuštam domaći napad i dižem gostujući, najviše utiče na X2 i GG. Predmeč izvori kadra ponovo učitani; službeni sastav nije potvrđen u dostupnom presjeku. Nezavisna Poisson 66.8049%, FairXG 56.0000%, tržište bez marže 58.2278%. Zaključna 61.8480%, pesimistična 58.8249%, prag 60.6061%, višak 1.2420 pp; očekivani neto/jedinici 0.0205. prihvatljiv uz rizik. λ H/A: 1.5872/1.8535. (zaokruženi prikaz zvaničnog modela).",
+          "independent_probability_pct": 75.06533793427776,
+          "market_probability_pct": 70.14710124026536,
+          "final_probability_pct": 72.64444427720522,
+          "analysis": "Tottenham | 11. mjesto, 17 kola, 23 bodova, 18:17 Kući P-R-I 4-3-2, golovi 12:8. Razmak 3 dana. Brighton | 3. mjesto, 17 kola, 33 bodova, 36:11 U gostima P-R-I 4-2-3, golovi 15:8. Razmak 3 dana. Poisson λ 0.95620915 + 1.44640523. Napad i protivnička odbrana pola-pola, sezona 60%, teren 40%. Simons i Odobert van stroja, Maddison i Kudus nose kreaciju. Brighton bez Dunka i Mitome prema najavama. Kostoulas je opcija naprijed. Izostanci krila mogu sniziti GG, dok visoki presing gostiju protiv De Zerbijevog izlaska otvara tranziciju. Brighton brani treće mjesto. X2 procjena 72.6444%, nezavisna 75.0653%, tržište bez marže 70.1471%, FairXG 70.3. 50% nezavisna, 25% FairXG, 25% tržište, bez FairXG 70% nezavisna i 30% tržište. Stres ±0,15 gola po timu. Bez Simonsa i Odoberta je manje prodora domaćina, što ide u prilog X2. Bez Dunkove kontrole prekida Brighton može izgubiti i uz bolji presing. Tzimas upitan.",
           "research_sources": [
-            "https://www.singlebet.net/odds/manchester-utd-vs-nottingham-2026-12-27-3868969/",
-            "https://raw.githubusercontent.com/shikithe/Memara-tip/iphone-downloads/analiza-utakmica.txt",
-            "https://tipsterarea.com/match/manchester-united-nottingham-premier-league-england-961198",
-            "https://prod-public-api.livescore.com/v1/api/app/scoreboard/soccer/1793716?countryCode=GB",
-            "https://www.xglabfootball.com/en/matches/manchester-united-nottingham-forest-2026-12-27/",
-            "https://api.open-meteo.com/v1/forecast?latitude=53.463&longitude=-2.29&hourly=temperature_2m,precipitation,wind_speed_10m,wind_gusts_10m&timezone=Europe%2FSarajevo&start_date=2026-12-27&end_date=2026-12-27",
-            "https://tendenzstats.com/en/ligas/premier-league/tiros",
-            "https://www.premierleague.com/ar/news/4777690/premier-league-referee-appointments-matchweek-17-officials",
-            "https://www.theyshoot.com/stats/premier-league/referees/",
-            "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261227",
-            "https://fairxg.com/sport/football/match/man-united-vs-nott-m-forest",
-            "https://www.espn.com/soccer/story/_/id/50877353/manchester-united-vs-nottingham-forest-team-news-injury-updates",
-            "https://www.sportsmole.co.uk/football/man-utd/injury-news/news/poch-confirms-six-absences-as-united-crisis-bites_611859.html",
-            "https://www.sportsmole.co.uk/football/man-utd/preview/man-utd-vs-nottm-forest-prediction-team-news-lineups_611802.html",
-            "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=401879195"
+            "https://myoddson.com/football/england/premier-league/tottenham-v-brighton/double-chance",
+            "https://prod-public-api.livescore.com/v1/api/app/date/soccer/20261229/0?countryCode=GB",
+            "https://tipsterarea.com/match/tottenham-brighton-premier-league-england-961289",
+            "https://www.thestatszone.com/tottenham-vs-brighton-preview-team-news-prediction-256360",
+            "https://www.squawka.com/us/news/premier-league/match-preview-tottenham-vs-brighton-29-12-26-premier-league/",
+            "https://dave.sport/news/tottenham-vs-brighton-injury-news-29-dec-2026/",
+            "https://sports.yahoo.com/soccer/articles/tottenham-hotspur-vs-brighton-predicted-050000141.html",
+            "https://fairxg.com/sport/football",
+            "https://fairxg.com/sport/football/match/tottenham-vs-brighton",
+            "https://nofluffpicks.com/uk/match/tottenham-hotspur-vs-brighton-hove-albion-2026-12-29"
           ],
           "research": {
-            "summary": "United je posljednji i pod pritiskom da krene visoko. Velik broj šuteva ne daje isti broj golova. Forest može prepustiti posjed i napasti prostor iza bekova. Domaća odbrana sa 2,29 primljenih po utakmici objašnjava veće povjerenje modela u goste.",
+            "summary": "Tottenham | 11. mjesto, 17 kola, 23 bodova, 18:17 Kući P-R-I 4-3-2, golovi 12:8. Razmak 3 dana. Brighton | 3. mjesto, 17 kola, 33 bodova, 36:11 U gostima P-R-I 4-2-3, golovi 15:8. Razmak 3 dana. Poisson λ 0.95620915 + 1.44640523. Napad i protivnička odbrana pola-pola, sezona 60%, teren 40%.",
             "pros": [
-              "Shaw uz Maguirea i manjak defanzivnih veznih povećavaju prostor za Gibbs-Whitea. Delap pokriva izostanak Wooda. Povratak Murilla i zamjena Šeška pokretljivijim Cunhom smanjuju prednost domaćina u skoku. Spuštam domaći napad i dižem gostujući, najviše utiče na X2 i GG.",
-              "Nezavisna Poisson 66.8049%, FairXG 56.0000%, tržište bez marže 58.2278%. Zaključna 61.8480%, pesimistična 58.8249%, prag 60.6061%, višak 1.2420 pp; očekivani neto/jedinici 0.0205. prihvatljiv uz rizik. λ H/A: 1.5872/1.8535. (zaokruženi prikaz zvaničnog modela)."
+              " Bez Simonsa i Odoberta je manje prodora domaćina, što ide u prilog X2. Bez Dunkove kontrole prekida Brighton može izgubiti i uz bolji presing. Tzimas upitan."
             ],
             "risks": [
-              "Rani gol mijenja ritam. Ako Forest sa tri štopera zatvori sredinu, remi ostaje realan, uz manju šansu za 3+.",
-              "Predmeč izvori kadra ponovo učitani; službeni sastav nije potvrđen u dostupnom presjeku.",
-              "Poisson i kombinovanje vjerovatnoća nisu garancija."
+              "Simons i Odobert van stroja, Maddison i Kudus nose kreaciju. Brighton bez Dunka i Mitome prema najavama. Kostoulas je opcija naprijed. Izostanci krila mogu sniziti GG, dok visoki presing gostiju protiv De Zerbijevog izlaska otvara tranziciju. Brighton brani treće mjesto.",
+              "Sastavi nisu potvrđeni. Model ne koriguje kvalitet protivnika.",
+              "Pesimistična procjena 69.2856% ispod praga 71,4286%."
             ],
-            "injuries": "United bez Martíneza, De Ligta, Yora, Balebe, Ugartea i Šeška. Mbeumo je trenirao poslije problema sa stopalom. Forest bez Wooda i Savone, McAtee i Domínguez upitni. Murillo se vraća nakon suspenzije, Delap je spreman. Shaw uz Maguirea i manjak defanzivnih veznih povećavaju prostor za Gibbs-Whitea. Delap pokriva izostanak Wooda. Povratak Murilla i zamjena Šeška pokretljivijim Cunhom smanjuju prednost domaćina u skoku. Spuštam domaći napad i dižem gostujući, najviše utiče na X2 i GG. Predmeč izvori kadra ponovo učitani; službeni sastav nije potvrđen u dostupnom presjeku.",
-            "conclusion": "Nezavisna Poisson 66.8049%, FairXG 56.0000%, tržište bez marže 58.2278%. Zaključna 61.8480%, pesimistična 58.8249%, prag 60.6061%, višak 1.2420 pp; očekivani neto/jedinici 0.0205. prihvatljiv uz rizik. λ H/A: 1.5872/1.8535. (zaokruženi prikaz zvaničnog modela).",
+            "injuries": "Simons i Odobert van stroja, Maddison i Kudus nose kreaciju. Brighton bez Dunka i Mitome prema najavama. Kostoulas je opcija naprijed. Izostanci krila mogu sniziti GG, dok visoki presing gostiju protiv De Zerbijevog izlaska otvara tranziciju. Brighton brani treće mjesto. Bez Simonsa i Odoberta je manje prodora domaćina, što ide u prilog X2. Bez Dunkove kontrole prekida Brighton može izgubiti i uz bolji presing. Tzimas upitan.",
             "form": {
               "home": [
                 {
-                  "date": "2026-12-20",
+                  "date": "2026-12-26",
+                  "competition": "Premier League",
+                  "opponent": "Bournemouth",
+                  "venue": "home",
+                  "gf": 1,
+                  "ga": 0
+                },
+                {
+                  "date": "2026-12-19",
+                  "competition": "Premier League",
+                  "opponent": "Liverpool",
+                  "venue": "away",
+                  "gf": 1,
+                  "ga": 2
+                },
+                {
+                  "date": "2026-12-14",
+                  "competition": "Premier League",
+                  "opponent": "Hull City",
+                  "venue": "away",
+                  "gf": 0,
+                  "ga": 2
+                },
+                {
+                  "date": "2026-12-06",
+                  "competition": "Premier League",
                   "opponent": "Arsenal",
-                  "competition": "Premier League",
-                  "venue": "away",
-                  "gf": 2,
-                  "ga": 3
-                },
-                {
-                  "date": "2026-12-13",
-                  "opponent": "Crystal Palace",
-                  "competition": "Premier League",
-                  "venue": "away",
-                  "gf": 1,
-                  "ga": 2
-                },
-                {
-                  "date": "2026-12-08",
-                  "opponent": "RB Leipzig",
-                  "competition": "ChL Group",
                   "venue": "home",
                   "gf": 1,
                   "ga": 1
                 },
                 {
-                  "date": "2026-12-05",
-                  "opponent": "Coventry",
+                  "date": "2026-12-03",
                   "competition": "Premier League",
+                  "opponent": "Fulham",
                   "venue": "home",
-                  "gf": 3,
-                  "ga": 1
-                },
-                {
-                  "date": "2026-12-02",
-                  "opponent": "Newcastle",
-                  "competition": "Premier League",
-                  "venue": "away",
                   "gf": 1,
-                  "ga": 2
+                  "ga": 1
                 }
               ],
               "away": [
                 {
-                  "date": "2026-12-20",
-                  "opponent": "Everton",
+                  "date": "2026-12-26",
                   "competition": "Premier League",
-                  "venue": "home",
-                  "gf": 2,
-                  "ga": 1
-                },
-                {
-                  "date": "2026-12-13",
-                  "opponent": "Sunderland",
-                  "competition": "Premier League",
+                  "opponent": "Fulham",
                   "venue": "away",
-                  "gf": 2,
-                  "ga": 2
-                },
-                {
-                  "date": "2026-12-05",
-                  "opponent": "Brighton",
-                  "competition": "Premier League",
-                  "venue": "home",
-                  "gf": 0,
+                  "gf": 4,
                   "ga": 0
                 },
                 {
-                  "date": "2026-12-02",
-                  "opponent": "Hull City",
+                  "date": "2026-12-20",
                   "competition": "Premier League",
+                  "opponent": "Ipswich",
+                  "venue": "home",
+                  "gf": 4,
+                  "ga": 0
+                },
+                {
+                  "date": "2026-12-17",
+                  "competition": "CL Group",
+                  "opponent": "Panathinaikos",
                   "venue": "away",
                   "gf": 1,
                   "ga": 1
                 },
                 {
-                  "date": "2026-11-27",
-                  "opponent": "Chelsea",
+                  "date": "2026-12-13",
                   "competition": "Premier League",
+                  "opponent": "Everton",
                   "venue": "home",
-                  "gf": 3,
+                  "gf": 2,
+                  "ga": 1
+                },
+                {
+                  "date": "2026-12-10",
+                  "competition": "CL Group",
+                  "opponent": "Monaco",
+                  "venue": "home",
+                  "gf": 2,
                   "ga": 2
                 }
               ]
@@ -158,365 +148,283 @@
             "absences": {
               "home": [
                 {
-                  "player": "Lisandro Martínez",
-                  "status": "povreda; trener ga isključio"
+                  "player": "Xavi Simons",
+                  "status": "odsutan"
                 },
                 {
-                  "player": "Matthijs de Ligt",
-                  "status": "povreda; trener ga isključio"
+                  "player": "Wilson Odobert",
+                  "status": "odsutan"
                 },
                 {
-                  "player": "Leny Yoro",
-                  "status": "povreda"
+                  "player": "Tosin Adarabioyo",
+                  "status": "prijavljena povreda, provjera sastava otvorena"
                 },
                 {
-                  "player": "Carlos Baleba",
-                  "status": "povreda"
-                },
-                {
-                  "player": "Manuel Ugarte",
-                  "status": "povreda"
-                },
-                {
-                  "player": "Benjamin Šeško",
-                  "status": "povreda"
-                },
-                {
-                  "player": "Bryan Mbeumo",
-                  "status": "upitan, trenirao"
+                  "player": "Savio",
+                  "status": "prijavljena povreda, provjera sastava otvorena"
                 }
               ],
               "away": [
                 {
-                  "player": "Chris Wood",
-                  "status": "povreda"
+                  "player": "Lewis Dunk",
+                  "status": "odsutan prema najavi"
                 },
                 {
-                  "player": "Nicolò Savona",
-                  "status": "povreda"
+                  "player": "Kaoru Mitoma",
+                  "status": "odsutan prema najavi"
                 },
                 {
-                  "player": "James McAtee",
-                  "status": "upitan"
+                  "player": "Malick Yalcouye",
+                  "status": "prijavljena povreda, provjera sastava otvorena"
                 },
                 {
-                  "player": "Nicolás Domínguez",
-                  "status": "upitan"
+                  "player": "Evan Ferguson",
+                  "status": "prijavljena povreda, provjera sastava otvorena"
+                },
+                {
+                  "player": "Yohanna",
+                  "status": "prijavljena povreda, provjera sastava otvorena"
                 }
               ]
             },
+            "conclusion": "X2 procjena 72.6444%, nezavisna 75.0653%, tržište bez marže 70.1471%, FairXG 70.3. 50% nezavisna, 25% FairXG, 25% tržište, bez FairXG 70% nezavisna i 30% tržište. Stres ±0,15 gola po timu.",
             "sources": [
               [
-                "Aktuelna predmeč cijena Betano",
-                "https://www.singlebet.net/odds/manchester-utd-vs-nottingham-2026-12-27-3868969/"
+                "myoddson.com",
+                "https://myoddson.com/football/england/premier-league/tottenham-v-brighton/double-chance"
               ],
               [
-                "Zvanični dnevni TXT",
-                "https://raw.githubusercontent.com/shikithe/Memara-tip/iphone-downloads/analiza-utakmica.txt"
+                "prod-public-api.livescore.com",
+                "https://prod-public-api.livescore.com/v1/api/app/date/soccer/20261229/0?countryCode=GB"
               ],
               [
-                "Prva analiza",
-                "https://tipsterarea.com/match/manchester-united-nottingham-premier-league-england-961198"
+                "tipsterarea.com",
+                "https://tipsterarea.com/match/tottenham-brighton-premier-league-england-961289"
               ],
               [
-                "Ponovna provjera live-1793716",
-                "https://prod-public-api.livescore.com/v1/api/app/scoreboard/soccer/1793716?countryCode=GB"
+                "www.thestatszone.com",
+                "https://www.thestatszone.com/tottenham-vs-brighton-preview-team-news-prediction-256360"
               ],
               [
-                "Prva analiza",
-                "https://www.xglabfootball.com/en/matches/manchester-united-nottingham-forest-2026-12-27/"
+                "www.squawka.com",
+                "https://www.squawka.com/us/news/premier-league/match-preview-tottenham-vs-brighton-29-12-26-premier-league/"
               ],
               [
-                "Prva analiza",
-                "https://api.open-meteo.com/v1/forecast?latitude=53.463&longitude=-2.29&hourly=temperature_2m,precipitation,wind_speed_10m,wind_gusts_10m&timezone=Europe%2FSarajevo&start_date=2026-12-27&end_date=2026-12-27"
+                "dave.sport",
+                "https://dave.sport/news/tottenham-vs-brighton-injury-news-29-dec-2026/"
               ],
               [
-                "Prva analiza",
-                "https://tendenzstats.com/en/ligas/premier-league/tiros"
+                "sports.yahoo.com",
+                "https://sports.yahoo.com/soccer/articles/tottenham-hotspur-vs-brighton-predicted-050000141.html"
               ],
               [
-                "Prva analiza",
-                "https://www.premierleague.com/ar/news/4777690/premier-league-referee-appointments-matchweek-17-officials"
+                "fairxg.com",
+                "https://fairxg.com/sport/football"
               ],
               [
-                "Prva analiza",
-                "https://www.theyshoot.com/stats/premier-league/referees/"
+                "fairxg.com",
+                "https://fairxg.com/sport/football/match/tottenham-vs-brighton"
               ],
               [
-                "Prva analiza",
-                "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261227"
-              ],
-              [
-                "Ponovna provjera news-1793716-8",
-                "https://fairxg.com/sport/football/match/man-united-vs-nott-m-forest"
-              ],
-              [
-                "Ponovna provjera news-1793716-9",
-                "https://www.espn.com/soccer/story/_/id/50877353/manchester-united-vs-nottingham-forest-team-news-injury-updates"
-              ],
-              [
-                "Ponovna provjera news-1793716-10",
-                "https://www.sportsmole.co.uk/football/man-utd/injury-news/news/poch-confirms-six-absences-as-united-crisis-bites_611859.html"
-              ],
-              [
-                "Ponovna provjera news-1793716-11",
-                "https://www.sportsmole.co.uk/football/man-utd/preview/man-utd-vs-nottm-forest-prediction-team-news-lineups_611802.html"
-              ],
-              [
-                "Ponovna provjera espn-1793716",
-                "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=401879195"
+                "nofluffpicks.com",
+                "https://nofluffpicks.com/uk/match/tottenham-hotspur-vs-brighton-hove-albion-2026-12-29"
               ]
             ]
           },
-          "fairxg_probability_pct": 56,
-          "fairxg_source": "https://fairxg.com/sport/football/match/man-united-vs-nott-m-forest",
-          "pessimistic_probability_pct": 58.824934114999564
+          "fairxg_probability_pct": 70.3,
+          "fairxg_source": "https://fairxg.com/sport/football",
+          "pessimistic_probability_pct": 69.28555756276259
         },
         {
-          "fixture_id": "espn:football:bel.1:401878900",
-          "league": "bel.1",
-          "home": "KV Mechelen",
-          "away": "Zulte-Waregem",
-          "start_utc": "2026-12-27T18:15:00+00:00",
-          "event_id": "401878900",
+          "fixture_id": "espn:football:por.1:401885357",
+          "league": "por.1",
+          "home": "Casa Pia",
+          "away": "FC Famalicao",
+          "start_utc": "2026-12-29T18:45:00+00:00",
+          "event_id": "401885357",
           "sport": "football",
-          "match": "KV Mechelen - Zulte-Waregem",
-          "pick": "3+",
-          "odd": 1.8,
+          "match": "Casa Pia - FC Famalicao",
+          "pick": "X2",
+          "odd": 1.4,
           "odds_type": "bookmaker",
-          "bookmaker": "Betano",
-          "source": "https://www.singlebet.net/odds/kv-mechelen-vs-waregem-2026-12-27-3867366/",
-          "quote_checked_at_utc": "2026-12-27T14:18:04.052637+00:00",
+          "bookmaker": "Spreadex",
+          "source": "https://myoddson.com/football/portugal/primeira-liga/casa-pia-v-famalicao/double-chance",
+          "quote_checked_at_utc": "2026-12-29T12:01:43.612701+00:00",
           "quote_snapshot": {
             "market_state": "public prematch",
             "source_update_time": "unknown",
-            "live_id": "1798217",
+            "live_id": "1816483",
             "live_status": "NS",
-            "checked_at_utc": "2026-12-27T14:19:25.430561+00:00"
+            "checked_at_utc": "2026-12-29T12:01:43.612701+00:00"
           },
-          "independent_probability_pct": 64.30996935021429,
-          "market_probability_pct": 53.246753246753244,
-          "final_probability_pct": 60.804335324457796,
-          "analysis": "Mechelen mora popravljati plasman. Poslije promjene trenera prioritet je odbrambena organizacija. Primljenih 20 golova na sedam domaćih utakmica povećava procjenu za 2 i 3+, dok samo devet pogodaka Zultea na osam gostovanja upozorava na precjenjivanje tog efekta. Bez Boersme je Lohunanu-Mbasi opcija kao jedini istureni igrač. Smanjujem domaći napad. Duge povrede u odbrani dijelom su već u podacima, pa ih dodatno ne uračunavam u korist Emente. Predmeč izvori kadra ponovo učitani; službeni sastav nije potvrđen u dostupnom presjeku. Nezavisna Poisson 64.3100%, FairXG 60.0000%, tržište bez marže 53.2468%. Zaključna 60.8043%, pesimistična 57.6308%, prag 55.5556%, višak 5.2488 pp; očekivani neto/jedinici 0.0945. viša pouzdanost. λ H/A: 1.3534/1.9592. (zaokruženi prikaz zvaničnog modela).",
+          "independent_probability_pct": 76.88810513036083,
+          "market_probability_pct": 67.00350587750052,
+          "final_probability_pct": 71.94492903455554,
+          "analysis": "Casa Pia | 16. mjesto, 15 kola, 11 bodova, 10:25 Kući P-R-I 0-1-6, golovi 2:17. Razmak 10 dana. Famalicao | 10. mjesto, 15 kola, 17 bodova, 23:25 U gostima P-R-I 2-3-3, golovi 13:13. Razmak 8 dana. Poisson λ 1.08214286 + 1.77071429. Napad i protivnička odbrana pola-pola, sezona 60%, teren 40%. Gomes se vratio u kadar, Sequeira vjerovatno ostaje na golu. Cassiano ili Henrique Araujo u špicu protiv Koutsiasa (8 ligaških golova). Casa Pia sa samo 10 golova ima razlog braniti bod, što ograničava 3+. Geraldesu prijeti buduća suspenzija. X2 procjena 71.9449%, nezavisna 76.8881%, tržište bez marže 67.0035%, FairXG 67.0. 50% nezavisna, 25% FairXG, 25% tržište, bez FairXG 70% nezavisna i 30% tržište. Stres ±0,15 gola po timu. Gomes nema potvrđenu spremnost za 90 minuta. Sequeira očekivan. Nema potvrđene nove suspenzije. Dva domaća gola u sedam domaćinstava daju prednost X2, uz pokriće remija.",
           "research_sources": [
-            "https://www.singlebet.net/odds/kv-mechelen-vs-waregem-2026-12-27-3867366/",
-            "https://raw.githubusercontent.com/shikithe/Memara-tip/iphone-downloads/analiza-utakmica.txt",
-            "https://tipsterarea.com/match/mechelen-zulte-waregem-pro-league-belgium-961205",
-            "https://prod-public-api.livescore.com/v1/api/app/scoreboard/soccer/1798217?countryCode=GB",
-            "https://www.xglabfootball.com/en/matches/kv-mechelen-zulte-waregem-2026-12-27/",
-            "https://api.open-meteo.com/v1/forecast?latitude=51.04&longitude=4.484&hourly=temperature_2m,precipitation,wind_speed_10m,wind_gusts_10m&timezone=Europe%2FSarajevo&start_date=2026-12-27&end_date=2026-12-27",
-            "https://tendenzstats.com/en/ligas/pro-league/tiros",
-            "https://www.walfoot.be/news/2026-12-22/voici-les-arbitres-de-la-16e-journee-de-jupiler-pro-league",
-            "https://balonario.com/en/referees/belgian-pro-league/",
-            "https://site.api.espn.com/apis/site/v2/sports/soccer/bel.1/scoreboard?dates=20261227",
-            "https://fairxg.com/sport/football/match/mechelen-vs-waregem",
-            "https://www.bet-experts.nl/nieuws/kv-mechelen-zulte-waregem-voorspelling-wedtips",
-            "https://www.radioreflex.be/2026/12/24/kv-mechelen-trekt-met-hernieuwd-vertrouwen-naar-laatste-wedstrijd-van-het-jaar/",
-            "https://www.voetbalkrant.com/nieuws/2026-12-24/hollerbach-heeft-eisen-bij-kv-mechelen-dat-zou-vanzelfsprekend-moeten-zijn",
-            "https://esseveenieuws.be/wedstrijd/pro-league/mechelen-zulte-waregem/27-12-2026",
-            "https://news.bet365.nl/nl-nl/article/mechelen-zulte-waregem-opstellingen-voorspellingen-en-tv-zender/2026122412585120494",
-            "https://site.api.espn.com/apis/site/v2/sports/soccer/bel.1/summary?event=401878900"
+            "https://myoddson.com/football/portugal/primeira-liga/casa-pia-v-famalicao/double-chance",
+            "https://prod-public-api.livescore.com/v1/api/app/date/soccer/20261229/0?countryCode=GB",
+            "https://tipsterarea.com/match/casa-pia-famalicao-primeira-liga-portugal-961330",
+            "https://www.sportsmole.co.uk/football/famalicao/preview/casa-pia-vs-famalicao-prediction-team-news-lineups_611909.html",
+            "https://injuriesandsuspensions.com/reports/primeira-liga-injury-report-2026-12-29",
+            "https://deeppreviews.com/previews/casa-pia-vs-famalicao-2026-12-29",
+            "https://www.freakbets.com/predictions/casa-pia-vs-famalicao-1575582",
+            "https://fairxg.com/sport/football",
+            "https://fairxg.com/sport/football/match/casa-pia-vs-famalicao",
+            "https://plusbet.eu/en/match/casa-pia-famalicao-1575582/"
           ],
           "research": {
-            "summary": "Mechelen mora popravljati plasman. Poslije promjene trenera prioritet je odbrambena organizacija. Primljenih 20 golova na sedam domaćih utakmica povećava procjenu za 2 i 3+, dok samo devet pogodaka Zultea na osam gostovanja upozorava na precjenjivanje tog efekta.",
+            "summary": "Casa Pia | 16. mjesto, 15 kola, 11 bodova, 10:25 Kući P-R-I 0-1-6, golovi 2:17. Razmak 10 dana. Famalicao | 10. mjesto, 15 kola, 17 bodova, 23:25 U gostima P-R-I 2-3-3, golovi 13:13. Razmak 8 dana. Poisson λ 1.08214286 + 1.77071429. Napad i protivnička odbrana pola-pola, sezona 60%, teren 40%.",
             "pros": [
-              "Bez Boersme je Lohunanu-Mbasi opcija kao jedini istureni igrač. Smanjujem domaći napad. Duge povrede u odbrani dijelom su već u podacima, pa ih dodatno ne uračunavam u korist Emente.",
-              "Nezavisna Poisson 64.3100%, FairXG 60.0000%, tržište bez marže 53.2468%. Zaključna 60.8043%, pesimistična 57.6308%, prag 55.5556%, višak 5.2488 pp; očekivani neto/jedinici 0.0945. viša pouzdanost. λ H/A: 1.3534/1.9592. (zaokruženi prikaz zvaničnog modela)."
+              " Gomes nema potvrđenu spremnost za 90 minuta. Sequeira očekivan. Nema potvrđene nove suspenzije. Dva domaća gola u sedam domaćinstava daju prednost X2, uz pokriće remija."
             ],
             "risks": [
-              "Najave predviđaju petoricu pozadi, ali Hollerbach je probao i četvoricu. Promjena sistema povećava neizvjesnost procjene GG.",
-              "Predmeč izvori kadra ponovo učitani; službeni sastav nije potvrđen u dostupnom presjeku.",
-              "Poisson i kombinovanje vjerovatnoća nisu garancija."
+              "Gomes se vratio u kadar, Sequeira vjerovatno ostaje na golu. Cassiano ili Henrique Araujo u špicu protiv Koutsiasa (8 ligaških golova). Casa Pia sa samo 10 golova ima razlog braniti bod, što ograničava 3+. Geraldesu prijeti buduća suspenzija.",
+              "Sastavi nisu potvrđeni. Model ne koriguje kvalitet protivnika.",
+              "Pesimistična procjena 68.9652% ispod praga 71,4286%."
             ],
-            "injuries": "Mechelen prijavljuje duže odsutne Ayodelea, Hjelda i Boersmu, te povrede Corbaniea i Decoenea. Hollerbach ne prijavljuje novu povredu. Za Zulte nema potvrđenih novih izostanaka ili kazni u pregledanim najavama. Bez Boersme je Lohunanu-Mbasi opcija kao jedini istureni igrač. Smanjujem domaći napad. Duge povrede u odbrani dijelom su već u podacima, pa ih dodatno ne uračunavam u korist Emente. Predmeč izvori kadra ponovo učitani; službeni sastav nije potvrđen u dostupnom presjeku.",
-            "conclusion": "Nezavisna Poisson 64.3100%, FairXG 60.0000%, tržište bez marže 53.2468%. Zaključna 60.8043%, pesimistična 57.6308%, prag 55.5556%, višak 5.2488 pp; očekivani neto/jedinici 0.0945. viša pouzdanost. λ H/A: 1.3534/1.9592. (zaokruženi prikaz zvaničnog modela).",
+            "injuries": "Gomes se vratio u kadar, Sequeira vjerovatno ostaje na golu. Cassiano ili Henrique Araujo u špicu protiv Koutsiasa (8 ligaških golova). Casa Pia sa samo 10 golova ima razlog braniti bod, što ograničava 3+. Geraldesu prijeti buduća suspenzija. Gomes nema potvrđenu spremnost za 90 minuta. Sequeira očekivan. Nema potvrđene nove suspenzije. Dva domaća gola u sedam domaćinstava daju prednost X2, uz pokriće remija.",
             "form": {
               "home": [
                 {
                   "date": "2026-12-19",
-                  "opponent": "SK Beveren",
-                  "competition": "Pro League",
+                  "competition": "Primeira Liga",
+                  "opponent": "Arouca",
                   "venue": "away",
                   "gf": 1,
                   "ga": 1
                 },
                 {
                   "date": "2026-12-13",
-                  "opponent": "Union Saint-Gilloise",
-                  "competition": "Pro League",
+                  "competition": "Primeira Liga",
+                  "opponent": "Nacional",
                   "venue": "home",
+                  "gf": 0,
+                  "ga": 1
+                },
+                {
+                  "date": "2026-12-06",
+                  "competition": "Primeira Liga",
+                  "opponent": "Rio Ave",
+                  "venue": "away",
+                  "gf": 2,
+                  "ga": 2
+                },
+                {
+                  "date": "2026-11-30",
+                  "competition": "Primeira Liga",
+                  "opponent": "SC Braga",
+                  "venue": "home",
+                  "gf": 1,
+                  "ga": 1
+                },
+                {
+                  "date": "2026-11-21",
+                  "competition": "Portuguese Cup",
+                  "opponent": "Atletico CP",
+                  "venue": "away",
+                  "gf": 0,
+                  "ga": 1
+                }
+              ],
+              "away": [
+                {
+                  "date": "2026-12-21",
+                  "competition": "Primeira Liga",
+                  "opponent": "Porto",
+                  "venue": "home",
+                  "gf": 3,
+                  "ga": 4
+                },
+                {
+                  "date": "2026-12-13",
+                  "competition": "Primeira Liga",
+                  "opponent": "Moreirense",
+                  "venue": "away",
+                  "gf": 2,
+                  "ga": 2
+                },
+                {
+                  "date": "2026-12-06",
+                  "competition": "Primeira Liga",
+                  "opponent": "Academico de Viseu",
+                  "venue": "home",
+                  "gf": 3,
+                  "ga": 1
+                },
+                {
+                  "date": "2026-11-30",
+                  "competition": "Primeira Liga",
+                  "opponent": "Benfica",
+                  "venue": "away",
                   "gf": 0,
                   "ga": 4
                 },
                 {
-                  "date": "2026-11-28",
-                  "opponent": "Cercle Brugge",
-                  "competition": "Pro League",
-                  "venue": "away",
-                  "gf": 1,
-                  "ga": 3
-                },
-                {
-                  "date": "2026-11-21",
-                  "opponent": "Club Brugge",
-                  "competition": "Pro League",
+                  "date": "2026-11-06",
+                  "competition": "Primeira Liga",
+                  "opponent": "Arouca",
                   "venue": "home",
-                  "gf": 1,
-                  "ga": 5
-                },
-                {
-                  "date": "2026-11-07",
-                  "opponent": "Oud-Heverlee Leuven",
-                  "competition": "Pro League",
-                  "venue": "away",
-                  "gf": 0,
-                  "ga": 2
-                }
-              ],
-              "away": [
-                {
-                  "date": "2026-12-19",
-                  "opponent": "Cercle Brugge",
-                  "competition": "Pro League",
-                  "venue": "away",
-                  "gf": 3,
-                  "ga": 3
-                },
-                {
-                  "date": "2026-12-12",
-                  "opponent": "Standard Liege",
-                  "competition": "Pro League",
-                  "venue": "home",
-                  "gf": 4,
-                  "ga": 2
-                },
-                {
-                  "date": "2026-12-05",
-                  "opponent": "Cercle Brugge",
-                  "competition": "Belgian Cup",
-                  "venue": "home",
-                  "gf": 3,
-                  "ga": 0
-                },
-                {
-                  "date": "2026-11-28",
-                  "opponent": "Lommel",
-                  "competition": "Pro League",
-                  "venue": "away",
                   "gf": 1,
                   "ga": 0
-                },
-                {
-                  "date": "2026-11-21",
-                  "opponent": "Royal Antwerp",
-                  "competition": "Pro League",
-                  "venue": "home",
-                  "gf": 2,
-                  "ga": 2
                 }
               ]
             },
             "absences": {
-              "home": [
-                {
-                  "player": "Adeshina Ayodele",
-                  "status": "povreda"
-                },
-                {
-                  "player": "Leo Hjelde",
-                  "status": "povreda"
-                },
-                {
-                  "player": "Boersma",
-                  "status": "duži izostanak po presjeku"
-                },
-                {
-                  "player": "Corbanie",
-                  "status": "povreda"
-                },
-                {
-                  "player": "Decoene",
-                  "status": "povreda"
-                }
-              ],
+              "home": [],
               "away": []
             },
+            "conclusion": "X2 procjena 71.9449%, nezavisna 76.8881%, tržište bez marže 67.0035%, FairXG 67.0. 50% nezavisna, 25% FairXG, 25% tržište, bez FairXG 70% nezavisna i 30% tržište. Stres ±0,15 gola po timu.",
             "sources": [
               [
-                "Aktuelna predmeč cijena Betano",
-                "https://www.singlebet.net/odds/kv-mechelen-vs-waregem-2026-12-27-3867366/"
+                "myoddson.com",
+                "https://myoddson.com/football/portugal/primeira-liga/casa-pia-v-famalicao/double-chance"
               ],
               [
-                "Zvanični dnevni TXT",
-                "https://raw.githubusercontent.com/shikithe/Memara-tip/iphone-downloads/analiza-utakmica.txt"
+                "prod-public-api.livescore.com",
+                "https://prod-public-api.livescore.com/v1/api/app/date/soccer/20261229/0?countryCode=GB"
               ],
               [
-                "Prva analiza",
-                "https://tipsterarea.com/match/mechelen-zulte-waregem-pro-league-belgium-961205"
+                "tipsterarea.com",
+                "https://tipsterarea.com/match/casa-pia-famalicao-primeira-liga-portugal-961330"
               ],
               [
-                "Ponovna provjera live-1798217",
-                "https://prod-public-api.livescore.com/v1/api/app/scoreboard/soccer/1798217?countryCode=GB"
+                "www.sportsmole.co.uk",
+                "https://www.sportsmole.co.uk/football/famalicao/preview/casa-pia-vs-famalicao-prediction-team-news-lineups_611909.html"
               ],
               [
-                "Prva analiza",
-                "https://www.xglabfootball.com/en/matches/kv-mechelen-zulte-waregem-2026-12-27/"
+                "injuriesandsuspensions.com",
+                "https://injuriesandsuspensions.com/reports/primeira-liga-injury-report-2026-12-29"
               ],
               [
-                "Prva analiza",
-                "https://api.open-meteo.com/v1/forecast?latitude=51.04&longitude=4.484&hourly=temperature_2m,precipitation,wind_speed_10m,wind_gusts_10m&timezone=Europe%2FSarajevo&start_date=2026-12-27&end_date=2026-12-27"
+                "deeppreviews.com",
+                "https://deeppreviews.com/previews/casa-pia-vs-famalicao-2026-12-29"
               ],
               [
-                "Prva analiza",
-                "https://tendenzstats.com/en/ligas/pro-league/tiros"
+                "www.freakbets.com",
+                "https://www.freakbets.com/predictions/casa-pia-vs-famalicao-1575582"
               ],
               [
-                "Prva analiza",
-                "https://www.walfoot.be/news/2026-12-22/voici-les-arbitres-de-la-16e-journee-de-jupiler-pro-league"
+                "fairxg.com",
+                "https://fairxg.com/sport/football"
               ],
               [
-                "Prva analiza",
-                "https://balonario.com/en/referees/belgian-pro-league/"
+                "fairxg.com",
+                "https://fairxg.com/sport/football/match/casa-pia-vs-famalicao"
               ],
               [
-                "Prva analiza",
-                "https://site.api.espn.com/apis/site/v2/sports/soccer/bel.1/scoreboard?dates=20261227"
-              ],
-              [
-                "Ponovna provjera news-1798217-8",
-                "https://fairxg.com/sport/football/match/mechelen-vs-waregem"
-              ],
-              [
-                "Prva analiza",
-                "https://www.bet-experts.nl/nieuws/kv-mechelen-zulte-waregem-voorspelling-wedtips"
-              ],
-              [
-                "Prva analiza",
-                "https://www.radioreflex.be/2026/12/24/kv-mechelen-trekt-met-hernieuwd-vertrouwen-naar-laatste-wedstrijd-van-het-jaar/"
-              ],
-              [
-                "Ponovna provjera news-1798217-11",
-                "https://www.voetbalkrant.com/nieuws/2026-12-24/hollerbach-heeft-eisen-bij-kv-mechelen-dat-zou-vanzelfsprekend-moeten-zijn"
-              ],
-              [
-                "Prva analiza",
-                "https://esseveenieuws.be/wedstrijd/pro-league/mechelen-zulte-waregem/27-12-2026"
-              ],
-              [
-                "Ponovna provjera news-1798217-13",
-                "https://news.bet365.nl/nl-nl/article/mechelen-zulte-waregem-opstellingen-voorspellingen-en-tv-zender/2026122412585120494"
-              ],
-              [
-                "Ponovna provjera espn-1798217",
-                "https://site.api.espn.com/apis/site/v2/sports/soccer/bel.1/summary?event=401878900"
+                "plusbet.eu",
+                "https://plusbet.eu/en/match/casa-pia-famalicao-1575582/"
               ]
             ]
           },
-          "fairxg_probability_pct": 60,
-          "fairxg_source": "https://fairxg.com/sport/football/match/mechelen-vs-waregem",
-          "pessimistic_probability_pct": 57.63080766271414
+          "fairxg_probability_pct": 67,
+          "fairxg_source": "https://fairxg.com/sport/football",
+          "pessimistic_probability_pct": 68.9652001936266
         }
       ]
     }
-  ]
+  ],
+  "model": "50% nezavisna, 25% FairXG, 25% tržište, bez FairXG 70% nezavisna i 30% tržište. Stres ±0,15 gola po timu.",
+  "source_fingerprint": "daf5483f8f7180523a0d88c1a376d1b883eabcab87ca8c95f3f9b7346e0e9646"
 }
