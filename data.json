@@ -4,7 +4,7 @@
   "publication_type": "independent_ai_fairxg_direct_github_publisher",
   "bank_before": 214.61,
   "daily_stake": 16.39,
-  "bank_after": 198.22,
+  "bank_after": 224.03,
   "bank_after_stakes": 198.22,
   "provisional": true,
   "settled": false,
@@ -238,7 +238,9 @@
           },
           "fairxg_probability_pct": 70.3,
           "fairxg_source": "https://fairxg.com/sport/football",
-          "pessimistic_probability_pct": 69.28555756276259
+          "pessimistic_probability_pct": 69.28555756276259,
+          "result_status": "pogođen",
+          "final_score": "1:1"
         },
         {
           "fixture_id": "espn:football:por.1:401885357",
@@ -425,14 +427,17 @@
           },
           "fairxg_probability_pct": 67,
           "fairxg_source": "https://fairxg.com/sport/football",
-          "pessimistic_probability_pct": 68.9652001936266
+          "pessimistic_probability_pct": 68.9652001936266,
+          "result_status": "pogođen",
+          "final_score": "2:2"
         }
       ],
       "joint_probability_pct_if_independent": 52.263993882782536,
       "label": "FIXEVI",
       "stake": 13.17,
-      "status": "objavljen",
-      "payout": 0
+      "status": "dobitan",
+      "payout": 25.81,
+      "settled_at_utc": "2026-12-29T21:59:43.366091+00:00"
     },
     {
       "id": "C",
@@ -644,7 +649,9 @@
               ]
             ]
           },
-          "goals_line": 1.5
+          "goals_line": 1.5,
+          "result_status": "pogođen",
+          "final_score": "2:5"
         },
         {
           "fixture_id": "espn:football:por.1:401885357",
@@ -830,7 +837,9 @@
           },
           "fairxg_probability_pct": 70,
           "fairxg_source": "https://fairxg.com/sport/football",
-          "goals_line": 1.5
+          "goals_line": 1.5,
+          "result_status": "pogođen",
+          "final_score": "2:2"
         },
         {
           "fixture_id": "espn:football:eng.1:401879192",
@@ -1265,7 +1274,7 @@
       "published_at_utc": "2026-12-29T12:03:32.999228+00:00"
     }
   ],
-  "total_payout": 0.0,
+  "total_payout": 25.81,
   "net_change": null,
   "analysis_status": "MemaraSix A/B · nezavisna analiza fudbalske ponude",
   "selection_method": "MemaraSix A/B · FairXG i alternativni izvori",
