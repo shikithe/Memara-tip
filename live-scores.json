@@ -1,8 +1,35 @@
 {
   "date": "2026-12-29",
-  "updated_at_utc": "2026-12-29T09:03:16.314937+00:00",
+  "updated_at_utc": "2026-12-29T12:03:29.119145+00:00",
   "source": "espn-public-unofficial",
   "errors_count": 0,
-  "matches": [],
+  "matches": [
+    {
+      "ticket": "A",
+      "index": 0,
+      "home": "Tottenham Hotspur",
+      "away": "Brighton & Hove Albion",
+      "state": "scheduled",
+      "fixture_id": "espn:football:eng.1:401879186",
+      "source": "espn-public-unofficial",
+      "event_id": "401879186",
+      "league": "eng.1",
+      "minute": null,
+      "observed_at_utc": "2026-12-29T12:03:29.119145+00:00"
+    },
+    {
+      "ticket": "A",
+      "index": 1,
+      "home": "Casa Pia",
+      "away": "FC Famalicao",
+      "state": "scheduled",
+      "fixture_id": "espn:football:por.1:401885357",
+      "source": "espn-public-unofficial",
+      "event_id": "401885357",
+      "league": "por.1",
+      "minute": null,
+      "observed_at_utc": "2026-12-29T12:03:29.119145+00:00"
+    }
+  ],
   "bank_unchanged": true
 }
