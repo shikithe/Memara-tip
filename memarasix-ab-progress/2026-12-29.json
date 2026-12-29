@@ -1,9 +1,9 @@
 {
   "date": "2026-12-29",
-  "status": "checking",
+  "status": "github_published_pending_pages",
   "lease": {
     "id": "17b86e02-2e5c-8333-b4d0-9eeadbe22d045",
-    "expires_at_utc": "2026-12-29T12:30:25Z"
+    "expires_at_utc": "2026-12-29T12:33:53Z"
   },
   "started_at_utc": "2026-12-29T12:00:07Z",
   "inputs": [
@@ -17,5 +17,21 @@
     ]
   ],
   "fixtures": 15,
-  "official": 15
+  "official": 15,
+  "updated_at_utc": "2026-12-29T12:03:53Z",
+  "scheduled_for_utc": "2026-12-29T12:00:00Z",
+  "approval": {
+    "commit_sha": "13f19c99b4dfc7e986a16c9af811db3a0da63e7a",
+    "content_sha": "ea58133dc1b4db55d4433267dfde525cdb78d565"
+  },
+  "audit": {
+    "status": "published",
+    "tickets": [
+      "A"
+    ],
+    "daily_stake_added": 13.17,
+    "bank_after_stakes": 201.44,
+    "timestamp_utc": "2026-12-29T12:03:15.772315+00:00"
+  },
+  "ledger_sha": "ed0e893197acb3ccc357316bce216d5665ac7668"
 }
