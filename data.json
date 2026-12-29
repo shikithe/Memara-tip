@@ -1058,7 +1058,9 @@
           },
           "fairxg_probability_pct": 77,
           "fairxg_source": "https://fairxg.com/sport/football",
-          "goals_line": 1.5
+          "goals_line": 1.5,
+          "result_status": "promašen",
+          "final_score": "0:0"
         },
         {
           "fixture_id": "espn:football:por.1:401885350",
@@ -1269,9 +1271,10 @@
       "joint_probability_pct_if_independent": 40.286180552365266,
       "analysis": "Procjena za četiri meča s najmanje dva gola iznosi 40.29% uz pretpostavku nezavisnosti.",
       "stake": 3.22,
-      "status": "objavljen",
-      "payout": 0,
-      "published_at_utc": "2026-12-29T12:03:32.999228+00:00"
+      "status": "izgubljen",
+      "payout": 0.0,
+      "published_at_utc": "2026-12-29T12:03:32.999228+00:00",
+      "settled_at_utc": "2026-12-29T22:42:47.478211+00:00"
     }
   ],
   "total_payout": 25.81,

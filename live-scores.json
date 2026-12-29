@@ -1,6 +1,6 @@
 {
   "date": "2026-12-29",
-  "updated_at_utc": "2026-12-29T21:59:43.366091+00:00",
+  "updated_at_utc": "2026-12-29T22:42:47.478211+00:00",
   "source": "espn-public-unofficial",
   "errors_count": 0,
   "matches": [
@@ -15,7 +15,7 @@
       "event_id": "401879186",
       "league": "eng.1",
       "minute": null,
-      "observed_at_utc": "2026-12-29T21:59:43.366091+00:00",
+      "observed_at_utc": "2026-12-29T22:42:47.478211+00:00",
       "score": "1:1",
       "result_status": "pogođen"
     },
@@ -30,7 +30,7 @@
       "event_id": "401885357",
       "league": "por.1",
       "minute": null,
-      "observed_at_utc": "2026-12-29T21:59:43.366091+00:00",
+      "observed_at_utc": "2026-12-29T22:42:47.478211+00:00",
       "score": "2:2",
       "result_status": "pogođen"
     },
@@ -45,7 +45,7 @@
       "event_id": "1800726",
       "league": "isr.1",
       "minute": null,
-      "observed_at_utc": "2026-12-29T21:59:43.366091+00:00",
+      "observed_at_utc": "2026-12-29T22:42:47.478211+00:00",
       "score": "2:5",
       "result_status": "pogođen"
     },
@@ -60,7 +60,7 @@
       "event_id": "401885357",
       "league": "por.1",
       "minute": null,
-      "observed_at_utc": "2026-12-29T21:59:43.366091+00:00",
+      "observed_at_utc": "2026-12-29T22:42:47.478211+00:00",
       "score": "2:2",
       "result_status": "pogođen"
     },
@@ -69,14 +69,15 @@
       "index": 2,
       "home": "Everton",
       "away": "Manchester City",
-      "state": "live",
+      "state": "final",
       "fixture_id": "espn:football:eng.1:401879192",
       "source": "espn-public-unofficial",
       "event_id": "401879192",
       "league": "eng.1",
-      "minute": "85",
-      "observed_at_utc": "2026-12-29T21:59:43.366091+00:00",
-      "score": "0:0"
+      "minute": null,
+      "observed_at_utc": "2026-12-29T22:42:47.478211+00:00",
+      "score": "0:0",
+      "result_status": "promašen"
     },
     {
       "ticket": "C",
@@ -88,9 +89,9 @@
       "source": "espn-public-unofficial",
       "event_id": "401885350",
       "league": "por.1",
-      "minute": "49",
-      "observed_at_utc": "2026-12-29T21:59:43.366091+00:00",
-      "score": "2:1",
+      "minute": "90+2",
+      "observed_at_utc": "2026-12-29T22:42:47.478211+00:00",
+      "score": "3:1",
       "result_status": "pogođen"
     }
   ],
