@@ -1,8 +1,87 @@
 {
   "date": "2026-12-30",
-  "updated_at_utc": "2026-12-30T10:30:05.638356+00:00",
+  "updated_at_utc": "2026-12-30T12:08:08.916640+00:00",
   "source": "espn-public-unofficial",
   "errors_count": 0,
-  "matches": [],
+  "matches": [
+    {
+      "ticket": "C",
+      "index": 0,
+      "home": "Maccabi Tel Aviv",
+      "away": "Hapoel Beer Sheva",
+      "state": "scheduled",
+      "fixture_id": "livescore:football:isr.1:1800727",
+      "source": "livescore-public",
+      "event_id": "1800727",
+      "league": "isr.1",
+      "minute": null,
+      "observed_at_utc": "2026-12-30T12:08:08.916640+00:00"
+    },
+    {
+      "ticket": "C",
+      "index": 1,
+      "home": "Crystal Palace",
+      "away": "AFC Bournemouth",
+      "state": "scheduled",
+      "fixture_id": "espn:football:eng.1:401879193",
+      "source": "espn-public-unofficial",
+      "event_id": "401879193",
+      "league": "eng.1",
+      "minute": null,
+      "observed_at_utc": "2026-12-30T12:08:08.916640+00:00"
+    },
+    {
+      "ticket": "C",
+      "index": 2,
+      "home": "Manchester United",
+      "away": "Sunderland",
+      "state": "scheduled",
+      "fixture_id": "espn:football:eng.1:401879188",
+      "source": "espn-public-unofficial",
+      "event_id": "401879188",
+      "league": "eng.1",
+      "minute": null,
+      "observed_at_utc": "2026-12-30T12:08:08.916640+00:00"
+    },
+    {
+      "ticket": "C",
+      "index": 3,
+      "home": "Ipswich Town",
+      "away": "Chelsea",
+      "state": "scheduled",
+      "fixture_id": "espn:football:eng.1:401879189",
+      "source": "espn-public-unofficial",
+      "event_id": "401879189",
+      "league": "eng.1",
+      "minute": null,
+      "observed_at_utc": "2026-12-30T12:08:08.916640+00:00"
+    },
+    {
+      "ticket": "B",
+      "index": 0,
+      "home": "Crystal Palace",
+      "away": "AFC Bournemouth",
+      "state": "scheduled",
+      "fixture_id": "espn:football:eng.1:401879193",
+      "source": "espn-public-unofficial",
+      "event_id": "401879193",
+      "league": "eng.1",
+      "minute": null,
+      "observed_at_utc": "2026-12-30T12:08:08.916640+00:00"
+    },
+    {
+      "ticket": "B",
+      "index": 1,
+      "home": "Ipswich Town",
+      "away": "Chelsea",
+      "state": "scheduled",
+      "fixture_id": "espn:football:eng.1:401879189",
+      "source": "espn-public-unofficial",
+      "event_id": "401879189",
+      "league": "eng.1",
+      "minute": null,
+      "observed_at_utc": "2026-12-30T12:08:08.916640+00:00"
+    }
+  ],
   "bank_unchanged": true
 }
