@@ -1,17 +1,817 @@
 {
   "date": "2026-12-30",
-  "published": "Čeka se današnja ponuda",
-  "publication_type": "awaiting_daily_publication",
+  "published": "30.12.2026. u 13:06 (Europe/Sarajevo)",
+  "publication_type": "independent_ai_approved_football_c",
   "bank_before": 224.03,
-  "daily_stake": 0,
-  "bank_after": 224.03,
-  "bank_after_stakes": 224.03,
+  "daily_stake": 3.37,
+  "bank_after": 220.66,
+  "bank_after_stakes": 220.66,
   "provisional": false,
-  "settled": true,
+  "settled": false,
   "odds_verified": false,
-  "tickets": [],
+  "tickets": [
+    {
+      "id": "C",
+      "label": "GOLOVI 2+ · 4 MEČA",
+      "matches": [
+        {
+          "fixture_id": "livescore:football:isr.1:1800727",
+          "league": "isr.1",
+          "home": "Maccabi Tel Aviv",
+          "away": "Hapoel Beer Sheva",
+          "start_utc": "2026-12-30T18:30:00+00:00",
+          "event_id": "1800727",
+          "sport": "football",
+          "match": "Maccabi Tel Aviv - Hapoel Beer Sheva",
+          "pick": "2+",
+          "odd": 1.14,
+          "odds_type": "bookmaker",
+          "bookmaker": "Fonbet",
+          "source": "https://line01w.bk6bba-resources.com/events/list?lang=en&scopeMarket=1600",
+          "quote_checked_at_utc": "2026-12-30T12:05:54.504377+00:00",
+          "quote_snapshot": {
+            "market_state": "public prematch",
+            "source_update_time": "unknown",
+            "live_id": "1800727",
+            "live_status": "NS",
+            "checked_at_utc": "2026-12-30T12:05:54.504377+00:00"
+          },
+          "independent_probability_pct": 86.0906872945058,
+          "market_probability_pct": 80.13937282229965,
+          "final_probability_pct": 86.0906872945058,
+          "analysis": "Maccabi Tel Aviv | 1. mjesto, 15 kola, 37 bodova, 40:12 Kući P-R-I 5-3-0, golovi 20:7. Razmak 3 dana. Hapoel Beer Sheva | 3. mjesto, 15 kola, 29 bodova, 28:21 U gostima P-R-I 7-0-1, golovi 21:10. Razmak 4 dana. Poisson λ 1.97 + 1.5. Napad i protivnička odbrana pola-pola, sezona 60%, teren 40%. Izostanci prema najavama i procjena uticaja: Sokler, Camara, Varela, Schwartz, Gropper, Asante i Nicolăescu prijavljeni kao povrijeđeni. Promjene u zadnjoj liniji lidera povećavaju GG, ali gostu nedostaju i Biton, Ventura i Baltaxa. U borbi na vrhu remi može odgovarati domaćinu. Sudija Aviv Klein, 16°C. Distance between them is 92.4 km 2+ procjena 86.0907%, nezavisna 86.0907%, tržište bez marže 80.1394%, FairXG nedostupan. 2+ = 1 − exp(−λ)(1 + λ), bez korekcije za nepotvrđene vijesti.",
+          "research_sources": [
+            "https://line01w.bk6bba-resources.com/events/list?lang=en&scopeMarket=1600",
+            "https://prod-public-api.livescore.com/v1/api/app/date/soccer/20261230/0?countryCode=GB",
+            "https://tipsterarea.com/match/maccabi-tel-aviv-hapoel-beer-sheva-premier-league-israel-961385",
+            "https://www.fotmob.com/matches/maccabi-tel-aviv-vs-hapoel-beer-sheva/2kbeqv",
+            "https://tipsterarea.com/matches/date-30-12-2026",
+            "https://nofluffpicks.com/match/maccabi-tel-aviv-vs-hapoel-be-er-sheva-2026-12-30"
+          ],
+          "research": {
+            "summary": "Maccabi Tel Aviv | 1. mjesto, 15 kola, 37 bodova, 40:12 Kući P-R-I 5-3-0, golovi 20:7. Razmak 3 dana. Hapoel Beer Sheva | 3. mjesto, 15 kola, 29 bodova, 28:21 U gostima P-R-I 7-0-1, golovi 21:10. Razmak 4 dana. Poisson λ 1.97 + 1.5. Napad i protivnička odbrana pola-pola, sezona 60%, teren 40%.",
+            "pros": [
+              "Prosjek modela 3.470 golova. Kući P-R-I 5-3-0, golovi 20:7. Razmak 3 dana. U gostima P-R-I 7-0-1, golovi 21:10. Razmak 4 dana."
+            ],
+            "risks": [
+              "Izostanci prema najavama i procjena uticaja: Sokler, Camara, Varela, Schwartz, Gropper, Asante i Nicolăescu prijavljeni kao povrijeđeni. Promjene u zadnjoj liniji lidera povećavaju GG, ali gostu nedostaju i Biton, Ventura i Baltaxa. U borbi na vrhu remi može odgovarati domaćinu. Sudija Aviv Klein, 16°C. Distance between them is 92.4 km",
+              "Sastavi nisu potvrđeni. Model ne koriguje kvalitet protivnika."
+            ],
+            "injuries": "Izostanci prema najavama i procjena uticaja: Sokler, Camara, Varela, Schwartz, Gropper, Asante i Nicolăescu prijavljeni kao povrijeđeni. Promjene u zadnjoj liniji lidera povećavaju GG, ali gostu nedostaju i Biton, Ventura i Baltaxa. U borbi na vrhu remi može odgovarati domaćinu. Sudija Aviv Klein, 16°C. Distance between them is 92.4 km",
+            "form": {
+              "home": [
+                {
+                  "date": "2026-12-27",
+                  "competition": "State Cup",
+                  "opponent": "Hapoel Tel Aviv",
+                  "venue": "away",
+                  "gf": 2,
+                  "ga": 4
+                },
+                {
+                  "date": "2026-12-21",
+                  "competition": "Premier League",
+                  "opponent": "Maccabi Haifa",
+                  "venue": "away",
+                  "gf": 1,
+                  "ga": 0
+                },
+                {
+                  "date": "2026-12-12",
+                  "competition": "Premier League",
+                  "opponent": "Hapoel Jerusalem",
+                  "venue": "home",
+                  "gf": 0,
+                  "ga": 0
+                },
+                {
+                  "date": "2026-12-05",
+                  "competition": "Premier League",
+                  "opponent": "Ironi Tiberias",
+                  "venue": "home",
+                  "gf": 2,
+                  "ga": 0
+                },
+                {
+                  "date": "2026-12-01",
+                  "competition": "Premier League",
+                  "opponent": "Ironi Kiryat Shmona",
+                  "venue": "away",
+                  "gf": 3,
+                  "ga": 1
+                }
+              ],
+              "away": [
+                {
+                  "date": "2026-12-26",
+                  "competition": "State Cup",
+                  "opponent": "Bnei Sakhnin",
+                  "venue": "away",
+                  "gf": 1,
+                  "ga": 2
+                },
+                {
+                  "date": "2026-12-20",
+                  "competition": "Premier League",
+                  "opponent": "Hapoel Ramat Gan",
+                  "venue": "home",
+                  "gf": 1,
+                  "ga": 3
+                },
+                {
+                  "date": "2026-12-14",
+                  "competition": "Premier League",
+                  "opponent": "Hapoel Haifa",
+                  "venue": "away",
+                  "gf": 3,
+                  "ga": 1
+                },
+                {
+                  "date": "2026-12-10",
+                  "competition": "EL Group",
+                  "opponent": "Juventus",
+                  "venue": "home",
+                  "gf": 1,
+                  "ga": 5
+                },
+                {
+                  "date": "2026-12-06",
+                  "competition": "Premier League",
+                  "opponent": "Beitar Jerusalem",
+                  "venue": "away",
+                  "gf": 2,
+                  "ga": 0
+                }
+              ]
+            },
+            "absences": {
+              "home": [
+                {
+                  "player": "Ester Sokler",
+                  "status": "povreda"
+                },
+                {
+                  "player": "Mohamed Aly Camara",
+                  "status": "povreda"
+                },
+                {
+                  "player": "Hélio Varela",
+                  "status": "povreda"
+                },
+                {
+                  "player": "Noam Schwartz",
+                  "status": "povreda"
+                },
+                {
+                  "player": "Denny Gropper",
+                  "status": "povreda"
+                },
+                {
+                  "player": "Tyrese Asante",
+                  "status": "povreda"
+                },
+                {
+                  "player": "Ion Nicolăescu",
+                  "status": "povreda"
+                }
+              ],
+              "away": [
+                {
+                  "player": "Matan Baltaxa",
+                  "status": "povreda"
+                },
+                {
+                  "player": "Lucas Ventura",
+                  "status": "povreda"
+                },
+                {
+                  "player": "Dan Biton",
+                  "status": "povreda"
+                }
+              ]
+            },
+            "conclusion": "2+ procjena 86.0907%, nezavisna 86.0907%, tržište bez marže 80.1394%, FairXG nedostupan. 2+ = 1 − exp(−λ)(1 + λ), bez korekcije za nepotvrđene vijesti.",
+            "sources": [
+              [
+                "line01w.bk6bba-resources.com",
+                "https://line01w.bk6bba-resources.com/events/list?lang=en&scopeMarket=1600"
+              ],
+              [
+                "prod-public-api.livescore.com",
+                "https://prod-public-api.livescore.com/v1/api/app/date/soccer/20261230/0?countryCode=GB"
+              ],
+              [
+                "tipsterarea.com",
+                "https://tipsterarea.com/match/maccabi-tel-aviv-hapoel-beer-sheva-premier-league-israel-961385"
+              ],
+              [
+                "www.fotmob.com",
+                "https://www.fotmob.com/matches/maccabi-tel-aviv-vs-hapoel-beer-sheva/2kbeqv"
+              ],
+              [
+                "tipsterarea.com",
+                "https://tipsterarea.com/matches/date-30-12-2026"
+              ],
+              [
+                "nofluffpicks.com",
+                "https://nofluffpicks.com/match/maccabi-tel-aviv-vs-hapoel-be-er-sheva-2026-12-30"
+              ]
+            ]
+          },
+          "goals_line": 1.5
+        },
+        {
+          "fixture_id": "espn:football:eng.1:401879193",
+          "league": "eng.1",
+          "home": "Crystal Palace",
+          "away": "AFC Bournemouth",
+          "start_utc": "2026-12-30T19:30:00+00:00",
+          "event_id": "401879193",
+          "sport": "football",
+          "match": "Crystal Palace - AFC Bournemouth",
+          "pick": "2+",
+          "odd": 1.2,
+          "odds_type": "bookmaker",
+          "bookmaker": "Fonbet",
+          "source": "https://line01w.bk6bba-resources.com/events/list?lang=en&scopeMarket=1600",
+          "quote_checked_at_utc": "2026-12-30T12:05:54.504377+00:00",
+          "quote_snapshot": {
+            "market_state": "public prematch",
+            "source_update_time": "unknown",
+            "live_id": "1793692",
+            "live_status": "NS",
+            "checked_at_utc": "2026-12-30T12:05:54.504377+00:00"
+          },
+          "independent_probability_pct": 84.59946054259414,
+          "market_probability_pct": 76.69902912621359,
+          "final_probability_pct": 84.59946054259414,
+          "analysis": "Crystal Palace | 19. mjesto, 17 kola, 13 bodova, 23:39 Kući P-R-I 2-1-5, golovi 12:18. Razmak 3 dana. Bournemouth | 12. mjesto, 17 kola, 23 bodova, 22:23 U gostima P-R-I 3-1-4, golovi 12:16. Razmak 4 dana. Poisson λ 1.51176471 + 1.82647059. Napad i protivnička odbrana pola-pola, sezona 60%, teren 40%. Izostanci prema najavama i procjena uticaja: Mateta i Sarr povrijeđeni. Larsen je meta centaršuteva, manje brzine iza odbrane smanjuje GG. Truffert suspendovan, Palace može ciljati njegov bok. Domaćinu u zoni ispadanja bod mnogo znači, zato je važan X2 naspram 2. 2+ procjena 84.5995%, nezavisna 84.5995%, tržište bez marže 76.6990%, FairXG 79.0. 2+ = 1 − exp(−λ)(1 + λ), bez korekcije za nepotvrđene vijesti.",
+          "research_sources": [
+            "https://line01w.bk6bba-resources.com/events/list?lang=en&scopeMarket=1600",
+            "https://prod-public-api.livescore.com/v1/api/app/date/soccer/20261230/0?countryCode=GB",
+            "https://tipsterarea.com/match/crystal-palace-bournemouth-premier-league-england-961365",
+            "https://fairxg.com/sport/football/match/crystal-palace-vs-bournemouth",
+            "https://www.sportsmole.co.uk/football/crystal-palace/relegation-battle/preview/crystal-palace-vs-bournemouth-prediction-team-news-lineups_611972.html",
+            "https://www.xglabfootball.com/en/matches/crystal-palace-afc-bournemouth-2026-12-30/"
+          ],
+          "research": {
+            "summary": "Crystal Palace | 19. mjesto, 17 kola, 13 bodova, 23:39 Kući P-R-I 2-1-5, golovi 12:18. Razmak 3 dana. Bournemouth | 12. mjesto, 17 kola, 23 bodova, 22:23 U gostima P-R-I 3-1-4, golovi 12:16. Razmak 4 dana. Poisson λ 1.51176471 + 1.82647059. Napad i protivnička odbrana pola-pola, sezona 60%, teren 40%.",
+            "pros": [
+              "Prosjek modela 3.338 golova. Kući P-R-I 2-1-5, golovi 12:18. Razmak 3 dana. U gostima P-R-I 3-1-4, golovi 12:16. Razmak 4 dana."
+            ],
+            "risks": [
+              "Izostanci prema najavama i procjena uticaja: Mateta i Sarr povrijeđeni. Larsen je meta centaršuteva, manje brzine iza odbrane smanjuje GG. Truffert suspendovan, Palace može ciljati njegov bok. Domaćinu u zoni ispadanja bod mnogo znači, zato je važan X2 naspram 2.",
+              "Sastavi nisu potvrđeni. Model ne koriguje kvalitet protivnika."
+            ],
+            "injuries": "Izostanci prema najavama i procjena uticaja: Mateta i Sarr povrijeđeni. Larsen je meta centaršuteva, manje brzine iza odbrane smanjuje GG. Truffert suspendovan, Palace može ciljati njegov bok. Domaćinu u zoni ispadanja bod mnogo znači, zato je važan X2 naspram 2.",
+            "form": {
+              "home": [
+                {
+                  "date": "2026-12-27",
+                  "competition": "Premier League",
+                  "opponent": "Arsenal",
+                  "venue": "home",
+                  "gf": 1,
+                  "ga": 1
+                },
+                {
+                  "date": "2026-12-20",
+                  "competition": "Premier League",
+                  "opponent": "Sunderland",
+                  "venue": "away",
+                  "gf": 2,
+                  "ga": 2
+                },
+                {
+                  "date": "2026-12-16",
+                  "competition": "EFL Cup",
+                  "opponent": "Sunderland",
+                  "venue": "home",
+                  "gf": 1,
+                  "ga": 0
+                },
+                {
+                  "date": "2026-12-13",
+                  "competition": "Premier League",
+                  "opponent": "Manchester United",
+                  "venue": "home",
+                  "gf": 2,
+                  "ga": 1
+                },
+                {
+                  "date": "2026-12-10",
+                  "competition": "EL Group",
+                  "opponent": "Jagiellonia Bialystok",
+                  "venue": "away",
+                  "gf": 2,
+                  "ga": 2
+                }
+              ],
+              "away": [
+                {
+                  "date": "2026-12-26",
+                  "competition": "Premier League",
+                  "opponent": "Tottenham",
+                  "venue": "away",
+                  "gf": 0,
+                  "ga": 1
+                },
+                {
+                  "date": "2026-12-19",
+                  "competition": "Premier League",
+                  "opponent": "Coventry",
+                  "venue": "home",
+                  "gf": 1,
+                  "ga": 1
+                },
+                {
+                  "date": "2026-12-16",
+                  "competition": "EFL Cup",
+                  "opponent": "Liverpool",
+                  "venue": "away",
+                  "gf": 2,
+                  "ga": 4
+                },
+                {
+                  "date": "2026-12-13",
+                  "competition": "Premier League",
+                  "opponent": "Arsenal",
+                  "venue": "away",
+                  "gf": 1,
+                  "ga": 4
+                },
+                {
+                  "date": "2026-12-10",
+                  "competition": "EL Group",
+                  "opponent": "Viktoria Plzen",
+                  "venue": "home",
+                  "gf": 2,
+                  "ga": 3
+                }
+              ]
+            },
+            "absences": {
+              "home": [
+                {
+                  "player": "Jean-Philippe Mateta",
+                  "status": "povreda"
+                },
+                {
+                  "player": "Ismaila Sarr",
+                  "status": "povreda"
+                }
+              ],
+              "away": [
+                {
+                  "player": "Adrien Truffert",
+                  "status": "suspenzija"
+                }
+              ]
+            },
+            "conclusion": "2+ procjena 84.5995%, nezavisna 84.5995%, tržište bez marže 76.6990%, FairXG 79.0. 2+ = 1 − exp(−λ)(1 + λ), bez korekcije za nepotvrđene vijesti.",
+            "sources": [
+              [
+                "line01w.bk6bba-resources.com",
+                "https://line01w.bk6bba-resources.com/events/list?lang=en&scopeMarket=1600"
+              ],
+              [
+                "prod-public-api.livescore.com",
+                "https://prod-public-api.livescore.com/v1/api/app/date/soccer/20261230/0?countryCode=GB"
+              ],
+              [
+                "tipsterarea.com",
+                "https://tipsterarea.com/match/crystal-palace-bournemouth-premier-league-england-961365"
+              ],
+              [
+                "fairxg.com",
+                "https://fairxg.com/sport/football/match/crystal-palace-vs-bournemouth"
+              ],
+              [
+                "www.sportsmole.co.uk",
+                "https://www.sportsmole.co.uk/football/crystal-palace/relegation-battle/preview/crystal-palace-vs-bournemouth-prediction-team-news-lineups_611972.html"
+              ],
+              [
+                "www.xglabfootball.com",
+                "https://www.xglabfootball.com/en/matches/crystal-palace-afc-bournemouth-2026-12-30/"
+              ]
+            ]
+          },
+          "fairxg_probability_pct": 79,
+          "fairxg_source": "https://fairxg.com/sport/football/match/crystal-palace-vs-bournemouth",
+          "goals_line": 1.5
+        },
+        {
+          "fixture_id": "espn:football:eng.1:401879188",
+          "league": "eng.1",
+          "home": "Manchester United",
+          "away": "Sunderland",
+          "start_utc": "2026-12-30T19:30:00+00:00",
+          "event_id": "401879188",
+          "sport": "football",
+          "match": "Manchester United - Sunderland",
+          "pick": "2+",
+          "odd": 1.17,
+          "odds_type": "bookmaker",
+          "bookmaker": "Fonbet",
+          "source": "https://line01w.bk6bba-resources.com/events/list?lang=en&scopeMarket=1600",
+          "quote_checked_at_utc": "2026-12-30T12:05:54.504377+00:00",
+          "quote_snapshot": {
+            "market_state": "public prematch",
+            "source_update_time": "unknown",
+            "live_id": "1793709",
+            "live_status": "NS",
+            "checked_at_utc": "2026-12-30T12:05:54.504377+00:00"
+          },
+          "independent_probability_pct": 81.21482654632563,
+          "market_probability_pct": 78.00751879699249,
+          "final_probability_pct": 81.21482654632563,
+          "analysis": "Manchester United | 17. mjesto, 17 kola, 14 bodova, 23:35 Kući P-R-I 3-2-3, golovi 15:16. Razmak 3 dana. Sunderland | 15. mjesto, 17 kola, 17 bodova, 16:25 U gostima P-R-I 2-2-5, golovi 10:15. Razmak 4 dana. Poisson λ 1.55539216 + 1.52222222. Napad i protivnička odbrana pola-pola, sezona 60%, teren 40%. Izostanci prema najavama i procjena uticaja: Yoro, Baleba i Ugarte povrijeđeni. Shaw u sredini odbrane i Tielemans u vezi mijenjaju zaštitu od kontri. Mount i Dorgu upitni, Angulo suspendovan kod gosta. Direktna igra preko Rashforda može otvoriti GG, ali nizak plasman oba tima povećava cijenu greške. 2+ procjena 81.2148%, nezavisna 81.2148%, tržište bez marže 78.0075%, FairXG 78.0. 2+ = 1 − exp(−λ)(1 + λ), bez korekcije za nepotvrđene vijesti.",
+          "research_sources": [
+            "https://line01w.bk6bba-resources.com/events/list?lang=en&scopeMarket=1600",
+            "https://prod-public-api.livescore.com/v1/api/app/date/soccer/20261230/0?countryCode=GB",
+            "https://tipsterarea.com/match/manchester-united-sunderland-premier-league-england-961367",
+            "https://fairxg.com/sport/football/match/man-united-vs-sunderland",
+            "https://www.sportsmole.co.uk/football/man-utd/relegation-battle/preview/man-utd-vs-sunderland-prediction-team-news-lineups_611977.html",
+            "https://www.xglabfootball.com/en/matches/manchester-united-sunderland-2026-12-30/"
+          ],
+          "research": {
+            "summary": "Manchester United | 17. mjesto, 17 kola, 14 bodova, 23:35 Kući P-R-I 3-2-3, golovi 15:16. Razmak 3 dana. Sunderland | 15. mjesto, 17 kola, 17 bodova, 16:25 U gostima P-R-I 2-2-5, golovi 10:15. Razmak 4 dana. Poisson λ 1.55539216 + 1.52222222. Napad i protivnička odbrana pola-pola, sezona 60%, teren 40%.",
+            "pros": [
+              "Prosjek modela 3.078 golova. Kući P-R-I 3-2-3, golovi 15:16. Razmak 3 dana. U gostima P-R-I 2-2-5, golovi 10:15. Razmak 4 dana."
+            ],
+            "risks": [
+              "Izostanci prema najavama i procjena uticaja: Yoro, Baleba i Ugarte povrijeđeni. Shaw u sredini odbrane i Tielemans u vezi mijenjaju zaštitu od kontri. Mount i Dorgu upitni, Angulo suspendovan kod gosta. Direktna igra preko Rashforda može otvoriti GG, ali nizak plasman oba tima povećava cijenu greške.",
+              "Sastavi nisu potvrđeni. Model ne koriguje kvalitet protivnika."
+            ],
+            "injuries": "Izostanci prema najavama i procjena uticaja: Yoro, Baleba i Ugarte povrijeđeni. Shaw u sredini odbrane i Tielemans u vezi mijenjaju zaštitu od kontri. Mount i Dorgu upitni, Angulo suspendovan kod gosta. Direktna igra preko Rashforda može otvoriti GG, ali nizak plasman oba tima povećava cijenu greške.",
+            "form": {
+              "home": [
+                {
+                  "date": "2026-12-27",
+                  "competition": "Premier League",
+                  "opponent": "Nottingham",
+                  "venue": "home",
+                  "gf": 2,
+                  "ga": 0
+                },
+                {
+                  "date": "2026-12-20",
+                  "competition": "Premier League",
+                  "opponent": "Arsenal",
+                  "venue": "away",
+                  "gf": 2,
+                  "ga": 3
+                },
+                {
+                  "date": "2026-12-13",
+                  "competition": "Premier League",
+                  "opponent": "Crystal Palace",
+                  "venue": "away",
+                  "gf": 1,
+                  "ga": 2
+                },
+                {
+                  "date": "2026-12-08",
+                  "competition": "ChL Group",
+                  "opponent": "RB Leipzig",
+                  "venue": "home",
+                  "gf": 1,
+                  "ga": 1
+                },
+                {
+                  "date": "2026-12-05",
+                  "competition": "Premier League",
+                  "opponent": "Coventry",
+                  "venue": "home",
+                  "gf": 3,
+                  "ga": 1
+                }
+              ],
+              "away": [
+                {
+                  "date": "2026-12-26",
+                  "competition": "Premier League",
+                  "opponent": "Everton",
+                  "venue": "away",
+                  "gf": 2,
+                  "ga": 0
+                },
+                {
+                  "date": "2026-12-20",
+                  "competition": "Premier League",
+                  "opponent": "Crystal Palace",
+                  "venue": "home",
+                  "gf": 2,
+                  "ga": 2
+                },
+                {
+                  "date": "2026-12-16",
+                  "competition": "EFL Cup",
+                  "opponent": "Crystal Palace",
+                  "venue": "away",
+                  "gf": 0,
+                  "ga": 1
+                },
+                {
+                  "date": "2026-12-13",
+                  "competition": "Premier League",
+                  "opponent": "Nottingham",
+                  "venue": "home",
+                  "gf": 2,
+                  "ga": 2
+                },
+                {
+                  "date": "2026-12-10",
+                  "competition": "EL Group",
+                  "opponent": "Milan",
+                  "venue": "away",
+                  "gf": 0,
+                  "ga": 3
+                }
+              ]
+            },
+            "absences": {
+              "home": [
+                {
+                  "player": "Leny Yoro",
+                  "status": "povreda"
+                },
+                {
+                  "player": "Carlos Baleba",
+                  "status": "povreda"
+                },
+                {
+                  "player": "Manuel Ugarte",
+                  "status": "povreda"
+                },
+                {
+                  "player": "Mason Mount",
+                  "status": "upitan"
+                },
+                {
+                  "player": "Patrick Dorgu",
+                  "status": "upitan"
+                }
+              ],
+              "away": [
+                {
+                  "player": "Nilson Angulo",
+                  "status": "suspenzija"
+                }
+              ]
+            },
+            "conclusion": "2+ procjena 81.2148%, nezavisna 81.2148%, tržište bez marže 78.0075%, FairXG 78.0. 2+ = 1 − exp(−λ)(1 + λ), bez korekcije za nepotvrđene vijesti.",
+            "sources": [
+              [
+                "line01w.bk6bba-resources.com",
+                "https://line01w.bk6bba-resources.com/events/list?lang=en&scopeMarket=1600"
+              ],
+              [
+                "prod-public-api.livescore.com",
+                "https://prod-public-api.livescore.com/v1/api/app/date/soccer/20261230/0?countryCode=GB"
+              ],
+              [
+                "tipsterarea.com",
+                "https://tipsterarea.com/match/manchester-united-sunderland-premier-league-england-961367"
+              ],
+              [
+                "fairxg.com",
+                "https://fairxg.com/sport/football/match/man-united-vs-sunderland"
+              ],
+              [
+                "www.sportsmole.co.uk",
+                "https://www.sportsmole.co.uk/football/man-utd/relegation-battle/preview/man-utd-vs-sunderland-prediction-team-news-lineups_611977.html"
+              ],
+              [
+                "www.xglabfootball.com",
+                "https://www.xglabfootball.com/en/matches/manchester-united-sunderland-2026-12-30/"
+              ]
+            ]
+          },
+          "fairxg_probability_pct": 78,
+          "fairxg_source": "https://fairxg.com/sport/football/match/man-united-vs-sunderland",
+          "goals_line": 1.5
+        },
+        {
+          "fixture_id": "espn:football:eng.1:401879189",
+          "league": "eng.1",
+          "home": "Ipswich Town",
+          "away": "Chelsea",
+          "start_utc": "2026-12-30T20:15:00+00:00",
+          "event_id": "401879189",
+          "sport": "football",
+          "match": "Ipswich Town - Chelsea",
+          "pick": "2+",
+          "odd": 1.2,
+          "odds_type": "bookmaker",
+          "bookmaker": "Fonbet",
+          "source": "https://line01w.bk6bba-resources.com/events/list?lang=en&scopeMarket=1600",
+          "quote_checked_at_utc": "2026-12-30T12:05:54.504377+00:00",
+          "quote_snapshot": {
+            "market_state": "public prematch",
+            "source_update_time": "unknown",
+            "live_id": "1793705",
+            "live_status": "NS",
+            "checked_at_utc": "2026-12-30T12:05:54.504377+00:00"
+          },
+          "independent_probability_pct": 83.7968245853899,
+          "market_probability_pct": 76.69902912621359,
+          "final_probability_pct": 83.7968245853899,
+          "analysis": "Ipswich | 20. mjesto, 17 kola, 13 bodova, 18:35 Kući P-R-I 2-3-3, golovi 8:12. Razmak 4 dana. Chelsea | 8. mjesto, 17 kola, 26 bodova, 33:30 U gostima P-R-I 3-1-4, golovi 14:15. Razmak 3 dana. Poisson λ 1.42205882 + 1.85. Napad i protivnička odbrana pola-pola, sezona 60%, teren 40%. Izostanci prema najavama i procjena uticaja: Furlong van stroja, Palacios upitan. Ouattara može pokriti bok, ali Chelsea može napadati zamjenu. João Pedro upitan, Emegha povrijeđen. To slabi dubinu za 3+. Posljednji Ipswich može pokušati sačuvati bod kroz nizak blok. 2+ procjena 83.7968%, nezavisna 83.7968%, tržište bez marže 76.6990%, FairXG 82.0. 2+ = 1 − exp(−λ)(1 + λ), bez korekcije za nepotvrđene vijesti.",
+          "research_sources": [
+            "https://line01w.bk6bba-resources.com/events/list?lang=en&scopeMarket=1600",
+            "https://prod-public-api.livescore.com/v1/api/app/date/soccer/20261230/0?countryCode=GB",
+            "https://tipsterarea.com/match/ipswich-chelsea-premier-league-england-961370",
+            "https://fairxg.com/sport/football/match/ipswich-vs-chelsea",
+            "https://www.sportsmole.co.uk/football/ipswich-town/relegation-battle/preview/ipswich-vs-chelsea-prediction-team-news-lineups_611973.html",
+            "https://www.xglabfootball.com/en/matches/ipswich-town-chelsea-2026-12-30/",
+            "https://tipsterarea.com/matches/date-30-12-2026",
+            "https://www.legaseriea.it/serie-a/news/le-date-della-stagione-2026-2027",
+            "https://www.legaseriea.it/serie-a/calendario-risultati"
+          ],
+          "research": {
+            "summary": "Ipswich | 20. mjesto, 17 kola, 13 bodova, 18:35 Kući P-R-I 2-3-3, golovi 8:12. Razmak 4 dana. Chelsea | 8. mjesto, 17 kola, 26 bodova, 33:30 U gostima P-R-I 3-1-4, golovi 14:15. Razmak 3 dana. Poisson λ 1.42205882 + 1.85. Napad i protivnička odbrana pola-pola, sezona 60%, teren 40%.",
+            "pros": [
+              "Prosjek modela 3.272 golova. Kući P-R-I 2-3-3, golovi 8:12. Razmak 4 dana. U gostima P-R-I 3-1-4, golovi 14:15. Razmak 3 dana."
+            ],
+            "risks": [
+              "Izostanci prema najavama i procjena uticaja: Furlong van stroja, Palacios upitan. Ouattara može pokriti bok, ali Chelsea može napadati zamjenu. João Pedro upitan, Emegha povrijeđen. To slabi dubinu za 3+. Posljednji Ipswich može pokušati sačuvati bod kroz nizak blok.",
+              "Sastavi nisu potvrđeni. Model ne koriguje kvalitet protivnika."
+            ],
+            "injuries": "Izostanci prema najavama i procjena uticaja: Furlong van stroja, Palacios upitan. Ouattara može pokriti bok, ali Chelsea može napadati zamjenu. João Pedro upitan, Emegha povrijeđen. To slabi dubinu za 3+. Posljednji Ipswich može pokušati sačuvati bod kroz nizak blok.",
+            "form": {
+              "home": [
+                {
+                  "date": "2026-12-26",
+                  "competition": "Premier League",
+                  "opponent": "Brentford",
+                  "venue": "home",
+                  "gf": 0,
+                  "ga": 0
+                },
+                {
+                  "date": "2026-12-20",
+                  "competition": "Premier League",
+                  "opponent": "Brighton",
+                  "venue": "away",
+                  "gf": 0,
+                  "ga": 4
+                },
+                {
+                  "date": "2026-12-12",
+                  "competition": "Premier League",
+                  "opponent": "Newcastle",
+                  "venue": "home",
+                  "gf": 0,
+                  "ga": 3
+                },
+                {
+                  "date": "2026-12-05",
+                  "competition": "Premier League",
+                  "opponent": "Leeds",
+                  "venue": "away",
+                  "gf": 1,
+                  "ga": 2
+                },
+                {
+                  "date": "2026-12-01",
+                  "competition": "Premier League",
+                  "opponent": "Coventry",
+                  "venue": "away",
+                  "gf": 0,
+                  "ga": 2
+                }
+              ],
+              "away": [
+                {
+                  "date": "2026-12-27",
+                  "competition": "Premier League",
+                  "opponent": "Coventry",
+                  "venue": "away",
+                  "gf": 3,
+                  "ga": 1
+                },
+                {
+                  "date": "2026-12-21",
+                  "competition": "Premier League",
+                  "opponent": "Aston Villa",
+                  "venue": "home",
+                  "gf": 0,
+                  "ga": 2
+                },
+                {
+                  "date": "2026-12-12",
+                  "competition": "Premier League",
+                  "opponent": "Manchester City",
+                  "venue": "away",
+                  "gf": 3,
+                  "ga": 3
+                },
+                {
+                  "date": "2026-12-05",
+                  "competition": "Premier League",
+                  "opponent": "Liverpool",
+                  "venue": "home",
+                  "gf": 3,
+                  "ga": 0
+                },
+                {
+                  "date": "2026-12-02",
+                  "competition": "Premier League",
+                  "opponent": "Crystal Palace",
+                  "venue": "home",
+                  "gf": 2,
+                  "ga": 1
+                }
+              ]
+            },
+            "absences": {
+              "home": [
+                {
+                  "player": "Darnell Furlong",
+                  "status": "povreda"
+                },
+                {
+                  "player": "Exequiel Palacios",
+                  "status": "upitan"
+                }
+              ],
+              "away": [
+                {
+                  "player": "João Pedro",
+                  "status": "upitan"
+                },
+                {
+                  "player": "Emmanuel Emegha",
+                  "status": "povreda"
+                }
+              ]
+            },
+            "conclusion": "2+ procjena 83.7968%, nezavisna 83.7968%, tržište bez marže 76.6990%, FairXG 82.0. 2+ = 1 − exp(−λ)(1 + λ), bez korekcije za nepotvrđene vijesti.",
+            "sources": [
+              [
+                "line01w.bk6bba-resources.com",
+                "https://line01w.bk6bba-resources.com/events/list?lang=en&scopeMarket=1600"
+              ],
+              [
+                "prod-public-api.livescore.com",
+                "https://prod-public-api.livescore.com/v1/api/app/date/soccer/20261230/0?countryCode=GB"
+              ],
+              [
+                "tipsterarea.com",
+                "https://tipsterarea.com/match/ipswich-chelsea-premier-league-england-961370"
+              ],
+              [
+                "fairxg.com",
+                "https://fairxg.com/sport/football/match/ipswich-vs-chelsea"
+              ],
+              [
+                "www.sportsmole.co.uk",
+                "https://www.sportsmole.co.uk/football/ipswich-town/relegation-battle/preview/ipswich-vs-chelsea-prediction-team-news-lineups_611973.html"
+              ],
+              [
+                "www.xglabfootball.com",
+                "https://www.xglabfootball.com/en/matches/ipswich-town-chelsea-2026-12-30/"
+              ],
+              [
+                "tipsterarea.com",
+                "https://tipsterarea.com/matches/date-30-12-2026"
+              ],
+              [
+                "www.legaseriea.it",
+                "https://www.legaseriea.it/serie-a/news/le-date-della-stagione-2026-2027"
+              ],
+              [
+                "www.legaseriea.it",
+                "https://www.legaseriea.it/serie-a/calendario-risultati"
+              ]
+            ]
+          },
+          "fairxg_probability_pct": 82,
+          "fairxg_source": "https://fairxg.com/sport/football/match/ipswich-vs-chelsea",
+          "goals_line": 1.5
+        }
+      ],
+      "combined_odds": 1.920672,
+      "joint_probability_pct_if_independent": 49.56631716209196,
+      "analysis": "Procjena za četiri meča s najmanje dva gola iznosi 49.57% uz pretpostavku nezavisnosti.",
+      "stake": 3.37,
+      "status": "objavljen",
+      "payout": 0,
+      "published_at_utc": "2026-12-30T12:06:58.715729+00:00"
+    }
+  ],
   "total_payout": 0,
   "net_change": 0,
-  "analysis_status": "Prethodni tiket je u arhivi. Današnji tiketi još nisu objavljeni.",
-  "selection_method": "MemaraSix · nezavisna analiza"
+  "analysis_status": "MemaraSix C · četiri fudbalske utakmice na 2+",
+  "selection_method": "MemaraSix C · nezavisne procjene vjerovatnoće",
+  "daily_budget": 22.4,
+  "reserved_nba_c_budget": 3.37,
+  "pending_ticket_statuses": {
+    "C": "objavljen"
+  },
+  "pending_ticket_reasons": {
+    "C": ""
+  },
+  "published_at_utc": "2026-12-30T12:06:58.715729+00:00"
 }
