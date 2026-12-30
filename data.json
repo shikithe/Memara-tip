@@ -4,10 +4,10 @@
   "publication_type": "independent_ai_fairxg_direct_github_publisher",
   "bank_before": 224.03,
   "daily_stake": 8.66,
-  "bank_after": 215.37,
+  "bank_after": 221.84,
   "bank_after_stakes": 215.37,
-  "provisional": true,
-  "settled": false,
+  "provisional": false,
+  "settled": true,
   "odds_verified": false,
   "tickets": [
     {
@@ -218,7 +218,9 @@
               ]
             ]
           },
-          "goals_line": 1.5
+          "goals_line": 1.5,
+          "result_status": "pogođen",
+          "final_score": "3:1"
         },
         {
           "fixture_id": "espn:football:eng.1:401879193",
@@ -398,7 +400,9 @@
           },
           "fairxg_probability_pct": 79,
           "fairxg_source": "https://fairxg.com/sport/football/match/crystal-palace-vs-bournemouth",
-          "goals_line": 1.5
+          "goals_line": 1.5,
+          "result_status": "pogođen",
+          "final_score": "0:2"
         },
         {
           "fixture_id": "espn:football:eng.1:401879188",
@@ -590,7 +594,9 @@
           },
           "fairxg_probability_pct": 78,
           "fairxg_source": "https://fairxg.com/sport/football/match/man-united-vs-sunderland",
-          "goals_line": 1.5
+          "goals_line": 1.5,
+          "result_status": "pogođen",
+          "final_score": "2:0"
         },
         {
           "fixture_id": "espn:football:eng.1:401879189",
@@ -789,16 +795,19 @@
           },
           "fairxg_probability_pct": 82,
           "fairxg_source": "https://fairxg.com/sport/football/match/ipswich-vs-chelsea",
-          "goals_line": 1.5
+          "goals_line": 1.5,
+          "result_status": "pogođen",
+          "final_score": "0:4"
         }
       ],
       "combined_odds": 1.920672,
       "joint_probability_pct_if_independent": 49.56631716209196,
       "analysis": "Procjena za četiri meča s najmanje dva gola iznosi 49.57% uz pretpostavku nezavisnosti.",
       "stake": 3.37,
-      "status": "objavljen",
-      "payout": 0,
-      "published_at_utc": "2026-12-30T12:06:58.715729+00:00"
+      "status": "dobitan",
+      "payout": 6.47,
+      "published_at_utc": "2026-12-30T12:06:58.715729+00:00",
+      "settled_at_utc": "2026-12-30T22:48:44.339181+00:00"
     },
     {
       "id": "B",
@@ -983,7 +992,9 @@
           },
           "fairxg_probability_pct": 56,
           "fairxg_source": "https://fairxg.com/sport/football/match/crystal-palace-vs-bournemouth",
-          "pessimistic_probability_pct": 56.58628047748351
+          "pessimistic_probability_pct": 56.58628047748351,
+          "result_status": "promašen",
+          "final_score": "0:2"
         },
         {
           "fixture_id": "espn:football:eng.1:401879189",
@@ -1182,18 +1193,21 @@
           },
           "fairxg_probability_pct": 59,
           "fairxg_source": "https://fairxg.com/sport/football/match/ipswich-vs-chelsea",
-          "pessimistic_probability_pct": 56.692273710496565
+          "pessimistic_probability_pct": 56.692273710496565,
+          "result_status": "pogođen",
+          "final_score": "0:4"
         }
       ],
       "joint_probability_pct_if_independent": 35.78587025148963,
       "label": "GOLOVI 3+",
       "stake": 5.29,
-      "status": "objavljen",
-      "payout": 0
+      "status": "izgubljen",
+      "payout": 0.0,
+      "settled_at_utc": "2026-12-30T22:48:44.339181+00:00"
     }
   ],
-  "total_payout": 0.0,
-  "net_change": null,
+  "total_payout": 6.47,
+  "net_change": -2.19,
   "analysis_status": "MemaraSix A/B · nezavisna analiza fudbalske ponude",
   "selection_method": "MemaraSix A/B · FairXG i alternativni izvori",
   "daily_budget": 22.4,
