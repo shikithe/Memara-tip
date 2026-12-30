@@ -1,9 +1,9 @@
 {
   "date": "2026-12-30",
-  "status": "checking",
+  "status": "github_published_pending_pages",
   "lease": {
     "id": "42c1a9d3-f598-8331-8780-d2b961378b6d5",
-    "expires_at_utc": "2026-12-30T12:35:15Z"
+    "expires_at_utc": "2026-12-30T12:37:21Z"
   },
   "started_at_utc": "2026-12-30T12:05:11Z",
   "inputs": [
@@ -16,5 +16,13 @@
       "0685a9cafb7192b60f1ba6346a0bfc95d67b3916"
     ]
   ],
-  "official": 11
+  "official": 11,
+  "updated_at_utc": "2026-12-30T12:07:21Z",
+  "approval": {
+    "commit_sha": "8b1ae758f9ca4671adeee0183c34f44f21c66cf9",
+    "content_sha": "3a9ea7ef651d455e926ae540cbcb84c18bfe8798"
+  },
+  "ledger_sha": "1313d7aa264ddd7cd0e0fb053c955344788ac2fa",
+  "checked": 11,
+  "scheduled_for_utc": "2026-12-30T12:00:00Z"
 }
