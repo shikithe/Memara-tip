@@ -1,92 +1,63 @@
 {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "approval_source": "chatgpt_ai_analyst",
   "publication_allowed": true,
   "publication_mode": "scheduled_1300",
-  "approved_at_utc": "2026-12-29T12:03:03Z",
+  "approved_at_utc": "2026-12-30T12:06:48Z",
   "tickets": [
     {
-      "id": "A",
-      "combined_odds": 1.96,
-      "analysis": "Dva X2 pokrivaju remi. Prihvatljiv uz rizik, baza 52,264%, stres 47,783%.",
+      "id": "B",
+      "combined_odds": 2.9834710743801653,
+      "analysis": "Uz nezavisnost 35.786%, stres 32.080%. 50% nezavisna, 25% FairXG, 25% tržište, bez FairXG 70% nezavisna i 30% tržište. Stres ±0,15 gola po timu.",
       "matches": [
         {
-          "fixture_id": "espn:football:eng.1:401879186",
+          "fixture_id": "espn:football:eng.1:401879193",
           "league": "eng.1",
-          "home": "Tottenham Hotspur",
-          "away": "Brighton & Hove Albion",
-          "start_utc": "2026-12-29T19:30:00+00:00",
-          "event_id": "401879186",
+          "home": "Crystal Palace",
+          "away": "AFC Bournemouth",
+          "start_utc": "2026-12-30T19:30:00+00:00",
+          "event_id": "401879193",
           "sport": "football",
-          "match": "Tottenham Hotspur - Brighton & Hove Albion",
-          "pick": "X2",
-          "odd": 1.4,
+          "match": "Crystal Palace - AFC Bournemouth",
+          "pick": "3+",
+          "odd": 1.7272727272727273,
           "odds_type": "bookmaker",
-          "bookmaker": "Spreadex",
-          "source": "https://myoddson.com/football/england/premier-league/tottenham-v-brighton/double-chance",
-          "quote_checked_at_utc": "2026-12-29T12:01:39.893217+00:00",
+          "bookmaker": "William Hill",
+          "source": "https://myoddson.com/football/england/premier-league/crystal-palace-v-bournemouth/match-over-under-2-5-goals",
+          "quote_checked_at_utc": "2026-12-30T12:05:47.234586+00:00",
           "quote_snapshot": {
             "market_state": "public prematch",
             "source_update_time": "unknown",
-            "live_id": "1793707",
+            "live_id": "1793692",
             "live_status": "NS",
-            "checked_at_utc": "2026-12-29T12:01:39.893217+00:00"
+            "checked_at_utc": "2026-12-30T12:05:47.234586+00:00"
           },
-          "independent_probability_pct": 75.06533793427776,
-          "market_probability_pct": 70.14710124026536,
-          "final_probability_pct": 72.64444427720522,
-          "analysis": "Tottenham | 11. mjesto, 17 kola, 23 bodova, 18:17 Kući P-R-I 4-3-2, golovi 12:8. Razmak 3 dana. Brighton | 3. mjesto, 17 kola, 33 bodova, 36:11 U gostima P-R-I 4-2-3, golovi 15:8. Razmak 3 dana. Poisson λ 0.95620915 + 1.44640523. Napad i protivnička odbrana pola-pola, sezona 60%, teren 40%. Simons i Odobert van stroja, Maddison i Kudus nose kreaciju. Brighton bez Dunka i Mitome prema najavama. Kostoulas je opcija naprijed. Izostanci krila mogu sniziti GG, dok visoki presing gostiju protiv De Zerbijevog izlaska otvara tranziciju. Brighton brani treće mjesto. X2 procjena 72.6444%, nezavisna 75.0653%, tržište bez marže 70.1471%, FairXG 70.3. 50% nezavisna, 25% FairXG, 25% tržište, bez FairXG 70% nezavisna i 30% tržište. Stres ±0,15 gola po timu. Bez Simonsa i Odoberta je manje prodora domaćina, što ide u prilog X2. Bez Dunkove kontrole prekida Brighton može izgubiti i uz bolji presing. Tzimas upitan.",
+          "independent_probability_pct": 64.81944061683713,
+          "market_probability_pct": 53.28083989501312,
+          "final_probability_pct": 59.72993028217184,
+          "analysis": "Crystal Palace | 19. mjesto, 17 kola, 13 bodova, 23:39 Kući P-R-I 2-1-5, golovi 12:18. Razmak 3 dana. Bournemouth | 12. mjesto, 17 kola, 23 bodova, 22:23 U gostima P-R-I 3-1-4, golovi 12:16. Razmak 4 dana. Poisson λ 1.51176471 + 1.82647059. Napad i protivnička odbrana pola-pola, sezona 60%, teren 40%. Izostanci prema najavama i procjena uticaja: Mateta i Sarr povrijeđeni. Larsen je meta centaršuteva, manje brzine iza odbrane smanjuje GG. Truffert suspendovan, Palace može ciljati njegov bok. Domaćinu u zoni ispadanja bod mnogo znači, zato je važan X2 naspram 2. 3+ procjena 59.7299%, nezavisna 64.8194%, tržište bez marže 53.2808%, FairXG 56.0. 50% nezavisna, 25% FairXG, 25% tržište, bez FairXG 70% nezavisna i 30% tržište. Stres ±0,15 gola po timu.",
           "research_sources": [
-            "https://myoddson.com/football/england/premier-league/tottenham-v-brighton/double-chance",
-            "https://prod-public-api.livescore.com/v1/api/app/date/soccer/20261229/0?countryCode=GB",
-            "https://tipsterarea.com/match/tottenham-brighton-premier-league-england-961289",
-            "https://www.thestatszone.com/tottenham-vs-brighton-preview-team-news-prediction-256360",
-            "https://www.squawka.com/us/news/premier-league/match-preview-tottenham-vs-brighton-29-12-26-premier-league/",
-            "https://dave.sport/news/tottenham-vs-brighton-injury-news-29-dec-2026/",
-            "https://sports.yahoo.com/soccer/articles/tottenham-hotspur-vs-brighton-predicted-050000141.html",
-            "https://fairxg.com/sport/football",
-            "https://fairxg.com/sport/football/match/tottenham-vs-brighton",
-            "https://nofluffpicks.com/uk/match/tottenham-hotspur-vs-brighton-hove-albion-2026-12-29"
+            "https://myoddson.com/football/england/premier-league/crystal-palace-v-bournemouth/match-over-under-2-5-goals",
+            "https://prod-public-api.livescore.com/v1/api/app/date/soccer/20261230/0?countryCode=GB",
+            "https://tipsterarea.com/match/crystal-palace-bournemouth-premier-league-england-961365",
+            "https://fairxg.com/sport/football/match/crystal-palace-vs-bournemouth",
+            "https://www.sportsmole.co.uk/football/crystal-palace/relegation-battle/preview/crystal-palace-vs-bournemouth-prediction-team-news-lineups_611972.html",
+            "https://www.xglabfootball.com/en/matches/crystal-palace-afc-bournemouth-2026-12-30/"
           ],
           "research": {
-            "summary": "Tottenham | 11. mjesto, 17 kola, 23 bodova, 18:17 Kući P-R-I 4-3-2, golovi 12:8. Razmak 3 dana. Brighton | 3. mjesto, 17 kola, 33 bodova, 36:11 U gostima P-R-I 4-2-3, golovi 15:8. Razmak 3 dana. Poisson λ 0.95620915 + 1.44640523. Napad i protivnička odbrana pola-pola, sezona 60%, teren 40%.",
+            "summary": "Crystal Palace | 19. mjesto, 17 kola, 13 bodova, 23:39 Kući P-R-I 2-1-5, golovi 12:18. Razmak 3 dana. Bournemouth | 12. mjesto, 17 kola, 23 bodova, 22:23 U gostima P-R-I 3-1-4, golovi 12:16. Razmak 4 dana. Poisson λ 1.51176471 + 1.82647059. Napad i protivnička odbrana pola-pola, sezona 60%, teren 40%.",
             "pros": [
-              " Bez Simonsa i Odoberta je manje prodora domaćina, što ide u prilog X2. Bez Dunkove kontrole prekida Brighton može izgubiti i uz bolji presing. Tzimas upitan."
+              "Prosjek modela 3.338 golova. Kući P-R-I 2-1-5, golovi 12:18. Razmak 3 dana. U gostima P-R-I 3-1-4, golovi 12:16. Razmak 4 dana."
             ],
             "risks": [
-              "Simons i Odobert van stroja, Maddison i Kudus nose kreaciju. Brighton bez Dunka i Mitome prema najavama. Kostoulas je opcija naprijed. Izostanci krila mogu sniziti GG, dok visoki presing gostiju protiv De Zerbijevog izlaska otvara tranziciju. Brighton brani treće mjesto.",
-              "Sastavi nisu potvrđeni. Model ne koriguje kvalitet protivnika.",
-              "Pesimistična procjena 69.2856% ispod praga 71,4286%."
+              "Izostanci prema najavama i procjena uticaja: Mateta i Sarr povrijeđeni. Larsen je meta centaršuteva, manje brzine iza odbrane smanjuje GG. Truffert suspendovan, Palace može ciljati njegov bok. Domaćinu u zoni ispadanja bod mnogo znači, zato je važan X2 naspram 2.",
+              "Sastavi nisu potvrđeni. Model ne koriguje kvalitet protivnika."
             ],
-            "injuries": "Simons i Odobert van stroja, Maddison i Kudus nose kreaciju. Brighton bez Dunka i Mitome prema najavama. Kostoulas je opcija naprijed. Izostanci krila mogu sniziti GG, dok visoki presing gostiju protiv De Zerbijevog izlaska otvara tranziciju. Brighton brani treće mjesto. Bez Simonsa i Odoberta je manje prodora domaćina, što ide u prilog X2. Bez Dunkove kontrole prekida Brighton može izgubiti i uz bolji presing. Tzimas upitan.",
+            "injuries": "Izostanci prema najavama i procjena uticaja: Mateta i Sarr povrijeđeni. Larsen je meta centaršuteva, manje brzine iza odbrane smanjuje GG. Truffert suspendovan, Palace može ciljati njegov bok. Domaćinu u zoni ispadanja bod mnogo znači, zato je važan X2 naspram 2.",
             "form": {
               "home": [
                 {
-                  "date": "2026-12-26",
-                  "competition": "Premier League",
-                  "opponent": "Bournemouth",
-                  "venue": "home",
-                  "gf": 1,
-                  "ga": 0
-                },
-                {
-                  "date": "2026-12-19",
-                  "competition": "Premier League",
-                  "opponent": "Liverpool",
-                  "venue": "away",
-                  "gf": 1,
-                  "ga": 2
-                },
-                {
-                  "date": "2026-12-14",
-                  "competition": "Premier League",
-                  "opponent": "Hull City",
-                  "venue": "away",
-                  "gf": 0,
-                  "ga": 2
-                },
-                {
-                  "date": "2026-12-06",
+                  "date": "2026-12-27",
                   "competition": "Premier League",
                   "opponent": "Arsenal",
                   "venue": "home",
@@ -94,337 +65,333 @@
                   "ga": 1
                 },
                 {
-                  "date": "2026-12-03",
-                  "competition": "Premier League",
-                  "opponent": "Fulham",
-                  "venue": "home",
-                  "gf": 1,
-                  "ga": 1
-                }
-              ],
-              "away": [
-                {
-                  "date": "2026-12-26",
-                  "competition": "Premier League",
-                  "opponent": "Fulham",
-                  "venue": "away",
-                  "gf": 4,
-                  "ga": 0
-                },
-                {
                   "date": "2026-12-20",
                   "competition": "Premier League",
-                  "opponent": "Ipswich",
-                  "venue": "home",
-                  "gf": 4,
-                  "ga": 0
+                  "opponent": "Sunderland",
+                  "venue": "away",
+                  "gf": 2,
+                  "ga": 2
                 },
                 {
-                  "date": "2026-12-17",
-                  "competition": "CL Group",
-                  "opponent": "Panathinaikos",
-                  "venue": "away",
+                  "date": "2026-12-16",
+                  "competition": "EFL Cup",
+                  "opponent": "Sunderland",
+                  "venue": "home",
                   "gf": 1,
-                  "ga": 1
+                  "ga": 0
                 },
                 {
                   "date": "2026-12-13",
                   "competition": "Premier League",
-                  "opponent": "Everton",
+                  "opponent": "Manchester United",
                   "venue": "home",
                   "gf": 2,
                   "ga": 1
                 },
                 {
                   "date": "2026-12-10",
-                  "competition": "CL Group",
-                  "opponent": "Monaco",
-                  "venue": "home",
+                  "competition": "EL Group",
+                  "opponent": "Jagiellonia Bialystok",
+                  "venue": "away",
                   "gf": 2,
                   "ga": 2
-                }
-              ]
-            },
-            "absences": {
-              "home": [
-                {
-                  "player": "Xavi Simons",
-                  "status": "odsutan"
-                },
-                {
-                  "player": "Wilson Odobert",
-                  "status": "odsutan"
-                },
-                {
-                  "player": "Tosin Adarabioyo",
-                  "status": "prijavljena povreda, provjera sastava otvorena"
-                },
-                {
-                  "player": "Savio",
-                  "status": "prijavljena povreda, provjera sastava otvorena"
                 }
               ],
               "away": [
                 {
-                  "player": "Lewis Dunk",
-                  "status": "odsutan prema najavi"
+                  "date": "2026-12-26",
+                  "competition": "Premier League",
+                  "opponent": "Tottenham",
+                  "venue": "away",
+                  "gf": 0,
+                  "ga": 1
                 },
-                {
-                  "player": "Kaoru Mitoma",
-                  "status": "odsutan prema najavi"
-                },
-                {
-                  "player": "Malick Yalcouye",
-                  "status": "prijavljena povreda, provjera sastava otvorena"
-                },
-                {
-                  "player": "Evan Ferguson",
-                  "status": "prijavljena povreda, provjera sastava otvorena"
-                },
-                {
-                  "player": "Yohanna",
-                  "status": "prijavljena povreda, provjera sastava otvorena"
-                }
-              ]
-            },
-            "conclusion": "X2 procjena 72.6444%, nezavisna 75.0653%, tržište bez marže 70.1471%, FairXG 70.3. 50% nezavisna, 25% FairXG, 25% tržište, bez FairXG 70% nezavisna i 30% tržište. Stres ±0,15 gola po timu.",
-            "sources": [
-              [
-                "myoddson.com",
-                "https://myoddson.com/football/england/premier-league/tottenham-v-brighton/double-chance"
-              ],
-              [
-                "prod-public-api.livescore.com",
-                "https://prod-public-api.livescore.com/v1/api/app/date/soccer/20261229/0?countryCode=GB"
-              ],
-              [
-                "tipsterarea.com",
-                "https://tipsterarea.com/match/tottenham-brighton-premier-league-england-961289"
-              ],
-              [
-                "www.thestatszone.com",
-                "https://www.thestatszone.com/tottenham-vs-brighton-preview-team-news-prediction-256360"
-              ],
-              [
-                "www.squawka.com",
-                "https://www.squawka.com/us/news/premier-league/match-preview-tottenham-vs-brighton-29-12-26-premier-league/"
-              ],
-              [
-                "dave.sport",
-                "https://dave.sport/news/tottenham-vs-brighton-injury-news-29-dec-2026/"
-              ],
-              [
-                "sports.yahoo.com",
-                "https://sports.yahoo.com/soccer/articles/tottenham-hotspur-vs-brighton-predicted-050000141.html"
-              ],
-              [
-                "fairxg.com",
-                "https://fairxg.com/sport/football"
-              ],
-              [
-                "fairxg.com",
-                "https://fairxg.com/sport/football/match/tottenham-vs-brighton"
-              ],
-              [
-                "nofluffpicks.com",
-                "https://nofluffpicks.com/uk/match/tottenham-hotspur-vs-brighton-hove-albion-2026-12-29"
-              ]
-            ]
-          },
-          "fairxg_probability_pct": 70.3,
-          "fairxg_source": "https://fairxg.com/sport/football",
-          "pessimistic_probability_pct": 69.28555756276259
-        },
-        {
-          "fixture_id": "espn:football:por.1:401885357",
-          "league": "por.1",
-          "home": "Casa Pia",
-          "away": "FC Famalicao",
-          "start_utc": "2026-12-29T18:45:00+00:00",
-          "event_id": "401885357",
-          "sport": "football",
-          "match": "Casa Pia - FC Famalicao",
-          "pick": "X2",
-          "odd": 1.4,
-          "odds_type": "bookmaker",
-          "bookmaker": "Spreadex",
-          "source": "https://myoddson.com/football/portugal/primeira-liga/casa-pia-v-famalicao/double-chance",
-          "quote_checked_at_utc": "2026-12-29T12:01:43.612701+00:00",
-          "quote_snapshot": {
-            "market_state": "public prematch",
-            "source_update_time": "unknown",
-            "live_id": "1816483",
-            "live_status": "NS",
-            "checked_at_utc": "2026-12-29T12:01:43.612701+00:00"
-          },
-          "independent_probability_pct": 76.88810513036083,
-          "market_probability_pct": 67.00350587750052,
-          "final_probability_pct": 71.94492903455554,
-          "analysis": "Casa Pia | 16. mjesto, 15 kola, 11 bodova, 10:25 Kući P-R-I 0-1-6, golovi 2:17. Razmak 10 dana. Famalicao | 10. mjesto, 15 kola, 17 bodova, 23:25 U gostima P-R-I 2-3-3, golovi 13:13. Razmak 8 dana. Poisson λ 1.08214286 + 1.77071429. Napad i protivnička odbrana pola-pola, sezona 60%, teren 40%. Gomes se vratio u kadar, Sequeira vjerovatno ostaje na golu. Cassiano ili Henrique Araujo u špicu protiv Koutsiasa (8 ligaških golova). Casa Pia sa samo 10 golova ima razlog braniti bod, što ograničava 3+. Geraldesu prijeti buduća suspenzija. X2 procjena 71.9449%, nezavisna 76.8881%, tržište bez marže 67.0035%, FairXG 67.0. 50% nezavisna, 25% FairXG, 25% tržište, bez FairXG 70% nezavisna i 30% tržište. Stres ±0,15 gola po timu. Gomes nema potvrđenu spremnost za 90 minuta. Sequeira očekivan. Nema potvrđene nove suspenzije. Dva domaća gola u sedam domaćinstava daju prednost X2, uz pokriće remija.",
-          "research_sources": [
-            "https://myoddson.com/football/portugal/primeira-liga/casa-pia-v-famalicao/double-chance",
-            "https://prod-public-api.livescore.com/v1/api/app/date/soccer/20261229/0?countryCode=GB",
-            "https://tipsterarea.com/match/casa-pia-famalicao-primeira-liga-portugal-961330",
-            "https://www.sportsmole.co.uk/football/famalicao/preview/casa-pia-vs-famalicao-prediction-team-news-lineups_611909.html",
-            "https://injuriesandsuspensions.com/reports/primeira-liga-injury-report-2026-12-29",
-            "https://deeppreviews.com/previews/casa-pia-vs-famalicao-2026-12-29",
-            "https://www.freakbets.com/predictions/casa-pia-vs-famalicao-1575582",
-            "https://fairxg.com/sport/football",
-            "https://fairxg.com/sport/football/match/casa-pia-vs-famalicao",
-            "https://plusbet.eu/en/match/casa-pia-famalicao-1575582/"
-          ],
-          "research": {
-            "summary": "Casa Pia | 16. mjesto, 15 kola, 11 bodova, 10:25 Kući P-R-I 0-1-6, golovi 2:17. Razmak 10 dana. Famalicao | 10. mjesto, 15 kola, 17 bodova, 23:25 U gostima P-R-I 2-3-3, golovi 13:13. Razmak 8 dana. Poisson λ 1.08214286 + 1.77071429. Napad i protivnička odbrana pola-pola, sezona 60%, teren 40%.",
-            "pros": [
-              " Gomes nema potvrđenu spremnost za 90 minuta. Sequeira očekivan. Nema potvrđene nove suspenzije. Dva domaća gola u sedam domaćinstava daju prednost X2, uz pokriće remija."
-            ],
-            "risks": [
-              "Gomes se vratio u kadar, Sequeira vjerovatno ostaje na golu. Cassiano ili Henrique Araujo u špicu protiv Koutsiasa (8 ligaških golova). Casa Pia sa samo 10 golova ima razlog braniti bod, što ograničava 3+. Geraldesu prijeti buduća suspenzija.",
-              "Sastavi nisu potvrđeni. Model ne koriguje kvalitet protivnika.",
-              "Pesimistična procjena 68.9652% ispod praga 71,4286%."
-            ],
-            "injuries": "Gomes se vratio u kadar, Sequeira vjerovatno ostaje na golu. Cassiano ili Henrique Araujo u špicu protiv Koutsiasa (8 ligaških golova). Casa Pia sa samo 10 golova ima razlog braniti bod, što ograničava 3+. Geraldesu prijeti buduća suspenzija. Gomes nema potvrđenu spremnost za 90 minuta. Sequeira očekivan. Nema potvrđene nove suspenzije. Dva domaća gola u sedam domaćinstava daju prednost X2, uz pokriće remija.",
-            "form": {
-              "home": [
                 {
                   "date": "2026-12-19",
-                  "competition": "Primeira Liga",
-                  "opponent": "Arouca",
-                  "venue": "away",
+                  "competition": "Premier League",
+                  "opponent": "Coventry",
+                  "venue": "home",
                   "gf": 1,
                   "ga": 1
                 },
                 {
-                  "date": "2026-12-13",
-                  "competition": "Primeira Liga",
-                  "opponent": "Nacional",
-                  "venue": "home",
-                  "gf": 0,
-                  "ga": 1
-                },
-                {
-                  "date": "2026-12-06",
-                  "competition": "Primeira Liga",
-                  "opponent": "Rio Ave",
+                  "date": "2026-12-16",
+                  "competition": "EFL Cup",
+                  "opponent": "Liverpool",
                   "venue": "away",
                   "gf": 2,
-                  "ga": 2
-                },
-                {
-                  "date": "2026-11-30",
-                  "competition": "Primeira Liga",
-                  "opponent": "SC Braga",
-                  "venue": "home",
-                  "gf": 1,
-                  "ga": 1
-                },
-                {
-                  "date": "2026-11-21",
-                  "competition": "Portuguese Cup",
-                  "opponent": "Atletico CP",
-                  "venue": "away",
-                  "gf": 0,
-                  "ga": 1
-                }
-              ],
-              "away": [
-                {
-                  "date": "2026-12-21",
-                  "competition": "Primeira Liga",
-                  "opponent": "Porto",
-                  "venue": "home",
-                  "gf": 3,
                   "ga": 4
                 },
                 {
                   "date": "2026-12-13",
-                  "competition": "Primeira Liga",
-                  "opponent": "Moreirense",
+                  "competition": "Premier League",
+                  "opponent": "Arsenal",
                   "venue": "away",
-                  "gf": 2,
-                  "ga": 2
-                },
-                {
-                  "date": "2026-12-06",
-                  "competition": "Primeira Liga",
-                  "opponent": "Academico de Viseu",
-                  "venue": "home",
-                  "gf": 3,
-                  "ga": 1
-                },
-                {
-                  "date": "2026-11-30",
-                  "competition": "Primeira Liga",
-                  "opponent": "Benfica",
-                  "venue": "away",
-                  "gf": 0,
+                  "gf": 1,
                   "ga": 4
                 },
                 {
-                  "date": "2026-11-06",
-                  "competition": "Primeira Liga",
-                  "opponent": "Arouca",
+                  "date": "2026-12-10",
+                  "competition": "EL Group",
+                  "opponent": "Viktoria Plzen",
                   "venue": "home",
-                  "gf": 1,
-                  "ga": 0
+                  "gf": 2,
+                  "ga": 3
                 }
               ]
             },
             "absences": {
-              "home": [],
-              "away": []
+              "home": [
+                {
+                  "player": "Jean-Philippe Mateta",
+                  "status": "povreda"
+                },
+                {
+                  "player": "Ismaila Sarr",
+                  "status": "povreda"
+                }
+              ],
+              "away": [
+                {
+                  "player": "Adrien Truffert",
+                  "status": "suspenzija"
+                }
+              ]
             },
-            "conclusion": "X2 procjena 71.9449%, nezavisna 76.8881%, tržište bez marže 67.0035%, FairXG 67.0. 50% nezavisna, 25% FairXG, 25% tržište, bez FairXG 70% nezavisna i 30% tržište. Stres ±0,15 gola po timu.",
+            "conclusion": "3+ procjena 59.7299%, nezavisna 64.8194%, tržište bez marže 53.2808%, FairXG 56.0. 50% nezavisna, 25% FairXG, 25% tržište, bez FairXG 70% nezavisna i 30% tržište. Stres ±0,15 gola po timu.",
             "sources": [
               [
                 "myoddson.com",
-                "https://myoddson.com/football/portugal/primeira-liga/casa-pia-v-famalicao/double-chance"
+                "https://myoddson.com/football/england/premier-league/crystal-palace-v-bournemouth/match-over-under-2-5-goals"
               ],
               [
                 "prod-public-api.livescore.com",
-                "https://prod-public-api.livescore.com/v1/api/app/date/soccer/20261229/0?countryCode=GB"
+                "https://prod-public-api.livescore.com/v1/api/app/date/soccer/20261230/0?countryCode=GB"
               ],
               [
                 "tipsterarea.com",
-                "https://tipsterarea.com/match/casa-pia-famalicao-primeira-liga-portugal-961330"
+                "https://tipsterarea.com/match/crystal-palace-bournemouth-premier-league-england-961365"
+              ],
+              [
+                "fairxg.com",
+                "https://fairxg.com/sport/football/match/crystal-palace-vs-bournemouth"
               ],
               [
                 "www.sportsmole.co.uk",
-                "https://www.sportsmole.co.uk/football/famalicao/preview/casa-pia-vs-famalicao-prediction-team-news-lineups_611909.html"
+                "https://www.sportsmole.co.uk/football/crystal-palace/relegation-battle/preview/crystal-palace-vs-bournemouth-prediction-team-news-lineups_611972.html"
               ],
               [
-                "injuriesandsuspensions.com",
-                "https://injuriesandsuspensions.com/reports/primeira-liga-injury-report-2026-12-29"
-              ],
-              [
-                "deeppreviews.com",
-                "https://deeppreviews.com/previews/casa-pia-vs-famalicao-2026-12-29"
-              ],
-              [
-                "www.freakbets.com",
-                "https://www.freakbets.com/predictions/casa-pia-vs-famalicao-1575582"
-              ],
-              [
-                "fairxg.com",
-                "https://fairxg.com/sport/football"
-              ],
-              [
-                "fairxg.com",
-                "https://fairxg.com/sport/football/match/casa-pia-vs-famalicao"
-              ],
-              [
-                "plusbet.eu",
-                "https://plusbet.eu/en/match/casa-pia-famalicao-1575582/"
+                "www.xglabfootball.com",
+                "https://www.xglabfootball.com/en/matches/crystal-palace-afc-bournemouth-2026-12-30/"
               ]
             ]
           },
-          "fairxg_probability_pct": 67,
-          "fairxg_source": "https://fairxg.com/sport/football",
-          "pessimistic_probability_pct": 68.9652001936266
+          "fairxg_probability_pct": 56,
+          "fairxg_source": "https://fairxg.com/sport/football/match/crystal-palace-vs-bournemouth",
+          "pessimistic_probability_pct": 56.58628047748351
+        },
+        {
+          "fixture_id": "espn:football:eng.1:401879189",
+          "league": "eng.1",
+          "home": "Ipswich Town",
+          "away": "Chelsea",
+          "start_utc": "2026-12-30T20:15:00+00:00",
+          "event_id": "401879189",
+          "sport": "football",
+          "match": "Ipswich Town - Chelsea",
+          "pick": "3+",
+          "odd": 1.7272727272727273,
+          "odds_type": "bookmaker",
+          "bookmaker": "William Hill",
+          "source": "https://myoddson.com/football/england/premier-league/ipswich-v-chelsea/match-over-under-2-5-goals",
+          "quote_checked_at_utc": "2026-12-30T12:06:04.849235+00:00",
+          "quote_snapshot": {
+            "market_state": "public prematch",
+            "source_update_time": "unknown",
+            "live_id": "1793705",
+            "live_status": "NS",
+            "checked_at_utc": "2026-12-30T12:06:04.849235+00:00"
+          },
+          "independent_probability_pct": 63.49312782013337,
+          "market_probability_pct": 53.66492146596858,
+          "final_probability_pct": 59.91279427655883,
+          "analysis": "Ipswich | 20. mjesto, 17 kola, 13 bodova, 18:35 Kući P-R-I 2-3-3, golovi 8:12. Razmak 4 dana. Chelsea | 8. mjesto, 17 kola, 26 bodova, 33:30 U gostima P-R-I 3-1-4, golovi 14:15. Razmak 3 dana. Poisson λ 1.42205882 + 1.85. Napad i protivnička odbrana pola-pola, sezona 60%, teren 40%. Izostanci prema najavama i procjena uticaja: Furlong van stroja, Palacios upitan. Ouattara može pokriti bok, ali Chelsea može napadati zamjenu. João Pedro upitan, Emegha povrijeđen. To slabi dubinu za 3+. Posljednji Ipswich može pokušati sačuvati bod kroz nizak blok. 3+ procjena 59.9128%, nezavisna 63.4931%, tržište bez marže 53.6649%, FairXG 59.0. 50% nezavisna, 25% FairXG, 25% tržište, bez FairXG 70% nezavisna i 30% tržište. Stres ±0,15 gola po timu.",
+          "research_sources": [
+            "https://myoddson.com/football/england/premier-league/ipswich-v-chelsea/match-over-under-2-5-goals",
+            "https://prod-public-api.livescore.com/v1/api/app/date/soccer/20261230/0?countryCode=GB",
+            "https://tipsterarea.com/match/ipswich-chelsea-premier-league-england-961370",
+            "https://fairxg.com/sport/football/match/ipswich-vs-chelsea",
+            "https://www.sportsmole.co.uk/football/ipswich-town/relegation-battle/preview/ipswich-vs-chelsea-prediction-team-news-lineups_611973.html",
+            "https://www.xglabfootball.com/en/matches/ipswich-town-chelsea-2026-12-30/",
+            "https://tipsterarea.com/matches/date-30-12-2026",
+            "https://www.legaseriea.it/serie-a/news/le-date-della-stagione-2026-2027",
+            "https://www.legaseriea.it/serie-a/calendario-risultati"
+          ],
+          "research": {
+            "summary": "Ipswich | 20. mjesto, 17 kola, 13 bodova, 18:35 Kući P-R-I 2-3-3, golovi 8:12. Razmak 4 dana. Chelsea | 8. mjesto, 17 kola, 26 bodova, 33:30 U gostima P-R-I 3-1-4, golovi 14:15. Razmak 3 dana. Poisson λ 1.42205882 + 1.85. Napad i protivnička odbrana pola-pola, sezona 60%, teren 40%.",
+            "pros": [
+              "Prosjek modela 3.272 golova. Kući P-R-I 2-3-3, golovi 8:12. Razmak 4 dana. U gostima P-R-I 3-1-4, golovi 14:15. Razmak 3 dana."
+            ],
+            "risks": [
+              "Izostanci prema najavama i procjena uticaja: Furlong van stroja, Palacios upitan. Ouattara može pokriti bok, ali Chelsea može napadati zamjenu. João Pedro upitan, Emegha povrijeđen. To slabi dubinu za 3+. Posljednji Ipswich može pokušati sačuvati bod kroz nizak blok.",
+              "Sastavi nisu potvrđeni. Model ne koriguje kvalitet protivnika."
+            ],
+            "injuries": "Izostanci prema najavama i procjena uticaja: Furlong van stroja, Palacios upitan. Ouattara može pokriti bok, ali Chelsea može napadati zamjenu. João Pedro upitan, Emegha povrijeđen. To slabi dubinu za 3+. Posljednji Ipswich može pokušati sačuvati bod kroz nizak blok.",
+            "form": {
+              "home": [
+                {
+                  "date": "2026-12-26",
+                  "competition": "Premier League",
+                  "opponent": "Brentford",
+                  "venue": "home",
+                  "gf": 0,
+                  "ga": 0
+                },
+                {
+                  "date": "2026-12-20",
+                  "competition": "Premier League",
+                  "opponent": "Brighton",
+                  "venue": "away",
+                  "gf": 0,
+                  "ga": 4
+                },
+                {
+                  "date": "2026-12-12",
+                  "competition": "Premier League",
+                  "opponent": "Newcastle",
+                  "venue": "home",
+                  "gf": 0,
+                  "ga": 3
+                },
+                {
+                  "date": "2026-12-05",
+                  "competition": "Premier League",
+                  "opponent": "Leeds",
+                  "venue": "away",
+                  "gf": 1,
+                  "ga": 2
+                },
+                {
+                  "date": "2026-12-01",
+                  "competition": "Premier League",
+                  "opponent": "Coventry",
+                  "venue": "away",
+                  "gf": 0,
+                  "ga": 2
+                }
+              ],
+              "away": [
+                {
+                  "date": "2026-12-27",
+                  "competition": "Premier League",
+                  "opponent": "Coventry",
+                  "venue": "away",
+                  "gf": 3,
+                  "ga": 1
+                },
+                {
+                  "date": "2026-12-21",
+                  "competition": "Premier League",
+                  "opponent": "Aston Villa",
+                  "venue": "home",
+                  "gf": 0,
+                  "ga": 2
+                },
+                {
+                  "date": "2026-12-12",
+                  "competition": "Premier League",
+                  "opponent": "Manchester City",
+                  "venue": "away",
+                  "gf": 3,
+                  "ga": 3
+                },
+                {
+                  "date": "2026-12-05",
+                  "competition": "Premier League",
+                  "opponent": "Liverpool",
+                  "venue": "home",
+                  "gf": 3,
+                  "ga": 0
+                },
+                {
+                  "date": "2026-12-02",
+                  "competition": "Premier League",
+                  "opponent": "Crystal Palace",
+                  "venue": "home",
+                  "gf": 2,
+                  "ga": 1
+                }
+              ]
+            },
+            "absences": {
+              "home": [
+                {
+                  "player": "Darnell Furlong",
+                  "status": "povreda"
+                },
+                {
+                  "player": "Exequiel Palacios",
+                  "status": "upitan"
+                }
+              ],
+              "away": [
+                {
+                  "player": "João Pedro",
+                  "status": "upitan"
+                },
+                {
+                  "player": "Emmanuel Emegha",
+                  "status": "povreda"
+                }
+              ]
+            },
+            "conclusion": "3+ procjena 59.9128%, nezavisna 63.4931%, tržište bez marže 53.6649%, FairXG 59.0. 50% nezavisna, 25% FairXG, 25% tržište, bez FairXG 70% nezavisna i 30% tržište. Stres ±0,15 gola po timu.",
+            "sources": [
+              [
+                "myoddson.com",
+                "https://myoddson.com/football/england/premier-league/ipswich-v-chelsea/match-over-under-2-5-goals"
+              ],
+              [
+                "prod-public-api.livescore.com",
+                "https://prod-public-api.livescore.com/v1/api/app/date/soccer/20261230/0?countryCode=GB"
+              ],
+              [
+                "tipsterarea.com",
+                "https://tipsterarea.com/match/ipswich-chelsea-premier-league-england-961370"
+              ],
+              [
+                "fairxg.com",
+                "https://fairxg.com/sport/football/match/ipswich-vs-chelsea"
+              ],
+              [
+                "www.sportsmole.co.uk",
+                "https://www.sportsmole.co.uk/football/ipswich-town/relegation-battle/preview/ipswich-vs-chelsea-prediction-team-news-lineups_611973.html"
+              ],
+              [
+                "www.xglabfootball.com",
+                "https://www.xglabfootball.com/en/matches/ipswich-town-chelsea-2026-12-30/"
+              ],
+              [
+                "tipsterarea.com",
+                "https://tipsterarea.com/matches/date-30-12-2026"
+              ],
+              [
+                "www.legaseriea.it",
+                "https://www.legaseriea.it/serie-a/news/le-date-della-stagione-2026-2027"
+              ],
+              [
+                "www.legaseriea.it",
+                "https://www.legaseriea.it/serie-a/calendario-risultati"
+              ]
+            ]
+          },
+          "fairxg_probability_pct": 59,
+          "fairxg_source": "https://fairxg.com/sport/football/match/ipswich-vs-chelsea",
+          "pessimistic_probability_pct": 56.692273710496565
         }
       ]
     }
   ],
   "model": "50% nezavisna, 25% FairXG, 25% tržište, bez FairXG 70% nezavisna i 30% tržište. Stres ±0,15 gola po timu.",
-  "source_fingerprint": "daf5483f8f7180523a0d88c1a376d1b883eabcab87ca8c95f3f9b7346e0e9646"
+  "source_fingerprint": "f462b25fce1e31cab4fb01fde5356b9a48975e0e7afacf68248f28a913b58adc"
 }
