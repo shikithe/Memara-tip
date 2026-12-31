@@ -1,13 +1,662 @@
 {
   "date": "2026-12-31",
-  "lease": {
-    "id": "6060caae-703c-8329-be4e-db2959d2b819-8",
-    "expires_at_utc": "2026-12-31T12:15:00Z"
-  },
-  "phase": "refresh",
+  "phase": "finished",
   "started_at_utc": "2026-12-31T12:00:02Z",
   "offer_sha": "abae9b7aab5602092c8ce03986c15d4e126c946e",
   "analysis_sha": "5e15999f89a6f7517417128d4e7edf4d752e8e50",
-  "fixtures": 3,
-  "official": 3
+  "fixtures": [
+    {
+      "fixture_id": "livescore:football:ksa.1:1845722",
+      "league": "ksa.1",
+      "home": "Al Ettifaq",
+      "away": "Al Feiha",
+      "start_utc": "2026-12-31T13:10:00+00:00",
+      "event_id": "1845722",
+      "sport": "football",
+      "match": "Al Ettifaq - Al Feiha",
+      "pick": "2+",
+      "odd": 1.16,
+      "odds_type": "bookmaker",
+      "bookmaker": "Fonbet",
+      "source": "https://line01w.bk6bba-resources.com/events/list?lang=en&scopeMarket=1600",
+      "quote_checked_at_utc": "2026-12-31T12:01:21.144991+00:00",
+      "quote_snapshot": {
+        "market_state": "public prematch",
+        "source_update_time": "unknown",
+        "live_id": "1845722",
+        "live_status": "NS",
+        "checked_at_utc": "2026-12-31T12:01:21.144991+00:00"
+      },
+      "independent_probability_pct": 78.83830069072756,
+      "market_probability_pct": 78.75457875457876,
+      "final_probability_pct": 78.83830069072756,
+      "analysis": "Al-Ettifaq Dammam | 9. mjesto, 16 kola, 22 bodova, 22:25 Kući P-R-I 2-2-4, golovi 11:17. Razmak 16 dana. Al-Fayha | 12. mjesto, 16 kola, 15 bodova, 22:28 U gostima P-R-I 0-4-4, golovi 5:11. Razmak 15 dana. Poisson λ 1.4875 + 1.43125. Napad i protivnička odbrana pola-pola, sezona 60%, teren 40%. Izostanci prema najavama i procjena uticaja: Papas bez Larssona i Rayanea Messija, Dembélé upitan. Celina kao istureni uz Dudu preuzima završnicu, manja dubina ograničava 3+. Carille bez Oliveire, Al-Harajina, Al-Khaibarija, Bamsauda, Al-Qahtanija, Jasona i Al-Rashidija. Rezervna odbrana povećava šansu 1, ali Moura iz drugog plana i Sakala u tranziciji ostavljaju GG otvorenim. Gost traži prvi trijumf van kuće. 2+ procjena 78.8383%, nezavisna 78.8383%, tržište bez marže 78.7546%, FairXG nedostupan. 2+ = 1 − exp(−λ)(1 + λ), bez korekcije za nepotvrđene vijesti.",
+      "research_sources": [
+        "https://line01w.bk6bba-resources.com/events/list?lang=en&scopeMarket=1600",
+        "https://prod-public-api.livescore.com/v1/api/app/date/soccer/20261231/0?countryCode=GB",
+        "https://www.sportsmole.co.uk/football/al-ittifaq/preview/al-ettifaq-vs-al-fayha-prediction-team-news-lineups_612054.html",
+        "https://fairxg.com/sport/football",
+        "https://www.xglabfootball.com/en/matches/al-ettifaq-al-fayha-2026-12-31/",
+        "https://formstats.net/match/1603118-al-ettifaq-vs-al-fayha?m=shots_total",
+        "https://tipsterarea.com/match/al-ettifaq-dammam-al-fayha-professional-league-saudi-arabia-961412"
+      ],
+      "research": {
+        "summary": "Al-Ettifaq Dammam | 9. mjesto, 16 kola, 22 bodova, 22:25 Kući P-R-I 2-2-4, golovi 11:17. Razmak 16 dana. Al-Fayha | 12. mjesto, 16 kola, 15 bodova, 22:28 U gostima P-R-I 0-4-4, golovi 5:11. Razmak 15 dana. Poisson λ 1.4875 + 1.43125. Napad i protivnička odbrana pola-pola, sezona 60%, teren 40%.",
+        "pros": [
+          "Prosjek modela 2.919 golova. Kući P-R-I 2-2-4, golovi 11:17. Razmak 16 dana. U gostima P-R-I 0-4-4, golovi 5:11. Razmak 15 dana."
+        ],
+        "risks": [
+          "Izostanci prema najavama i procjena uticaja: Papas bez Larssona i Rayanea Messija, Dembélé upitan. Celina kao istureni uz Dudu preuzima završnicu, manja dubina ograničava 3+. Carille bez Oliveire, Al-Harajina, Al-Khaibarija, Bamsauda, Al-Qahtanija, Jasona i Al-Rashidija. Rezervna odbrana povećava šansu 1, ali Moura iz drugog plana i Sakala u tranziciji ostavljaju GG otvorenim. Gost traži prvi trijumf van kuće.",
+          "Sastavi nisu potvrđeni. Model ne koriguje kvalitet protivnika."
+        ],
+        "injuries": "Izostanci prema najavama i procjena uticaja: Papas bez Larssona i Rayanea Messija, Dembélé upitan. Celina kao istureni uz Dudu preuzima završnicu, manja dubina ograničava 3+. Carille bez Oliveire, Al-Harajina, Al-Khaibarija, Bamsauda, Al-Qahtanija, Jasona i Al-Rashidija. Rezervna odbrana povećava šansu 1, ali Moura iz drugog plana i Sakala u tranziciji ostavljaju GG otvorenim. Gost traži prvi trijumf van kuće.",
+        "form": {
+          "home": [
+            {
+              "date": "2026-12-15",
+              "competition": "Prof. League",
+              "opponent": "Al-Ahli Jeddah",
+              "venue": "away",
+              "gf": 1,
+              "ga": 3
+            },
+            {
+              "date": "2026-12-12",
+              "competition": "Prof. League",
+              "opponent": "Al-Hazem",
+              "venue": "home",
+              "gf": 2,
+              "ga": 1
+            },
+            {
+              "date": "2026-12-08",
+              "competition": "GCC Ch. League",
+              "opponent": "Kazma SC Kuwait",
+              "venue": "away",
+              "gf": 2,
+              "ga": 1
+            },
+            {
+              "date": "2026-12-03",
+              "competition": "Prof. League",
+              "opponent": "Al-Shabab Riyadh",
+              "venue": "away",
+              "gf": 0,
+              "ga": 1
+            },
+            {
+              "date": "2026-11-28",
+              "competition": "Prof. League",
+              "opponent": "Al-Hilal Riyadh",
+              "venue": "home",
+              "gf": 1,
+              "ga": 3
+            }
+          ],
+          "away": [
+            {
+              "date": "2026-12-16",
+              "competition": "Prof. League",
+              "opponent": "Al-Nassr Riyadh",
+              "venue": "home",
+              "gf": 2,
+              "ga": 4
+            },
+            {
+              "date": "2026-12-10",
+              "competition": "Prof. League",
+              "opponent": "Diriyah Club",
+              "venue": "away",
+              "gf": 1,
+              "ga": 1
+            },
+            {
+              "date": "2026-12-05",
+              "competition": "Prof. League",
+              "opponent": "Al-Fateh SC",
+              "venue": "home",
+              "gf": 3,
+              "ga": 1
+            },
+            {
+              "date": "2026-11-27",
+              "competition": "Prof. League",
+              "opponent": "Al-Qads. Khobar",
+              "venue": "away",
+              "gf": 0,
+              "ga": 2
+            },
+            {
+              "date": "2026-10-31",
+              "competition": "Prof. League",
+              "opponent": "Al-Faisaly Harmah",
+              "venue": "home",
+              "gf": 4,
+              "ga": 1
+            }
+          ]
+        },
+        "absences": {
+          "home": [
+            {
+              "player": "Jordan Larsson",
+              "status": "povreda"
+            },
+            {
+              "player": "Rayane Messi",
+              "status": "povreda"
+            },
+            {
+              "player": "Moussa Dembele",
+              "status": "upitan"
+            }
+          ],
+          "away": [
+            {
+              "player": "Paulo Oliveira",
+              "status": "povreda"
+            },
+            {
+              "player": "Abdulhadi Al-Harajin",
+              "status": "povreda"
+            },
+            {
+              "player": "Ammar Al-Khaibari",
+              "status": "povreda"
+            },
+            {
+              "player": "Ahmed Bamsaud",
+              "status": "povreda"
+            },
+            {
+              "player": "Abdullah Al-Qahtani",
+              "status": "povreda"
+            },
+            {
+              "player": "Jason",
+              "status": "povreda"
+            },
+            {
+              "player": "Makhir Al-Rashidi",
+              "status": "povreda"
+            }
+          ]
+        },
+        "conclusion": "2+ procjena 78.8383%, nezavisna 78.8383%, tržište bez marže 78.7546%, FairXG nedostupan. 2+ = 1 − exp(−λ)(1 + λ), bez korekcije za nepotvrđene vijesti.",
+        "sources": [
+          [
+            "line01w.bk6bba-resources.com",
+            "https://line01w.bk6bba-resources.com/events/list?lang=en&scopeMarket=1600"
+          ],
+          [
+            "prod-public-api.livescore.com",
+            "https://prod-public-api.livescore.com/v1/api/app/date/soccer/20261231/0?countryCode=GB"
+          ],
+          [
+            "www.sportsmole.co.uk",
+            "https://www.sportsmole.co.uk/football/al-ittifaq/preview/al-ettifaq-vs-al-fayha-prediction-team-news-lineups_612054.html"
+          ],
+          [
+            "fairxg.com",
+            "https://fairxg.com/sport/football"
+          ],
+          [
+            "www.xglabfootball.com",
+            "https://www.xglabfootball.com/en/matches/al-ettifaq-al-fayha-2026-12-31/"
+          ],
+          [
+            "formstats.net",
+            "https://formstats.net/match/1603118-al-ettifaq-vs-al-fayha?m=shots_total"
+          ],
+          [
+            "tipsterarea.com",
+            "https://tipsterarea.com/match/al-ettifaq-dammam-al-fayha-professional-league-saudi-arabia-961412"
+          ]
+        ]
+      },
+      "goals_line": 1.5
+    },
+    {
+      "fixture_id": "livescore:football:ksa.1:1845727",
+      "league": "ksa.1",
+      "home": "Al Kholood",
+      "away": "Al Hazm",
+      "start_utc": "2026-12-31T15:10:00+00:00",
+      "event_id": "1845727",
+      "sport": "football",
+      "match": "Al Kholood - Al Hazm",
+      "pick": "2+",
+      "odd": 1.19,
+      "odds_type": "bookmaker",
+      "bookmaker": "Fonbet",
+      "source": "https://line01w.bk6bba-resources.com/events/list?lang=en&scopeMarket=1600",
+      "quote_checked_at_utc": "2026-12-31T12:01:21.144991+00:00",
+      "quote_snapshot": {
+        "market_state": "public prematch",
+        "source_update_time": "unknown",
+        "live_id": "1845727",
+        "live_status": "NS",
+        "checked_at_utc": "2026-12-31T12:01:21.144991+00:00"
+      },
+      "independent_probability_pct": 87.64024675824975,
+      "market_probability_pct": 77.50472589792061,
+      "final_probability_pct": 87.64024675824975,
+      "analysis": "Al-Kholood Club | 8. mjesto, 16 kola, 23 bodova, 27:32 Kući P-R-I 4-1-2, golovi 12:15. Razmak 11 dana. Al-Hazem | 14. mjesto, 16 kola, 13 bodova, 22:31 U gostima P-R-I 2-1-5, golovi 14:16. Razmak 16 dana. Poisson λ 1.83035714 + 1.79107143. Napad i protivnička odbrana pola-pola, sezona 60%, teren 40%. Izostanci prema najavama i procjena uticaja: Buckingham bez Utkusa. Pinas i Camara u sredini odbrane moraju zaustaviti povratnika Pululua, što povećava rizik GG. Kadri prema najavi nema prijavljenih povreda. Petorica pozadi protiv Buckleyja i Kortajarene mogu usporiti 3+. Gradski duel u Ar Rassu bez većeg puta. Domaći jure gornji dio tabele, gost bodove za opstanak. 2+ procjena 87.6402%, nezavisna 87.6402%, tržište bez marže 77.5047%, FairXG nedostupan. 2+ = 1 − exp(−λ)(1 + λ), bez korekcije za nepotvrđene vijesti.",
+      "research_sources": [
+        "https://line01w.bk6bba-resources.com/events/list?lang=en&scopeMarket=1600",
+        "https://prod-public-api.livescore.com/v1/api/app/date/soccer/20261231/0?countryCode=GB",
+        "https://www.sportsmole.co.uk/football/al-hazm/preview/al-kholood-vs-al-hazem-prediction-team-news-lineups_612051.html",
+        "https://fairxg.com/sport/football",
+        "https://xglabfootball.com/en/matches/al-kholood-al-hazem-2026-12-31/",
+        "https://formstats.net/match/1603121-al-kholood-vs-al-hazm?m=shots_total",
+        "https://tipsterarea.com/match/al-kholood-club-al-hazem-professional-league-saudi-arabia-961413"
+      ],
+      "research": {
+        "summary": "Al-Kholood Club | 8. mjesto, 16 kola, 23 bodova, 27:32 Kući P-R-I 4-1-2, golovi 12:15. Razmak 11 dana. Al-Hazem | 14. mjesto, 16 kola, 13 bodova, 22:31 U gostima P-R-I 2-1-5, golovi 14:16. Razmak 16 dana. Poisson λ 1.83035714 + 1.79107143. Napad i protivnička odbrana pola-pola, sezona 60%, teren 40%.",
+        "pros": [
+          "Prosjek modela 3.621 golova. Kući P-R-I 4-1-2, golovi 12:15. Razmak 11 dana. U gostima P-R-I 2-1-5, golovi 14:16. Razmak 16 dana."
+        ],
+        "risks": [
+          "Izostanci prema najavama i procjena uticaja: Buckingham bez Utkusa. Pinas i Camara u sredini odbrane moraju zaustaviti povratnika Pululua, što povećava rizik GG. Kadri prema najavi nema prijavljenih povreda. Petorica pozadi protiv Buckleyja i Kortajarene mogu usporiti 3+. Gradski duel u Ar Rassu bez većeg puta. Domaći jure gornji dio tabele, gost bodove za opstanak.",
+          "Sastavi nisu potvrđeni. Model ne koriguje kvalitet protivnika."
+        ],
+        "injuries": "Izostanci prema najavama i procjena uticaja: Buckingham bez Utkusa. Pinas i Camara u sredini odbrane moraju zaustaviti povratnika Pululua, što povećava rizik GG. Kadri prema najavi nema prijavljenih povreda. Petorica pozadi protiv Buckleyja i Kortajarene mogu usporiti 3+. Gradski duel u Ar Rassu bez većeg puta. Domaći jure gornji dio tabele, gost bodove za opstanak.",
+        "form": {
+          "home": [
+            {
+              "date": "2026-12-20",
+              "competition": "Super Cup",
+              "opponent": "Al-Nassr Riyadh",
+              "venue": "away",
+              "gf": 0,
+              "ga": 2
+            },
+            {
+              "date": "2026-12-16",
+              "competition": "Prof. League",
+              "opponent": "Al-Fateh SC",
+              "venue": "away",
+              "gf": 2,
+              "ga": 1
+            },
+            {
+              "date": "2026-12-11",
+              "competition": "Prof. League",
+              "opponent": "Al-Hilal Riyadh",
+              "venue": "home",
+              "gf": 2,
+              "ga": 2
+            },
+            {
+              "date": "2026-12-07",
+              "competition": "Prof. League",
+              "opponent": "Abha Club",
+              "venue": "away",
+              "gf": 1,
+              "ga": 1
+            },
+            {
+              "date": "2026-12-04",
+              "competition": "Prof. League",
+              "opponent": "Neom SC",
+              "venue": "away",
+              "gf": 3,
+              "ga": 1
+            }
+          ],
+          "away": [
+            {
+              "date": "2026-12-15",
+              "competition": "Prof. League",
+              "opponent": "Al-Qads. Khobar",
+              "venue": "home",
+              "gf": 1,
+              "ga": 6
+            },
+            {
+              "date": "2026-12-12",
+              "competition": "Prof. League",
+              "opponent": "Al-Ettifaq Dammam",
+              "venue": "away",
+              "gf": 1,
+              "ga": 2
+            },
+            {
+              "date": "2026-12-05",
+              "competition": "Prof. League",
+              "opponent": "Al-Riyadh",
+              "venue": "away",
+              "gf": 6,
+              "ga": 2
+            },
+            {
+              "date": "2026-11-28",
+              "competition": "Prof. League",
+              "opponent": "Al-Nassr Riyadh",
+              "venue": "home",
+              "gf": 0,
+              "ga": 1
+            },
+            {
+              "date": "2026-10-29",
+              "competition": "Prof. League",
+              "opponent": "Al-Khaleej Saihat",
+              "venue": "away",
+              "gf": 2,
+              "ga": 4
+            }
+          ]
+        },
+        "absences": {
+          "home": [
+            {
+              "player": "Edgaras Utkus",
+              "status": "odsutan"
+            }
+          ],
+          "away": []
+        },
+        "conclusion": "2+ procjena 87.6402%, nezavisna 87.6402%, tržište bez marže 77.5047%, FairXG nedostupan. 2+ = 1 − exp(−λ)(1 + λ), bez korekcije za nepotvrđene vijesti.",
+        "sources": [
+          [
+            "line01w.bk6bba-resources.com",
+            "https://line01w.bk6bba-resources.com/events/list?lang=en&scopeMarket=1600"
+          ],
+          [
+            "prod-public-api.livescore.com",
+            "https://prod-public-api.livescore.com/v1/api/app/date/soccer/20261231/0?countryCode=GB"
+          ],
+          [
+            "www.sportsmole.co.uk",
+            "https://www.sportsmole.co.uk/football/al-hazm/preview/al-kholood-vs-al-hazem-prediction-team-news-lineups_612051.html"
+          ],
+          [
+            "fairxg.com",
+            "https://fairxg.com/sport/football"
+          ],
+          [
+            "xglabfootball.com",
+            "https://xglabfootball.com/en/matches/al-kholood-al-hazem-2026-12-31/"
+          ],
+          [
+            "formstats.net",
+            "https://formstats.net/match/1603121-al-kholood-vs-al-hazm?m=shots_total"
+          ],
+          [
+            "tipsterarea.com",
+            "https://tipsterarea.com/match/al-kholood-club-al-hazem-professional-league-saudi-arabia-961413"
+          ]
+        ]
+      },
+      "goals_line": 1.5
+    },
+    {
+      "fixture_id": "livescore:football:ksa.1:1845726",
+      "league": "ksa.1",
+      "home": "Al Ittihad",
+      "away": "Al Taawoun",
+      "start_utc": "2026-12-31T17:00:00+00:00",
+      "event_id": "1845726",
+      "sport": "football",
+      "match": "Al Ittihad - Al Taawoun",
+      "pick": "2+",
+      "odd": 1.16,
+      "odds_type": "bookmaker",
+      "bookmaker": "Fonbet",
+      "source": "https://line01w.bk6bba-resources.com/events/list?lang=en&scopeMarket=1600",
+      "quote_checked_at_utc": "2026-12-31T12:01:21.144991+00:00",
+      "quote_snapshot": {
+        "market_state": "public prematch",
+        "source_update_time": "unknown",
+        "live_id": "1845726",
+        "live_status": "NS",
+        "checked_at_utc": "2026-12-31T12:01:21.144991+00:00"
+      },
+      "independent_probability_pct": 76.02705204748466,
+      "market_probability_pct": 79.13669064748201,
+      "final_probability_pct": 76.02705204748466,
+      "analysis": "Al-Ittihad Jeddah | 5. mjesto, 16 kola, 33 bodova, 31:18 Kući P-R-I 5-3-0, golovi 16:10. Razmak 10 dana. Al-Taawoun | 16. mjesto, 16 kola, 12 bodova, 11:24 U gostima P-R-I 0-2-6, golovi 6:15. Razmak 13 dana. Poisson λ 1.80625 + 0.94375. Napad i protivnička odbrana pola-pola, sezona 60%, teren 40%. Izostanci prema najavama i procjena uticaja: Wissing bez Hameda Al-Ghamdija. Rios, Saad Al-Mousa i Mukhtar Ali upitni. Ako izostane vezni dvojac iz najave, slabija zaštita od kontri povećava GG. Rasović bez Fahada Al-Rashidija i Rajaba, Al Hurayji suspendovan. Sabayt vjerovatno na boku protiv Bergwijna, što pogoduje domaćinu i En-Nesyriju na centaršut. Gost u borbi za opstanak može tražiti El Bahraouija iza visoke linije. 2+ procjena 76.0271%, nezavisna 76.0271%, tržište bez marže 79.1367%, FairXG nedostupan. 2+ = 1 − exp(−λ)(1 + λ), bez korekcije za nepotvrđene vijesti.",
+      "research_sources": [
+        "https://line01w.bk6bba-resources.com/events/list?lang=en&scopeMarket=1600",
+        "https://prod-public-api.livescore.com/v1/api/app/date/soccer/20261231/0?countryCode=GB",
+        "https://www.sportsmole.co.uk/football/al-ittihad/preview/al-ittihad-vs-al-taawoun-prediction-team-news-lineups_612050.html",
+        "https://fairxg.com/sport/football",
+        "https://deeppreviews.com/previews/al-ittihad-fc-vs-al-taawon-2026-12-31",
+        "https://www.betshoot.com/football/19778851-Al-Ittihad-vs-Al-Taawoun-prediction/",
+        "https://fairxg.com/sport/football/match/al-ittihad-vs-al-taawoun",
+        "https://tipsterarea.com/match/al-ittihad-jeddah-al-taawoun-professional-league-saudi-arabia-961414"
+      ],
+      "research": {
+        "summary": "Al-Ittihad Jeddah | 5. mjesto, 16 kola, 33 bodova, 31:18 Kući P-R-I 5-3-0, golovi 16:10. Razmak 10 dana. Al-Taawoun | 16. mjesto, 16 kola, 12 bodova, 11:24 U gostima P-R-I 0-2-6, golovi 6:15. Razmak 13 dana. Poisson λ 1.80625 + 0.94375. Napad i protivnička odbrana pola-pola, sezona 60%, teren 40%.",
+        "pros": [
+          "Prosjek modela 2.750 golova. Kući P-R-I 5-3-0, golovi 16:10. Razmak 10 dana. U gostima P-R-I 0-2-6, golovi 6:15. Razmak 13 dana."
+        ],
+        "risks": [
+          "Izostanci prema najavama i procjena uticaja: Wissing bez Hameda Al-Ghamdija. Rios, Saad Al-Mousa i Mukhtar Ali upitni. Ako izostane vezni dvojac iz najave, slabija zaštita od kontri povećava GG. Rasović bez Fahada Al-Rashidija i Rajaba, Al Hurayji suspendovan. Sabayt vjerovatno na boku protiv Bergwijna, što pogoduje domaćinu i En-Nesyriju na centaršut. Gost u borbi za opstanak može tražiti El Bahraouija iza visoke linije.",
+          "Sastavi nisu potvrđeni. Model ne koriguje kvalitet protivnika."
+        ],
+        "injuries": "Izostanci prema najavama i procjena uticaja: Wissing bez Hameda Al-Ghamdija. Rios, Saad Al-Mousa i Mukhtar Ali upitni. Ako izostane vezni dvojac iz najave, slabija zaštita od kontri povećava GG. Rasović bez Fahada Al-Rashidija i Rajaba, Al Hurayji suspendovan. Sabayt vjerovatno na boku protiv Bergwijna, što pogoduje domaćinu i En-Nesyriju na centaršut. Gost u borbi za opstanak može tražiti El Bahraouija iza visoke linije.",
+        "form": {
+          "home": [
+            {
+              "date": "2026-12-21",
+              "competition": "Prof. League",
+              "opponent": "Al-Shabab Riyadh",
+              "venue": "home",
+              "gf": 4,
+              "ga": 4
+            },
+            {
+              "date": "2026-12-17",
+              "competition": "Prof. League",
+              "opponent": "Al-Riyadh",
+              "venue": "away",
+              "gf": 2,
+              "ga": 0
+            },
+            {
+              "date": "2026-12-11",
+              "competition": "Prof. League",
+              "opponent": "Al-Ahli Jeddah",
+              "venue": "home",
+              "gf": 1,
+              "ga": 1
+            },
+            {
+              "date": "2026-12-07",
+              "competition": "AFC Champ. League",
+              "opponent": "Al-Wasl Dubai",
+              "venue": "away",
+              "gf": 2,
+              "ga": 4
+            },
+            {
+              "date": "2026-12-04",
+              "competition": "Prof. League",
+              "opponent": "Al-Khaleej Saihat",
+              "venue": "away",
+              "gf": 2,
+              "ga": 2
+            }
+          ],
+          "away": [
+            {
+              "date": "2026-12-18",
+              "competition": "Prof. League",
+              "opponent": "Al-Faisaly Harmah",
+              "venue": "home",
+              "gf": 2,
+              "ga": 0
+            },
+            {
+              "date": "2026-12-12",
+              "competition": "Prof. League",
+              "opponent": "Neom SC",
+              "venue": "away",
+              "gf": 0,
+              "ga": 0
+            },
+            {
+              "date": "2026-12-09",
+              "competition": "ACL Two",
+              "opponent": "Al-Rayyan SC",
+              "venue": "away",
+              "gf": 3,
+              "ga": 1
+            },
+            {
+              "date": "2026-12-03",
+              "competition": "Prof. League",
+              "opponent": "Abha Club",
+              "venue": "home",
+              "gf": 2,
+              "ga": 1
+            },
+            {
+              "date": "2026-11-28",
+              "competition": "Prof. League",
+              "opponent": "Al-Ahli Jeddah",
+              "venue": "away",
+              "gf": 1,
+              "ga": 3
+            }
+          ]
+        },
+        "absences": {
+          "home": [
+            {
+              "player": "Richard Rios",
+              "status": "upitan"
+            },
+            {
+              "player": "Hamed Al-Ghamdi",
+              "status": "povreda"
+            },
+            {
+              "player": "Saad Al-Mousa",
+              "status": "upitan"
+            },
+            {
+              "player": "Mukhtar Ali",
+              "status": "upitan"
+            }
+          ],
+          "away": [
+            {
+              "player": "Fahad Al-Rashidi",
+              "status": "povreda"
+            },
+            {
+              "player": "Saif Rajab",
+              "status": "povreda"
+            },
+            {
+              "player": "Bassam Al Hurayji",
+              "status": "suspenzija"
+            }
+          ]
+        },
+        "conclusion": "2+ procjena 76.0271%, nezavisna 76.0271%, tržište bez marže 79.1367%, FairXG nedostupan. 2+ = 1 − exp(−λ)(1 + λ), bez korekcije za nepotvrđene vijesti.",
+        "sources": [
+          [
+            "line01w.bk6bba-resources.com",
+            "https://line01w.bk6bba-resources.com/events/list?lang=en&scopeMarket=1600"
+          ],
+          [
+            "prod-public-api.livescore.com",
+            "https://prod-public-api.livescore.com/v1/api/app/date/soccer/20261231/0?countryCode=GB"
+          ],
+          [
+            "www.sportsmole.co.uk",
+            "https://www.sportsmole.co.uk/football/al-ittihad/preview/al-ittihad-vs-al-taawoun-prediction-team-news-lineups_612050.html"
+          ],
+          [
+            "fairxg.com",
+            "https://fairxg.com/sport/football"
+          ],
+          [
+            "deeppreviews.com",
+            "https://deeppreviews.com/previews/al-ittihad-fc-vs-al-taawon-2026-12-31"
+          ],
+          [
+            "www.betshoot.com",
+            "https://www.betshoot.com/football/19778851-Al-Ittihad-vs-Al-Taawoun-prediction/"
+          ],
+          [
+            "fairxg.com",
+            "https://fairxg.com/sport/football/match/al-ittihad-vs-al-taawoun"
+          ],
+          [
+            "tipsterarea.com",
+            "https://tipsterarea.com/match/al-ittihad-jeddah-al-taawoun-professional-league-saudi-arabia-961414"
+          ]
+        ]
+      },
+      "goals_line": 1.5
+    }
+  ],
+  "official": 3,
+  "next_step": "Provjera rezultata simulacija narednog dana",
+  "updated_at_utc": "2026-12-31T12:03:08Z",
+  "league_coverage": "20/20, 19 bez mečeva, ksa.1 3/3",
+  "groups": [
+    "ksa.1"
+  ],
+  "status": "skipped",
+  "ledger_sha": "4f925861fe9c2406e7de09f19d90b090b1282cef",
+  "public_check": {
+    "url": "https://shikithe.github.io/Memara-tip/",
+    "data": {
+      "date": "2026-12-31",
+      "published": "Čeka se današnja ponuda",
+      "publication_type": "awaiting_daily_publication",
+      "bank_before": 221.84,
+      "daily_stake": 0,
+      "bank_after": 221.84,
+      "bank_after_stakes": 221.84,
+      "provisional": false,
+      "settled": true,
+      "odds_verified": false,
+      "tickets": [],
+      "total_payout": 0,
+      "net_change": 0,
+      "analysis_status": "Prethodni tiket je u arhivi. Današnji tiketi još nisu objavljeni.",
+      "selection_method": "MemaraSix · nezavisna analiza"
+    },
+    "live": {
+      "date": "2026-12-31",
+      "updated_at_utc": "2026-12-31T11:35:59.377997+00:00",
+      "source": "espn-public-unofficial",
+      "errors_count": 0,
+      "matches": [],
+      "bank_unchanged": true
+    }
+  },
+  "progress": [
+    "12:00 UTC potvrđena oba TXT 12:05–12:07 BiH, 08:03 stare cijene izostavljene",
+    "12:01 UTC LiveScore NS, Fonbet potvrđen po aliasima i terminima, Sports Mole bez promjene, XI nepotvrđeni",
+    "12:02 UTC provjera ishoda"
+  ],
+  "approval_sha": "9e965cc671ceb1f8c30e9c1225da23e24b5af217",
+  "audit_blob": "9a1303c4d5ff38137e3022f25bb91994aadcaf87",
+  "audit": {
+    "eligible_count": 3,
+    "rejected": [],
+    "min_probability_pct": 30,
+    "approved_at_utc": "2026-12-31T12:02:00+00:00",
+    "candidate_count": 3,
+    "combination_count": 0,
+    "status": "skipped",
+    "reason": "Manje od četiri provjerena meča za 2+.",
+    "date": "2026-12-31",
+    "timestamp_utc": "2026-12-31T12:02:14.091201+00:00"
+  },
+  "action": "https://github.com/shikithe/Memara-tip/actions/runs/52960963426",
+  "conclusion": "success",
+  "available": 3,
+  "checked": 3,
+  "rejected": 0,
+  "combinations": 0,
+  "best": null,
+  "stake": 0
 }
