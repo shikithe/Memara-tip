@@ -146,5 +146,19 @@
     "https://line01w.bk6bba-resources.com/events/list?lang=en&scopeMarket=1600",
     "https://www.singlebet.net/odds/"
   ],
-  "errors": "Početni format ponude prilagođen lokalno, Fonbet dopunjen direktnim čitanjem. Pages nakon osvježenja potvrđen."
+  "errors": "Početni format ponude prilagođen lokalno, Fonbet dopunjen direktnim čitanjem. Pages nakon osvježenja potvrđen.",
+  "manual_review": {
+    "status": "reviewed",
+    "reason": "Ručna dopuna Championship po zahtjevu korisnika, 13 NS. Prethodni presjek ostaje sačuvan.",
+    "excluded": [
+      "Millwall Wolves",
+      "Abha Al Fateh",
+      "NEOM Al Ahli"
+    ],
+    "updated_at_utc": "2027-01-01T14:14:26Z"
+  },
+  "reservation": {
+    "id": "manual-20270101-7-3596f373",
+    "expires_at_utc": "2027-01-01T14:44:26.000Z"
+  }
 }
