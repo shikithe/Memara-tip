@@ -1,13 +1,9 @@
 {
   "date": "2027-01-01",
-  "phase": "checking_pages",
+  "phase": "finished",
   "started_at_utc": "2027-01-01T12:05:50Z",
   "offer_sha": "e362f4cd712f8f90e0cd810a0119687fea693917",
   "analysis_sha": "9f396bfded74ab978a8b61a407b976ddd5beee47",
-  "reservation": {
-    "id": "56e04be0-afe8-8333-ae54-15af738b6d7e8",
-    "expires_at_utc": "2027-01-01T12:35:50Z"
-  },
   "fixtures_count": 4,
   "official": 4,
   "status": "skipped",
@@ -100,5 +96,55 @@
       "status": "NS"
     }
   ],
-  "updated_at_utc": "2027-01-01T12:09:46Z"
+  "updated_at_utc": "2027-01-01T12:11:47Z",
+  "public_check": {
+    "time_utc": "2027-01-01T12:11:37Z",
+    "urls": [
+      "https://shikithe.github.io/Memara-tip/data.json",
+      "https://shikithe.github.io/Memara-tip/live-scores.json"
+    ],
+    "github_equals_pages": true,
+    "ledger_sha": "2d22dd1c116529715f7801cf9b940ecd629a25b6",
+    "live_sha": "3a2230d9d8d9bae8513b59ed426a49d149b6f352",
+    "ledger": {
+      "date": "2027-01-01",
+      "published": "Čeka se današnja ponuda",
+      "publication_type": "awaiting_daily_publication",
+      "bank_before": 221.84,
+      "daily_stake": 0,
+      "bank_after": 221.84,
+      "bank_after_stakes": 221.84,
+      "provisional": false,
+      "settled": true,
+      "odds_verified": false,
+      "tickets": [],
+      "total_payout": 0,
+      "net_change": 0,
+      "analysis_status": "Prethodni tiket je u arhivi. Današnji tiketi još nisu objavljeni.",
+      "selection_method": "MemaraSix · nezavisna analiza",
+      "pending_ticket_statuses": {
+        "C": "preskočen"
+      },
+      "pending_ticket_reasons": {
+        "C": "Manje od četiri provjerena meča za 2+."
+      }
+    },
+    "live": {
+      "date": "2027-01-01",
+      "updated_at_utc": "2027-01-01T11:56:37.362060+00:00",
+      "source": "espn-public-unofficial",
+      "errors_count": 0,
+      "matches": [],
+      "bank_unchanged": true
+    }
+  },
+  "refresh_commit": "9f226bce97bd0134aa858ef0d3748d6de1c1fd24",
+  "rejected_by_publisher": 0,
+  "reason": "Tri kandidata, nema četvorke.",
+  "sources": [
+    "https://prod-public-api.livescore.com/v1/api/app/date/soccer/20270101/0?countryCode=GB",
+    "https://line01w.bk6bba-resources.com/events/list?lang=en&scopeMarket=1600",
+    "https://www.singlebet.net/odds/"
+  ],
+  "errors": "Početni format ponude prilagođen lokalno, Fonbet dopunjen direktnim čitanjem. Pages nakon osvježenja potvrđen."
 }
