@@ -45,3 +45,16 @@ class QuoteSnapshotTests(unittest.TestCase):
         self.assertEqual(sb_quotes(page.text)["bet365"]["3+"],"1.62")
         self.assertNotIn("2+",sb_quotes(page.text.replace("Line 1.5 Bookmaker Over Under","Line 1.25 Bookmaker Over Under"))["bet365"])
 if __name__=="__main__":unittest.main()
+
+class ChampionshipTests(unittest.TestCase):
+    def test_separate_english_divisions(self):
+        rows = offer_rows("""Datum: 2027-01-01
+ENGLESKA – PREMIER LEAGUE
+1. Leeds United – Everton
+21:00 BiH | LiveScore 1793699
+ENGLESKA – CHAMPIONSHIP
+2. Birmingham City – Portsmouth
+16:00 BiH | LiveScore 1802609""", "2027-01-01")
+        self.assertEqual([r["league"] for r in rows], ["eng.1", "eng.2"])
+        self.assertEqual(rows[1]["live_id"], "1802609")
+        self.assertEqual(rows[1]["start_utc"], "2027-01-01T15:00:00+00:00")

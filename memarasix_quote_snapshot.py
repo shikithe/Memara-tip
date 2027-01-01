@@ -82,7 +82,9 @@ def offer_rows(text, date):
     for line in text.splitlines():
         if " – " in line:
             first, rest = line.split(" – ", 1)
-            if first in LEAGUES:
+            if first == "ENGLESKA" and rest == "CHAMPIONSHIP":
+                league = ("eng.2", "England", ("Championship",))
+            elif first in LEAGUES:
                 league = LEAGUES[first]
             elif first == "UEFA":
                 league = UEFA.get(rest)
@@ -91,6 +93,10 @@ def offer_rows(text, date):
             rows.append(dict(home=m[1], away=m[2], league=league[0], country=league[1], competition=league[2]))
         if not rows:
             continue
+        compact = re.fullmatch(r"(\d{2}:\d{2}) BiH \| LiveScore (\d+)", line)
+        if compact:
+            rows[-1]["live_id"] = compact[2]
+            line = "Početak: " + compact[1]
         t = re.match(r"Početak:\s*(\d{2}:\d{2})", line)
         if t:
             rows[-1]["start_utc"] = dt.datetime.fromisoformat(date + "T" + t[1]).replace(tzinfo=SAR).astimezone(UTC).isoformat()

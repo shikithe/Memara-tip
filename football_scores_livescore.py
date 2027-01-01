@@ -10,6 +10,7 @@ SOURCE = "livescore-public"
 URL = "https://prod-public-api.livescore.com/v1/api/app/date/soccer/{day}/0?countryCode=GB"
 COMPETITIONS = {
     ("england", "65"): "eng.1",
+    ("england", "70"): "eng.2",
     ("spain", "75"): "esp.1",
     ("germany", "67"): "ger.1",
     ("italy", "77"): "ita.1",

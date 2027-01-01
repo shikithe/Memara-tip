@@ -14,7 +14,7 @@ from football_scores_livescore import LEAGUES as LIVESCORE_LEAGUES
 SAR = ZoneInfo("Europe/Sarajevo")
 APPROVAL = "memarasix-football-ai-approved.json"
 CENT = Decimal("0.01")
-LEAGUES = frozenset(("eng.1", "esp.1", "ger.1", "ita.1", "fra.1", "por.1",
+LEAGUES = frozenset(("eng.1","eng.2", "esp.1", "ger.1", "ita.1", "fra.1", "por.1",
                      "ned.1", "bel.1", "pol.1", "svk.1", "srb.1", "tur.1",
                      "uefa.champions", "uefa.europa", "uefa.europa.conf")) | DIRECT_LEAGUES
 # 12 remains supported by historical score settlement, not by new A approvals.

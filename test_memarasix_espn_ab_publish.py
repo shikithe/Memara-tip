@@ -73,7 +73,7 @@ class ESPNABTests(unittest.TestCase):
                         verify(approval, None, CURRENT, NOW)
 
     def test_new_competitions_and_conference_market_restrictions(self):
-        for league in ("tur.1", "uefa.champions", "uefa.europa", "uefa.europa.conf"):
+        for league in ("eng.2", "tur.1", "uefa.champions", "uefa.europa", "uefa.europa.conf"):
             for pick in ("1", "X", "2", "1X", "X2", "2+", "3+", "GG"):
                 with self.subTest(league=league, pick=pick):
                     altered = copy.deepcopy(APPROVAL)
@@ -89,7 +89,7 @@ class ESPNABTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "invalid market"):
             verify(altered, None, CURRENT, NOW)
         altered = copy.deepcopy(APPROVAL)
-        altered["tickets"][0]["matches"][0].update(league="eng.2")
+        altered["tickets"][0]["matches"][0].update(league="eng.3")
         with self.assertRaisesRegex(ValueError, "unsupported league"):
             verify(altered, None, CURRENT, NOW)
 
@@ -110,7 +110,7 @@ class ESPNABTests(unittest.TestCase):
                     verify(approval, None, CURRENT, NOW)
 
     def test_no_draw_double_chance_is_rejected_for_new_a_even_with_positive_edge(self):
-        for league in ("eng.1", "tur.1", "uefa.europa.conf", "egy.1"):
+        for league in ("eng.1", "eng.2", "tur.1", "uefa.europa.conf", "egy.1"):
             with self.subTest(league=league):
                 approval = copy.deepcopy(APPROVAL)
                 match = approval["tickets"][0]["matches"][0]

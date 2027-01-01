@@ -42,6 +42,14 @@ def scheduled_review(day=DAY, count=4):
 
 
 class FootballCTests(unittest.TestCase):
+    def test_championship_live_and_espn(self):
+        review = approval([90]*4)
+        for i, leg in enumerate(review["candidates"]):
+            provider = "espn" if i % 2 else "livescore"
+            leg.update(league="eng.2", fixture_id=f"{provider}:football:eng.2:{100+i}")
+        ticket, audit = select(review, NOW)
+        self.assertEqual(len(ticket["matches"]), 4)
+
     def test_scheduled_1400_kickoff_in_winter_and_summer(self):
         for day in ("2026-12-27", "2027-07-01"):
             now, review = scheduled_review(day, 11)
