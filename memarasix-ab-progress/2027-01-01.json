@@ -1,13 +1,2848 @@
 {
   "date": "2027-01-01",
-  "phase": "checking",
+  "phase": "finished",
   "started_at_utc": "2027-01-01T12:05:49Z",
   "offer_sha": "e362f4cd712f8f90e0cd810a0119687fea693917",
   "analysis_sha": "9f396bfded74ab978a8b61a407b976ddd5beee47",
-  "reservation": {
-    "id": "56e04be0-afe8-8333-ae54-15af738b6d7e5",
-    "expires_at_utc": "2027-01-01T12:35:49Z"
-  },
   "fixtures_count": 4,
-  "official": 4
+  "official": 4,
+  "status": "skipped",
+  "scheduled_for": "2027-01-01T12:00:00Z",
+  "public_check": {
+    "time_utc": "2027-01-01T12:11:37Z",
+    "urls": [
+      "https://shikithe.github.io/Memara-tip/data.json",
+      "https://shikithe.github.io/Memara-tip/live-scores.json"
+    ],
+    "github_equals_pages": true,
+    "ledger_sha": "2d22dd1c116529715f7801cf9b940ecd629a25b6",
+    "live_sha": "3a2230d9d8d9bae8513b59ed426a49d149b6f352",
+    "ledger": {
+      "date": "2027-01-01",
+      "published": "Čeka se današnja ponuda",
+      "publication_type": "awaiting_daily_publication",
+      "bank_before": 221.84,
+      "daily_stake": 0,
+      "bank_after": 221.84,
+      "bank_after_stakes": 221.84,
+      "provisional": false,
+      "settled": true,
+      "odds_verified": false,
+      "tickets": [],
+      "total_payout": 0,
+      "net_change": 0,
+      "analysis_status": "Prethodni tiket je u arhivi. Današnji tiketi još nisu objavljeni.",
+      "selection_method": "MemaraSix · nezavisna analiza",
+      "pending_ticket_statuses": {
+        "C": "preskočen"
+      },
+      "pending_ticket_reasons": {
+        "C": "Manje od četiri provjerena meča za 2+."
+      }
+    },
+    "live": {
+      "date": "2027-01-01",
+      "updated_at_utc": "2027-01-01T11:56:37.362060+00:00",
+      "source": "espn-public-unofficial",
+      "errors_count": 0,
+      "matches": [],
+      "bank_unchanged": true
+    },
+    "reserve": "Nema knjiženja C, zasebno polje rezerve nije u javnom JSON."
+  },
+  "excluded": "Abha – Al Fateh 13:50 BiH",
+  "model_method": "50% nezavisna, 25% FairXG, 25% tržište, bez FairXG 70% nezavisna i 30% tržište. Stres ±0,15 gola po timu. Osjetljivost nije korekcija. Kod Leedsa koristi se FairXG goals za 1X2 da se ne ponovi tržište. Bez dokazane promjene λ. Decimal, nezavisni mečevi.",
+  "fixtures": [
+    {
+      "fixture_id": "espn:football:eng.1:401879182",
+      "league": "eng.1",
+      "home": "Leeds United",
+      "away": "Everton",
+      "start_utc": "2027-01-01T20:00:00+00:00",
+      "event_id": "401879182",
+      "sport": "football",
+      "match": "Leeds United - Everton",
+      "pick": "2+",
+      "goals_line": 1.5,
+      "odd": 1.4,
+      "odds_type": "bookmaker",
+      "bookmaker": "Betano",
+      "source": "https://www.singlebet.net/odds/leeds-vs-everton-2027-01-01-3868987/",
+      "quote_checked_at_utc": "2027-01-01T12:07:22Z",
+      "quote_snapshot": {
+        "market_state": "public prematch",
+        "source_update_time": "unknown",
+        "live_id": "1793699",
+        "live_status": "NS",
+        "checked_at_utc": "2027-01-01T12:07:22Z"
+      },
+      "independent_probability_pct": 68.36136472075009,
+      "final_probability_pct": 68.36136472075009,
+      "market_probability_pct": 68.88888888888889,
+      "fairxg_probability_pct": 72,
+      "fairxg_source": "https://fairxg.com/sport/football/match/leeds-vs-everton",
+      "analysis": "Razmak dana D/G 3/3 Leeds | 5. mjesto, 18 kola, 30 bodova, 27:14 Kući P-R-I 5-3-0 golovi 15:4 Everton | 14. mjesto, 18 kola, 19 bodova, 18:25 Vani P-R-I 1-3-5 golovi 7:15 1.56/1.03 12.9/4.1 | 1.30/1.70 13.4/4.2 Farke – Moyes. Leeds prati opterećenje Stacha (rebra), klub potvrđuje oprez. Sports Mole ga očekuje od starta. Okafor upitan. Joseph (koljeno), Aaronson (stopalo) i Nørgaard (list ili Ahilova tetiva, izvori se razilaze) prijavljeni van ekipe, bez potvrde XI. Armstrong spreman prema Moyesu. Grealish ponovo može igrati. Longstaff dublje bez Stacha smanjuje drugi talas napada i prostor za 2+. Poisson 60% sezona, 40% teren, λ 1.5750000000000002 i 0.7888888888888889. Bez mjerljive dodatne korekcije. 2+ 68.361%, tržište bez marže 68.889%. FairXG 72%.",
+      "research_sources": [
+        "https://www.singlebet.net/odds/leeds-vs-everton-2027-01-01-3868987/",
+        "https://prod-public-api.livescore.com/v1/api/app/date/soccer/20270101/0?countryCode=GB",
+        "https://www.leedsunited.com/en/news/late-calls-to-be-made-admits-daniel-farke-ahead-of-everton-clash",
+        "https://www.evertonfc.com/news/2026/december/31/everton-team-news-for-2027-opener-at-leeds/",
+        "https://www.sportsmole.co.uk/football/leeds-united/top-four-race/team-news/leeds-vs-everton-injury-suspension-list-predicted-xis_612103.html",
+        "https://www.premierleague.com/en/match/2645380/leeds-united-vs-everton/info",
+        "https://moneyball-odds.com/previews/leeds-united-vs-everton-2027-01-01",
+        "https://tipsterarea.com/match/leeds-everton-premier-league-england-961427",
+        "https://fairxg.com/sport/football/match/leeds-vs-everton"
+      ],
+      "research": {
+        "summary": "Razmak dana D/G 3/3 Leeds | 5. mjesto, 18 kola, 30 bodova, 27:14 Kući P-R-I 5-3-0 golovi 15:4 Everton | 14. mjesto, 18 kola, 19 bodova, 18:25 Vani P-R-I 1-3-5 golovi 7:15 1.56/1.03 12.9/4.1 | 1.30/1.70 13.4/4.2",
+        "injuries": "Farke – Moyes. Leeds prati opterećenje Stacha (rebra), klub potvrđuje oprez. Sports Mole ga očekuje od starta. Okafor upitan. Joseph (koljeno), Aaronson (stopalo) i Nørgaard (list ili Ahilova tetiva, izvori se razilaze) prijavljeni van ekipe, bez potvrde XI. Armstrong spreman prema Moyesu. Grealish ponovo može igrati. Longstaff dublje bez Stacha smanjuje drugi talas napada i prostor za 2+.",
+        "form": {
+          "home": [
+            {
+              "date": "2026-12-29",
+              "competition": "Premier League",
+              "venue": "away",
+              "opponent": "Hull City",
+              "gf": 5,
+              "ga": 0
+            },
+            {
+              "date": "2026-12-26",
+              "competition": "Premier League",
+              "venue": "away",
+              "opponent": "Aston Villa",
+              "gf": 0,
+              "ga": 2
+            },
+            {
+              "date": "2026-12-19",
+              "competition": "Premier League",
+              "venue": "home",
+              "opponent": "Fulham",
+              "gf": 3,
+              "ga": 0
+            },
+            {
+              "date": "2026-12-12",
+              "competition": "Premier League",
+              "venue": "away",
+              "opponent": "Liverpool",
+              "gf": 0,
+              "ga": 0
+            },
+            {
+              "date": "2026-12-05",
+              "competition": "Premier League",
+              "venue": "home",
+              "opponent": "Ipswich",
+              "gf": 2,
+              "ga": 1
+            }
+          ],
+          "away": [
+            {
+              "date": "2026-12-29",
+              "competition": "Premier League",
+              "venue": "home",
+              "opponent": "Manchester City",
+              "gf": 0,
+              "ga": 0
+            },
+            {
+              "date": "2026-12-26",
+              "competition": "Premier League",
+              "venue": "home",
+              "opponent": "Sunderland",
+              "gf": 0,
+              "ga": 2
+            },
+            {
+              "date": "2026-12-20",
+              "competition": "Premier League",
+              "venue": "away",
+              "opponent": "Nottingham",
+              "gf": 1,
+              "ga": 2
+            },
+            {
+              "date": "2026-12-17",
+              "competition": "EFL Cup",
+              "venue": "away",
+              "opponent": "Fleetwood",
+              "gf": 4,
+              "ga": 0
+            },
+            {
+              "date": "2026-12-13",
+              "competition": "Premier League",
+              "venue": "away",
+              "opponent": "Brighton",
+              "gf": 1,
+              "ga": 2
+            }
+          ]
+        },
+        "absences": {
+          "home": [
+            {
+              "player": "Brenden Aaronson",
+              "status": "prijavljen izostanak prema najavi"
+            },
+            {
+              "player": "Mateo Joseph",
+              "status": "prijavljen izostanak prema najavi"
+            },
+            {
+              "player": "Anton Stach",
+              "status": "upitan nastup"
+            },
+            {
+              "player": "Noah Okafor",
+              "status": "upitan nastup"
+            }
+          ],
+          "away": [
+            {
+              "player": "Christian Nørgaard",
+              "status": "prijavljen izostanak prema najavi"
+            }
+          ]
+        },
+        "pros": [
+          "Leeds kod kuće stvara pritisak, Evertonov xG 1,30 daje dodatni put do dva gola."
+        ],
+        "risks": [
+          "Leeds samo četiri primljena kod kuće."
+        ],
+        "conclusion": "Poisson 60% sezona, 40% teren, λ 1.5750000000000002 i 0.7888888888888889. Bez mjerljive dodatne korekcije. 2+ 68.361%, tržište bez marže 68.889%. FairXG 72%.",
+        "sources": [
+          [
+            "www.singlebet.net",
+            "https://www.singlebet.net/odds/leeds-vs-everton-2027-01-01-3868987/"
+          ],
+          [
+            "prod-public-api.livescore.com",
+            "https://prod-public-api.livescore.com/v1/api/app/date/soccer/20270101/0?countryCode=GB"
+          ],
+          [
+            "www.leedsunited.com",
+            "https://www.leedsunited.com/en/news/late-calls-to-be-made-admits-daniel-farke-ahead-of-everton-clash"
+          ],
+          [
+            "www.evertonfc.com",
+            "https://www.evertonfc.com/news/2026/december/31/everton-team-news-for-2027-opener-at-leeds/"
+          ],
+          [
+            "www.sportsmole.co.uk",
+            "https://www.sportsmole.co.uk/football/leeds-united/top-four-race/team-news/leeds-vs-everton-injury-suspension-list-predicted-xis_612103.html"
+          ],
+          [
+            "www.premierleague.com",
+            "https://www.premierleague.com/en/match/2645380/leeds-united-vs-everton/info"
+          ],
+          [
+            "moneyball-odds.com",
+            "https://moneyball-odds.com/previews/leeds-united-vs-everton-2027-01-01"
+          ],
+          [
+            "tipsterarea.com",
+            "https://tipsterarea.com/match/leeds-everton-premier-league-england-961427"
+          ],
+          [
+            "fairxg.com",
+            "https://fairxg.com/sport/football/match/leeds-vs-everton"
+          ]
+        ]
+      },
+      "role": "C research reference only",
+      "lambda": [
+        1.5750000000000002,
+        0.7888888888888889
+      ],
+      "lineup_url": "https://prod-public-api.livescore.com/v1/api/app/lineups/soccer/1793699?countryCode=GB"
+    },
+    {
+      "fixture_id": "livescore:football:ksa.1:1845731",
+      "league": "ksa.1",
+      "home": "NEOM SC",
+      "away": "Al Ahli",
+      "start_utc": "2027-01-01T14:00:00+00:00",
+      "event_id": "1845731",
+      "sport": "football",
+      "match": "NEOM SC - Al Ahli",
+      "pick": "2+",
+      "goals_line": 1.5,
+      "odd": 1.24,
+      "odds_type": "bookmaker",
+      "bookmaker": "Betano",
+      "source": "https://www.singlebet.net/odds/neom-sc-vs-al-ahli-sc-2027-01-01-3917065/",
+      "quote_checked_at_utc": "2027-01-01T12:07:22Z",
+      "quote_snapshot": {
+        "market_state": "public prematch",
+        "source_update_time": "unknown",
+        "live_id": "1845731",
+        "live_status": "NS",
+        "checked_at_utc": "2027-01-01T12:07:22Z"
+      },
+      "independent_probability_pct": 83.28314246256892,
+      "final_probability_pct": 83.28314246256892,
+      "market_probability_pct": 76.55954631379961,
+      "analysis": "Razmak dana D/G 16/9 Neom SC | 8. mjesto, 16 kola, 23 bodova, 21:18 Kući P-R-I 4-1-3 golovi 12:9 Al-Ahli Jeddah | 4. mjesto, 16 kola, 34 bodova, 40:24 Vani P-R-I 3-1-4 golovi 13:18 1.44/1.71 12.3/3.9 | 2.36/1.28 15.6/6.7 Galtier – Pušić. FootballAnt navodi Bułku i Konéa među izostancima, Al-Hajji upitan. Mendy upitan prema Elhaselu. Nema službene potvrde ni pouzdanog XI. Rezervni golmani povećali bi neizvjesnost GG. Bez Konéa domaćinu prijeti slabiji prelaz u napad, što bi pogodovalo X2. Izostanak kreatora smanjuje šanse za drugi gol, promjena golmana djeluje suprotno. Poisson 60% sezona, 40% teren, λ 1.59375 i 1.6375. Bez mjerljive dodatne korekcije. 2+ 83.283%, tržište bez marže 76.560%. FairXG nije potvrđen.",
+      "research_sources": [
+        "https://www.singlebet.net/odds/neom-sc-vs-al-ahli-sc-2027-01-01-3917065/",
+        "https://prod-public-api.livescore.com/v1/api/app/date/soccer/20270101/0?countryCode=GB",
+        "https://www1.spl.com.sa/en/teams/al-ahli",
+        "https://www.fotmob.com/en-GB/matches/al-ahli-vs-neom-sc/ihex4nds",
+        "https://www.footballant.com/match/al-ahli-sfc-vs-neom-sc/2021-9200/intel",
+        "https://elhasel.com/en/sports/team/al-ahli-saudi",
+        "https://moneyball-odds.com/previews/neom-sc-vs-al-ahli-2027-01-01",
+        "https://tipsterarea.com/match/neom-sc-al-ahli-jeddah-professional-league-saudi-arabia-961460"
+      ],
+      "research": {
+        "summary": "Razmak dana D/G 16/9 Neom SC | 8. mjesto, 16 kola, 23 bodova, 21:18 Kući P-R-I 4-1-3 golovi 12:9 Al-Ahli Jeddah | 4. mjesto, 16 kola, 34 bodova, 40:24 Vani P-R-I 3-1-4 golovi 13:18 1.44/1.71 12.3/3.9 | 2.36/1.28 15.6/6.7",
+        "injuries": "Galtier – Pušić. FootballAnt navodi Bułku i Konéa među izostancima, Al-Hajji upitan. Mendy upitan prema Elhaselu. Nema službene potvrde ni pouzdanog XI. Rezervni golmani povećali bi neizvjesnost GG. Bez Konéa domaćinu prijeti slabiji prelaz u napad, što bi pogodovalo X2. Izostanak kreatora smanjuje šanse za drugi gol, promjena golmana djeluje suprotno.",
+        "form": {
+          "home": [
+            {
+              "date": "2026-12-16",
+              "competition": "Prof. League",
+              "venue": "away",
+              "opponent": "Al-Shabab Riyadh",
+              "gf": 2,
+              "ga": 4
+            },
+            {
+              "date": "2026-12-12",
+              "competition": "Prof. League",
+              "venue": "home",
+              "opponent": "Al-Taawoun",
+              "gf": 0,
+              "ga": 0
+            },
+            {
+              "date": "2026-12-04",
+              "competition": "Prof. League",
+              "venue": "home",
+              "opponent": "Al-Kholood Club",
+              "gf": 1,
+              "ga": 3
+            },
+            {
+              "date": "2026-11-27",
+              "competition": "Prof. League",
+              "venue": "away",
+              "opponent": "Al-Ittihad Jeddah",
+              "gf": 0,
+              "ga": 1
+            },
+            {
+              "date": "2026-11-24",
+              "competition": "GCC Ch. League",
+              "venue": "away",
+              "opponent": "Al-Duhail SC Doha",
+              "gf": 2,
+              "ga": 3
+            }
+          ],
+          "away": [
+            {
+              "date": "2026-12-23",
+              "competition": "Super Cup",
+              "venue": "home",
+              "opponent": "Al-Nassr Riyadh",
+              "gf": 1,
+              "ga": 3
+            },
+            {
+              "date": "2026-12-19",
+              "competition": "Super Cup",
+              "venue": "away",
+              "opponent": "Al-Qads. Khobar",
+              "gf": 2,
+              "ga": 0
+            },
+            {
+              "date": "2026-12-15",
+              "competition": "Prof. League",
+              "venue": "home",
+              "opponent": "Al-Ettifaq Dammam",
+              "gf": 3,
+              "ga": 1
+            },
+            {
+              "date": "2026-12-11",
+              "competition": "Prof. League",
+              "venue": "away",
+              "opponent": "Al-Ittihad Jeddah",
+              "gf": 1,
+              "ga": 1
+            },
+            {
+              "date": "2026-12-08",
+              "competition": "AFC Champ. League",
+              "venue": "home",
+              "opponent": "Shabab Al-Ahli",
+              "gf": 4,
+              "ga": 0
+            }
+          ]
+        },
+        "absences": {
+          "home": [
+            {
+              "player": "Marcin Bułka",
+              "status": "prijavljen izostanak prema najavi"
+            },
+            {
+              "player": "Koné",
+              "status": "prijavljen izostanak prema najavi"
+            },
+            {
+              "player": "Al-Hajji",
+              "status": "upitan nastup"
+            }
+          ],
+          "away": [
+            {
+              "player": "Édouard Mendy",
+              "status": "upitan nastup"
+            }
+          ]
+        },
+        "pros": [
+          "Al Ahli je primio 18 golova na osam gostovanja."
+        ],
+        "risks": [
+          "Neizvjestan sastav sredine NEOM-a."
+        ],
+        "conclusion": "Poisson 60% sezona, 40% teren, λ 1.59375 i 1.6375. Bez mjerljive dodatne korekcije. 2+ 83.283%, tržište bez marže 76.560%. FairXG nije potvrđen.",
+        "sources": [
+          [
+            "www.singlebet.net",
+            "https://www.singlebet.net/odds/neom-sc-vs-al-ahli-sc-2027-01-01-3917065/"
+          ],
+          [
+            "prod-public-api.livescore.com",
+            "https://prod-public-api.livescore.com/v1/api/app/date/soccer/20270101/0?countryCode=GB"
+          ],
+          [
+            "www1.spl.com.sa",
+            "https://www1.spl.com.sa/en/teams/al-ahli"
+          ],
+          [
+            "www.fotmob.com",
+            "https://www.fotmob.com/en-GB/matches/al-ahli-vs-neom-sc/ihex4nds"
+          ],
+          [
+            "www.footballant.com",
+            "https://www.footballant.com/match/al-ahli-sfc-vs-neom-sc/2021-9200/intel"
+          ],
+          [
+            "elhasel.com",
+            "https://elhasel.com/en/sports/team/al-ahli-saudi"
+          ],
+          [
+            "moneyball-odds.com",
+            "https://moneyball-odds.com/previews/neom-sc-vs-al-ahli-2027-01-01"
+          ],
+          [
+            "tipsterarea.com",
+            "https://tipsterarea.com/match/neom-sc-al-ahli-jeddah-professional-league-saudi-arabia-961460"
+          ]
+        ]
+      },
+      "role": "C research reference only",
+      "lambda": [
+        1.59375,
+        1.6375
+      ],
+      "lineup_url": "https://prod-public-api.livescore.com/v1/api/app/lineups/soccer/1845731?countryCode=GB"
+    },
+    {
+      "fixture_id": "livescore:football:ksa.1:1845729",
+      "league": "ksa.1",
+      "home": "Al Nassr",
+      "away": "Al Hilal",
+      "start_utc": "2027-01-01T16:30:00+00:00",
+      "event_id": "1845729",
+      "sport": "football",
+      "match": "Al Nassr - Al Hilal",
+      "pick": "2+",
+      "goals_line": 1.5,
+      "odd": 1.14,
+      "odds_type": "bookmaker",
+      "bookmaker": "Betano",
+      "source": "https://www.singlebet.net/odds/al-nassr-vs-al-hilal-2027-01-01-3917063/",
+      "quote_checked_at_utc": "2027-01-01T12:07:22Z",
+      "quote_snapshot": {
+        "market_state": "public prematch",
+        "source_update_time": "unknown",
+        "live_id": "1845729",
+        "live_status": "NS",
+        "checked_at_utc": "2027-01-01T12:07:22Z"
+      },
+      "independent_probability_pct": 86.99387887044854,
+      "final_probability_pct": 86.99387887044854,
+      "market_probability_pct": 82.83132530120481,
+      "analysis": "Razmak dana D/G 5/11 Al-Nassr Riyadh | 2. mjesto, 16 kola, 40 bodova, 37:17 Kući P-R-I 8-0-0 golovi 19:6 Al-Hilal Riyadh | 1. mjesto, 16 kola, 43 bodova, 45:12 Vani P-R-I 7-1-0 golovi 28:6 1.96/1.11 16.9/6.3 | 3.23/0.49 20.6/7.1 Postecoglou – Inzaghi. Sports Mole prijavljuje povrede Al-Ghannama, Angela, Boushala, I. Martineza i Al-Amrija. Coman malo vjerovatan, Al-Dawsari i Akcicek upitni kod gosta. Al-Najdijev crveni iz Azije ne računam kao ligašku suspenziju. Najava kontradiktorna oko Felixa, status otvoren. Yahya i Aman u odbrani mogu ostaviti prostor Hilalu za drugi pogodak. Poisson 60% sezona, 40% teren, λ 1.54375 i 2.0125. Bez mjerljive dodatne korekcije. 2+ 86.994%, tržište bez marže 82.831%. FairXG nije potvrđen.",
+      "research_sources": [
+        "https://www.singlebet.net/odds/al-nassr-vs-al-hilal-2027-01-01-3917063/",
+        "https://prod-public-api.livescore.com/v1/api/app/date/soccer/20270101/0?countryCode=GB",
+        "https://www.sportsmole.co.uk/football/al-nassr/preview/al-nassr-vs-al-hilal-prediction-team-news-lineups_612115.html",
+        "https://www1.spl.com.sa/en/teams/al-nassr",
+        "https://www1.spl.com.sa/en/teams/al-hilal",
+        "https://moneyball-odds.com/previews/al-nassr-vs-al-hilal-2027-01-01",
+        "https://tipsterarea.com/match/al-nassr-riyadh-al-hilal-riyadh-professional-league-saudi-arabia-961461"
+      ],
+      "research": {
+        "summary": "Razmak dana D/G 5/11 Al-Nassr Riyadh | 2. mjesto, 16 kola, 40 bodova, 37:17 Kući P-R-I 8-0-0 golovi 19:6 Al-Hilal Riyadh | 1. mjesto, 16 kola, 43 bodova, 45:12 Vani P-R-I 7-1-0 golovi 28:6 1.96/1.11 16.9/6.3 | 3.23/0.49 20.6/7.1",
+        "injuries": "Postecoglou – Inzaghi. Sports Mole prijavljuje povrede Al-Ghannama, Angela, Boushala, I. Martineza i Al-Amrija. Coman malo vjerovatan, Al-Dawsari i Akcicek upitni kod gosta. Al-Najdijev crveni iz Azije ne računam kao ligašku suspenziju. Najava kontradiktorna oko Felixa, status otvoren. Yahya i Aman u odbrani mogu ostaviti prostor Hilalu za drugi pogodak.",
+        "form": {
+          "home": [
+            {
+              "date": "2026-12-27",
+              "competition": "AFC Champ. League",
+              "venue": "home",
+              "opponent": "Al-Wasl Dubai",
+              "gf": 1,
+              "ga": 2
+            },
+            {
+              "date": "2026-12-23",
+              "competition": "Super Cup",
+              "venue": "away",
+              "opponent": "Al-Ahli Jeddah",
+              "gf": 3,
+              "ga": 1
+            },
+            {
+              "date": "2026-12-20",
+              "competition": "Super Cup",
+              "venue": "home",
+              "opponent": "Al-Kholood Club",
+              "gf": 2,
+              "ga": 0
+            },
+            {
+              "date": "2026-12-16",
+              "competition": "Prof. League",
+              "venue": "away",
+              "opponent": "Al-Fayha",
+              "gf": 4,
+              "ga": 2
+            },
+            {
+              "date": "2026-12-12",
+              "competition": "Prof. League",
+              "venue": "home",
+              "opponent": "Al-Shabab Riyadh",
+              "gf": 2,
+              "ga": 1
+            }
+          ],
+          "away": [
+            {
+              "date": "2026-12-21",
+              "competition": "Prof. League",
+              "venue": "away",
+              "opponent": "Al-Riyadh",
+              "gf": 4,
+              "ga": 0
+            },
+            {
+              "date": "2026-12-17",
+              "competition": "Prof. League",
+              "venue": "home",
+              "opponent": "Abha Club",
+              "gf": 1,
+              "ga": 0
+            },
+            {
+              "date": "2026-12-11",
+              "competition": "Prof. League",
+              "venue": "away",
+              "opponent": "Al-Kholood Club",
+              "gf": 2,
+              "ga": 2
+            },
+            {
+              "date": "2026-12-07",
+              "competition": "AFC Champ. League",
+              "venue": "home",
+              "opponent": "Al-Ain FC",
+              "gf": 1,
+              "ga": 0
+            },
+            {
+              "date": "2026-12-03",
+              "competition": "Prof. League",
+              "venue": "home",
+              "opponent": "Diriyah Club",
+              "gf": 3,
+              "ga": 0
+            }
+          ]
+        },
+        "absences": {
+          "home": [
+            {
+              "player": "Sultan Al-Ghannam",
+              "status": "prijavljen izostanak prema najavi"
+            },
+            {
+              "player": "Angelo Gabriel",
+              "status": "prijavljen izostanak prema najavi"
+            },
+            {
+              "player": "Nawaf Boushal",
+              "status": "prijavljen izostanak prema najavi"
+            },
+            {
+              "player": "Inigo Martinez",
+              "status": "prijavljen izostanak prema najavi"
+            },
+            {
+              "player": "Abdulelah Al-Amri",
+              "status": "prijavljen izostanak prema najavi"
+            },
+            {
+              "player": "Kingsley Coman",
+              "status": "upitan nastup"
+            },
+            {
+              "player": "Joao Felix",
+              "status": "upitan nastup"
+            }
+          ],
+          "away": [
+            {
+              "player": "Salem Al-Dawsari",
+              "status": "upitan nastup"
+            },
+            {
+              "player": "Yusuf Akcicek",
+              "status": "upitan nastup"
+            }
+          ]
+        },
+        "pros": [
+          "Hilal je postigao 28 golova na osam gostovanja."
+        ],
+        "risks": [
+          "Obje ekipe primile po šest na odgovarajućem terenu."
+        ],
+        "conclusion": "Poisson 60% sezona, 40% teren, λ 1.54375 i 2.0125. Bez mjerljive dodatne korekcije. 2+ 86.994%, tržište bez marže 82.831%. FairXG nije potvrđen.",
+        "sources": [
+          [
+            "www.singlebet.net",
+            "https://www.singlebet.net/odds/al-nassr-vs-al-hilal-2027-01-01-3917063/"
+          ],
+          [
+            "prod-public-api.livescore.com",
+            "https://prod-public-api.livescore.com/v1/api/app/date/soccer/20270101/0?countryCode=GB"
+          ],
+          [
+            "www.sportsmole.co.uk",
+            "https://www.sportsmole.co.uk/football/al-nassr/preview/al-nassr-vs-al-hilal-prediction-team-news-lineups_612115.html"
+          ],
+          [
+            "www1.spl.com.sa",
+            "https://www1.spl.com.sa/en/teams/al-nassr"
+          ],
+          [
+            "www1.spl.com.sa",
+            "https://www1.spl.com.sa/en/teams/al-hilal"
+          ],
+          [
+            "moneyball-odds.com",
+            "https://moneyball-odds.com/previews/al-nassr-vs-al-hilal-2027-01-01"
+          ],
+          [
+            "tipsterarea.com",
+            "https://tipsterarea.com/match/al-nassr-riyadh-al-hilal-riyadh-professional-league-saudi-arabia-961461"
+          ]
+        ]
+      },
+      "role": "C research reference only",
+      "lambda": [
+        1.54375,
+        2.0125
+      ],
+      "lineup_url": "https://prod-public-api.livescore.com/v1/api/app/lineups/soccer/1845729?countryCode=GB"
+    }
+  ],
+  "lineups": "13:10 BiH LiveScore samo treneri, Leeds Aaronson stopalo, Everton Nørgaard Ahilova. Nema potvrđenog XI. Najave 13:06, nepoznati efekti zamjena. Bez promjene P.",
+  "columns": "i redni broj od 0 u fixtures, b kladionica, k tip, a kvota, p nezavisna, m tržište, x FairXG, v konačna, s minimum scenarija, edge neto/jedinica, pp razlika. U kombinaciji p zajednička, pair indeksi u prices.",
+  "prices": [
+    {
+      "i": 0,
+      "b": "1xBet",
+      "k": "1",
+      "a": "1.90",
+      "p": "0.5603593934355406",
+      "m": "0.5180487804878048780487804876",
+      "x": "0.53",
+      "v": "0.5421918918397215195121951219",
+      "s": "0.5035271921982584395121951219",
+      "edge": "0.030164594495470887073170732",
+      "pp": "1.587610236603730898587933240"
+    },
+    {
+      "i": 0,
+      "b": "1xBet",
+      "k": "X",
+      "a": "3.60",
+      "p": "0.2526363563176979",
+      "m": "0.2734146341463414634146341463",
+      "x": "0.26",
+      "v": "0.2596718366954343158536585366",
+      "s": "0.2483621345236003658536585366",
+      "edge": "-0.0651813878964364629268292682",
+      "pp": "-1.810594108234346192411924120"
+    },
+    {
+      "i": 0,
+      "b": "1xBet",
+      "k": "2",
+      "a": "4.72",
+      "p": "0.1870042502467408",
+      "m": "0.2085365853658536585365853658",
+      "x": "0.21",
+      "v": "0.1981362714648338146341463414",
+      "s": "0.1713522112574219246341463414",
+      "edge": "-0.0647967986859843949268292686",
+      "pp": "-1.372813531482720231500620100"
+    },
+    {
+      "i": 0,
+      "b": "1xBet",
+      "k": "1X",
+      "a": "1.23",
+      "p": "0.8129957497532385",
+      "m": "0.7914634146341463414634146342",
+      "x": "0.79",
+      "v": "0.8018637285351558353658536586",
+      "s": "0.7712751317150993853658536586",
+      "edge": "-0.0137076139017583224999999999",
+      "pp": "-1.114440154614497764227642270"
+    },
+    {
+      "i": 0,
+      "b": "1xBet",
+      "k": "X2",
+      "a": "2.00",
+      "p": "0.4396406065644387",
+      "m": "0.4819512195121951219512195124",
+      "x": "0.47",
+      "v": "0.4578081081602681304878048781",
+      "s": "0.4197143457810223004878048781",
+      "edge": "-0.0843837836794637390243902438",
+      "pp": "-4.219189183973186951219512190"
+    },
+    {
+      "i": 0,
+      "b": "1xBet",
+      "k": "GG",
+      "a": "1.95",
+      "p": "0.43269684628171673",
+      "m": "0.4772117962466487935656836461",
+      "x": "0.49",
+      "v": "0.4581513722025205633914209115",
+      "s": "0.4210890414413367783914209115",
+      "edge": "-0.1066048242050849013867292226",
+      "pp": "-5.466914061799225712139960130"
+    },
+    {
+      "i": 0,
+      "b": "1xBet",
+      "k": "2+",
+      "a": "1.37",
+      "p": "0.6836136472075008",
+      "m": "0.6879271070615034168564920270",
+      "x": "0.72",
+      "v": "0.6937886003691262542141230068",
+      "s": "0.6574872160222192042141230068",
+      "edge": "-0.0495096174942970317266514807",
+      "pp": "-3.613840693014381877857772310"
+    },
+    {
+      "i": 0,
+      "b": "1xBet",
+      "k": "3+",
+      "a": "2.23",
+      "p": "0.4208288583751759",
+      "m": "0.4411027568922305764411027567",
+      "x": "0.46",
+      "v": "0.4356901184106455941102756892",
+      "s": "0.3955810078950077441102756892",
+      "edge": "-0.0284110359442603251340852131",
+      "pp": "-1.274037486289700678658529730"
+    },
+    {
+      "i": 0,
+      "b": "bet365",
+      "k": "1",
+      "a": "1.85",
+      "p": "0.5603593934355406",
+      "m": "0.5155482815057283142389525370",
+      "x": "0.53",
+      "v": "0.5415667670942023785597381342",
+      "s": "0.5029020674527392985597381342",
+      "edge": "0.001898519124274400335515548",
+      "pp": "0.1026226553661838019197593700"
+    },
+    {
+      "i": 0,
+      "b": "bet365",
+      "k": "X",
+      "a": "3.50",
+      "p": "0.2526363563176979",
+      "m": "0.2725040916530278232405891981",
+      "x": "0.26",
+      "v": "0.2594442010721059058101472995",
+      "s": "0.2481344989002719558101472995",
+      "edge": "-0.0919452962476293296644844518",
+      "pp": "-2.627008464217980847556698620"
+    },
+    {
+      "i": 0,
+      "b": "bet365",
+      "k": "2",
+      "a": "4.50",
+      "p": "0.1870042502467408",
+      "m": "0.2119476268412438625204582652",
+      "x": "0.21",
+      "v": "0.1989890318336813656301145663",
+      "s": "0.1722049716262694756301145663",
+      "edge": "-0.1045493567484338546644844516",
+      "pp": "-2.323319038854085659210765590"
+    },
+    {
+      "i": 0,
+      "b": "bet365",
+      "k": "1X",
+      "a": "1.18",
+      "p": "0.8129957497532385",
+      "m": "0.7880523731587561374795417348",
+      "x": "0.79",
+      "v": "0.8010109681663082843698854337",
+      "s": "0.7704223713462518343698854337",
+      "edge": "-0.0548070575637562244435351882",
+      "pp": "-4.644665895233578342672473580"
+    },
+    {
+      "i": 0,
+      "b": "bet365",
+      "k": "X2",
+      "a": "1.91",
+      "p": "0.4396406065644387",
+      "m": "0.4844517184942716857610474630",
+      "x": "0.47",
+      "v": "0.4584332329057872714402618658",
+      "s": "0.4203394705265414414402618658",
+      "edge": "-0.1243925251499463115490998363",
+      "pp": "-6.512697651829649819324598760"
+    },
+    {
+      "i": 0,
+      "b": "bet365",
+      "k": "GG",
+      "a": "2.00",
+      "p": "0.43269684628171673",
+      "m": "0.4666666666666666666666666669",
+      "x": "0.49",
+      "v": "0.4555150898075250316666666667",
+      "s": "0.4184527590463412466666666667",
+      "edge": "-0.0889698203849499366666666666",
+      "pp": "-4.448491019247496833333333330"
+    },
+    {
+      "i": 0,
+      "b": "bet365",
+      "k": "2+",
+      "a": "1.40",
+      "p": "0.6836136472075008",
+      "m": "0.6818181818181818181818181816",
+      "x": "0.72",
+      "v": "0.6922613690582958545454545454",
+      "s": "0.6559599847113888045454545454",
+      "edge": "-0.0308340833183858036363636364",
+      "pp": "-2.202434522741843116883116890"
+    },
+    {
+      "i": 0,
+      "b": "bet365",
+      "k": "3+",
+      "a": "2.20",
+      "p": "0.4208288583751759",
+      "m": "0.4315245478036175710594315245",
+      "x": "0.46",
+      "v": "0.4332955661384923427648578811",
+      "s": "0.3931864556228544927648578811",
+      "edge": "-0.0467497544953168459173126616",
+      "pp": "-2.124988840696220268968757340"
+    },
+    {
+      "i": 0,
+      "b": "Betano",
+      "k": "1",
+      "a": "1.90",
+      "p": "0.5603593934355406",
+      "m": "0.5140436215283226110152204614",
+      "x": "0.53",
+      "v": "0.5411906020998509527538051154",
+      "s": "0.5025259024583878727538051154",
+      "edge": "0.028262143989716810232229719",
+      "pp": "1.487481262616674222748932590"
+    },
+    {
+      "i": 0,
+      "b": "Betano",
+      "k": "X",
+      "a": "3.60",
+      "p": "0.2526363563176979",
+      "m": "0.2713008002510591558135885768",
+      "x": "0.26",
+      "v": "0.2591433782216137389533971442",
+      "s": "0.2478336760497797889533971442",
+      "edge": "-0.0670838384021905397677702809",
+      "pp": "-1.863439955616403882438063360"
+    },
+    {
+      "i": 0,
+      "b": "Betano",
+      "k": "2",
+      "a": "4.55",
+      "p": "0.1870042502467408",
+      "m": "0.2146555782206182331711909619",
+      "x": "0.21",
+      "v": "0.1996660196785249582927977405",
+      "s": "0.1728819594711130682927977405",
+      "edge": "-0.0915196104627114397677702807",
+      "pp": "-2.011420010169482192698247930"
+    },
+    {
+      "i": 0,
+      "b": "Betano",
+      "k": "1X",
+      "a": "1.23",
+      "p": "0.8129957497532385",
+      "m": "0.7853444217793817668288090381",
+      "x": "0.79",
+      "v": "0.8003339803214646917072022595",
+      "s": "0.7697453835014082417072022595",
+      "edge": "-0.0155892042045984292001412208",
+      "pp": "-1.267414975983612130092782180"
+    },
+    {
+      "i": 0,
+      "b": "Betano",
+      "k": "X2",
+      "a": "1.98",
+      "p": "0.4396406065644387",
+      "m": "0.4859563784716773889847795386",
+      "x": "0.47",
+      "v": "0.4588093979001386972461948846",
+      "s": "0.4207156355208928672461948846",
+      "edge": "-0.0915573921577253794525341285",
+      "pp": "-4.624110715036635325885562050"
+    },
+    {
+      "i": 0,
+      "b": "Betano",
+      "k": "GG",
+      "a": "1.95",
+      "p": "0.43269684628171673",
+      "m": "0.4772117962466487935656836461",
+      "x": "0.49",
+      "v": "0.4581513722025205633914209115",
+      "s": "0.4210890414413367783914209115",
+      "edge": "-0.1066048242050849013867292226",
+      "pp": "-5.466914061799225712139960130"
+    },
+    {
+      "i": 0,
+      "b": "Betano",
+      "k": "2+",
+      "a": "1.40",
+      "p": "0.6836136472075008",
+      "m": "0.6888888888888888888888888886",
+      "x": "0.72",
+      "v": "0.6940290458259726222222222222",
+      "s": "0.6577276614790655722222222222",
+      "edge": "-0.0283593358436383288888888889",
+      "pp": "-2.025666845974166349206349210"
+    },
+    {
+      "i": 0,
+      "b": "Betano",
+      "k": "3+",
+      "a": "2.18",
+      "p": "0.4208288583751759",
+      "m": "0.4410256410256410256410256412",
+      "x": "0.46",
+      "v": "0.4356708394439982064102564103",
+      "s": "0.3955617289283603564102564103",
+      "edge": "-0.0502375700120839100256410255",
+      "pp": "-2.304475688627702294754175480"
+    },
+    {
+      "i": 0,
+      "b": "Betfair",
+      "k": "1",
+      "a": "1.83",
+      "p": "0.5603593934355406",
+      "m": "0.5206480613135853571775054168",
+      "x": "0.53",
+      "v": "0.5428417120461666392943763542",
+      "s": "0.5041770124047035592943763542",
+      "edge": "-0.0065996669555150500912912718",
+      "pp": "-0.3606375385527349776661897200"
+    },
+    {
+      "i": 0,
+      "b": "Betfair",
+      "k": "X",
+      "a": "3.50",
+      "p": "0.2526363563176979",
+      "m": "0.2722245577725317724670956893",
+      "x": "0.26",
+      "v": "0.2593743176019818931167739223",
+      "s": "0.2480646154301479431167739223",
+      "edge": "-0.0921898883930633740912912720",
+      "pp": "-2.633996811230382116894036340"
+    },
+    {
+      "i": 0,
+      "b": "Betfair",
+      "k": "2",
+      "a": "4.60",
+      "p": "0.1870042502467408",
+      "m": "0.2071273809138828703553988940",
+      "x": "0.21",
+      "v": "0.1977839703518411175888497235",
+      "s": "0.1709999101444292275888497235",
+      "edge": "-0.0901937363815308590912912719",
+      "pp": "-1.960733399598496936767201560"
+    },
+    {
+      "i": 0,
+      "b": "Betfair",
+      "k": "1X",
+      "a": "1.14",
+      "p": "0.8129957497532385",
+      "m": "0.7928726190861171296446011060",
+      "x": "0.79",
+      "v": "0.8022160296481485324111502765",
+      "s": "0.7716274328280920824111502765",
+      "edge": "-0.0854737262011106730512886848",
+      "pp": "-7.497695280799181846604270600"
+    },
+    {
+      "i": 0,
+      "b": "Betfair",
+      "k": "X2",
+      "a": "1.91",
+      "p": "0.4396406065644387",
+      "m": "0.4793519386864146428224945832",
+      "x": "0.47",
+      "v": "0.4571582879538230107056236458",
+      "s": "0.4190645255745771807056236458",
+      "edge": "-0.1268276700081980495522588365",
+      "pp": "-6.640192147026075892788420760"
+    },
+    {
+      "i": 0,
+      "b": "Betfair",
+      "k": "GG",
+      "a": "1.91",
+      "p": "0.43269684628171673",
+      "m": "0.4947089947089947089947089948",
+      "x": "0.49",
+      "v": "0.4625256718181070422486772487",
+      "s": "0.4254633410569232572486772487",
+      "edge": "-0.1165759668274155493050264550",
+      "pp": "-6.103453760597672738483060470"
+    },
+    {
+      "i": 0,
+      "b": "Betfair",
+      "k": "2+",
+      "a": "1.33",
+      "p": "0.6836136472075008",
+      "m": "0.7064017660044150110375275939",
+      "x": "0.72",
+      "v": "0.6984072651048541527593818985",
+      "s": "0.6621058807579471027593818985",
+      "edge": "-0.0711183374105439768300220750",
+      "pp": "-5.347243414326614799249780070"
+    },
+    {
+      "i": 0,
+      "b": "Betfair",
+      "k": "3+",
+      "a": "2.10",
+      "p": "0.4208288583751759",
+      "m": "0.4516971279373368146214099217",
+      "x": "0.46",
+      "v": "0.4383387111719221536553524804",
+      "s": "0.3982296006562843036553524804",
+      "edge": "-0.0794887065389634773237597912",
+      "pp": "-3.785176501855403682083799580"
+    },
+    {
+      "i": 0,
+      "b": "Fonbet",
+      "k": "1",
+      "a": "1.88",
+      "p": "0.5603593934355406",
+      "m": "0.5159231644129912801718690760",
+      "x": "0.53",
+      "v": "0.541660487821018120042967269",
+      "s": "0.502995788179555040042967269",
+      "edge": "0.018321717103514065680778466",
+      "pp": "0.9745594203996843447222588100"
+    },
+    {
+      "i": 0,
+      "b": "Fonbet",
+      "k": "X",
+      "a": "3.55",
+      "p": "0.2526363563176979",
+      "m": "0.2732212814356122835839757360",
+      "x": "0.26",
+      "v": "0.259623498517752020895993934",
+      "s": "0.248313796345918070895993934",
+      "edge": "-0.0783365802619803258192215343",
+      "pp": "-2.206664232731840163921733360"
+    },
+    {
+      "i": 0,
+      "b": "Fonbet",
+      "k": "2",
+      "a": "4.6",
+      "p": "0.1870042502467408",
+      "m": "0.2108555541513964362441551876",
+      "x": "0.21",
+      "v": "0.1987160136612195090610387969",
+      "s": "0.1719319534538076190610387969",
+      "edge": "-0.0859063371583902583192215343",
+      "pp": "-1.867529068660657789548294220"
+    },
+    {
+      "i": 0,
+      "b": "Fonbet",
+      "k": "1X",
+      "a": "1.2",
+      "p": "0.8129957497532385",
+      "m": "0.7891444458486035637558448124",
+      "x": "0.79",
+      "v": "0.8012839863387701409389612031",
+      "s": "0.7706953895187136909389612031",
+      "edge": "-0.0384592163934758308732465563",
+      "pp": "-3.204934699456319239437213020"
+    },
+    {
+      "i": 0,
+      "b": "Fonbet",
+      "k": "X2",
+      "a": "1.92",
+      "p": "0.4396406065644387",
+      "m": "0.4840768355870087198281309240",
+      "x": "0.47",
+      "v": "0.458339512178971529957032731",
+      "s": "0.420245749799725699957032731",
+      "edge": "-0.1199881366163746624824971565",
+      "pp": "-6.249382115436180337630060230"
+    },
+    {
+      "i": 0,
+      "b": "Fonbet",
+      "k": "GG",
+      "a": "1.95",
+      "p": "0.43269684628171673",
+      "m": "0.4868421052631578947368421054",
+      "x": "0.49",
+      "v": "0.4605589494566478386842105264",
+      "s": "0.4234966186954640536842105264",
+      "edge": "-0.1019100485595367145657894735",
+      "pp": "-5.226156336386498182860998640"
+    },
+    {
+      "i": 0,
+      "b": "Fonbet",
+      "k": "2+",
+      "a": "1.33",
+      "p": "0.6836136472075008",
+      "m": "0.7127429805615550755939524839",
+      "x": "0.72",
+      "v": "0.699992568744139168898488121",
+      "s": "0.663691184397232118898488121",
+      "edge": "-0.0690098835702949053650107991",
+      "pp": "-5.188713050398113185339157820"
+    },
+    {
+      "i": 0,
+      "b": "Fonbet",
+      "k": "3+",
+      "a": "2.15",
+      "p": "0.4208288583751759",
+      "m": "0.4458762886597938144329896908",
+      "x": "0.46",
+      "v": "0.4368835013525364036082474227",
+      "s": "0.3967743908368985536082474227",
+      "edge": "-0.0607004720920467322422680412",
+      "pp": "-2.823277771723103825221769360"
+    },
+    {
+      "i": 1,
+      "b": "1xBet",
+      "k": "1",
+      "a": "3.03",
+      "p": "0.3742294283259574",
+      "m": "0.3083866921253934921460357030",
+      "x": null,
+      "v": "0.3544766074657882276438107109",
+      "s": "0.3112403214244086076438107109",
+      "edge": "0.074064120621338329760746454",
+      "pp": "2.444360416545819464051038090"
+    },
+    {
+      "i": 1,
+      "b": "1xBet",
+      "k": "X",
+      "a": "3.58",
+      "p": "0.2329323135628587",
+      "m": "0.2610088483631123690509743520",
+      "x": null,
+      "v": "0.2413552740029348007152923056",
+      "s": "0.2334603409506326797152923056",
+      "edge": "-0.1359481190694934134392535460",
+      "pp": "-3.797433493561268531822724750"
+    },
+    {
+      "i": 1,
+      "b": "1xBet",
+      "k": "2",
+      "a": "2.17",
+      "p": "0.39283825811115086",
+      "m": "0.4306044595114941388029899448",
+      "x": null,
+      "v": "0.4041681185312538436408969834",
+      "s": "0.3602592840451841016408969834",
+      "edge": "-0.1229551827871791592992535460",
+      "pp": "-5.666137455630376004573896130"
+    },
+    {
+      "i": 1,
+      "b": "1xBet",
+      "k": "1X",
+      "a": "1.62",
+      "p": "0.6071617418888161",
+      "m": "0.5693955404885058611970100552",
+      "x": null,
+      "v": "0.5958318814687230283591030166",
+      "s": "0.5501863885146364083591030166",
+      "edge": "-0.0347523520206686940582531131",
+      "pp": "-2.145206914856092225818093400"
+    },
+    {
+      "i": 1,
+      "b": "1xBet",
+      "k": "X2",
+      "a": "1.34",
+      "p": "0.6257705716740096",
+      "m": "0.6916133078746065078539642970",
+      "x": null,
+      "v": "0.6455233925341886723561892891",
+      "s": "0.6002901988283794723561892891",
+      "edge": "-0.1349986540041871790427063526",
+      "pp": "-10.07452641822292380915719049"
+    },
+    {
+      "i": 1,
+      "b": "1xBet",
+      "k": "GG",
+      "a": "1.57",
+      "p": "0.6418801609650812",
+      "m": "0.5868421052631578947368421051",
+      "x": null,
+      "v": "0.6253687442545042084210526315",
+      "s": "0.5899994502395110184210526315",
+      "edge": "-0.0181710715204283927789473685",
+      "pp": "-1.157393090473146036875628570"
+    },
+    {
+      "i": 1,
+      "b": "1xBet",
+      "k": "2+",
+      "a": "1.19",
+      "p": "0.8328314246256892",
+      "m": "0.7624750499001996007984031933",
+      "x": null,
+      "v": "0.811724512208042320239520958",
+      "s": "0.781984103341578220239520958",
+      "edge": "-0.0340478304724296389149700600",
+      "pp": "-2.861162224573919236552105880"
+    },
+    {
+      "i": 1,
+      "b": "1xBet",
+      "k": "3+",
+      "a": "1.71",
+      "p": "0.6265799413205555",
+      "m": "0.5464190981432360742705570289",
+      "x": null,
+      "v": "0.6025316883673596722811671087",
+      "s": "0.5567881098444352222811671087",
+      "edge": "0.030329187108185039600795756",
+      "pp": "1.773636672993277169637178710"
+    },
+    {
+      "i": 1,
+      "b": "bet365",
+      "k": "1",
+      "a": "2.90",
+      "p": "0.3742294283259574",
+      "m": "0.3101321585903083700440528633",
+      "x": null,
+      "v": "0.355000247405262691013215859",
+      "s": "0.311763961363883071013215859",
+      "edge": "0.029500717475261803938325991",
+      "pp": "1.017266119836613928907792800"
+    },
+    {
+      "i": 1,
+      "b": "bet365",
+      "k": "X",
+      "a": "3.20",
+      "p": "0.2329323135628587",
+      "m": "0.2810572687224669603524229074",
+      "x": null,
+      "v": "0.2473698001107411781057268722",
+      "s": "0.2394748670584390571057268722",
+      "edge": "-0.2084166396456282300616740090",
+      "pp": "-6.513019988925882189427312780"
+    },
+    {
+      "i": 1,
+      "b": "bet365",
+      "k": "2",
+      "a": "2.20",
+      "p": "0.39283825811115086",
+      "m": "0.4088105726872246696035242289",
+      "x": null,
+      "v": "0.3976299524839730028810572687",
+      "s": "0.3537211179979032608810572687",
+      "edge": "-0.1252141045352593936616740089",
+      "pp": "-5.691550206148154257348818580"
+    },
+    {
+      "i": 1,
+      "b": "bet365",
+      "k": "1X",
+      "a": "1.67",
+      "p": "0.6071617418888161",
+      "m": "0.5911894273127753303964757711",
+      "x": null,
+      "v": "0.6023700475160038691189427313",
+      "s": "0.5567245545619172491189427313",
+      "edge": "0.005957979351726461428634361",
+      "pp": "0.3567652306423030795589437900"
+    },
+    {
+      "i": 1,
+      "b": "bet365",
+      "k": "X2",
+      "a": "1.30",
+      "p": "0.6257705716740096",
+      "m": "0.6898678414096916299559471367",
+      "x": null,
+      "v": "0.644999752594714208986784141",
+      "s": "0.599766558888905008986784141",
+      "edge": "-0.1615003216268715283171806167",
+      "pp": "-12.42310166360550217824466282"
+    },
+    {
+      "i": 1,
+      "b": "bet365",
+      "k": "GG",
+      "a": "1.62",
+      "p": "0.6418801609650812",
+      "m": "0.5759162303664921465968586388",
+      "x": null,
+      "v": "0.6220909817855044839790575916",
+      "s": "0.5867216877705112939790575916",
+      "edge": "0.007787390492517264046073298",
+      "pp": "0.4807031168220533361773641000"
+    },
+    {
+      "i": 1,
+      "b": "bet365",
+      "k": "2+",
+      "a": "1.22",
+      "p": "0.8328314246256892",
+      "m": "0.7662835249042145593869731801",
+      "x": null,
+      "v": "0.812867054709246807816091954",
+      "s": "0.783126645842782707816091954",
+      "edge": "-0.0083021932547188944643678161",
+      "pp": "-0.6805076438294175790465423000"
+    },
+    {
+      "i": 1,
+      "b": "bet365",
+      "k": "3+",
+      "a": "1.75",
+      "p": "0.6265799413205555",
+      "m": "0.5394736842105263157894736843",
+      "x": null,
+      "v": "0.6004480641875467447368421053",
+      "s": "0.5547044856646222947368421053",
+      "edge": "0.050784112328206803289473684",
+      "pp": "2.901949275897531616541353390"
+    },
+    {
+      "i": 1,
+      "b": "Betano",
+      "k": "1",
+      "a": "3.05",
+      "p": "0.3742294283259574",
+      "m": "0.3122289679098005203816131830",
+      "x": null,
+      "v": "0.3556292902011103361144839549",
+      "s": "0.3123930041597307161144839549",
+      "edge": "0.084669335113386525149176062",
+      "pp": "2.776043774209394267186100410"
+    },
+    {
+      "i": 1,
+      "b": "Betano",
+      "k": "X",
+      "a": "3.60",
+      "p": "0.2329323135628587",
+      "m": "0.2645273200346921075455333912",
+      "x": null,
+      "v": "0.2424108155044087222636600174",
+      "s": "0.2345158824521066012636600174",
+      "edge": "-0.1273210641841285998508239374",
+      "pp": "-3.536696227336905551411776040"
+    },
+    {
+      "i": 1,
+      "b": "Betano",
+      "k": "2",
+      "a": "2.25",
+      "p": "0.39283825811115086",
+      "m": "0.4232437120555073720728534258",
+      "x": null,
+      "v": "0.4019598942944578136218560277",
+      "s": "0.3580510598083880716218560277",
+      "edge": "-0.0955902378374699193508239377",
+      "pp": "-4.248455014998663082258841670"
+    },
+    {
+      "i": 1,
+      "b": "Betano",
+      "k": "1X",
+      "a": "1.67",
+      "p": "0.6071617418888161",
+      "m": "0.5767562879444926279271465742",
+      "x": null,
+      "v": "0.5980401057055190583781439723",
+      "s": "0.5523946127514324383781439723",
+      "edge": "-0.0012730234717831725084995663",
+      "pp": "-0.0762289504061779945209321100"
+    },
+    {
+      "i": 1,
+      "b": "Betano",
+      "k": "X2",
+      "a": "1.40",
+      "p": "0.6257705716740096",
+      "m": "0.6877710320901994796183868170",
+      "x": null,
+      "v": "0.6443707097988665638855160451",
+      "s": "0.5991375160930573638855160451",
+      "edge": "-0.0978810062815868105602775369",
+      "pp": "-6.991500448684772182876966920"
+    },
+    {
+      "i": 1,
+      "b": "Betano",
+      "k": "GG",
+      "a": "1.60",
+      "p": "0.6418801609650812",
+      "m": "0.5865633074935400516795865632",
+      "x": null,
+      "v": "0.625285104923618855503875969",
+      "s": "0.589915810908625665503875969",
+      "edge": "0.000456167877790168806201550",
+      "pp": "0.028510492361885550387596900"
+    },
+    {
+      "i": 1,
+      "b": "Betano",
+      "k": "2+",
+      "a": "1.24",
+      "p": "0.8328314246256892",
+      "m": "0.7655954631379962192816635164",
+      "x": null,
+      "v": "0.8126606361793813057844990549",
+      "s": "0.7829202273129172057844990549",
+      "edge": "0.007699188862432819172778828",
+      "pp": "0.6209023276155499332886151700"
+    },
+    {
+      "i": 1,
+      "b": "Betano",
+      "k": "3+",
+      "a": "1.75",
+      "p": "0.6265799413205555",
+      "m": "0.5512820512820512820512820511",
+      "x": null,
+      "v": "0.6039905743090042346153846153",
+      "s": "0.5582469957860797846153846153",
+      "edge": "0.056983505040757410576923077",
+      "pp": "3.256200288043280604395604390"
+    },
+    {
+      "i": 1,
+      "b": "Betfair",
+      "k": "1",
+      "a": "2.80",
+      "p": "0.3742294283259574",
+      "m": "0.3284671532846715328467153285",
+      "x": null,
+      "v": "0.3605007458135716398540145986",
+      "s": "0.3172644597721920198540145986",
+      "edge": "0.009402088278000591591240876",
+      "pp": "0.3357888670714496996871741500"
+    },
+    {
+      "i": 1,
+      "b": "Betfair",
+      "k": "X",
+      "a": "3.50",
+      "p": "0.2329323135628587",
+      "m": "0.2627737226277372262773722628",
+      "x": null,
+      "v": "0.2418847362823222578832116788",
+      "s": "0.2339898032300201368832116788",
+      "edge": "-0.1534034230118720974087591242",
+      "pp": "-4.382954943196345640250260690"
+    },
+    {
+      "i": 1,
+      "b": "Betfair",
+      "k": "2",
+      "a": "2.25",
+      "p": "0.39283825811115086",
+      "m": "0.4087591240875912408759124088",
+      "x": null,
+      "v": "0.3976145179040829742627737226",
+      "s": "0.3537056834180132322627737226",
+      "edge": "-0.1053673347158133079087591242",
+      "pp": "-4.682992654036147018167072180"
+    },
+    {
+      "i": 1,
+      "b": "Betfair",
+      "k": "1X",
+      "a": "1.62",
+      "p": "0.6071617418888161",
+      "m": "0.5912408759124087591240875912",
+      "x": null,
+      "v": "0.6023854820958938977372262774",
+      "s": "0.5567399891418072777372262774",
+      "edge": "-0.0241355190046518856656934306",
+      "pp": "-1.489846852139005288005767320"
+    },
+    {
+      "i": 1,
+      "b": "Betfair",
+      "k": "X2",
+      "a": "1.40",
+      "p": "0.6257705716740096",
+      "m": "0.6715328467153284671532846715",
+      "x": null,
+      "v": "0.6394992541864052601459854014",
+      "s": "0.5942660604805960601459854014",
+      "edge": "-0.1047010441390326357956204380",
+      "pp": "-7.478646009930902556830031290"
+    },
+    {
+      "i": 1,
+      "b": "Betfair",
+      "k": "GG",
+      "a": "1.53",
+      "p": "0.6418801609650812",
+      "m": "0.6005221932114882506527415146",
+      "x": null,
+      "v": "0.6294727706390033151958224544",
+      "s": "0.5941034766240101251958224544",
+      "edge": "-0.0369066609223249277503916448",
+      "pp": "-2.412200060282675016365466980"
+    },
+    {
+      "i": 1,
+      "b": "Betfair",
+      "k": "2+",
+      "a": "1.18",
+      "p": "0.8328314246256892",
+      "m": "0.7858439201451905626134301268",
+      "x": null,
+      "v": "0.818735173281539608784029038",
+      "s": "0.788994764415075508784029038",
+      "edge": "-0.0338924955277832616348457352",
+      "pp": "-2.872245383710445901258113150"
+    },
+    {
+      "i": 1,
+      "b": "Betfair",
+      "k": "3+",
+      "a": "1.67",
+      "p": "0.6265799413205555",
+      "m": "0.5570291777188328912466843499",
+      "x": null,
+      "v": "0.605714712240038717374005305",
+      "s": "0.559971133717114267374005305",
+      "edge": "0.011543569440864658014588859",
+      "pp": "0.6912317030457879050652011600"
+    },
+    {
+      "i": 1,
+      "b": "Fonbet",
+      "k": "1",
+      "a": "3.0",
+      "p": "0.3742294283259574",
+      "m": "0.3127962085308056872037914691",
+      "x": null,
+      "v": "0.3557994623874118861611374407",
+      "s": "0.3125631763460322661611374407",
+      "edge": "0.067398387162235658483412322",
+      "pp": "2.246612905407855282780410740"
+    },
+    {
+      "i": 1,
+      "b": "Fonbet",
+      "k": "X",
+      "a": "3.6",
+      "p": "0.2329323135628587",
+      "m": "0.2606635071090047393364928909",
+      "x": null,
+      "v": "0.2412516716267025118009478673",
+      "s": "0.2333567385744003908009478673",
+      "edge": "-0.1314939821438709575165876777",
+      "pp": "-3.652610615107526597682991050"
+    },
+    {
+      "i": 1,
+      "b": "Fonbet",
+      "k": "2",
+      "a": "2.2",
+      "p": "0.39283825811115086",
+      "m": "0.4265402843601895734597156396",
+      "x": null,
+      "v": "0.4029488659858624740379146919",
+      "s": "0.3590400314997927320379146919",
+      "edge": "-0.1135124948311025571165876778",
+      "pp": "-5.159658855959207141663076260"
+    },
+    {
+      "i": 1,
+      "b": "Fonbet",
+      "k": "1X",
+      "a": "1.63",
+      "p": "0.6071617418888161",
+      "m": "0.5734597156398104265402843604",
+      "x": null,
+      "v": "0.5970511340141143979620853081",
+      "s": "0.5514056410600277779620853081",
+      "edge": "-0.0268066515569935313218009478",
+      "pp": "-1.644579850122302535079812750"
+    },
+    {
+      "i": 1,
+      "b": "Fonbet",
+      "k": "X2",
+      "a": "1.35",
+      "p": "0.6257705716740096",
+      "m": "0.6872037914691943127962085309",
+      "x": null,
+      "v": "0.6442005376125650138388625593",
+      "s": "0.5989673439067558138388625593",
+      "edge": "-0.1303292742230372313175355449",
+      "pp": "-9.654020312817572690187818140"
+    },
+    {
+      "i": 1,
+      "b": "Fonbet",
+      "k": "GG",
+      "a": "1.6",
+      "p": "0.6418801609650812",
+      "m": "0.5844155844155844155844155847",
+      "x": null,
+      "v": "0.6246407880002321646753246754",
+      "s": "0.5892714939852389746753246754",
+      "edge": "-0.0005747391996285365194805194",
+      "pp": "-0.0359211999767835324675324600"
+    },
+    {
+      "i": 1,
+      "b": "Fonbet",
+      "k": "2+",
+      "a": "1.2",
+      "p": "0.8328314246256892",
+      "m": "0.7714285714285714285714285711",
+      "x": null,
+      "v": "0.8144105686665538685714285713",
+      "s": "0.7846701598000897685714285713",
+      "edge": "-0.0227073176001353577142857144",
+      "pp": "-1.892276466677946476190476200"
+    },
+    {
+      "i": 1,
+      "b": "Fonbet",
+      "k": "3+",
+      "a": "1.72",
+      "p": "0.6265799413205555",
+      "m": "0.5437665782493368700265251990",
+      "x": null,
+      "v": "0.6017359323991899110079575597",
+      "s": "0.5559923538762654610079575597",
+      "edge": "0.034985803726606646933687003",
+      "pp": "2.034058356198060868237616440"
+    },
+    {
+      "i": 2,
+      "b": "1xBet",
+      "k": "1",
+      "a": "4.06",
+      "p": "0.29771568242406543",
+      "m": "0.2304202117382121512948811055",
+      "x": null,
+      "v": "0.2775270412183094463884643316",
+      "s": "0.2397683411282050193884643316",
+      "edge": "0.126759787346336352337165186",
+      "pp": "3.122162249909762372836580940"
+    },
+    {
+      "i": 2,
+      "b": "1xBet",
+      "k": "X",
+      "a": "3.93",
+      "p": "0.21513505119498333",
+      "m": "0.2380422543656848178771545263",
+      "x": null,
+      "v": "0.2220072121461937763631463579",
+      "s": "0.2154351956457117283631463579",
+      "edge": "-0.1275116562654584588928348135",
+      "pp": "-3.244571406245762312794778970"
+    },
+    {
+      "i": 2,
+      "b": "1xBet",
+      "k": "2",
+      "a": "1.76",
+      "p": "0.48714926638078904",
+      "m": "0.5315375338961030308279643683",
+      "x": null,
+      "v": "0.5004657466353832372483893105",
+      "s": "0.4564566034670014542483893105",
+      "edge": "-0.1191802859217255024428348135",
+      "pp": "-6.771607154643494456979250770"
+    },
+    {
+      "i": 2,
+      "b": "1xBet",
+      "k": "1X",
+      "a": "1.97",
+      "p": "0.5128507336190488",
+      "m": "0.4684624661038969691720356317",
+      "x": null,
+      "v": "0.4995342533645032507516106895",
+      "s": "0.4552035367739167407516106895",
+      "edge": "-0.0159175208719285960193269417",
+      "pp": "-0.8079959833466292395597432300"
+    },
+    {
+      "i": 2,
+      "b": "1xBet",
+      "k": "X2",
+      "a": "1.21",
+      "p": "0.7022843175757724",
+      "m": "0.7695797882617878487051188945",
+      "x": null,
+      "v": "0.7224729587815770346115356684",
+      "s": "0.6819341297592935546115356684",
+      "edge": "-0.1258077198742917881200418412",
+      "pp": "-10.39733222101585025785469762"
+    },
+    {
+      "i": 2,
+      "b": "1xBet",
+      "k": "GG",
+      "a": "1.42",
+      "p": "0.6813128713882012",
+      "m": "0.6545012165450121654501216547",
+      "x": null,
+      "v": "0.6732693749352444896350364964",
+      "s": "0.6409243329410875696350364964",
+      "edge": "-0.0439574875919528247182481751",
+      "pp": "-3.095597717743156670299167260"
+    },
+    {
+      "i": 2,
+      "b": "1xBet",
+      "k": "2+",
+      "a": "1.08",
+      "p": "0.8699387887044854",
+      "m": "0.8338461538461538461538461541",
+      "x": null,
+      "v": "0.8591109982469859338461538462",
+      "s": "0.8353507072408821838461538462",
+      "edge": "-0.0721601218932551914461538461",
+      "pp": "-6.681492767893999207977207970"
+    },
+    {
+      "i": 2,
+      "b": "bet365",
+      "k": "1",
+      "a": "3.50",
+      "p": "0.29771568242406543",
+      "m": "0.2550335570469798657718120805",
+      "x": null,
+      "v": "0.2849110448109397607315436242",
+      "s": "0.2471523447208353337315436242",
+      "edge": "-0.0028113431617108374395973153",
+      "pp": "-0.0803240903345953554170661500"
+    },
+    {
+      "i": 2,
+      "b": "bet365",
+      "k": "X",
+      "a": "3.80",
+      "p": "0.21513505119498333",
+      "m": "0.2348993288590604026845637583",
+      "x": null,
+      "v": "0.2210643344942064518053691275",
+      "s": "0.2144923179937244038053691275",
+      "edge": "-0.1599555289220154831395973155",
+      "pp": "-4.209356024263565345778876720"
+    },
+    {
+      "i": 2,
+      "b": "bet365",
+      "k": "2",
+      "a": "1.75",
+      "p": "0.48714926638078904",
+      "m": "0.5100671140939597315436241610",
+      "x": null,
+      "v": "0.4940246206947402474630872483",
+      "s": "0.4500154775263584644630872483",
+      "edge": "-0.1354569137842045669395973155",
+      "pp": "-7.740395073383118110834132310"
+    },
+    {
+      "i": 2,
+      "b": "bet365",
+      "k": "1X",
+      "a": "1.80",
+      "p": "0.5128507336190488",
+      "m": "0.4899328859060402684563758390",
+      "x": null,
+      "v": "0.5059753793051462405369127517",
+      "s": "0.4616446627145597305369127517",
+      "edge": "-0.0892443172507367670335570469",
+      "pp": "-4.958017625040931501864280390"
+    },
+    {
+      "i": 2,
+      "b": "bet365",
+      "k": "X2",
+      "a": "1.33",
+      "p": "0.7022843175757724",
+      "m": "0.7449664429530201342281879195",
+      "x": null,
+      "v": "0.7150889551889467202684563758",
+      "s": "0.6745501261666632402684563758",
+      "edge": "-0.0489316895987008620429530202",
+      "pp": "-3.679074405917358048342332340"
+    },
+    {
+      "i": 2,
+      "b": "bet365",
+      "k": "GG",
+      "a": "1.40",
+      "p": "0.6813128713882012",
+      "m": "0.6626506024096385542168674698",
+      "x": null,
+      "v": "0.6757141906946324062650602409",
+      "s": "0.6433691487004754862650602409",
+      "edge": "-0.0540001330275146312289156627",
+      "pp": "-3.857152359108187944922547340"
+    },
+    {
+      "i": 2,
+      "b": "bet365",
+      "k": "2+",
+      "a": "1.12",
+      "p": "0.8699387887044854",
+      "m": "0.8426966292134831460674157300",
+      "x": null,
+      "v": "0.861766140857184723820224719",
+      "s": "0.838005849851080973820224719",
+      "edge": "-0.0348219222399531093213483147",
+      "pp": "-3.109100199995813332263242390"
+    },
+    {
+      "i": 2,
+      "b": "Betano",
+      "k": "1",
+      "a": "4.30",
+      "p": "0.29771568242406543",
+      "m": "0.2219300958861738323538509124",
+      "x": null,
+      "v": "0.2749800064626979507061552737",
+      "s": "0.2372213063725935237061552737",
+      "edge": "0.182414027789601188036467677",
+      "pp": "4.242186692781422977592271560"
+    },
+    {
+      "i": 2,
+      "b": "Betano",
+      "k": "X",
+      "a": "4.10",
+      "p": "0.21513505119498333",
+      "m": "0.2327559542220847510052582740",
+      "x": null,
+      "v": "0.2204213221031137563015774822",
+      "s": "0.2138493056026317083015774822",
+      "edge": "-0.0962725793772335991635323230",
+      "pp": "-2.348111692127648760086154220"
+    },
+    {
+      "i": 2,
+      "b": "Betano",
+      "k": "2",
+      "a": "1.75",
+      "p": "0.48714926638078904",
+      "m": "0.5453139498917414166408908134",
+      "x": null,
+      "v": "0.504598671434074752992267244",
+      "s": "0.460589528265692969992267244",
+      "edge": "-0.1169523249903691822635323230",
+      "pp": "-6.682989999449667557916132740"
+    },
+    {
+      "i": 2,
+      "b": "Betano",
+      "k": "1X",
+      "a": "2.12",
+      "p": "0.5128507336190488",
+      "m": "0.4546860501082585833591091866",
+      "x": null,
+      "v": "0.495401328565811735007732756",
+      "s": "0.451070611975225225007732756",
+      "edge": "0.050250816559520878216393443",
+      "pp": "2.370321535826456519641200130"
+    },
+    {
+      "i": 2,
+      "b": "Betano",
+      "k": "X2",
+      "a": "1.24",
+      "p": "0.7022843175757724",
+      "m": "0.7780699041138261676461490876",
+      "x": null,
+      "v": "0.7250199935371885302938447263",
+      "s": "0.6844811645149050502938447263",
+      "edge": "-0.1009752080138862224356325394",
+      "pp": "-8.143161936603727615776817690"
+    },
+    {
+      "i": 2,
+      "b": "Betano",
+      "k": "GG",
+      "a": "1.45",
+      "p": "0.6813128713882012",
+      "m": "0.6437346437346437346437346434",
+      "x": null,
+      "v": "0.670039403092133960393120393",
+      "s": "0.637694361097977040393120393",
+      "edge": "-0.0284428655164057574299754302",
+      "pp": "-1.961576932165914305515546910"
+    },
+    {
+      "i": 2,
+      "b": "Betano",
+      "k": "2+",
+      "a": "1.14",
+      "p": "0.8699387887044854",
+      "m": "0.8283132530120481927710843376",
+      "x": null,
+      "v": "0.8574511279967542378313253013",
+      "s": "0.8336908369906504878313253013",
+      "edge": "-0.0225057140837001688722891565",
+      "pp": "-1.974185445938611304586768120"
+    },
+    {
+      "i": 2,
+      "b": "Betfair",
+      "k": "1",
+      "a": "4.10",
+      "p": "0.29771568242406543",
+      "m": "0.2261816962789138451223600401",
+      "x": null,
+      "v": "0.276255486580519954536708012",
+      "s": "0.238496786490415527536708012",
+      "edge": "0.132647494980131813600502849",
+      "pp": "3.235304755612971063426898760"
+    },
+    {
+      "i": 2,
+      "b": "Betfair",
+      "k": "X",
+      "a": "3.90",
+      "p": "0.21513505119498333",
+      "m": "0.2377807576265504525645323499",
+      "x": null,
+      "v": "0.221928763124453466769359705",
+      "s": "0.215356746623971418769359705",
+      "edge": "-0.1344778238146314795994971505",
+      "pp": "-3.448149328580294348705055140"
+    },
+    {
+      "i": 2,
+      "b": "Betfair",
+      "k": "2",
+      "a": "1.73",
+      "p": "0.48714926638078904",
+      "m": "0.5360375460945357023131076096",
+      "x": null,
+      "v": "0.5018157502949130386939322829",
+      "s": "0.4578066071265312556939322829",
+      "edge": "-0.1318587519898004430594971506",
+      "pp": "-7.621893178601181679739719690"
+    },
+    {
+      "i": 2,
+      "b": "Betfair",
+      "k": "1X",
+      "a": "2.00",
+      "p": "0.5128507336190488",
+      "m": "0.4639624539054642976868923904",
+      "x": null,
+      "v": "0.4981842497049734493060677171",
+      "s": "0.4538535331143869393060677171",
+      "edge": "-0.0036315005900531013878645658",
+      "pp": "-0.1815750295026550693932282900"
+    },
+    {
+      "i": 2,
+      "b": "Betfair",
+      "k": "X2",
+      "a": "1.22",
+      "p": "0.7022843175757724",
+      "m": "0.7738183037210861548776399599",
+      "x": null,
+      "v": "0.723744513419366526463291988",
+      "s": "0.683205684397083046463291988",
+      "edge": "-0.1170316936283728377147837746",
+      "pp": "-9.592761772817445714326538900"
+    },
+    {
+      "i": 2,
+      "b": "Betfair",
+      "k": "GG",
+      "a": "1.40",
+      "p": "0.6813128713882012",
+      "m": "0.6666666666666666666666666669",
+      "x": null,
+      "v": "0.6769190099717408400000000001",
+      "s": "0.6445739679775839200000000001",
+      "edge": "-0.0523133860395628239999999999",
+      "pp": "-3.736670431397344571428571420"
+    },
+    {
+      "i": 2,
+      "b": "Betfair",
+      "k": "2+",
+      "a": "1.08",
+      "p": "0.8699387887044854",
+      "m": "0.8575197889182058047493403692",
+      "x": null,
+      "v": "0.8662130887686015214248021108",
+      "s": "0.8424527977624977714248021108",
+      "edge": "-0.0644898641299103568612137203",
+      "pp": "-5.971283715732440450112381510"
+    },
+    {
+      "i": 2,
+      "b": "Fonbet",
+      "k": "1",
+      "a": "4.3",
+      "p": "0.29771568242406543",
+      "m": "0.2151402172151077970497649537",
+      "x": null,
+      "v": "0.2729430428613781401149294861",
+      "s": "0.2351843427712737131149294861",
+      "edge": "0.173655084303926002494196790",
+      "pp": "4.038490332649441918469692800"
+    },
+    {
+      "i": 2,
+      "b": "Fonbet",
+      "k": "X",
+      "a": "3.95",
+      "p": "0.21513505119498333",
+      "m": "0.2342032744366996271680985573",
+      "x": null,
+      "v": "0.2208555181674982191504295672",
+      "s": "0.2142835016670161711504295672",
+      "edge": "-0.1276207032383820343558032096",
+      "pp": "-3.230903879452709730526663530"
+    },
+    {
+      "i": 2,
+      "b": "Fonbet",
+      "k": "2",
+      "a": "1.68",
+      "p": "0.48714926638078904",
+      "m": "0.5506565083481925757821364888",
+      "x": null,
+      "v": "0.5062014389710101007346409466",
+      "s": "0.4621922958026283177346409466",
+      "edge": "-0.1495815825287030307658032097",
+      "pp": "-8.903665626708513736059714860"
+    },
+    {
+      "i": 2,
+      "b": "Fonbet",
+      "k": "1X",
+      "a": "2.05",
+      "p": "0.5128507336190488",
+      "m": "0.4493434916518074242178635112",
+      "x": null,
+      "v": "0.4937985610288763872653590534",
+      "s": "0.4494678444382898772653590534",
+      "edge": "0.012287050109196593893986059",
+      "pp": "0.5993682980095899460481004600"
+    },
+    {
+      "i": 2,
+      "b": "Fonbet",
+      "k": "X2",
+      "a": "1.18",
+      "p": "0.7022843175757724",
+      "m": "0.7848597827848922029502350463",
+      "x": null,
+      "v": "0.7270569571385083408850705139",
+      "s": "0.6865181281162248608850705139",
+      "edge": "-0.1420727905765601577556167936",
+      "pp": "-12.04006699801357269115396556"
+    },
+    {
+      "i": 2,
+      "b": "Fonbet",
+      "k": "GG",
+      "a": "1.35",
+      "p": "0.6813128713882012",
+      "m": "0.6823529411764705882352941175",
+      "x": null,
+      "v": "0.6816248923246820164705882352",
+      "s": "0.6492798503305250964705882352",
+      "edge": "-0.0798063953616792777647058825",
+      "pp": "-5.911584841605872427015250550"
+    },
+    {
+      "i": 2,
+      "b": "Fonbet",
+      "k": "3+",
+      "a": "1.43",
+      "p": "0.6894314677586386",
+      "m": "0.6451612903225806451612903225",
+      "x": null,
+      "v": "0.6761504145278212135483870968",
+      "s": "0.6357465384294330335483870968",
+      "edge": "-0.0331049072252156646258064516",
+      "pp": "-2.315028477287808715091360250"
+    }
+  ],
+  "quotes": [
+    {
+      "url": "https://www.singlebet.net/odds/leeds-vs-everton-2027-01-01-3868987/",
+      "sb": {
+        "1xBet": {
+          "1": "1.90",
+          "2": "4.72",
+          "12": "1.34",
+          "X": "3.60",
+          "1X": "1.23",
+          "X2": "2.00",
+          "3+": "2.23",
+          "U3+": "1.76",
+          "2+": "1.37",
+          "U2+": "3.02",
+          "GG": "1.95",
+          "NG": "1.78"
+        },
+        "bet365": {
+          "1": "1.85",
+          "2": "4.50",
+          "12": "1.28",
+          "X": "3.50",
+          "1X": "1.18",
+          "X2": "1.91",
+          "3+": "2.20",
+          "U3+": "1.67",
+          "2+": "1.40",
+          "U2+": "3.00",
+          "GG": "2.00",
+          "NG": "1.75"
+        },
+        "Betano": {
+          "1": "1.90",
+          "2": "4.55",
+          "12": "1.29",
+          "X": "3.60",
+          "1X": "1.23",
+          "X2": "1.98",
+          "3+": "2.18",
+          "U3+": "1.72",
+          "2+": "1.40",
+          "U2+": "3.10",
+          "GG": "1.95",
+          "NG": "1.78"
+        },
+        "Betfair": {
+          "1": "1.83",
+          "2": "4.60",
+          "12": "1.25",
+          "X": "3.50",
+          "1X": "1.14",
+          "X2": "1.91",
+          "3+": "2.10",
+          "U3+": "1.73",
+          "2+": "1.33",
+          "U2+": "3.20",
+          "GG": "1.91",
+          "NG": "1.87"
+        }
+      },
+      "fon": {
+        "event_id": 71132428,
+        "home": "Leeds",
+        "away": "Everton",
+        "competition": "England. Premier League. Season 26/27",
+        "start_utc": "2027-01-01T20:00:00+00:00",
+        "market_state": "line",
+        "blocked": false,
+        "quotes": {
+          "Fonbet": {
+            "1": "1.88",
+            "2": "4.6",
+            "12": "1.3",
+            "X": "3.55",
+            "1X": "1.2",
+            "X2": "1.92",
+            "2+": "1.33",
+            "U2+": "3.3",
+            "GG": "1.95",
+            "NG": "1.85",
+            "3+": "2.15",
+            "U3+": "1.73"
+          }
+        }
+      }
+    },
+    {
+      "url": "https://www.singlebet.net/odds/neom-sc-vs-al-ahli-sc-2027-01-01-3917065/",
+      "sb": {
+        "1xBet": {
+          "1": "3.03",
+          "2": "2.17",
+          "12": "1.26",
+          "X": "3.58",
+          "1X": "1.62",
+          "X2": "1.34",
+          "3+": "1.71",
+          "U3+": "2.06",
+          "2+": "1.19",
+          "U2+": "3.82",
+          "GG": "1.57",
+          "NG": "2.23"
+        },
+        "bet365": {
+          "1": "2.90",
+          "2": "2.20",
+          "12": "1.30",
+          "X": "3.20",
+          "1X": "1.67",
+          "X2": "1.30",
+          "3+": "1.75",
+          "U3+": "2.05",
+          "2+": "1.22",
+          "U2+": "4.00",
+          "GG": "1.62",
+          "NG": "2.20"
+        },
+        "Betano": {
+          "1": "3.05",
+          "2": "2.25",
+          "12": "1.29",
+          "X": "3.60",
+          "1X": "1.67",
+          "X2": "1.40",
+          "3+": "1.75",
+          "U3+": "2.15",
+          "2+": "1.24",
+          "U2+": "4.05",
+          "GG": "1.60",
+          "NG": "2.27"
+        },
+        "Betfair": {
+          "1": "2.80",
+          "2": "2.25",
+          "12": "1.29",
+          "X": "3.50",
+          "1X": "1.62",
+          "X2": "1.40",
+          "3+": "1.67",
+          "U3+": "2.10",
+          "2+": "1.18",
+          "U2+": "4.33",
+          "GG": "1.53",
+          "NG": "2.30"
+        }
+      },
+      "fon": {
+        "event_id": 71094100,
+        "home": "Neom",
+        "away": "Al-Ahli Jeddah",
+        "competition": "Saudi Arabia. Premier League",
+        "start_utc": "2027-01-01T14:00:00+00:00",
+        "market_state": "line",
+        "blocked": false,
+        "quotes": {
+          "Fonbet": {
+            "1": "3.0",
+            "2": "2.2",
+            "12": "1.27",
+            "X": "3.6",
+            "1X": "1.63",
+            "X2": "1.35",
+            "3+": "1.72",
+            "U3+": "2.05",
+            "2+": "1.2",
+            "U2+": "4.05",
+            "GG": "1.6",
+            "NG": "2.25"
+          }
+        }
+      }
+    },
+    {
+      "url": "https://www.singlebet.net/odds/al-nassr-vs-al-hilal-2027-01-01-3917063/",
+      "sb": {
+        "1xBet": {
+          "1": "4.06",
+          "2": "1.76",
+          "12": "1.22",
+          "X": "3.93",
+          "1X": "1.97",
+          "X2": "1.21",
+          "2+": "1.08",
+          "U2+": "5.42",
+          "GG": "1.42",
+          "NG": "2.69"
+        },
+        "bet365": {
+          "1": "3.50",
+          "2": "1.75",
+          "12": "1.22",
+          "X": "3.80",
+          "1X": "1.80",
+          "X2": "1.33",
+          "2+": "1.12",
+          "U2+": "6.00",
+          "GG": "1.40",
+          "NG": "2.75"
+        },
+        "Betano": {
+          "1": "4.30",
+          "2": "1.75",
+          "12": "1.23",
+          "X": "4.10",
+          "1X": "2.12",
+          "X2": "1.24",
+          "2+": "1.14",
+          "U2+": "5.50",
+          "GG": "1.45",
+          "NG": "2.62"
+        },
+        "Betfair": {
+          "1": "4.10",
+          "2": "1.73",
+          "12": "1.25",
+          "X": "3.90",
+          "1X": "2.00",
+          "X2": "1.22",
+          "2+": "1.08",
+          "U2+": "6.50",
+          "GG": "1.40",
+          "NG": "2.80"
+        }
+      },
+      "fon": {
+        "event_id": 71104120,
+        "home": "Al-Nassr Riyadh",
+        "away": "Al-Hilal SFC",
+        "competition": "Saudi Arabia. Premier League",
+        "start_utc": "2027-01-01T16:30:00+00:00",
+        "market_state": "line",
+        "blocked": false,
+        "quotes": {
+          "Fonbet": {
+            "1": "4.3",
+            "2": "1.68",
+            "12": "1.2",
+            "X": "3.95",
+            "1X": "2.05",
+            "X2": "1.18",
+            "3+": "1.43",
+            "U3+": "2.6",
+            "GG": "1.35",
+            "NG": "2.9"
+          }
+        }
+      }
+    }
+  ],
+  "times": "UTC 12:06:24 Fonbet https://line01w.bk6bba-resources.com/events/list?lang=en&scopeMarket=1600; 12:07:22 SingleBet. Ažuriranje nepoznato. Nedostaje Fonbet 2+ derbi i SingleBet 3+ derbi.",
+  "groups": {
+    "A": {
+      "tested": 880,
+      "outside": 822,
+      "in_range": 58,
+      "valid": 0,
+      "nearest": {
+        "b": "Betano",
+        "pair": [
+          19,
+          61
+        ],
+        "legs": [
+          [
+            0,
+            "1X"
+          ],
+          [
+            1,
+            "GG"
+          ]
+        ],
+        "a": "1.9680",
+        "p": "0.5004369168592445581118387127",
+        "s": "0.4540849721014042903998832968",
+        "edge": "-0.0151401476210067096359014134",
+        "minimum": "-0.0155892042045984292001412208",
+        "pp": "-0.7693164441568450018242588100",
+        "individual": [
+          {
+            "i": 0,
+            "b": "Betano",
+            "k": "1X",
+            "a": "1.23",
+            "p": "0.8129957497532385",
+            "m": "0.7853444217793817668288090381",
+            "x": "0.79",
+            "v": "0.8003339803214646917072022595",
+            "s": "0.7697453835014082417072022595",
+            "edge": "-0.0155892042045984292001412208",
+            "pp": "-1.267414975983612130092782180",
+            "threshold_pct": 81.30081300813008
+          },
+          {
+            "i": 1,
+            "b": "Betano",
+            "k": "GG",
+            "a": "1.60",
+            "p": "0.6418801609650812",
+            "m": "0.5865633074935400516795865632",
+            "x": null,
+            "v": "0.625285104923618855503875969",
+            "s": "0.589915810908625665503875969",
+            "edge": "0.000456167877790168806201550",
+            "pp": "0.028510492361885550387596900",
+            "threshold_pct": 62.5
+          }
+        ],
+        "threshold_pct": 50.8130081300813
+      },
+      "reason": "Svih 58 ima najmanje jednu nogu bez prednosti. Najbliži po najslabijem pojedinačnom netu."
+    },
+    "B": {
+      "tested": 7,
+      "outside": 6,
+      "in_range": 1,
+      "valid": 0,
+      "nearest": {
+        "b": "Fonbet",
+        "pair": [
+          79,
+          114
+        ],
+        "legs": [
+          [
+            1,
+            "3+"
+          ],
+          [
+            2,
+            "3+"
+          ]
+        ],
+        "a": "2.4596",
+        "p": "0.4068640001279972616672643013",
+        "s": "0.3534702143700681303595760254",
+        "edge": "0.000722694714822064796803275",
+        "minimum": "-0.0331049072252156646258064516",
+        "pp": "0.0293826115962784516508080800",
+        "individual": [
+          {
+            "i": 1,
+            "b": "Fonbet",
+            "k": "3+",
+            "a": "1.72",
+            "p": "0.6265799413205555",
+            "m": "0.5437665782493368700265251990",
+            "x": null,
+            "v": "0.6017359323991899110079575597",
+            "s": "0.5559923538762654610079575597",
+            "edge": "0.034985803726606646933687003",
+            "pp": "2.034058356198060868237616440",
+            "threshold_pct": 58.139534883720934
+          },
+          {
+            "i": 2,
+            "b": "Fonbet",
+            "k": "3+",
+            "a": "1.43",
+            "p": "0.6894314677586386",
+            "m": "0.6451612903225806451612903225",
+            "x": null,
+            "v": "0.6761504145278212135483870968",
+            "s": "0.6357465384294330335483870968",
+            "edge": "-0.0331049072252156646258064516",
+            "pp": "-2.315028477287808715091360250",
+            "threshold_pct": 69.93006993006993
+          }
+        ],
+        "threshold_pct": 40.65701740120345
+      },
+      "reason": "Al Nassr – Al Hilal ispod pojedinačnog praga iako zbir prolazi."
+    }
+  },
+  "simulation": {
+    "start_date": "2026-12-26",
+    "mode": "paper_only_no_bank_booking",
+    "day": {
+      "new": {
+        "A": {
+          "status": "skipped",
+          "stake_units": 0
+        },
+        "B": {
+          "status": "skipped",
+          "stake_units": 0
+        }
+      },
+      "market_heavy_control": {
+        "A": {
+          "status": "skipped",
+          "stake_units": 0
+        },
+        "B": {
+          "status": "skipped",
+          "stake_units": 0
+        },
+        "reason": "X samo Leeds"
+      },
+      "strict_control": {
+        "A": {
+          "status": "skipped",
+          "stake_units": 0
+        },
+        "B": {
+          "status": "skipped",
+          "stake_units": 0
+        }
+      },
+      "original": {
+        "B": {
+          "b": "Fonbet",
+          "pair": [
+            79,
+            114
+          ],
+          "legs": [
+            {
+              "fixture_id": "livescore:football:ksa.1:1845731",
+              "pick": "3+",
+              "odd": "1.72",
+              "book": "Fonbet",
+              "p": 60.173593239918986
+            },
+            {
+              "fixture_id": "livescore:football:ksa.1:1845729",
+              "pick": "3+",
+              "odd": "1.43",
+              "book": "Fonbet",
+              "p": 67.61504145278212
+            }
+          ],
+          "a": "2.4596",
+          "p": "0.4068640001279972616672643013",
+          "s": "0.3534702143700681303595760254",
+          "edge": "0.000722694714822064796803275",
+          "minimum": "-0.0331049072252156646258064516",
+          "pp": "0.0293826115962784516508080800",
+          "individual": [
+            {
+              "i": 1,
+              "b": "Fonbet",
+              "k": "3+",
+              "a": "1.72",
+              "p": "0.6265799413205555",
+              "m": "0.5437665782493368700265251990",
+              "x": null,
+              "v": "0.6017359323991899110079575597",
+              "s": "0.5559923538762654610079575597",
+              "edge": "0.034985803726606646933687003",
+              "pp": "2.034058356198060868237616440",
+              "threshold_pct": 58.139534883720934
+            },
+            {
+              "i": 2,
+              "b": "Fonbet",
+              "k": "3+",
+              "a": "1.43",
+              "p": "0.6894314677586386",
+              "m": "0.6451612903225806451612903225",
+              "x": null,
+              "v": "0.6761504145278212135483870968",
+              "s": "0.6357465384294330335483870968",
+              "edge": "-0.0331049072252156646258064516",
+              "pp": "-2.315028477287808715091360250",
+              "threshold_pct": 69.93006993006993
+            }
+          ],
+          "threshold_pct": 40.65701740120345,
+          "status": "pending",
+          "stake_units": 1,
+          "joint_probability_pct": 40.68640001279973,
+          "total_odds": "2.4596"
+        },
+        "A": {
+          "status": "skipped",
+          "stake_units": 0,
+          "reason": "Jedan preostali meč"
+        }
+      },
+      "experimental": {
+        "B": {
+          "b": "Fonbet",
+          "pair": [
+            79,
+            114
+          ],
+          "legs": [
+            {
+              "fixture_id": "livescore:football:ksa.1:1845731",
+              "pick": "3+",
+              "odd": "1.72",
+              "book": "Fonbet",
+              "p": 60.173593239918986
+            },
+            {
+              "fixture_id": "livescore:football:ksa.1:1845729",
+              "pick": "3+",
+              "odd": "1.43",
+              "book": "Fonbet",
+              "p": 67.61504145278212
+            }
+          ],
+          "a": "2.4596",
+          "p": "0.4068640001279972616672643013",
+          "s": "0.3534702143700681303595760254",
+          "edge": "0.000722694714822064796803275",
+          "minimum": "-0.0331049072252156646258064516",
+          "pp": "0.0293826115962784516508080800",
+          "individual": [
+            {
+              "i": 1,
+              "b": "Fonbet",
+              "k": "3+",
+              "a": "1.72",
+              "p": "0.6265799413205555",
+              "m": "0.5437665782493368700265251990",
+              "x": null,
+              "v": "0.6017359323991899110079575597",
+              "s": "0.5559923538762654610079575597",
+              "edge": "0.034985803726606646933687003",
+              "pp": "2.034058356198060868237616440",
+              "threshold_pct": 58.139534883720934
+            },
+            {
+              "i": 2,
+              "b": "Fonbet",
+              "k": "3+",
+              "a": "1.43",
+              "p": "0.6894314677586386",
+              "m": "0.6451612903225806451612903225",
+              "x": null,
+              "v": "0.6761504145278212135483870968",
+              "s": "0.6357465384294330335483870968",
+              "edge": "-0.0331049072252156646258064516",
+              "pp": "-2.315028477287808715091360250",
+              "threshold_pct": 69.93006993006993
+            }
+          ],
+          "threshold_pct": 40.65701740120345,
+          "status": "pending",
+          "stake_units": 1,
+          "joint_probability_pct": 40.68640001279973,
+          "total_odds": "2.4596"
+        },
+        "A": {
+          "status": "skipped",
+          "stake_units": 0,
+          "reason": "Nema dva preostala meča nakon simuliranog B. Najbliži zasebni A u groups.A."
+        }
+      }
+    },
+    "note": "standalone_A samo zaseban test A bez B. Prethodni zbir prenesen iz 31.12. bez ponovnog knjiženja. Nije dostignuto 30 dana i 100 novih.",
+    "previous_settlements": [
+      {
+        "date": "2026-12-31",
+        "variant": "original",
+        "ticket": "B",
+        "scores": [
+          "2:1",
+          "1:3"
+        ],
+        "net": 1.688,
+        "brier": 0.3967602589508021
+      },
+      {
+        "date": "2026-12-31",
+        "variant": "experimental",
+        "ticket": "B",
+        "scores": [
+          "2:1",
+          "1:3"
+        ],
+        "net": 1.688,
+        "brier": 0.3967602589508021
+      }
+    ],
+    "cumulative": {
+      "original": {
+        "settled": 9,
+        "wins": 3,
+        "net_units": -1.5645000000000002,
+        "net_per_unit": -0.17383333333333337,
+        "hit_rate": 0.3333333333333333,
+        "brier": 0.21243721585637407
+      },
+      "new": {
+        "settled": 2,
+        "wins": 1,
+        "net_units": -0.040000000000000036,
+        "net_per_unit": -0.020000000000000018,
+        "hit_rate": 0.5,
+        "brier": 0.17796773948397362
+      },
+      "market_heavy_control": {
+        "settled": 1,
+        "net_units": -1,
+        "brier": 0.11487940343106376,
+        "wins": 0,
+        "net_per_unit": -1,
+        "hit_rate": 0
+      },
+      "strict_control": {
+        "settled": 0,
+        "net_units": 0,
+        "brier": null
+      },
+      "experimental": {
+        "settled": 5,
+        "wins": 2,
+        "net_units": -0.5791999999999997,
+        "net_per_unit": -0.11583999999999994,
+        "hit_rate": 0.4,
+        "brier": 0.22332470977669466
+      },
+      "diagnostic_new_math_shadow": {
+        "settled": 1,
+        "net_units": -1,
+        "brier": 0.3370889765356215
+      },
+      "review_after_min_days": 30,
+      "review_after_min_new_tickets": 100
+    }
+  },
+  "prior_source": "https://prod-public-api.livescore.com/v1/api/app/date/soccer/20261231/0?countryCode=GB",
+  "prior_lineups": "LiveScore /v1/api/app/lineups/soccer/ i incidents/soccer/ 1845722 Larsson najavljen van, starter gol 3. zamjena 46. Dembélé upitan ušao 46. gol 56. Celina i Sakala starteri bez izmjene, Remeseiro 64. 1845727 Utkus nije u zapisniku, Pinas i Camara starteri bez izmjene, Pululu start do 85. 1845726 2:2 Ríos upitan igrao bez izmjene, Hamed nije Ahmed, Al Mousa i Mukhtar nisu navedeni. Ostali identiteti nepotpuni.",
+  "form_v1": "0/3 bez npxG i sastava. Brier i neto nedostupni.",
+  "mix_v2": {
+    "K": null,
+    "F": null,
+    "reason": "Nema potvrde neutralnosti niti kvantifikovanog efekta. Sve varijante 0–3 i Lite A/B/C bez prognoze. P X M u prices. Bez uparenih rezultata.",
+    "lite": [
+      1.6606862745098039,
+      0.736692363765284
+    ],
+    "fair_check": "13:06 BiH Leeds 01.01.2027, saudijski parovi bez datirane potvrde. Detalji u TXT.",
+    "evidence": [
+      "60658\nG5 1/2 1.250000/0.750000 1\nhttps://tipsterarea.com/match/brighton-everton-premier-league-england-959834\nLite λ 1.6606862745098039 / 0.736692363765284\n{'1': 0.5952524685043169, 'X': 0.2412657178300836, '2': 0.16348181366549316, '1X': 0.8365181863344004, 'X2': 0.40474753149557674, 'GG': 0.42225288488901624, '2+': 0.6909877913776699, '3+': 0.42960622682096883}\n\nITALIJA – SERIE A\nZa ovaj dan nema mečeva na programu u ovoj ligi.\n\nŠPANIJA – LA LIGA\nZa ovaj dan nema mečeva na programu u ovoj ligi.\n\nNJEMAČKA – BUNDESLIGA\nZa ovaj dan nema mečeva na programu u ovoj ligi.\n\nFRANCUSKA – LIGUE 1\nZa ovaj dan nema mečeva na programu u ovoj ligi.\n\nPORTUGAL – PRIMEIRA LIGA\nZa ovaj dan nema mečeva na programu u ovoj ligi.\n\nNIZOZEMSKA – EREDIVISIE\nZa ovaj dan nema mečeva na programu u ovoj ligi.\n\nBELGIJA – PRO LEAGUE\nZa ovaj dan nema mečeva na programu u ovoj ligi.\n\nPOLJSKA – EKSTRAKLASA\nZa ovaj dan nema mečeva na programu u ovoj ligi.\n\nSLOVAČKA – SUPER LIGA\nZa ovaj dan nema mečeva na programu u ovoj ligi.\n\nSRBIJA – SUPERLIGA\nZa ovaj dan nema mečeva na programu u ovoj ligi.\n\nTURSKA – SÜPER LIG\nZa ovaj dan nema mečeva na programu u ovoj ligi.\n\nUEFA – LIGA ŠAMPIONA\nZa ovaj dan nema mečeva na programu u ovoj ligi.\n\nUEFA – LIGA EVROPE\nZa ovaj dan nema mečeva na programu u ovoj ligi.\n\nUEFA – KONFERENCIJSKA LIGA\nZa ovaj dan nema mečeva na programu u ovoj ligi.\n\nIZRAEL – PREMIER LEAGUE\nZa ovaj dan nema mečeva na programu u ovoj ligi.\n\nEGIPAT – PREMIER LEAGUE\nZa ovaj dan nema mečeva na programu u ovoj ligi.\n\nTUNIS – LIGUE PROFESSIONNELLE 1\nZa ovaj dan nema mečeva na programu u ovoj ligi.\n\nSAUDIJSKA ARABIJA – SAUDI PRO LEAGUE\n2. Abha – Al Fateh\n",
+      " udjeli minuta i doprinosa, stil i taktika po redu.\nMIX V2 P = λ gore, F i K nedostupni. X nedostupan.\nLite provjera 12:05–12:06, po redoslijedu forme D/G.\ng za/protiv, r min 0.75 max 1.25 (liga po timu / tadašnji\nprosjek protivnika primljenih/datih), w teren 1 ili 0.8.\nBez preklapanja minuta i uporedivih šuteva faktor 1.\nNormalizacija po jedinici, 60% baza + 40% prosjek jedinica.\nIzvan lige bez r izostavljeno. Nejasan minut mogućeg crvenog\nizostavljen po LiveScore Inc-f 44 (D3 Leeds, D2 i D5 Abha,\nG1 Fateh, prema paru). Provjera po datumu u UTC:\nhttps://prod-public-api.livescore.com/v1/api/app/date/soccer/YYYYMMDD/0?countryCode=GB\nD1 0/1 1.250000/0.750000 0.8\nhttps://tipsterarea.com/match/al-hilal-riyadh-abha-club-professional-league-saudi-arabia-960282\nD3 1/1 0.750000/0.891168 1\nhttps://tipsterarea.com/match/abha-club-al-kholood-club-professional-league-saudi-arabia-959097\nD4 1/2 0.842868/1.250000 0.8\nhttps://tipsterarea.com/match/al-taawoun-abha-club-professional-league-saudi-arabia-958231\nG3 1/3 0.876597/1.205320 1\nhttps://tipsterarea.com/match/al-fayha-al-fateh-sc-professional-league-saudi-arabia-958505\nG4 1/0 0.750000/1.250000 0.8\nhttps://tipsterarea.com/match/al-fateh-sc-al-riyadh-professional-league-saudi-arabia-957013\nG5 0/2 1.250000/0.750000 1\nhttps://tipsterarea.com/match/al-hilal-riyadh-al-fateh-sc-professional-league-saudi-arabia-952887\nLite λ 1.2512368775475964 / 1.0415225490427062\n{'1': 0.41066060260801707, 'X': 0.2822118248437926, '2': 0.30712757254811685, '1X': 0.6928724274518097, 'X2': 0.5893393973919094, 'GG': 0.4619198257543218, '2+': 0.6674727548243659, '3+': 0.40204018458720925}\n\n3. NEOM SC – Al Ahli\n",
+      "2d8c6\n2027-01-01T14:00:00Z home_base 1.59375 away_base 1.6375\nleague_mean 1.5442176870748299 | HA HD AA AD svaka 5×null.\ninsufficient, nema težina. Nedostaju uporedivi npxG/npxGA,\nistorijski udjeli minuta i doprinosa, stil i taktika po redu.\nMIX V2 P = λ gore, F i K nedostupni. X nedostupan.\nLite provjera 12:05–12:06, po redoslijedu forme D/G.\ng za/protiv, r min 0.75 max 1.25 (liga po timu / tadašnji\nprosjek protivnika primljenih/datih), w teren 1 ili 0.8.\nBez preklapanja minuta i uporedivih šuteva faktor 1.\nNormalizacija po jedinici, 60% baza + 40% prosjek jedinica.\nIzvan lige bez r izostavljeno. Nejasan minut mogućeg crvenog\nizostavljen po LiveScore Inc-f 44 (D3 Leeds, D2 i D5 Abha,\nG1 Fateh, prema paru). Provjera po datumu u UTC:\nhttps://prod-public-api.livescore.com/v1/api/app/date/soccer/YYYYMMDD/0?countryCode=GB\nD1 2/4 1.235294/0.913043 0.8\nhttps://tipsterarea.com/match/al-shabab-riyadh-neom-sc-professional-league-saudi-arabia-960212\nD2 0/0 0.870513/1.250000 1\nhttps://tipsterarea.com/match/neom-sc-al-taawoun-professional-league-saudi-arabia-959577\nD3 1/3 0.750000/0.936572 1\nhttps://tipsterarea.com/match/neom-sc-al-kholood-club-professional-league-saudi-arabia-958317\nD4 0/1 1.250000/0.788139 0.8\nhttps://tipsterarea.com/match/al-ittihad-jeddah-neom-sc-professional-league-saudi-arabia-957060\nG3 3/1 1.009911/1.058002 0.8\nhttps://tipsterarea.com/match/al-ahli-jeddah-al-ettifaq-dammam-professional-league-saudi-arabia-960167\nG4 1/1 1.250000/0.808235 1\nhttps://tipsterarea.com/match/al-ittihad-jeddah-al-ahli-jeddah-professional-league-saudi-arabia-959418\nLite nedovoljno redova po jedinici [4, 4, 2, 2]\n\n4. Al Nassr – Al Hilal\n",
+      "_mean 1.5442176870748299 | HA HD AA AD svaka 5×null.\ninsufficient, nema težina. Nedostaju uporedivi npxG/npxGA,\nistorijski udjeli minuta i doprinosa, stil i taktika po redu.\nMIX V2 P = λ gore, F i K nedostupni. X nedostupan.\nLite provjera 12:05–12:06, po redoslijedu forme D/G.\ng za/protiv, r min 0.75 max 1.25 (liga po timu / tadašnji\nprosjek protivnika primljenih/datih), w teren 1 ili 0.8.\nBez preklapanja minuta i uporedivih šuteva faktor 1.\nNormalizacija po jedinici, 60% baza + 40% prosjek jedinica.\nIzvan lige bez r izostavljeno. Nejasan minut mogućeg crvenog\nizostavljen po LiveScore Inc-f 44 (D3 Leeds, D2 i D5 Abha,\nG1 Fateh, prema paru). Provjera po datumu u UTC:\nhttps://prod-public-api.livescore.com/v1/api/app/date/soccer/YYYYMMDD/0?countryCode=GB\nD4 4/2 0.937500/1.125000 0.8\nhttps://tipsterarea.com/match/al-fayha-al-nassr-riyadh-professional-league-saudi-arabia-960213\nD5 2/1 1.250000/0.881818 1\nhttps://tipsterarea.com/match/al-nassr-riyadh-al-shabab-riyadh-professional-league-saudi-arabia-959579\nG1 4/0 0.750000/1.250000 1\nhttps://tipsterarea.com/match/al-riyadh-al-hilal-riyadh-professional-league-saudi-arabia-960853\nG2 1/0 0.992439/1.250000 0.8\nhttps://tipsterarea.com/match/al-hilal-riyadh-abha-club-professional-league-saudi-arabia-960282\nG3 2/2 0.750000/0.908251 1\nhttps://tipsterarea.com/match/al-kholood-club-al-hilal-riyadh-professional-league-saudi-arabia-959417\nG5 3/0 1.250000/1.250000 0.8\nhttps://tipsterarea.com/match/al-hilal-riyadh-diriyah-club-professional-league-saudi-arabia-958232\nLite nedovoljno redova po jedinici [2, 2, 4, 4]\n\nIRAN – PERSIAN GULF PRO LEAGUE\nZa ovaj dan nema mečeva na programu u ovoj ligi.\n"
+    ],
+    "urls": [
+      "https://www.premierleague.com/en/match/2645380/leeds-united-vs-everton/info",
+      "https://www.leedsunited.com/en/news/late-calls-to-be-made-admits-daniel-farke-ahead-of-everton-clash",
+      "https://www.evertonfc.com/news/2026/december/31/everton-team-news-for-2027-opener-at-leeds/",
+      "https://www.sportsmole.co.uk/football/leeds-united/top-four-race/team-news/leeds-vs-everton-injury-suspension-list-predicted-xis_612103.html",
+      "https://fairxg.com/sport/football?competition=E0",
+      "https://fairxg.com/sport/football/match/leeds-vs-everton",
+      "https://fairxg.com/team/football/Leeds",
+      "https://fairxg.com/team/football/Everton",
+      "https://www.fotmob.com/en-GB/matches/abha-vs-al-fateh-fc/oodo6ob",
+      "https://www1.spl.com.sa/en/teams/abha",
+      "https://www1.spl.com.sa/en/teams/al-fateh",
+      "https://fairxg.com/sport/football?competition=KSA",
+      "https://fairxg.com/sport/football/match/abha-vs-al-fateh",
+      "https://fairxg.com/team/football/Abha",
+      "https://fairxg.com/team/football/Al%20Fateh",
+      "https://www1.spl.com.sa/en/teams/al-ahli",
+      "https://www.fotmob.com/en-GB/matches/al-ahli-vs-neom-sc/ihex4nds",
+      "https://www.footballant.com/match/al-ahli-sfc-vs-neom-sc/2021-9200/intel",
+      "https://fairxg.com/sport/football/match/neom-sc-vs-al-ahli",
+      "https://fairxg.com/team/football/Neom%20SC",
+      "https://fairxg.com/team/football/Al%20Ahli",
+      "https://www.sportsmole.co.uk/football/al-nassr/preview/al-nassr-vs-al-hilal-prediction-team-news-lineups_612115.html",
+      "https://www1.spl.com.sa/en/teams/al-nassr",
+      "https://www1.spl.com.sa/en/teams/al-hilal",
+      "https://fairxg.com/sport/football/match/al-nassr-vs-al-hilal",
+      "https://fairxg.com/team/football/Al%20Nassr",
+      "https://fairxg.com/team/football/Al%20Hilal"
+    ],
+    "lite_leeds": " 1.6606862745098039 / 0.736692363765284\n{'1': 0.5952524685043169, 'X': 0.2412657178300836, '2': 0.16348181366549316, '1X': 0.8365181863344004, 'X2': 0.40474753149557674, 'GG': 0.42225288488901624, '2+': 0.6909877913776699, '3+': 0.42960622682096883}\n\nITALIJA – SERIE A\nZa ovaj dan nema mečeva na prog"
+  },
+  "updated_at_utc": "2027-01-01T12:11:45Z"
 }
