@@ -2846,17 +2846,27 @@
   },
   "updated_at_utc": "2027-01-01T12:11:45Z",
   "manual_review": {
-    "status": "reviewed",
+    "status": "github_published_pages_pending",
     "reason": "Ručna dopuna Championship po zahtjevu korisnika, 13 NS. Prethodni presjek ostaje sačuvan.",
     "excluded": [
       "Millwall Wolves",
       "Abha Al Fateh",
       "NEOM Al Ahli"
     ],
-    "updated_at_utc": "2027-01-01T14:14:23Z"
-  },
-  "reservation": {
-    "id": "manual-20270101-4-3596f373",
-    "expires_at_utc": "2027-01-01T14:44:23.000Z"
+    "updated_at_utc": "2027-01-01T14:15:25Z",
+    "approval_sha": "59ce0d0d29fb472d57e9709bc295497605a4102a",
+    "audit": {
+      "status": "published",
+      "tickets": [
+        "A"
+      ],
+      "daily_stake_added": 13.61,
+      "bank_after_stakes": 208.23,
+      "timestamp_utc": "2027-01-01T14:14:47.659151+00:00"
+    },
+    "ledger_sha": "86bd2c29f324c90170daa33a90d4bb07e524e33d",
+    "bank": 204.9,
+    "virtual_stake": 16.94,
+    "workflow": 53150274566
   }
 }
