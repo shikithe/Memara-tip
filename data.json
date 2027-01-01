@@ -4,7 +4,7 @@
   "publication_type": "independent_ai_fairxg_direct_github_publisher",
   "bank_before": 221.84,
   "daily_stake": 16.94,
-  "bank_after": 204.9,
+  "bank_after": 228.07,
   "bank_after_stakes": 204.9,
   "provisional": true,
   "settled": false,
@@ -192,7 +192,9 @@
           ],
           "goals_line": 1.5,
           "fairxg_probability_pct": 80,
-          "fairxg_source": "https://fairxg.com/sport/football/match/bristol-city-vs-west-ham"
+          "fairxg_source": "https://fairxg.com/sport/football/match/bristol-city-vs-west-ham",
+          "result_status": "pogođen",
+          "final_score": "1:2"
         },
         {
           "sport": "football",
@@ -363,15 +365,18 @@
           ],
           "goals_line": 1.5,
           "fairxg_probability_pct": 76,
-          "fairxg_source": "https://fairxg.com/sport/football/match/wrexham-vs-bolton"
+          "fairxg_source": "https://fairxg.com/sport/football/match/wrexham-vs-bolton",
+          "result_status": "pogođen",
+          "final_score": "1:2"
         }
       ],
       "analysis": "Nezavisni događaji 60.019%, stres 56.126%. Prihvatljiv uz rizik.",
       "joint_probability_pct_if_independent": 60.019358569660184,
       "label": "FIXEVI",
       "stake": 13.61,
-      "status": "objavljen",
-      "payout": 0
+      "status": "dobitan",
+      "payout": 23.17,
+      "settled_at_utc": "2027-01-01T18:07:02.935293+00:00"
     },
     {
       "id": "C",
@@ -551,7 +556,9 @@
           ],
           "goals_line": 1.5,
           "fairxg_probability_pct": 87,
-          "fairxg_source": "https://fairxg.com/sport/football/match/southampton-vs-cardiff"
+          "fairxg_source": "https://fairxg.com/sport/football/match/southampton-vs-cardiff",
+          "result_status": "pogođen",
+          "final_score": "2:1"
         },
         {
           "sport": "football",
@@ -727,7 +734,9 @@
           ],
           "goals_line": 1.5,
           "fairxg_probability_pct": 79,
-          "fairxg_source": "https://fairxg.com/sport/football/match/middlesbrough-vs-preston"
+          "fairxg_source": "https://fairxg.com/sport/football/match/middlesbrough-vs-preston",
+          "result_status": "pogođen",
+          "final_score": "7:1"
         },
         {
           "sport": "football",
@@ -907,7 +916,9 @@
           ],
           "goals_line": 1.5,
           "fairxg_probability_pct": 80,
-          "fairxg_source": "https://fairxg.com/sport/football/match/bristol-city-vs-west-ham"
+          "fairxg_source": "https://fairxg.com/sport/football/match/bristol-city-vs-west-ham",
+          "result_status": "pogođen",
+          "final_score": "1:2"
         },
         {
           "sport": "football",
@@ -1123,7 +1134,7 @@
       "published_at_utc": "2027-01-01T14:15:00.664216+00:00"
     }
   ],
-  "total_payout": 0.0,
+  "total_payout": 23.17,
   "net_change": null,
   "analysis_status": "MemaraSix A/B · nezavisna analiza fudbalske ponude",
   "selection_method": "MemaraSix A/B · FairXG i alternativni izvori",
