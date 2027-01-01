@@ -148,7 +148,7 @@
   ],
   "errors": "Početni format ponude prilagođen lokalno, Fonbet dopunjen direktnim čitanjem. Pages nakon osvježenja potvrđen.",
   "manual_review": {
-    "status": "github_published_pages_pending",
+    "status": "published",
     "reason": "Ručna dopuna Championship po zahtjevu korisnika, 13 NS. Prethodni presjek ostaje sačuvan.",
     "excluded": [
       "Millwall Wolves",
@@ -185,6 +185,20 @@
     "ledger_sha": "86bd2c29f324c90170daa33a90d4bb07e524e33d",
     "bank": 204.9,
     "virtual_stake": 16.94,
-    "workflow": 53150281245
+    "workflow": 53150281245,
+    "checked_at_utc": "2027-01-01T14:17:02Z",
+    "public": "https://shikithe.github.io/Memara-tip/data.json",
+    "live": "https://shikithe.github.io/Memara-tip/live-scores.json",
+    "tracked": 6,
+    "scheduled": 6,
+    "raw_verified": [
+      "69880c547b1ce73b8256ef41630d8472790b3b09",
+      "8e8f6d5ea037d994790cbf179eb139d06b0e252f"
+    ],
+    "available": 16,
+    "checked": 16,
+    "excluded_started": 3,
+    "submitted": 13,
+    "combinations": 715
   }
 }
