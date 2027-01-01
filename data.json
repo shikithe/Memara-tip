@@ -6,8 +6,8 @@
   "daily_stake": 16.94,
   "bank_after": 228.07,
   "bank_after_stakes": 204.9,
-  "provisional": true,
-  "settled": false,
+  "provisional": false,
+  "settled": true,
   "odds_verified": false,
   "tickets": [
     {
@@ -1122,20 +1122,23 @@
             "https://moneyball-odds.com/previews/al-nassr-vs-al-hilal-2027-01-01",
             "https://tipsterarea.com/match/al-nassr-riyadh-al-hilal-riyadh-professional-league-saudi-arabia-961461"
           ],
-          "goals_line": 1.5
+          "goals_line": 1.5,
+          "result_status": "promašen",
+          "final_score": "0:1"
         }
       ],
       "combined_odds": 1.9092645,
       "joint_probability_pct_if_independent": 47.29591419742333,
       "analysis": "Procjena za četiri meča s najmanje dva gola iznosi 47.30% uz pretpostavku nezavisnosti.",
       "stake": 3.33,
-      "status": "objavljen",
-      "payout": 0,
-      "published_at_utc": "2027-01-01T14:15:00.664216+00:00"
+      "status": "izgubljen",
+      "payout": 0.0,
+      "published_at_utc": "2027-01-01T14:15:00.664216+00:00",
+      "settled_at_utc": "2027-01-01T19:19:54.916074+00:00"
     }
   ],
   "total_payout": 23.17,
-  "net_change": null,
+  "net_change": 6.23,
   "analysis_status": "MemaraSix A/B · nezavisna analiza fudbalske ponude",
   "selection_method": "MemaraSix A/B · FairXG i alternativni izvori",
   "pending_ticket_statuses": {
