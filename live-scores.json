@@ -1,6 +1,6 @@
 {
   "date": "2027-01-01",
-  "updated_at_utc": "2027-01-01T14:15:10.381161+00:00",
+  "updated_at_utc": "2027-01-01T15:33:06.078499+00:00",
   "source": "espn-public-unofficial",
   "errors_count": 0,
   "matches": [
@@ -9,65 +9,71 @@
       "index": 0,
       "home": "Bristol City",
       "away": "West Ham United",
-      "state": "scheduled",
+      "state": "live",
       "fixture_id": "livescore:football:eng.2:1802611",
       "source": "livescore-public",
       "event_id": "1802611",
       "league": "eng.2",
-      "minute": null,
-      "observed_at_utc": "2027-01-01T14:15:10.381161+00:00"
+      "minute": "33",
+      "observed_at_utc": "2027-01-01T15:33:06.078499+00:00",
+      "score": "0:1"
     },
     {
       "ticket": "A",
       "index": 1,
       "home": "Wrexham",
       "away": "Bolton Wanderers",
-      "state": "scheduled",
+      "state": "live",
       "fixture_id": "livescore:football:eng.2:1802621",
       "source": "livescore-public",
       "event_id": "1802621",
       "league": "eng.2",
-      "minute": null,
-      "observed_at_utc": "2027-01-01T14:15:10.381161+00:00"
+      "minute": "33",
+      "observed_at_utc": "2027-01-01T15:33:06.078499+00:00",
+      "score": "0:1"
     },
     {
       "ticket": "C",
       "index": 0,
       "home": "Southampton",
       "away": "Cardiff City",
-      "state": "scheduled",
+      "state": "live",
       "fixture_id": "livescore:football:eng.2:1802614",
       "source": "livescore-public",
       "event_id": "1802614",
       "league": "eng.2",
-      "minute": null,
-      "observed_at_utc": "2027-01-01T14:15:10.381161+00:00"
+      "minute": "33",
+      "observed_at_utc": "2027-01-01T15:33:06.078499+00:00",
+      "score": "0:0"
     },
     {
       "ticket": "C",
       "index": 1,
       "home": "Middlesbrough",
       "away": "Preston North End",
-      "state": "scheduled",
+      "state": "live",
       "fixture_id": "livescore:football:eng.2:1802612",
       "source": "livescore-public",
       "event_id": "1802612",
       "league": "eng.2",
-      "minute": null,
-      "observed_at_utc": "2027-01-01T14:15:10.381161+00:00"
+      "minute": "32",
+      "observed_at_utc": "2027-01-01T15:33:06.078499+00:00",
+      "score": "2:0",
+      "result_status": "pogođen"
     },
     {
       "ticket": "C",
       "index": 2,
       "home": "Bristol City",
       "away": "West Ham United",
-      "state": "scheduled",
+      "state": "live",
       "fixture_id": "livescore:football:eng.2:1802611",
       "source": "livescore-public",
       "event_id": "1802611",
       "league": "eng.2",
-      "minute": null,
-      "observed_at_utc": "2027-01-01T14:15:10.381161+00:00"
+      "minute": "33",
+      "observed_at_utc": "2027-01-01T15:33:06.078499+00:00",
+      "score": "0:1"
     },
     {
       "ticket": "C",
@@ -80,7 +86,7 @@
       "event_id": "1845729",
       "league": "ksa.1",
       "minute": null,
-      "observed_at_utc": "2027-01-01T14:15:10.381161+00:00"
+      "observed_at_utc": "2027-01-01T15:33:06.078499+00:00"
     }
   ],
   "bank_unchanged": true
