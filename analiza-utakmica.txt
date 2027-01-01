@@ -1,6 +1,6 @@
 DNEVNA ANALIZA UTAKMICA
 Datum: 2027-01-01
-4 utakmice | 4 zvanične analize | BiH
+16 utakmica | 4 prvobitne zvanične analize + 11 ručnih | 1 već počela | BiH
 ENGLESKA – PREMIER LEAGUE | 1 ukupno / 1 zvaničnih
 1. Leeds United – Everton zvanična 1/X/2 1X/X2/12 GG 2+ 3+
 ITALIJA – SERIE A | 0 ukupno / 0 zvaničnih
@@ -25,6 +25,18 @@ SAUDIJSKA ARABIJA – SAUDI PRO LEAGUE | 3 ukupno / 3 zvaničnih
 3. NEOM SC – Al Ahli zvanična 1/X/2 1X/X2/12 GG 2+ 3+
 4. Al Nassr – Al Hilal zvanična 1/X/2 1X/X2/12 GG 2+ 3+
 IRAN – PERSIAN GULF PRO LEAGUE | 0 ukupno / 0 zvaničnih
+ENGLESKA – CHAMPIONSHIP | 12 ukupno / 11 ručnih analiza, Millwall – Wolves već počeo
+6. Birmingham City – Portsmouth ručna 1/X/2 1X/X2/12 GG 2+ 3+
+7. Bristol City – West Ham United ručna 1/X/2 1X/X2/12 GG 2+ 3+
+8. Derby County – Blackburn Rovers ručna 1/X/2 1X/X2/12 GG 2+ 3+
+9. Middlesbrough – Preston North End ručna 1/X/2 1X/X2/12 GG 2+ 3+
+10. Norwich City – Lincoln City ručna 1/X/2 1X/X2/12 GG 2+ 3+
+11. Southampton – Cardiff City ručna 1/X/2 1X/X2/12 GG 2+ 3+
+12. Swansea City – Charlton Athletic ručna 1/X/2 1X/X2/12 GG 2+ 3+
+13. Watford – QPR ručna 1/X/2 1X/X2/12 GG 2+ 3+
+14. West Bromwich Albion – Stoke City ručna 1/X/2 1X/X2/12 GG 2+ 3+
+15. Wrexham – Bolton Wanderers ručna 1/X/2 1X/X2/12 GG 2+ 3+
+16. Burnley – Sheffield United ručna 1/X/2 1X/X2/12 GG 2+ 3+
 
 Raspored 12:01–12:03 BiH
 Raspored svih sekcija:
@@ -447,3 +459,356 @@ Lite nedovoljno redova po jedinici [2, 2, 4, 4]
 
 IRAN – PERSIAN GULF PRO LEAGUE
 Za ovaj dan nema mečeva na programu u ovoj ligi.
+
+
+ENGLESKA – CHAMPIONSHIP
+Ručna dopuna 01.01.2027. BiH. Redovni presjek ostaje sačuvan.
+https://prod-public-api.livescore.com/v1/api/app/date/soccer/20270101/0?countryCode=GB
+https://tipsterarea.com/matches/date-2027-01-01
+https://www.efl.com/competitions/sky-bet-championship/fixtures-and-results/
+5. Millwall – Wolves
+13:30 BiH | LiveScore 1802616
+Već počeo pri provjeri 15:08. Bez naknadne predmeč procjene i kvota.
+Poisson po timu: 60% sezona i 40% teren. U oba uzorka prosjek napada i suparničke odbrane.
+FairXG 1X2 goals model. M bez marže iz 1X2 i oba ishoda svakog tržišta.
+F i K nisu potvrđeni, nema mix_v2. Nema dokazane korekcije za sastav.
+Nedostaju ujednačeni npxG, udjeli igrača, šutevi, sudije i vremenski uslovi.
+
+6. Birmingham City – Portsmouth
+16:00 BiH | LiveScore 1802609
+Izvori provjereni 15:09–15:13 BiH
+Sezona 42:30 i 29:32, domaćin kući 27:21, gost vani 10:12. Pack je u prvih 11 uprkos sumnji. Killip na golu umjesto upitnog Schmida dodaje neizvjesnost protiv Stansfielda. Poisson 60% sezona i 40% teren, λ 1.5750 + 1.2542. Za 2+ nezavisna 77.384%, tržište 73.196%, konačna 77.384%. Bez dokazane veličine efekta sastava nema korekcije.
+https://tipsterarea.com/match/birmingham-portsmouth-championship-england-961429
+https://fairxg.com/sport/football/match/birmingham-vs-portsmouth
+https://prod-public-api.livescore.com/v1/api/app/lineups/soccer/1802609?countryCode=GB
+Betano preko SingleBet 15:12:57 BiH, ažuriranje nepoznato
+https://www.singlebet.net/odds/birmingham-vs-portsmouth-2027-01-01-3874955/
+Birmingham 39 bodova. LiveScore XI: Beadle, Buchanan, Klarer, Neumann, Gardner-Hickman, Solís, Iwata, Millar, Stansfield, Roberts, Priske
+2026-12-29 Championship Birmingham 3:4 Cardiff
+2026-12-26 Championship Blackburn 0:2 Birmingham
+2026-12-19 Championship Birmingham 0:2 West Ham
+2026-12-12 Championship Portsmouth 0:1 Birmingham
+2026-12-08 Championship Birmingham 3:3 Watford
+Portsmouth 30 bodova. LiveScore XI: Killip, Swanson, Bailey, Poole, Devlin, Shein, Pack, Kavuma-Mcqueen, Kenny, Kamara, Shade
+2026-12-29 Championship Millwall 4:2 Portsmouth
+2026-12-26 Championship Portsmouth 4:4 Watford
+2026-12-19 Championship Middlesbrough 1:0 Portsmouth
+2026-12-12 Championship Portsmouth 0:1 Birmingham
+2026-12-09 Championship Preston 0:1 Portsmouth
+H2H dostupni
+2026-12-12 Championship Portsmouth 0:1 Birmingham
+2026-05-02 Championship Portsmouth 1:1 Birmingham
+2025-11-01 Championship Birmingham 4:0 Portsmouth
+2019-08-06 EFL Cup Portsmouth 3:0 Birmingham
+2012-03-20 Championship Portsmouth 4:1 Birmingham
+P % 1=44.83 X=24.77 2=30.40 1X=69.60 X2=55.17 12=75.23 GG=56.67 2+=77.38 3+=53.75
+FairXG % 1=48.00 X=27.00 2=25.00 1X=75.00 X2=52.00 12=73.00 GG=52.00 2+=74.00 3+=49.00
+M % 1=57.62 X=23.89 2=18.48 1X=81.52 X2=42.38 12=76.11 GG=50.00 2+=73.20 3+=50.26
+
+7. Bristol City – West Ham United
+16:00 BiH | LiveScore 1802611
+Izvori provjereni 15:09–15:13 BiH
+Sezona 21:45 i 48:29, domaćin kući 8:25, gost vani 25:14. Bez Twinea (zadnja loža) i Bowena (list) oba tima gube kreaciju. Greenwood i Ballard predvode domaće, Castellanos gosta. Bristol je primio 25 u 12 domaćih mečeva, West Ham dao 25 u 12 gostovanja. Dva gola moguća i bez gola domaćina. ESPN i LiveScore saglasni. Poisson 60% sezona i 40% teren, λ 0.9917 + 1.9958. Za 2+ nezavisna 79.898%, tržište 73.620%, konačna 79.898%. Bez dokazane veličine efekta sastava nema korekcije.
+https://tipsterarea.com/match/bristol-city-west-ham-championship-england-961430
+https://fairxg.com/sport/football/match/bristol-city-vs-west-ham
+https://prod-public-api.livescore.com/v1/api/app/lineups/soccer/1802611?countryCode=GB
+Betano preko SingleBet 15:12:57 BiH, ažuriranje nepoznato
+https://www.singlebet.net/odds/bristol-city-vs-west-ham-2027-01-01-3874956/
+Bristol City 20 bodova. LiveScore XI: Collins, Eissat, McNally, Eile, Cardines, Morrison, Randell, Knight, Horvat, Greenwood, Ballard
+2026-12-29 Championship Bristol City 0:3 Stoke
+2026-12-26 Championship Queens Park Rangers 1:1 Bristol City
+2026-12-19 Championship Bristol City 1:4 Cardiff
+2026-12-12 Championship West Ham 2:0 Bristol City
+2026-12-09 Championship Derby County 3:0 Bristol City
+West Ham 38 bodova. LiveScore XI: Hermansen, Scarles, Morato, Mavropanos, Golambeckis, Magassa, Pablo, Engels, Souček, Mukasa, Castellanos
+2026-12-29 Championship Southampton 0:3 West Ham
+2026-12-26 Championship West Ham 1:1 Norwich
+2026-12-19 Championship Birmingham 0:2 West Ham
+2026-12-12 Championship West Ham 2:0 Bristol City
+2026-12-08 Championship West Ham 0:2 Middlesbrough
+H2H dostupni
+2026-12-12 Championship West Ham 2:0 Bristol City
+2024-01-16 FA Cup Bristol City 1:0 West Ham
+2024-01-07 FA Cup West Ham 1:1 Bristol City
+2015-01-25 FA Cup Bristol City 0:1 West Ham
+2012-04-17 Championship Bristol City 1:1 West Ham
+P % 1=18.13 X=21.19 2=60.68 1X=39.32 X2=81.87 12=78.81 GG=54.36 2+=79.90 3+=57.40
+FairXG % 1=14.00 X=21.00 2=65.00 1X=35.00 X2=86.00 12=79.00 GG=52.00 2+=80.00 3+=57.00
+M % 1=17.41 X=23.50 2=59.09 1X=40.91 X2=82.59 12=76.50 GG=50.00 2+=73.62 3+=50.91
+
+8. Derby County – Blackburn Rovers
+16:00 BiH | LiveScore 1802613
+Izvori provjereni 15:09–15:13 BiH
+Sezona 23:40 i 32:36, domaćin kući 13:18, gost vani 15:21. Pears brani uz izmijenjenu odbranu Blackburna. Bez Mowatta Derby teže prenosi loptu do Salvesena. Poisson 60% sezona i 40% teren, λ 1.3042 + 1.4500. Za 2+ nezavisna 76.100%, tržište 71.121%, konačna 76.100%. Bez dokazane veličine efekta sastava nema korekcije.
+https://tipsterarea.com/match/derby-county-blackburn-championship-england-961431
+https://fairxg.com/sport/football/match/derby-vs-blackburn
+https://prod-public-api.livescore.com/v1/api/app/lineups/soccer/1802613?countryCode=GB
+Betano preko SingleBet 15:12:57 BiH, ažuriranje nepoznato
+https://www.singlebet.net/odds/derby-vs-blackburn-2027-01-01-3874958/
+Derby County 21 bodova. LiveScore XI: Widell Zetterström, Clark, Morris, Szmodics, Salvesen, Ward, Duffy, Hedges, Sanderson, Fraulo, Cashin
+2026-12-29 Championship Derby County 2:2 Sheffield United
+2026-12-26 Championship Preston 1:1 Derby County
+2026-12-19 Championship Derby County 1:1 Lincoln
+2026-12-12 Championship Blackburn 0:1 Derby County
+2026-12-09 Championship Derby County 3:0 Bristol City
+Blackburn 32 bodova. LiveScore XI: Pears, Beyuku, Litherland, McLoughlin, Pickering, Ribeiro, Morsy, Montgomery, Baradji, Cantwell, Gudjohnsen
+2026-12-29 Championship Wrexham 0:1 Blackburn
+2026-12-26 Championship Blackburn 0:2 Birmingham
+2026-12-19 Championship Southampton 3:2 Blackburn
+2026-12-12 Championship Blackburn 0:1 Derby County
+2026-12-08 Championship Blackburn 2:2 Norwich
+H2H dostupni
+2026-12-12 Championship Blackburn 0:1 Derby County
+2026-02-28 Championship Derby County 3:1 Blackburn
+2025-11-08 Championship Blackburn 1:2 Derby County
+2025-03-08 Championship Derby County 2:1 Blackburn
+2024-08-09 Championship Blackburn 4:2 Derby County
+P % 1=33.95 X=25.44 2=40.61 1X=59.39 X2=66.05 12=74.56 GG=55.77 2+=76.10 3+=51.95
+FairXG % 1=40.00 X=28.00 2=31.00 1X=68.00 X2=59.00 12=71.00 GG=51.00 2+=72.00 3+=45.00
+M % 1=38.90 X=28.45 2=32.64 1X=67.36 X2=61.10 12=71.55 GG=53.33 2+=71.12 3+=47.40
+
+9. Middlesbrough – Preston North End
+16:00 BiH | LiveScore 1802612
+Izvori provjereni 15:09–15:13 BiH
+Sezona 44:27 i 29:39, domaćin kući 26:13, gost vani 18:20. Conway predvodi domaći napad bez Lanksheara. Prestonova oslabljena odbrana i 20 primljenih u gostima povećavaju prostor za drugi pogodak, izostanak Langa slabi odgovor gosta. Poisson 60% sezona i 40% teren, λ 1.8042 + 1.2167. Za 2+ nezavisna 80.394%, tržište 81.340%, konačna 80.394%. Bez dokazane veličine efekta sastava nema korekcije.
+https://tipsterarea.com/match/middlesbrough-preston-championship-england-961432
+https://fairxg.com/sport/football/match/middlesbrough-vs-preston
+https://prod-public-api.livescore.com/v1/api/app/lineups/soccer/1802612?countryCode=GB
+Betano preko SingleBet 15:12:57 BiH, ažuriranje nepoznato
+https://www.singlebet.net/odds/middlesbrough-vs-preston-2027-01-01-3874959/
+3+ Fonbet 15:13:04 BiH
+https://line01w.bk6bba-resources.com/events/list?lang=en&scopeMarket=1600
+Middlesbrough 48 bodova. LiveScore XI: Vítek, Byram, Phillips, Berhalter, McGree, Conway, Morris, Cozier-Duberry, Arfsten, Malanda, Borges
+2026-12-29 Championship Middlesbrough 3:2 Bolton
+2026-12-26 Championship Sheffield United 1:0 Middlesbrough
+2026-12-19 Championship Middlesbrough 1:0 Portsmouth
+2026-12-12 Championship Preston 1:3 Middlesbrough
+2026-12-08 Championship West Ham 0:2 Middlesbrough
+Preston 19 bodova. LiveScore XI: Nicholls, Docherty, Devine, Erabi, Small, Thompson, Mills, Gibson, MORAN, Offiah, Nolan
+2026-12-29 Championship West Bromwich 0:6 Preston
+2026-12-26 Championship Preston 1:1 Derby County
+2026-12-19 Championship Swansea 1:1 Preston
+2026-12-12 Championship Preston 1:3 Middlesbrough
+2026-12-09 Championship Preston 0:1 Portsmouth
+H2H dostupni
+2026-12-12 Championship Preston 1:3 Middlesbrough
+2026-01-24 Championship Middlesbrough 4:0 Preston
+2025-09-13 Championship Preston 2:2 Middlesbrough
+2025-01-25 Championship Preston 2:1 Middlesbrough
+2024-09-14 Championship Middlesbrough 1:1 Preston
+P % 1=51.16 X=23.10 2=25.74 1X=74.26 X2=48.84 12=76.90 GG=58.79 2+=80.39 3+=58.15
+FairXG % 1=62.00 X=22.00 2=16.00 1X=84.00 X2=38.00 12=78.00 GG=52.00 2+=79.00 3+=55.00
+M % 1=71.13 X=17.40 2=11.46 1X=88.54 X2=28.87 12=82.60 GG=52.00 2+=81.34 3+=62.03
+
+10. Norwich City – Lincoln City
+16:00 BiH | LiveScore 1802617
+Izvori provjereni 15:09–15:13 BiH
+Sezona 46:34 i 22:38, domaćin kući 21:16, gost vani 10:19. Oyegoke u sastavu uprkos najavi izostanka. Lincoln ima samo deset golova vani, pa 2+ više zavisi od domaćih. Poisson 60% sezona i 40% teren, λ 1.7167 + 1.1333. Za 2+ nezavisna 77.730%, tržište 75.581%, konačna 77.730%. Bez dokazane veličine efekta sastava nema korekcije.
+https://tipsterarea.com/match/norwich-lincoln-championship-england-961433
+https://fairxg.com/sport/football/match/norwich-vs-lincoln
+https://prod-public-api.livescore.com/v1/api/app/lineups/soccer/1802617?countryCode=GB
+Betano preko SingleBet 15:12:57 BiH, ažuriranje nepoznato
+https://www.singlebet.net/odds/norwich-vs-lincoln-2027-01-01-3874961/
+Norwich 36 bodova. LiveScore XI: Grimshaw, Chrisene, Darling, McConville, Stacey, Mattsson, Field, Musaba, Wright, Brooks, Kvistgaarden
+2026-12-29 Championship Norwich 1:0 Charlton
+2026-12-26 Championship West Ham 1:1 Norwich
+2026-12-19 Championship Norwich 3:1 Wolverhampton
+2026-12-13 Championship Lincoln 2:2 Norwich
+2026-12-08 Championship Blackburn 2:2 Norwich
+Lincoln 22 bodova. LiveScore XI: Wickens, Towler, Bradley, Hamer, Reach, Coubis, Oleksandrovych, Oyegoke, House, Ogbene, Street
+2026-12-29 Championship Burnley 1:0 Lincoln
+2026-12-26 Championship Lincoln 0:0 West Bromwich
+2026-12-19 Championship Derby County 1:1 Lincoln
+2026-12-13 Championship Lincoln 2:2 Norwich
+2026-12-09 Championship Lincoln 2:0 Stoke
+H2H dostupni
+2026-12-13 Championship Lincoln 2:2 Norwich
+P % 1=51.02 X=23.85 2=25.13 1X=74.87 X2=48.98 12=76.15 GG=55.62 2+=77.73 3+=54.24
+FairXG % 1=61.00 X=23.00 2=17.00 1X=84.00 X2=40.00 12=78.00 GG=52.00 2+=79.00 3+=55.00
+M % 1=56.79 X=24.42 2=18.79 1X=81.21 X2=43.21 12=75.58 GG=54.38 2+=75.58 3+=54.12
+
+11. Southampton – Cardiff City
+16:00 BiH | LiveScore 1802614
+Izvori provjereni 15:09–15:13 BiH
+Sezona 41:32 i 44:45, domaćin kući 28:11, gost vani 16:24. Bragg i Jander u sredini bez Downesa, Dobbin u napadu. Rubin Colwill starta prema ESPN i LiveScore uprkos najavi izostanka. Cardiff bez Fisha teže štiti prostor pred Trottom. Southampton ima 28 domaćih golova, Cardiff 24 primljena vani. Poisson 60% sezona i 40% teren, λ 1.9417 + 1.4000. Za 2+ nezavisna 84.640%, tržište 86.585%, konačna 84.640%. Bez dokazane veličine efekta sastava nema korekcije.
+https://tipsterarea.com/match/southampton-cardiff-championship-england-961434
+https://fairxg.com/sport/football/match/southampton-vs-cardiff
+https://prod-public-api.livescore.com/v1/api/app/lineups/soccer/1802614?countryCode=GB
+Betano preko SingleBet 15:12:57 BiH, ažuriranje nepoznato
+https://www.singlebet.net/odds/southampton-vs-cardiff-2027-01-01-3874962/
+3+ Fonbet 15:13:04 BiH
+https://line01w.bk6bba-resources.com/events/list?lang=en&scopeMarket=1600
+Southampton 39 bodova. LiveScore XI: Peretz, Manning, Schlotterbeck, Wood, Matsuki, Jander, Bragg, Scienza, Azaz, Fellows, Dobbin
+2026-12-29 Championship Southampton 0:3 West Ham
+2026-12-26 Championship Charlton 2:1 Southampton
+2026-12-19 Championship Southampton 3:2 Blackburn
+2026-12-12 Championship Cardiff 4:1 Southampton
+2026-12-09 Championship Southampton 1:1 Burnley
+Cardiff 31 bodova. LiveScore XI: Trott, Scanlon, Bagan, Bielik, Turnbull, Robertson, Willock, Moylan, Colwill, Tanner, Davies
+2026-12-29 Championship Birmingham 3:4 Cardiff
+2026-12-26 Championship Cardiff 0:1 Millwall
+2026-12-19 Championship Bristol City 1:4 Cardiff
+2026-12-12 Championship Cardiff 4:1 Southampton
+2026-12-08 Championship West Bromwich 1:1 Cardiff
+H2H dostupni
+2026-12-12 Championship Cardiff 4:1 Southampton
+2024-08-28 EFL Cup Cardiff 3:5 Southampton
+2024-04-20 Championship Cardiff 2:1 Southampton
+2023-12-02 Championship Southampton 2:0 Cardiff
+2019-02-09 Premier League Southampton 1:2 Cardiff
+P % 1=50.21 X=22.04 2=27.75 1X=72.25 X2=49.79 12=77.96 GG=64.53 2+=84.64 3+=64.89
+FairXG % 1=38.00 X=23.00 2=38.00 1X=61.00 X2=61.00 12=76.00 GG=69.00 2+=87.00 3+=68.00
+M % 1=50.51 X=22.41 2=27.08 1X=72.92 X2=49.49 12=77.59 GG=70.31 2+=86.59 3+=70.79
+
+12. Swansea City – Charlton Athletic
+16:00 BiH | LiveScore 1802618
+Izvori provjereni 15:09–15:13 BiH
+Sezona 39:32 i 24:33, domaćin kući 20:10, gost vani 8:23. Vipotnik nosi završnicu bez Idaha. Charlton je postigao samo osam u gostima pa je GG rizičniji. Poisson 60% sezona i 40% teren, λ 1.6167 + 1.0000. Za 2+ nezavisna 73.582%, tržište 75.342%, konačna 73.582%. Bez dokazane veličine efekta sastava nema korekcije.
+https://tipsterarea.com/match/swansea-charlton-championship-england-961435
+https://fairxg.com/sport/football/match/swansea-vs-charlton
+https://prod-public-api.livescore.com/v1/api/app/lineups/soccer/1802618?countryCode=GB
+Betano preko SingleBet 15:12:57 BiH, ažuriranje nepoznato
+https://www.singlebet.net/odds/swansea-vs-charlton-2027-01-01-3874963/
+Swansea 37 bodova. LiveScore XI: Vigouroux, Tymon, Seelt, Cabango, Lissah, Widell, Key, Iorpenda, Ji-sung, Vipotnik, Opoku
+2026-12-29 Championship Swansea 2:2 Queens Park Rangers
+2026-12-26 Championship Wolverhampton 2:2 Swansea
+2026-12-19 Championship Swansea 1:1 Preston
+2026-12-12 Championship Charlton 1:1 Swansea
+2026-12-08 Championship Swansea 1:2 Bolton
+Charlton 28 bodova. LiveScore XI: Okonkwo, Edwards, Koumetio, Bindon, Ramsay, Rankin-Costello, Coventry, Grant, Carey, Campbell, Godden
+2026-12-29 Championship Norwich 1:0 Charlton
+2026-12-26 Championship Charlton 2:1 Southampton
+2026-12-19 Championship Millwall 1:1 Charlton
+2026-12-12 Championship Charlton 1:1 Swansea
+2026-12-08 Championship Wrexham 2:0 Charlton
+H2H dostupni
+2026-12-12 Championship Charlton 1:1 Swansea
+2026-05-02 Championship Swansea 3:1 Charlton
+2025-11-01 Championship Charlton 1:1 Swansea
+2020-01-02 Championship Swansea 1:0 Charlton
+2019-10-02 Championship Charlton 1:2 Swansea
+P % 1=51.76 X=24.84 2=23.40 1X=76.60 X2=48.24 12=75.16 GG=50.66 2+=73.58 3+=48.57
+FairXG % 1=56.00 X=24.00 2=19.00 1X=80.00 X2=43.00 12=75.00 GG=52.00 2+=77.00 3+=52.00
+M % 1=55.72 X=24.38 2=19.90 1X=80.10 X2=44.28 12=75.62 GG=54.38 2+=75.34 3+=53.49
+
+13. Watford – QPR
+16:00 BiH | LiveScore 1802619
+Izvori provjereni 15:09–15:13 BiH
+Sezona 26:42 i 34:29, domaćin kući 13:14, gost vani 13:17. Edwards i Morrison pokrivaju sredinu gostujuće odbrane. Domaći imaju samo 13 golova na svom terenu pa izostanci ne garantuju otvoren meč. Poisson 60% sezona i 40% teren, λ 1.1875 + 1.4000. Za 2+ nezavisna 73.019%, tržište 76.415%, konačna 73.019%. Bez dokazane veličine efekta sastava nema korekcije.
+https://tipsterarea.com/match/watford-queens-park-rangers-championship-england-961436
+https://fairxg.com/sport/football/match/watford-vs-qpr
+https://prod-public-api.livescore.com/v1/api/app/lineups/soccer/1802619?countryCode=GB
+Betano preko SingleBet 15:12:57 BiH, ažuriranje nepoznato
+https://www.singlebet.net/odds/watford-vs-qpr-2027-01-01-3874964/
+Watford 22 bodova. LiveScore XI: Ravaglia, Traore, Pollock, Mlacic, Diatta, Kyprianou, Bove, Payero, Bravo, Vata, Doumbia
+2026-12-29 Championship Watford 0:0 Wolverhampton
+2026-12-26 Championship Portsmouth 4:4 Watford
+2026-12-19 Championship Watford 3:2 Bolton
+2026-12-12 Championship Queens Park Rangers 3:2 Watford
+2026-12-08 Championship Birmingham 3:3 Watford
+Queens Park Rangers 34 bodova. LiveScore XI: Charles, Adamson, Edwards, Morrison, Kemper, Kamara, Madsen, Saito, Chair, Vale, Burrell
+2026-12-29 Championship Swansea 2:2 Queens Park Rangers
+2026-12-26 Championship Queens Park Rangers 1:1 Bristol City
+2026-12-19 Championship Wrexham 2:1 Queens Park Rangers
+2026-12-12 Championship Queens Park Rangers 3:2 Watford
+2026-12-08 Championship Queens Park Rangers 0:1 Wolverhampton
+H2H dostupni
+2026-12-12 Championship Queens Park Rangers 3:2 Watford
+2026-04-03 Championship Queens Park Rangers 2:1 Watford
+2025-08-16 Championship Watford 2:1 Queens Park Rangers
+2025-01-01 Championship Queens Park Rangers 3:1 Watford
+2024-11-30 Championship Watford 0:0 Queens Park Rangers
+P % 1=31.88 X=26.29 2=41.84 1X=58.16 X2=68.12 12=73.71 GG=52.36 2+=73.02 3+=47.84
+FairXG % 1=35.00 X=27.00 2=38.00 1X=62.00 X2=65.00 12=73.00 GG=57.00 2+=77.00 3+=52.00
+M % 1=30.58 X=26.71 2=42.71 1X=57.29 X2=69.42 12=73.29 GG=58.66 2+=76.42 3+=54.78
+
+14. West Bromwich Albion – Stoke City
+16:00 BiH | LiveScore 1802615
+Izvori provjereni 15:09–15:13 BiH
+Sezona 34:26 i 36:27, domaćin kući 17:14, gost vani 18:18. Price je na spisku startera uprkos najavi izostanka. Gubitak Diakitéa može otvoriti prostor Stokeu kroz sredinu. Poisson 60% sezona i 40% teren, λ 1.3458 + 1.3083. Za 2+ nezavisna 74.290%, tržište 68.539%, konačna 74.290%. Bez dokazane veličine efekta sastava nema korekcije.
+https://tipsterarea.com/match/west-bromwich-stoke-championship-england-961437
+https://fairxg.com/sport/football/match/west-brom-vs-stoke
+https://prod-public-api.livescore.com/v1/api/app/lineups/soccer/1802615?countryCode=GB
+Betano preko SingleBet 15:13:08 BiH, ažuriranje nepoznato
+https://www.singlebet.net/odds/west-brom-vs-stoke-2027-01-01-3874965/
+West Bromwich 43 bodova. LiveScore XI: O'Leary, Campbell, Mepham, Phillips, Styles, Tunde, Nzingoula, Myhre, Price, Morgan, Stewart
+2026-12-29 Championship West Bromwich 0:6 Preston
+2026-12-26 Championship Lincoln 0:0 West Bromwich
+2026-12-18 Championship West Bromwich 2:0 Sheffield United
+2026-12-12 Championship Stoke 1:0 West Bromwich
+2026-12-08 Championship West Bromwich 1:1 Cardiff
+Stoke 45 bodova. LiveScore XI: Johansson, Johnson, Wilmot, Graham, Tchamadeu, Lawal, Galbraith, Devenny, JUNHO, Manhoef, Hirst
+2026-12-29 Championship Bristol City 0:3 Stoke
+2026-12-26 Championship Stoke 1:2 Wrexham
+2026-12-19 Championship Burnley 3:3 Stoke
+2026-12-12 Championship Stoke 1:0 West Bromwich
+2026-12-09 Championship Lincoln 2:0 Stoke
+H2H dostupni
+2026-12-12 Championship Stoke 1:0 West Bromwich
+2026-02-07 Championship West Bromwich 0:0 Stoke
+2025-08-30 Championship Stoke 0:1 West Bromwich
+2025-01-18 Championship West Bromwich 1:1 Stoke
+2024-08-24 Championship Stoke 1:2 West Bromwich
+P % 1=37.84 X=26.07 2=36.09 1X=63.91 X2=62.16 12=73.93 GG=53.98 2+=74.29 3+=49.51
+FairXG % 1=43.00 X=29.00 2=29.00 1X=72.00 X2=58.00 12=72.00 GG=49.00 2+=70.00 3+=43.00
+M % 1=44.30 X=28.25 2=27.45 1X=72.55 X2=55.70 12=71.75 GG=49.60 2+=68.54 3+=44.10
+
+15. Wrexham – Bolton Wanderers
+16:00 BiH | LiveScore 1802621
+Izvori provjereni 15:09–15:13 BiH
+Sezona 28:26 i 38:44, domaćin kući 18:11, gost vani 21:23. Windass i O’Hare zbog problema sa skočnim zglobom nedostaju u kreaciji. O’Brien i Cadamarteri preuzimaju napad. Boltonovih 21:23 u gostima podržava 2+, ali domaćin je primio samo 11 na svom terenu. Poisson 60% sezona i 40% teren, λ 1.5833 + 1.3333. Za 2+ nezavisna 78.805%, tržište 71.274%, konačna 78.805%. Bez dokazane veličine efekta sastava nema korekcije.
+https://tipsterarea.com/match/wrexham-bolton-championship-england-961438
+https://fairxg.com/sport/football/match/wrexham-vs-bolton
+https://prod-public-api.livescore.com/v1/api/app/lineups/soccer/1802621?countryCode=GB
+Betano preko SingleBet 15:13:08 BiH, ažuriranje nepoznato
+https://www.singlebet.net/odds/wrexham-vs-bolton-2027-01-01-3874966/
+Wrexham 35 bodova. LiveScore XI: Patterson, Hyam, Worrall, Doyle, Imray, Dobson, Whiteman, Thomason, Ekomie, O'Brien, Cadamarteri
+2026-12-29 Championship Wrexham 0:1 Blackburn
+2026-12-26 Championship Stoke 1:2 Wrexham
+2026-12-19 Championship Wrexham 2:1 Queens Park Rangers
+2026-12-11 Championship Bolton 1:0 Wrexham
+2026-12-08 Championship Wrexham 2:0 Charlton
+Bolton 33 bodova. LiveScore XI: Bazunu, Larrazabal, Forino, Brunt, Conway, Sheehan, Simons, Iling-Junior, Ito, Rodrigues, Dalby
+2026-12-29 Championship Middlesbrough 3:2 Bolton
+2026-12-26 Championship Bolton 2:1 Burnley
+2026-12-19 Championship Watford 3:2 Bolton
+2026-12-11 Championship Bolton 1:0 Wrexham
+2026-12-08 Championship Swansea 1:2 Bolton
+H2H dostupni
+2026-12-11 Championship Bolton 1:0 Wrexham
+2025-03-01 League One Wrexham 0:0 Bolton
+2024-08-18 League One Bolton 0:0 Wrexham
+P % 1=43.31 X=24.48 2=32.21 1X=67.79 X2=56.69 12=75.52 GG=58.52 2+=78.81 3+=55.79
+FairXG % 1=42.00 X=27.00 2=31.00 1X=69.00 X2=58.00 12=73.00 GG=56.00 2+=76.00 3+=51.00
+M % 1=46.30 X=27.78 2=25.93 1X=74.07 X2=53.70 12=72.22 GG=52.66 2+=71.27 3+=47.80
+
+16. Burnley – Sheffield United
+18:30 BiH | LiveScore 1802610
+Izvori provjereni 15:09–15:13 BiH
+Sezona 32:45 i 36:28, domaćin kući 15:18, gost vani 17:19. Suspenzija Cullena prema najavi slabi zaštitu veznog reda. Bez Serikija gosti mogu imati teškoća na boku. Postave još nisu potvrđene. Poisson 60% sezona i 40% teren, λ 1.3167 + 1.5958. Za 2+ nezavisna 78.740%, tržište 74.553%, konačna 78.740%. Bez dokazane veličine efekta sastava nema korekcije.
+https://tipsterarea.com/match/burnley-sheffield-united-championship-england-961439
+https://fairxg.com/sport/football/match/burnley-vs-sheffield-united
+https://prod-public-api.livescore.com/v1/api/app/lineups/soccer/1802610?countryCode=GB
+Betano preko SingleBet 15:12:57 BiH, ažuriranje nepoznato
+https://www.singlebet.net/odds/burnley-vs-sheffield-utd-2027-01-01-3874957/
+Burnley 20 bodova. XI nije dostupan
+2026-12-29 Championship Burnley 1:0 Lincoln
+2026-12-26 Championship Bolton 2:1 Burnley
+2026-12-19 Championship Burnley 3:3 Stoke
+2026-12-12 Championship Sheffield United 3:0 Burnley
+2026-12-09 Championship Southampton 1:1 Burnley
+Sheffield United 36 bodova. XI nije dostupan
+2026-12-29 Championship Derby County 2:2 Sheffield United
+2026-12-26 Championship Sheffield United 1:0 Middlesbrough
+2026-12-18 Championship West Bromwich 2:0 Sheffield United
+2026-12-12 Championship Sheffield United 3:0 Burnley
+2026-12-08 Championship Millwall 2:2 Sheffield United
+H2H dostupni
+2026-12-12 Championship Sheffield United 3:0 Burnley
+2025-04-21 Championship Burnley 2:1 Sheffield United
+2024-12-26 Championship Sheffield United 0:2 Burnley
+2024-04-20 Premier League Sheffield United 1:4 Burnley
+2023-12-02 Premier League Burnley 5:0 Sheffield United
+P % 1=31.57 X=24.45 2=43.98 1X=56.02 X2=68.43 12=75.55 GG=58.36 2+=78.74 3+=55.69
+FairXG % 1=29.00 X=26.00 2=45.00 1X=55.00 X2=71.00 12=74.00 GG=57.00 2+=78.00 3+=54.00
+M % 1=32.65 X=27.63 2=39.72 1X=60.28 X2=67.35 12=72.37 GG=56.58 2+=74.55 3+=52.20
