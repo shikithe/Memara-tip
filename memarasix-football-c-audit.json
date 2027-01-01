@@ -1,12 +1,25 @@
 {
-  "eligible_count": 3,
+  "eligible_count": 13,
   "rejected": [],
   "min_probability_pct": 30,
-  "approved_at_utc": "2027-01-01T12:09:10+00:00",
-  "candidate_count": 3,
-  "combination_count": 0,
-  "status": "skipped",
-  "reason": "Manje od četiri provjerena meča za 2+.",
+  "approved_at_utc": "2027-01-01T14:14:42+00:00",
+  "candidate_count": 13,
+  "combination_count": 715,
+  "best_probability_pct": 47.29591419742333,
+  "best_probability_pct_exact": "47.29591419742333138514130177",
+  "combined_odds": 1.9092645,
+  "fixtures": [
+    "livescore:football:ksa.1:1845729",
+    "livescore:football:eng.2:1802614",
+    "livescore:football:eng.2:1802612",
+    "livescore:football:eng.2:1802611"
+  ],
+  "status": "published",
+  "tickets": [
+    "C"
+  ],
+  "daily_stake_added": 3.33,
+  "bank_after_stakes": 204.9,
   "date": "2027-01-01",
-  "timestamp_utc": "2027-01-01T12:09:20.722904+00:00"
+  "timestamp_utc": "2027-01-01T14:15:00.664216+00:00"
 }
