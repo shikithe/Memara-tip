@@ -1,333 +1,327 @@
 DNEVNA ANALIZA UTAKMICA
-Datum: 2026-12-31
-3 utakmice | zvanične analize 3/3 | BiH
-ENGLESKA – PREMIER LEAGUE | 0 utakmica / 0 zvaničnih
-ITALIJA – SERIE A | 0 utakmica / 0 zvaničnih
-ŠPANIJA – LA LIGA | 0 utakmica / 0 zvaničnih
-NJEMAČKA – BUNDESLIGA | 0 utakmica / 0 zvaničnih
-FRANCUSKA – LIGUE 1 | 0 utakmica / 0 zvaničnih
-PORTUGAL – PRIMEIRA LIGA | 0 utakmica / 0 zvaničnih
-NIZOZEMSKA – EREDIVISIE | 0 utakmica / 0 zvaničnih
-BELGIJA – PRO LEAGUE | 0 utakmica / 0 zvaničnih
-POLJSKA – EKSTRAKLASA | 0 utakmica / 0 zvaničnih
-SLOVAČKA – SUPER LIGA | 0 utakmica / 0 zvaničnih
-SRBIJA – SUPERLIGA | 0 utakmica / 0 zvaničnih
-TURSKA – SÜPER LIG | 0 utakmica / 0 zvaničnih
-UEFA – LIGA ŠAMPIONA | 0 utakmica / 0 zvaničnih
-UEFA – LIGA EVROPE | 0 utakmica / 0 zvaničnih
-UEFA – KONFERENCIJSKA LIGA | 0 utakmica / 0 zvaničnih
-IZRAEL – PREMIER LEAGUE | 0 utakmica / 0 zvaničnih
-EGIPAT – PREMIER LEAGUE | 0 utakmica / 0 zvaničnih
-TUNIS – LIGUE PROFESSIONNELLE 1 | 0 utakmica / 0 zvaničnih
-SAUDIJSKA ARABIJA – SAUDI PRO LEAGUE | 3 utakmica / 3 zvaničnih
-1. Al Ettifaq – Al Feiha | ZVANIČNA | 1/X/2 1X/X2/12 GG 2+ 3+
-Otvoreno: potvrđeni XI, konačne zamjene, potpuna lista suspenzija, sudija i njegova statistika, vrijeme, datirani FairXG.
-2. Al Kholood – Al Hazm | ZVANIČNA | 1/X/2 1X/X2/12 GG 2+ 3+
-Otvoreno: potvrđeni XI, konačne zamjene, potpuna lista suspenzija, sudija i njegova statistika, vrijeme, datirani FairXG.
-3. Al Ittihad – Al Taawoun | ZVANIČNA | 1/X/2 1X/X2/12 GG 2+ 3+
-Otvoreno: potvrđeni XI, konačne zamjene, potpuna lista suspenzija, sudija i njegova statistika, vrijeme, datirani FairXG.
-IRAN – PERSIAN GULF PRO LEAGUE | 0 utakmica / 0 zvaničnih
+Datum: 2027-01-01
+4 utakmice | 4 zvanične analize | BiH
+ENGLESKA – PREMIER LEAGUE | 1 ukupno / 1 zvaničnih
+1. Leeds United – Everton zvanična 1/X/2 1X/X2/12 GG 2+ 3+
+ITALIJA – SERIE A | 0 ukupno / 0 zvaničnih
+ŠPANIJA – LA LIGA | 0 ukupno / 0 zvaničnih
+NJEMAČKA – BUNDESLIGA | 0 ukupno / 0 zvaničnih
+FRANCUSKA – LIGUE 1 | 0 ukupno / 0 zvaničnih
+PORTUGAL – PRIMEIRA LIGA | 0 ukupno / 0 zvaničnih
+NIZOZEMSKA – EREDIVISIE | 0 ukupno / 0 zvaničnih
+BELGIJA – PRO LEAGUE | 0 ukupno / 0 zvaničnih
+POLJSKA – EKSTRAKLASA | 0 ukupno / 0 zvaničnih
+SLOVAČKA – SUPER LIGA | 0 ukupno / 0 zvaničnih
+SRBIJA – SUPERLIGA | 0 ukupno / 0 zvaničnih
+TURSKA – SÜPER LIG | 0 ukupno / 0 zvaničnih
+UEFA – LIGA ŠAMPIONA | 0 ukupno / 0 zvaničnih
+UEFA – LIGA EVROPE | 0 ukupno / 0 zvaničnih
+UEFA – KONFERENCIJSKA LIGA | 0 ukupno / 0 zvaničnih
+IZRAEL – PREMIER LEAGUE | 0 ukupno / 0 zvaničnih
+EGIPAT – PREMIER LEAGUE | 0 ukupno / 0 zvaničnih
+TUNIS – LIGUE PROFESSIONNELLE 1 | 0 ukupno / 0 zvaničnih
+SAUDIJSKA ARABIJA – SAUDI PRO LEAGUE | 3 ukupno / 3 zvaničnih
+2. Abha – Al Fateh zvanična 1/X/2 1X/X2/12 GG 2+ 3+
+3. NEOM SC – Al Ahli zvanična 1/X/2 1X/X2/12 GG 2+ 3+
+4. Al Nassr – Al Hilal zvanična 1/X/2 1X/X2/12 GG 2+ 3+
+IRAN – PERSIAN GULF PRO LEAGUE | 0 ukupno / 0 zvaničnih
 
-Prvi tim domaćin. Kvota 12 informativna.
-Poisson: prosjek napada i suparničke odbrane, 60% sezona i 40% teren.
-2+ = 1-exp(-λ)(1+λ), 3+ oduzima i P(2). Nezavisni golovi.
-Tržište: normalizacija recipročnih kvota oba ishoda ili 1/X/2.
-FairXG 1/X/2 normalizovan, dvoznaci sabiranjem.
-DETALJNE ANALIZE
+Raspored 12:01–12:03 BiH
+Raspored svih sekcija:
+https://prod-public-api.livescore.com/v1/api/app/date/soccer/20270101/0?countryCode=GB
+https://tipsterarea.com/matches/date-2027-01-01
+https://www.premierleague.com/en/match/2645380/leeds-united-vs-everton/info
+Metod za sve blokove: po timu prosjek golova napada i
+primljenih protivnika, 60% sezona + 40% odgovarajući teren.
+Nezavisni Poisson, suma rezultata do ostatka <1e-13 po timu.
+M: 1xbet iz ponude, normalizovani reciprociteti po 1X2 i
+odvojeno po oba ishoda GG, više/manje 1,5 i 2,5.
+Dvoznaci sabiranjem, 12 informativno. Razlike u pp.
+XI nisu službeno potvrđeni. Minute zamjena, kompletne
+suspenzije, vrijeme i osim gdje naveden sudija nisu potvrđeni.
+Bez dokazive veličine efekta λ ostaju iste, K nepoznat.
 
 ENGLESKA – PREMIER LEAGUE
-Broj utakmica: 0
-https://prod-public-api.livescore.com/v1/api/app/date/soccer/20261231/0?countryCode=GB
-https://tipsterarea.com/matches/date-31-12-2026
-https://www.premierleague.com/en/news/4675097/all-380-fixtures-2026-27
-Za ovaj dan nema mečeva na programu u ovoj ligi.
+1. Leeds United – Everton
+21:00 BiH | LiveScore 1793699
+Zvanična | čitanje 12:01–12:04 BiH 01.01.2027
+Farke – Moyes. Leeds prati opterećenje Stacha (rebra), klub
+potvrđuje oprez. Sports Mole ga očekuje od starta. Okafor upitan.
+Joseph (koljeno), Aaronson (stopalo) i Nørgaard (list ili Ahilova
+tetiva, izvori se razilaze) prijavljeni van ekipe, bez potvrde XI.
+Armstrong spreman prema Moyesu. Grealish ponovo može igrati.
+Očekivani XI prema Sports Mole:
+Trafford / Rodon Elvedi Muharemovic / Bogle Ampadu Stach Justin /
+Longstaff Calvert-Lewin Wilson
+Pickford / O'Brien Tarkowski Branthwaite Mykolenko /
+Armstrong Garner / Alcaraz Dewsbury-Hall George / Barry
+Bez Stacha, Longstaff dublje znači manje utrčavanja iz drugog plana.
+Ako Grealish zamijeni Georgea, gost dobija kontrolu na krilu.
+Leeds juri vrh, Everton želi odmak od dna. Kratak odmor obojice.
+Samo 4 primljena kod kuće guraju 1 iznad tržišta i GG ispod.
+Evertonov xG 1,30 upozorava na prenisku gostujuću λ.
+Sudija Farai Hallam, statistika nedostupna.
+https://www.leedsunited.com/en/news/late-calls-to-be-made-admits-daniel-farke-ahead-of-everton-clash
+https://www.evertonfc.com/news/2026/december/31/everton-team-news-for-2027-opener-at-leeds/
+https://www.sportsmole.co.uk/football/leeds-united/top-four-race/team-news/leeds-vs-everton-injury-suspension-list-predicted-xis_612103.html
+https://www.premierleague.com/en/match/2645380/leeds-united-vs-everton/info
+Razmak dana D/G 3/3
+Distance between them is 103.7 km.
+Leeds | 5. mjesto, 18 kola, 30 bodova, 27:14
+Kući P-R-I 5-3-0 golovi 15:4
+29.12.2026 Premier League Hull City 0 - 5 Leeds
+26.12.2026 Premier League Aston Villa 2 - 0 Leeds
+19.12.2026 Premier League Leeds 3 - 0 Fulham
+12.12.2026 Premier League Liverpool 0 - 0 Leeds
+05.12.2026 Premier League Leeds 2 - 1 Ipswich
+Everton | 14. mjesto, 18 kola, 19 bodova, 18:25
+Vani P-R-I 1-3-5 golovi 7:15
+29.12.2026 Premier League Everton 0 - 0 Manchester City
+26.12.2026 Premier League Everton 0 - 2 Sunderland
+20.12.2026 Premier League Nottingham 2 - 1 Everton
+17.12.2026 EFL Cup Fleetwood 0 - 4 Everton
+13.12.2026 Premier League Brighton 2 - 1 Everton
+H2H
+26.01.2026 Premier League Everton 1 - 1 Leeds
+18.08.2025 Premier League Leeds 1 - 0 Everton
+18.02.2023 Premier League Everton 1 - 0 Leeds
+30.08.2022 Premier League Leeds 1 - 1 Everton
+12.02.2022 Premier League Everton 3 - 0 Leeds
+Moneyball sezona xG/xGA, šutevi/u okvir po meču D pa G
+1.56/1.03 12.9/4.1 | 1.30/1.70 13.4/4.2
+https://moneyball-odds.com/previews/leeds-united-vs-everton-2027-01-01
+https://tipsterarea.com/match/leeds-everton-premier-league-england-961427
+λ D/G 1.5750000000000002 / 0.7888888888888889 | liga 1.4111111111111112
+Redom % 1 X 2 1X X2 12 GG 2+ 3+
+P 56.04 25.26 18.70 81.30 43.96 74.74 43.27 68.36 42.08
+M 51.87 27.30 20.83 79.17 48.13 72.70 47.72 68.79 44.25
+P-M 4.17 -2.03 -2.13 2.13 -4.17 2.03 -4.45 -0.43 -2.17
+FairXG 12:02–12:03 BiH | liga podaci do 30.12.
+01.01.2027 Leeds Everton, profili i liga saglasni.
+55 26 19 81 45 74 49 72 46
+1X2 prati kladionice. Odvojeni goals model 53 26 21,
+79 47 74, xG 1.62/0.91. Ne brojati tržište dvaput.
+https://fairxg.com/sport/football?competition=E0
+https://fairxg.com/sport/football/match/leeds-vs-everton
+https://fairxg.com/team/football/Leeds
+https://fairxg.com/team/football/Everton
 
 ITALIJA – SERIE A
-Broj utakmica: 0
-https://prod-public-api.livescore.com/v1/api/app/date/soccer/20261231/0?countryCode=GB
-https://tipsterarea.com/matches/date-31-12-2026
-https://www.legaseriea.it/serie-a/news/le-date-della-stagione-2026-2027
 Za ovaj dan nema mečeva na programu u ovoj ligi.
 
 ŠPANIJA – LA LIGA
-Broj utakmica: 0
-https://prod-public-api.livescore.com/v1/api/app/date/soccer/20261231/0?countryCode=GB
-https://tipsterarea.com/matches/date-31-12-2026
 Za ovaj dan nema mečeva na programu u ovoj ligi.
 
 NJEMAČKA – BUNDESLIGA
-Broj utakmica: 0
-https://prod-public-api.livescore.com/v1/api/app/date/soccer/20261231/0?countryCode=GB
-https://tipsterarea.com/matches/date-31-12-2026
 Za ovaj dan nema mečeva na programu u ovoj ligi.
 
 FRANCUSKA – LIGUE 1
-Broj utakmica: 0
-https://prod-public-api.livescore.com/v1/api/app/date/soccer/20261231/0?countryCode=GB
-https://tipsterarea.com/matches/date-31-12-2026
 Za ovaj dan nema mečeva na programu u ovoj ligi.
 
 PORTUGAL – PRIMEIRA LIGA
-Broj utakmica: 0
-https://prod-public-api.livescore.com/v1/api/app/date/soccer/20261231/0?countryCode=GB
-https://tipsterarea.com/matches/date-31-12-2026
 Za ovaj dan nema mečeva na programu u ovoj ligi.
 
 NIZOZEMSKA – EREDIVISIE
-Broj utakmica: 0
-https://prod-public-api.livescore.com/v1/api/app/date/soccer/20261231/0?countryCode=GB
-https://tipsterarea.com/matches/date-31-12-2026
 Za ovaj dan nema mečeva na programu u ovoj ligi.
 
 BELGIJA – PRO LEAGUE
-Broj utakmica: 0
-https://prod-public-api.livescore.com/v1/api/app/date/soccer/20261231/0?countryCode=GB
-https://tipsterarea.com/matches/date-31-12-2026
 Za ovaj dan nema mečeva na programu u ovoj ligi.
 
 POLJSKA – EKSTRAKLASA
-Broj utakmica: 0
-https://prod-public-api.livescore.com/v1/api/app/date/soccer/20261231/0?countryCode=GB
-https://tipsterarea.com/matches/date-31-12-2026
 Za ovaj dan nema mečeva na programu u ovoj ligi.
 
 SLOVAČKA – SUPER LIGA
-Broj utakmica: 0
-https://prod-public-api.livescore.com/v1/api/app/date/soccer/20261231/0?countryCode=GB
-https://tipsterarea.com/matches/date-31-12-2026
 Za ovaj dan nema mečeva na programu u ovoj ligi.
 
 SRBIJA – SUPERLIGA
-Broj utakmica: 0
-https://prod-public-api.livescore.com/v1/api/app/date/soccer/20261231/0?countryCode=GB
-https://tipsterarea.com/matches/date-31-12-2026
 Za ovaj dan nema mečeva na programu u ovoj ligi.
 
 TURSKA – SÜPER LIG
-Broj utakmica: 0
-https://prod-public-api.livescore.com/v1/api/app/date/soccer/20261231/0?countryCode=GB
-https://tipsterarea.com/matches/date-31-12-2026
 Za ovaj dan nema mečeva na programu u ovoj ligi.
 
 UEFA – LIGA ŠAMPIONA
-Broj utakmica: 0
-https://prod-public-api.livescore.com/v1/api/app/date/soccer/20261231/0?countryCode=GB
-https://tipsterarea.com/matches/date-31-12-2026
 Za ovaj dan nema mečeva na programu u ovoj ligi.
 
 UEFA – LIGA EVROPE
-Broj utakmica: 0
-https://prod-public-api.livescore.com/v1/api/app/date/soccer/20261231/0?countryCode=GB
-https://tipsterarea.com/matches/date-31-12-2026
 Za ovaj dan nema mečeva na programu u ovoj ligi.
 
 UEFA – KONFERENCIJSKA LIGA
-Broj utakmica: 0
-https://prod-public-api.livescore.com/v1/api/app/date/soccer/20261231/0?countryCode=GB
-https://tipsterarea.com/matches/date-31-12-2026
 Za ovaj dan nema mečeva na programu u ovoj ligi.
 
 IZRAEL – PREMIER LEAGUE
-Broj utakmica: 0
-https://prod-public-api.livescore.com/v1/api/app/date/soccer/20261231/0?countryCode=GB
-https://tipsterarea.com/matches/date-31-12-2026
 Za ovaj dan nema mečeva na programu u ovoj ligi.
 
 EGIPAT – PREMIER LEAGUE
-Broj utakmica: 0
-https://prod-public-api.livescore.com/v1/api/app/date/soccer/20261231/0?countryCode=GB
-https://tipsterarea.com/matches/date-31-12-2026
 Za ovaj dan nema mečeva na programu u ovoj ligi.
 
 TUNIS – LIGUE PROFESSIONNELLE 1
-Broj utakmica: 0
-https://prod-public-api.livescore.com/v1/api/app/date/soccer/20261231/0?countryCode=GB
-https://tipsterarea.com/matches/date-31-12-2026
 Za ovaj dan nema mečeva na programu u ovoj ligi.
 
 SAUDIJSKA ARABIJA – SAUDI PRO LEAGUE
-Broj utakmica: 3
-https://prod-public-api.livescore.com/v1/api/app/date/soccer/20261231/0?countryCode=GB
-https://tipsterarea.com/matches/date-31-12-2026
+2. Abha – Al Fateh
+13:50 BiH | LiveScore 1845728
+Zvanična | čitanje 12:01–12:04 BiH 01.01.2027
+Zekri – Sellami. FotMob prijavljuje Al Sayyalija (povreda)
+i gostujućeg Al Abdulwaheda (suspenzija), bez druge potvrde.
+Zamjene i očekivani XI nepoznati. Ako domaćinu oslabi veza,
+može teže izlaziti iz bloka, što smanjuje potencijal za GG.
+Direktni duel začelja, Abha bez pobjede. Rani rizik skup za oba.
+Četiri domaća gola na osam nastupa ograničavaju 3+ uprkos
+17 primljenih gosta vani. xGA gosta 2,18 daje prostor Abhi.
+Odmorni poslije pauze prema raspoloživim takmičarskim datumima.
+https://www.fotmob.com/en-GB/matches/abha-vs-al-fateh-fc/oodo6ob
+https://www1.spl.com.sa/en/teams/abha
+https://www1.spl.com.sa/en/teams/al-fateh
+Razmak dana D/G 15/16
+Distance between them is 1 087.1 km.
+Abha Club | 18. mjesto, 16 kola, 5 bodova, 9:24
+Kući P-R-I 0-4-4 golovi 4:8
+17.12.2026 Prof. League Al-Hilal Riyadh 1 - 0 Abha Club
+10.12.2026 Prof. League Abha Club 0 - 0 Al-Riyadh
+07.12.2026 Prof. League Abha Club 1 - 1 Al-Kholood Club
+03.12.2026 Prof. League Al-Taawoun 2 - 1 Abha Club
+26.11.2026 Prof. League Abha Club 0 - 1 Al-Shabab Riyadh
+Al-Fateh SC | 17. mjesto, 16 kola, 9 bodova, 14:32
+Vani P-R-I 1-2-5 golovi 8:17
+16.12.2026 Prof. League Al-Fateh SC 1 - 2 Al-Kholood Club
+11.12.2026 Prof. League Al-Qads. Khobar 2 - 1 Al-Fateh SC
+05.12.2026 Prof. League Al-Fayha 3 - 1 Al-Fateh SC
+26.11.2026 Prof. League Al-Fateh SC 1 - 0 Al-Riyadh
+31.10.2026 Prof. League Al-Hilal Riyadh 2 - 0 Al-Fateh SC
+H2H
+07.04.2024 Prof. League Abha Club 2 - 1 Al-Fateh SC
+20.10.2023 Prof. League Al-Fateh SC 4 - 1 Abha Club
+10.03.2023 Prof. League Abha Club 2 - 2 Al-Fateh SC
+02.10.2022 Prof. League Al-Fateh SC 3 - 0 Abha Club
+10.03.2022 Prof. League Al-Fateh SC 3 - 0 Abha Club
+Moneyball sezona xG/xGA, šutevi/u okvir po meču D pa G
+0.96/1.53 9.4/2.8 | 1.05/2.18 10.8/4.1
+https://moneyball-odds.com/previews/abha-vs-al-fateh-2027-01-01
+https://tipsterarea.com/match/abha-club-al-fateh-sc-professional-league-saudi-arabia-961459
+λ D/G 1.29375 / 1.1125 | liga 1.5442176870748299
+Redom % 1 X 2 1X X2 12 GG 2+ 3+
+P 40.65 27.48 31.88 68.12 59.35 72.52 48.72 69.29 43.19
+M 41.37 27.26 31.37 68.63 58.63 72.74 55.50 73.61 50.40
+P-M -0.72 0.22 0.50 -0.50 0.72 -0.22 -6.78 -4.31 -7.21
+FairXG 12:02–12:03 BiH | liga podaci do 30.12.
+Sva tržišta nedostupna. What-if matchup bez datuma,
+profili bez potvrđenog para, KSA 0 upcoming.
+https://fairxg.com/sport/football?competition=KSA
+https://fairxg.com/sport/football/match/abha-vs-al-fateh
+https://fairxg.com/team/football/Abha
+https://fairxg.com/team/football/Al%20Fateh
 
-1. Al Ettifaq – Al Feiha
-Početak: 14:10 BiH | zakazano
-LiveScore ID: 1845722
-ZVANIČNA | provjera 12:05–12:07 BiH
-Izostanci prema najavama i procjena uticaja:
-Papas bez Larssona i Rayanea Messija, Dembélé upitan. Celina kao istureni uz
-Dudu preuzima završnicu, manja dubina ograničava 3+. Carille bez Oliveire,
-Al-Harajina, Al-Khaibarija, Bamsauda, Al-Qahtanija, Jasona i Al-Rashidija.
-Rezervna odbrana povećava šansu 1, ali Moura iz drugog plana i Sakala u
-tranziciji ostavljaju GG otvorenim. Gost traži prvi trijumf van kuće.
-Mogući sastavi prema Sports Mole
-Rodak; Al Otaibi, Pedro, Hendry, Khateeb; Medran, Kante; Duda, Al Shammari, Al Ghannam; Celina
-Mosquera; Al Baqawi, Al Sahafi, Colley, Enad; Yago, Semedo, Moura, Al Hussain; Lazaro, Sakala
-xG/xGA do 12.12. (xG Lab) 1,34/1,59 i 0,99/1,97.
-Šutevi/u okvir po meču u ligi (FormStats) 12,5/5 i 11,6/4,1.
-Distance between them is 478.4 km
-Al-Ettifaq Dammam | 9. mjesto, 16 kola, 22 bodova, 22:25
-Kući P-R-I 2-2-4, golovi 11:17. Razmak 16 dana.
-15.12.2026 | Prof. League | Al-Ahli Jeddah 3 - 1 Al-Ettifaq Dammam
-12.12.2026 | Prof. League | Al-Ettifaq Dammam 2 - 1 Al-Hazem
-08.12.2026 | GCC Ch. League | Kazma SC Kuwait 1 - 2 Al-Ettifaq Dammam
-03.12.2026 | Prof. League | Al-Shabab Riyadh 1 - 0 Al-Ettifaq Dammam
-28.11.2026 | Prof. League | Al-Ettifaq Dammam 1 - 3 Al-Hilal Riyadh
-Al-Fayha | 12. mjesto, 16 kola, 15 bodova, 22:28
-U gostima P-R-I 0-4-4, golovi 5:11. Razmak 15 dana.
-16.12.2026 | Prof. League | Al-Fayha 2 - 4 Al-Nassr Riyadh
-10.12.2026 | Prof. League | Diriyah Club 1 - 1 Al-Fayha
-05.12.2026 | Prof. League | Al-Fayha 3 - 1 Al-Fateh SC
-27.11.2026 | Prof. League | Al-Qads. Khobar 2 - 0 Al-Fayha
-31.10.2026 | Prof. League | Al-Fayha 4 - 1 Al-Faisaly Harmah
-H2H (domaćin prvi)
-13.03.2026 | Prof. League | Al-Fayha 1 - 0 Al-Ettifaq Dammam
-22.11.2025 | Prof. League | Al-Ettifaq Dammam 3 - 2 Al-Fayha
-15.03.2025 | Prof. League | Al-Ettifaq Dammam 0 - 2 Al-Fayha
-26.10.2024 | Prof. League | Al-Fayha 1 - 1 Al-Ettifaq Dammam
-03.05.2024 | Prof. League | Al-Ettifaq Dammam 1 - 2 Al-Fayha
-FairXG: nedostupan, zamjena Poisson
-Lambda domaćin/gost: 1.48750000 / 1.43125000
-Nezavisni Poisson: 1 38.92% | X 24.67% | 2 36.41% | 1X 63.59% | X2 61.08% | 12 75.33% | GG 58.91% | 2+ 78.84% | 3+ 55.84%
-Tržište bez marže (1xbet 08:03, staro)
-1 49.20% | X 24.54% | 2 26.26% | 1X 73.74% | X2 50.80% | 12 75.46% | GG 59.79% | 2+ 78.70% | 3+ 58.07%
-Odstupanje modela od tržišta u pp:
-1 -10.29 | X +0.14 | 2 +10.15 | GG -0.89 | 2+ +0.13 | 3+ -2.24 | 12 -0.14 | 1X -10.15 | X2 +10.29
-Napad nakon ponderisanja 1.38/1.07, primljeni 1.79/1.60.
-Zbir λ 2.92 daje manje izgleda za 3+ nego tržište.
-Model koristi realizaciju i ne prilagođava jačinu rivala ili zamjene.
-Izvori
-https://tipsterarea.com/match/al-ettifaq-dammam-al-fayha-professional-league-saudi-arabia-961412
-Dopuna 12:07 BiH | Domaćih 17 primljenih kod kuće diže gostujuću λ uprkos samo pet golova gosta vani. Tržište više cijeni domaćina, a xGA gosta i njegovi izostanci podržavaju taj oprez.
-Form V1 (odvojeno) insufficient | baza λ iz bloka, liga 443/288.
-HA HD AA AD po 0/5 potpunih redova, svi null. Nema težina ni prognoze.
-Nedostaju upareni npxG/npxGA, tadašnja snaga rivala i udjeli igrača
-za najmanje tri meča po jedinici. Izvori kao gore, tabela TipsterArea.
-https://www.sportsmole.co.uk/football/al-ittifaq/preview/al-ettifaq-vs-al-fayha-prediction-team-news-lineups_612054.html
-https://prod-public-api.livescore.com/v1/api/app/date/soccer/20261231/0?countryCode=GB
-https://fairxg.com/sport/football
-https://www.xglabfootball.com/en/matches/al-ettifaq-al-fayha-2026-12-31/
-https://formstats.net/match/1603118-al-ettifaq-vs-al-fayha?m=shots_total
+3. NEOM SC – Al Ahli
+15:00 BiH | LiveScore 1845731
+Zvanična | čitanje 12:01–12:04 BiH 01.01.2027
+Galtier – Pušić. FootballAnt navodi Bułku i Konéa među
+izostancima, Al-Hajji upitan. Mendy upitan prema Elhaselu.
+Nema službene potvrde ni pouzdanog XI. Rezervni golmani
+povećali bi neizvjesnost GG. Bez Konéa domaćinu prijeti
+slabiji prelaz u napad, što bi pogodovalo X2.
+NEOM traži priključak vrhu, gost brani mjesto u prva četiri.
+Gost ima kraći odmor poslije Superkupa. Njegovih 18 primljenih
+na osam gostovanja podižu 1 i 3+ iznad tržišta, dok sezonski
+xGA 1,28 upozorava da taj mali uzorak precjenjuje slabost.
+https://www1.spl.com.sa/en/teams/al-ahli
+https://www.fotmob.com/en-GB/matches/al-ahli-vs-neom-sc/ihex4nds
+https://www.footballant.com/match/al-ahli-sfc-vs-neom-sc/2021-9200/intel
+https://elhasel.com/en/sports/team/al-ahli-saudi
+Razmak dana D/G 16/9
+Distance between them is 809.9 km.
+Neom SC | 8. mjesto, 16 kola, 23 bodova, 21:18
+Kući P-R-I 4-1-3 golovi 12:9
+16.12.2026 Prof. League Al-Shabab Riyadh 4 - 2 Neom SC
+12.12.2026 Prof. League Neom SC 0 - 0 Al-Taawoun
+04.12.2026 Prof. League Neom SC 1 - 3 Al-Kholood Club
+27.11.2026 Prof. League Al-Ittihad Jeddah 1 - 0 Neom SC
+24.11.2026 GCC Ch. League Al-Duhail SC Doha 3 - 2 Neom SC
+Al-Ahli Jeddah | 4. mjesto, 16 kola, 34 bodova, 40:24
+Vani P-R-I 3-1-4 golovi 13:18
+23.12.2026 Super Cup Al-Ahli Jeddah 1 - 3 Al-Nassr Riyadh
+19.12.2026 Super Cup Al-Qads. Khobar 0 - 2 Al-Ahli Jeddah
+15.12.2026 Prof. League Al-Ahli Jeddah 3 - 1 Al-Ettifaq Dammam
+11.12.2026 Prof. League Al-Ittihad Jeddah 1 - 1 Al-Ahli Jeddah
+08.12.2026 AFC Champ. League Al-Ahli Jeddah 4 - 0 Shabab Al-Ahli
+H2H
+24.01.2026 Prof. League Neom SC 0 - 3 Al-Ahli Jeddah
+28.08.2025 Prof. League Al-Ahli Jeddah 1 - 0 Neom SC
+Moneyball sezona xG/xGA, šutevi/u okvir po meču D pa G
+1.44/1.71 12.3/3.9 | 2.36/1.28 15.6/6.7
+https://moneyball-odds.com/previews/neom-sc-vs-al-ahli-2027-01-01
+https://tipsterarea.com/match/neom-sc-al-ahli-jeddah-professional-league-saudi-arabia-961460
+λ D/G 1.59375 / 1.6375 | liga 1.5442176870748299
+Redom % 1 X 2 1X X2 12 GG 2+ 3+
+P 37.42 23.29 39.28 60.72 62.58 76.71 64.19 83.28 62.66
+M 29.58 26.11 44.30 55.70 70.42 73.89 58.68 76.59 55.03
+P-M 7.84 -2.82 -5.02 5.02 -7.84 2.82 5.50 6.70 7.63
+FairXG 12:02–12:03 BiH | liga podaci do 30.12.
+Sva tržišta nedostupna. What-if matchup bez datuma,
+profili bez potvrđenog para, KSA 0 upcoming.
+https://fairxg.com/sport/football?competition=KSA
+https://fairxg.com/sport/football/match/neom-sc-vs-al-ahli
+https://fairxg.com/team/football/Neom%20SC
+https://fairxg.com/team/football/Al%20Ahli
 
-2. Al Kholood – Al Hazm
-Početak: 16:10 BiH | zakazano
-LiveScore ID: 1845727
-ZVANIČNA | provjera 12:05–12:07 BiH
-Izostanci prema najavama i procjena uticaja:
-Buckingham bez Utkusa. Pinas i Camara u sredini odbrane moraju zaustaviti
-povratnika Pululua, što povećava rizik GG. Kadri prema najavi nema
-prijavljenih povreda. Petorica pozadi protiv Buckleyja i Kortajarene mogu
-usporiti 3+. Gradski duel u Ar Rassu bez većeg puta. Domaći jure gornji dio
-tabele, gost bodove za opstanak.
-Mogući sastavi prema Sports Mole
-Yousef; Solan, Pinas, Camara, Al Shehri; Sawan, Cisse, Al Dawsari, Da Costa; Buckley, Kortajarena
-Stanek; Al Rashid, Tunkar, Al Dakhee, Ben Hamida, Al Nakhli; Pululu, Bah, Mugisha, Diakite; Sayoud
-xG/xGA do 12.12. (xG Lab) 1,86/1,95 i 1,09/2,12.
-Šutevi/u okvir po meču u ligi (FormStats) 12,4/4,3 i 9,1/3,3.
-Al-Kholood Club | 8. mjesto, 16 kola, 23 bodova, 27:32
-Kući P-R-I 4-1-2, golovi 12:15. Razmak 11 dana.
-20.12.2026 | Super Cup | Al-Nassr Riyadh 2 - 0 Al-Kholood Club
-16.12.2026 | Prof. League | Al-Fateh SC 1 - 2 Al-Kholood Club
-11.12.2026 | Prof. League | Al-Kholood Club 2 - 2 Al-Hilal Riyadh
-07.12.2026 | Prof. League | Abha Club 1 - 1 Al-Kholood Club
-04.12.2026 | Prof. League | Neom SC 1 - 3 Al-Kholood Club
-Al-Hazem | 14. mjesto, 16 kola, 13 bodova, 22:31
-U gostima P-R-I 2-1-5, golovi 14:16. Razmak 16 dana.
-15.12.2026 | Prof. League | Al-Hazem 1 - 6 Al-Qads. Khobar
-12.12.2026 | Prof. League | Al-Ettifaq Dammam 2 - 1 Al-Hazem
-05.12.2026 | Prof. League | Al-Riyadh 2 - 6 Al-Hazem
-28.11.2026 | Prof. League | Al-Hazem 0 - 1 Al-Nassr Riyadh
-29.10.2026 | Prof. League | Al-Khaleej Saihat 4 - 2 Al-Hazem
-H2H (domaćin prvi)
-12.03.2026 | Prof. League | Al-Hazem 2 - 1 Al-Kholood Club
-21.11.2025 | Prof. League | Al-Kholood Club 1 - 2 Al-Hazem
-FairXG: nedostupan, zamjena Poisson
-Lambda domaćin/gost: 1.83035714 / 1.79107143
-Nezavisni Poisson: 1 39.86% | X 21.86% | 2 38.28% | 1X 61.72% | X2 60.14% | 12 78.14% | GG 69.96% | 2+ 87.64% | 3+ 70.10%
-Tržište bez marže (1xbet 08:03, staro)
-1 46.77% | X 24.88% | 2 28.35% | 1X 71.65% | X2 53.23% | 12 75.12% | GG 59.79% | 2+ 78.74% | 3+ 56.96%
-Odstupanje modela od tržišta u pp:
-1 -6.91 | X -3.02 | 2 +9.93 | GG +10.17 | 2+ +8.90 | 3+ +13.15 | 12 +3.02 | 1X -9.93 | X2 +6.91
-Napad nakon ponderisanja 1.70/1.52, primljeni 2.06/1.96.
-Zbir λ 3.62 daje više izgleda za 3+ nego tržište.
-Model koristi realizaciju i ne prilagođava jačinu rivala ili zamjene.
-Izvori
-https://tipsterarea.com/match/al-kholood-club-al-hazem-professional-league-saudi-arabia-961413
-Dopuna 12:07 BiH | Šest golova gosta protiv Al Riyadha diže prosjek u samo osam gostovanja. Zato je model optimističniji za GG i 3+ od tržišta i od starog xG gosta.
-Form V1 (odvojeno) insufficient | baza λ iz bloka, liga 443/288.
-HA HD AA AD po 0/5 potpunih redova, svi null. Nema težina ni prognoze.
-Nedostaju upareni npxG/npxGA, tadašnja snaga rivala i udjeli igrača
-za najmanje tri meča po jedinici. Izvori kao gore, tabela TipsterArea.
-https://www.sportsmole.co.uk/football/al-hazm/preview/al-kholood-vs-al-hazem-prediction-team-news-lineups_612051.html
-https://prod-public-api.livescore.com/v1/api/app/date/soccer/20261231/0?countryCode=GB
-https://fairxg.com/sport/football
-https://xglabfootball.com/en/matches/al-kholood-al-hazem-2026-12-31/
-https://formstats.net/match/1603121-al-kholood-vs-al-hazm?m=shots_total
-
-3. Al Ittihad – Al Taawoun
-Početak: 18:00 BiH | zakazano
-LiveScore ID: 1845726
-ZVANIČNA | provjera 12:05–12:07 BiH
-Izostanci prema najavama i procjena uticaja:
-Wissing bez Hameda Al-Ghamdija. Rios, Saad Al-Mousa i Mukhtar Ali upitni.
-Ako izostane vezni dvojac iz najave, slabija zaštita od kontri povećava GG.
-Rasović bez Fahada Al-Rashidija i Rajaba, Al Hurayji suspendovan. Sabayt
-vjerovatno na boku protiv Bergwijna, što pogoduje domaćinu i En-Nesyriju na
-centaršut. Gost u borbi za opstanak može tražiti El Bahraouija iza visoke
-linije.
-Mogući sastavi prema Sports Mole
-Rajkovic; Al Shanqti, Pereira, Sharahili, Abdi; Rios, Ali; Al Sahafi, Aouar, Bergwijn; En Nesyri
-Mailson; Sabayt, Belaid, Mahnsahi, Al Mufarrij; Al Ghamdi, El Mahdioui, Guiagon; Al Kuwaykibi, Hamdallah, El Bahraoui
-xG/xGA zadnjih 10 s podacima (DeepPreviews) 1,65/1,83 i 0,96/1,52.
-Šutevi/u okvir zadnja tri kući/vani (Betshoot) 17,7/6,3 i 9/2,7.
-FairXG prikazuje samo hipotetički susret bez datuma. Isključen.
-https://fairxg.com/sport/football/match/al-ittihad-vs-al-taawoun
-Distance between them is 720.7 km
-Al-Ittihad Jeddah | 5. mjesto, 16 kola, 33 bodova, 31:18
-Kući P-R-I 5-3-0, golovi 16:10. Razmak 10 dana.
-21.12.2026 | Prof. League | Al-Ittihad Jeddah 4 - 4 Al-Shabab Riyadh
-17.12.2026 | Prof. League | Al-Riyadh 0 - 2 Al-Ittihad Jeddah
-11.12.2026 | Prof. League | Al-Ittihad Jeddah 1 - 1 Al-Ahli Jeddah
-07.12.2026 | AFC Champ. League | Al-Wasl Dubai 4 - 2 Al-Ittihad Jeddah
-04.12.2026 | Prof. League | Al-Khaleej Saihat 2 - 2 Al-Ittihad Jeddah
-Al-Taawoun | 16. mjesto, 16 kola, 12 bodova, 11:24
-U gostima P-R-I 0-2-6, golovi 6:15. Razmak 13 dana.
-18.12.2026 | Prof. League | Al-Taawoun 2 - 0 Al-Faisaly Harmah
-12.12.2026 | Prof. League | Neom SC 0 - 0 Al-Taawoun
-09.12.2026 | ACL Two | Al-Rayyan SC 1 - 3 Al-Taawoun
-03.12.2026 | Prof. League | Al-Taawoun 2 - 1 Abha Club
-28.11.2026 | Prof. League | Al-Ahli Jeddah 3 - 1 Al-Taawoun
-H2H (domaćin prvi)
-29.04.2026 | Prof. League | Al-Taawoun 0 - 2 Al-Ittihad Jeddah
-03.01.2026 | Prof. League | Al-Ittihad Jeddah 1 - 0 Al-Taawoun
-06.02.2025 | Prof. League | Al-Taawoun 1 - 2 Al-Ittihad Jeddah
-29.08.2024 | Prof. League | Al-Ittihad Jeddah 2 - 1 Al-Taawoun
-05.04.2024 | Prof. League | Al-Ittihad Jeddah 0 - 0 Al-Taawoun
-FairXG: nedostupan, zamjena Poisson
-Lambda domaćin/gost: 1.80625000 / 0.94375000
-Nezavisni Poisson: 1 57.67% | X 22.91% | 2 19.42% | 1X 80.58% | X2 42.33% | 12 77.09% | GG 51.05% | 2+ 76.03% | 3+ 51.85%
-Tržište bez marže (1xbet 08:03, staro)
-1 62.01% | X 21.09% | 2 16.90% | 1X 83.10% | X2 37.99% | 12 78.91% | GG 56.53% | 2+ 80.31% | 3+ 60.36%
-Odstupanje modela od tržišta u pp:
-1 -4.34 | X +1.83 | 2 +2.52 | GG -5.48 | 2+ -4.29 | 3+ -8.50 | 12 -1.83 | 1X -2.52 | X2 +4.34
-Napad nakon ponderisanja 1.96/0.71, primljeni 1.17/1.65.
-Zbir λ 2.75 daje manje izgleda za 3+ nego tržište.
-Model koristi realizaciju i ne prilagođava jačinu rivala ili zamjene.
-Izvori
-https://tipsterarea.com/match/al-ittihad-jeddah-al-taawoun-professional-league-saudi-arabia-961414
-Dopuna 12:07 BiH | Samo šest pogodaka gosta na strani spušta GG i 3+ ispod tržišta. Umor nakon posljednjeg nastupa manje je uvjerljiv razlog uz razmak od najmanje deset dana.
-Form V1 (odvojeno) insufficient | baza λ iz bloka, liga 443/288.
-HA HD AA AD po 0/5 potpunih redova, svi null. Nema težina ni prognoze.
-Nedostaju upareni npxG/npxGA, tadašnja snaga rivala i udjeli igrača
-za najmanje tri meča po jedinici. Izvori kao gore, tabela TipsterArea.
-https://www.sportsmole.co.uk/football/al-ittihad/preview/al-ittihad-vs-al-taawoun-prediction-team-news-lineups_612050.html
-https://prod-public-api.livescore.com/v1/api/app/date/soccer/20261231/0?countryCode=GB
-https://fairxg.com/sport/football
-https://deeppreviews.com/previews/al-ittihad-fc-vs-al-taawon-2026-12-31
-https://www.betshoot.com/football/19778851-Al-Ittihad-vs-Al-Taawoun-prediction/
+4. Al Nassr – Al Hilal
+17:30 BiH | LiveScore 1845729
+Zvanična | čitanje 12:01–12:04 BiH 01.01.2027
+Postecoglou – Inzaghi. Sports Mole prijavljuje povrede
+Al-Ghannama, Angela, Boushala, I. Martineza i Al-Amrija.
+Coman malo vjerovatan, Al-Dawsari i Akcicek upitni kod gosta.
+Al-Najdijev crveni iz Azije ne računam kao ligašku suspenziju.
+Najava kontradiktorna oko Felixa, status otvoren.
+Mogući XI prema Sports Mole:
+Bento / Yahya Simakan Aman Al-Najdi / Al-Ghamdi Costa /
+Al-Hamdan Felix Mane / Ronaldo
+Bono / Mahzari Tambakti Koulibaly Hernandez /
+Milinkovic-Savic Neves Kanno / Martinelli Watkins Summerville
+Yahya i Aman u izmijenjenoj odbrani mogu ostaviti više
+prostora krilima gosta. Al-Hamdan umjesto Angela mijenja širinu.
+Derbi za vrh, tri boda razlike. Domaćin sa manje odmora.
+Osam domaćih pobjeda diže 1 u modelu, ali 28 gostujućih
+golova Hilala i xGA 0,49 objašnjavaju prednost gosta.
+https://www.sportsmole.co.uk/football/al-nassr/preview/al-nassr-vs-al-hilal-prediction-team-news-lineups_612115.html
+https://www1.spl.com.sa/en/teams/al-nassr
+https://www1.spl.com.sa/en/teams/al-hilal
+Razmak dana D/G 5/11
+Gradski derbi u Rijadu.
+Al-Nassr Riyadh | 2. mjesto, 16 kola, 40 bodova, 37:17
+Kući P-R-I 8-0-0 golovi 19:6
+27.12.2026 AFC Champ. League Al-Nassr Riyadh 1 - 2 Al-Wasl Dubai
+23.12.2026 Super Cup Al-Ahli Jeddah 1 - 3 Al-Nassr Riyadh
+20.12.2026 Super Cup Al-Nassr Riyadh 2 - 0 Al-Kholood Club
+16.12.2026 Prof. League Al-Fayha 2 - 4 Al-Nassr Riyadh
+12.12.2026 Prof. League Al-Nassr Riyadh 2 - 1 Al-Shabab Riyadh
+Al-Hilal Riyadh | 1. mjesto, 16 kola, 43 bodova, 45:12
+Vani P-R-I 7-1-0 golovi 28:6
+21.12.2026 Prof. League Al-Riyadh 0 - 4 Al-Hilal Riyadh
+17.12.2026 Prof. League Al-Hilal Riyadh 1 - 0 Abha Club
+11.12.2026 Prof. League Al-Kholood Club 2 - 2 Al-Hilal Riyadh
+07.12.2026 AFC Champ. League Al-Hilal Riyadh 1 - 0 Al-Ain FC
+03.12.2026 Prof. League Al-Hilal Riyadh 3 - 0 Diriyah Club
+H2H
+12.05.2026 Prof. League Al-Nassr Riyadh 1 - 1 Al-Hilal Riyadh
+12.01.2026 Prof. League Al-Hilal Riyadh 3 - 1 Al-Nassr Riyadh
+04.04.2025 Prof. League Al-Hilal Riyadh 1 - 3 Al-Nassr Riyadh
+01.11.2024 Prof. League Al-Nassr Riyadh 1 - 1 Al-Hilal Riyadh
+17.08.2024 Super Cup Al-Nassr Riyadh 1 - 4 Al-Hilal Riyadh
+Moneyball sezona xG/xGA, šutevi/u okvir po meču D pa G
+1.96/1.11 16.9/6.3 | 3.23/0.49 20.6/7.1
+https://moneyball-odds.com/previews/al-nassr-vs-al-hilal-2027-01-01
+https://tipsterarea.com/match/al-nassr-riyadh-al-hilal-riyadh-professional-league-saudi-arabia-961461
+λ D/G 1.54375 / 2.0125 | liga 1.5442176870748299
+Redom % 1 X 2 1X X2 12 GG 2+ 3+
+P 29.77 21.51 48.71 51.29 70.23 78.49 68.13 86.99 68.94
+M 25.68 24.60 49.72 50.28 74.32 75.40 66.43 83.38 65.17
+P-M 4.09 -3.09 -1.01 1.01 -4.09 3.09 1.70 3.61 3.77
+FairXG 12:02–12:03 BiH | liga podaci do 30.12.
+Sva tržišta nedostupna. What-if matchup bez datuma,
+profili bez potvrđenog para, KSA 0 upcoming.
+https://fairxg.com/sport/football?competition=KSA
+https://fairxg.com/sport/football/match/al-nassr-vs-al-hilal
+https://fairxg.com/team/football/Al%20Nassr
+https://fairxg.com/team/football/Al%20Hilal
 
 IRAN – PERSIAN GULF PRO LEAGUE
-Broj utakmica: 0
-https://prod-public-api.livescore.com/v1/api/app/date/soccer/20261231/0?countryCode=GB
-https://tipsterarea.com/matches/date-31-12-2026
 Za ovaj dan nema mečeva na programu u ovoj ligi.
