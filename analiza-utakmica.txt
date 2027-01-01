@@ -105,6 +105,40 @@ https://fairxg.com/sport/football?competition=E0
 https://fairxg.com/sport/football/match/leeds-vs-everton
 https://fairxg.com/team/football/Leeds
 https://fairxg.com/team/football/Everton
+Dopuna 12:06 BiH | paralelni test, bez promjene zvaničnog P.
+form_v1 dcb0eef126d2a9b39492f1a770094c2473a2d8c6
+2027-01-01T20:00:00Z home_base 1.5750000000000002 away_base 0.7888888888888889
+league_mean 1.4111111111111112 | HA HD AA AD svaka 5×null.
+insufficient, nema težina. Nedostaju uporedivi npxG/npxGA,
+istorijski udjeli minuta i doprinosa, stil i taktika po redu.
+MIX V2 P = λ gore, F i K nedostupni. X datiran gore.
+Lite provjera 12:05–12:06, po redoslijedu forme D/G.
+g za/protiv, r min 0.75 max 1.25 (liga po timu / tadašnji
+prosjek protivnika primljenih/datih), w teren 1 ili 0.8.
+Bez preklapanja minuta i uporedivih šuteva faktor 1.
+Normalizacija po jedinici, 60% baza + 40% prosjek jedinica.
+Izvan lige bez r izostavljeno. Nejasan minut mogućeg crvenog
+izostavljen po LiveScore Inc-f 44 (D3 Leeds, D2 i D5 Abha,
+G1 Fateh, prema paru). Provjera po datumu u UTC:
+https://prod-public-api.livescore.com/v1/api/app/date/soccer/YYYYMMDD/0?countryCode=GB
+D1 5/0 1.250000/1.032609 0.8
+https://tipsterarea.com/match/hull-city-leeds-premier-league-england-961288
+D2 0/2 0.984783/0.781034 0.8
+https://tipsterarea.com/match/aston-villa-leeds-premier-league-england-961074
+D4 0/0 1.250000/0.916667 0.8
+https://tipsterarea.com/match/liverpool-leeds-premier-league-england-959516
+D5 2/1 0.750000/1.052941 1
+https://tipsterarea.com/match/leeds-ipswich-premier-league-england-958440
+G1 0/0 1.079545/0.750000 0.8
+https://tipsterarea.com/match/everton-manchester-city-premier-league-england-961290
+G2 0/2 0.906000/1.250000 0.8
+https://tipsterarea.com/match/everton-sunderland-premier-league-england-961075
+G3 1/2 1.052419/1.250000 1
+https://tipsterarea.com/match/nottingham-everton-premier-league-england-960658
+G5 1/2 1.250000/0.750000 1
+https://tipsterarea.com/match/brighton-everton-premier-league-england-959834
+Lite λ 1.6606862745098039 / 0.736692363765284
+{'1': 0.5952524685043169, 'X': 0.2412657178300836, '2': 0.16348181366549316, '1X': 0.8365181863344004, 'X2': 0.40474753149557674, 'GG': 0.42225288488901624, '2+': 0.6909877913776699, '3+': 0.42960622682096883}
 
 ITALIJA – SERIE A
 Za ovaj dan nema mečeva na programu u ovoj ligi.
@@ -210,6 +244,36 @@ https://fairxg.com/sport/football?competition=KSA
 https://fairxg.com/sport/football/match/abha-vs-al-fateh
 https://fairxg.com/team/football/Abha
 https://fairxg.com/team/football/Al%20Fateh
+Dopuna 12:06 BiH | paralelni test, bez promjene zvaničnog P.
+form_v1 dcb0eef126d2a9b39492f1a770094c2473a2d8c6
+2027-01-01T12:50:00Z home_base 1.29375 away_base 1.1125
+league_mean 1.5442176870748299 | HA HD AA AD svaka 5×null.
+insufficient, nema težina. Nedostaju uporedivi npxG/npxGA,
+istorijski udjeli minuta i doprinosa, stil i taktika po redu.
+MIX V2 P = λ gore, F i K nedostupni. X nedostupan.
+Lite provjera 12:05–12:06, po redoslijedu forme D/G.
+g za/protiv, r min 0.75 max 1.25 (liga po timu / tadašnji
+prosjek protivnika primljenih/datih), w teren 1 ili 0.8.
+Bez preklapanja minuta i uporedivih šuteva faktor 1.
+Normalizacija po jedinici, 60% baza + 40% prosjek jedinica.
+Izvan lige bez r izostavljeno. Nejasan minut mogućeg crvenog
+izostavljen po LiveScore Inc-f 44 (D3 Leeds, D2 i D5 Abha,
+G1 Fateh, prema paru). Provjera po datumu u UTC:
+https://prod-public-api.livescore.com/v1/api/app/date/soccer/YYYYMMDD/0?countryCode=GB
+D1 0/1 1.250000/0.750000 0.8
+https://tipsterarea.com/match/al-hilal-riyadh-abha-club-professional-league-saudi-arabia-960282
+D3 1/1 0.750000/0.891168 1
+https://tipsterarea.com/match/abha-club-al-kholood-club-professional-league-saudi-arabia-959097
+D4 1/2 0.842868/1.250000 0.8
+https://tipsterarea.com/match/al-taawoun-abha-club-professional-league-saudi-arabia-958231
+G3 1/3 0.876597/1.205320 1
+https://tipsterarea.com/match/al-fayha-al-fateh-sc-professional-league-saudi-arabia-958505
+G4 1/0 0.750000/1.250000 0.8
+https://tipsterarea.com/match/al-fateh-sc-al-riyadh-professional-league-saudi-arabia-957013
+G5 0/2 1.250000/0.750000 1
+https://tipsterarea.com/match/al-hilal-riyadh-al-fateh-sc-professional-league-saudi-arabia-952887
+Lite λ 1.2512368775475964 / 1.0415225490427062
+{'1': 0.41066060260801707, 'X': 0.2822118248437926, '2': 0.30712757254811685, '1X': 0.6928724274518097, 'X2': 0.5893393973919094, 'GG': 0.4619198257543218, '2+': 0.6674727548243659, '3+': 0.40204018458720925}
 
 3. NEOM SC – Al Ahli
 15:00 BiH | LiveScore 1845731
@@ -262,6 +326,35 @@ https://fairxg.com/sport/football?competition=KSA
 https://fairxg.com/sport/football/match/neom-sc-vs-al-ahli
 https://fairxg.com/team/football/Neom%20SC
 https://fairxg.com/team/football/Al%20Ahli
+Dopuna 12:06 BiH | paralelni test, bez promjene zvaničnog P.
+form_v1 dcb0eef126d2a9b39492f1a770094c2473a2d8c6
+2027-01-01T14:00:00Z home_base 1.59375 away_base 1.6375
+league_mean 1.5442176870748299 | HA HD AA AD svaka 5×null.
+insufficient, nema težina. Nedostaju uporedivi npxG/npxGA,
+istorijski udjeli minuta i doprinosa, stil i taktika po redu.
+MIX V2 P = λ gore, F i K nedostupni. X nedostupan.
+Lite provjera 12:05–12:06, po redoslijedu forme D/G.
+g za/protiv, r min 0.75 max 1.25 (liga po timu / tadašnji
+prosjek protivnika primljenih/datih), w teren 1 ili 0.8.
+Bez preklapanja minuta i uporedivih šuteva faktor 1.
+Normalizacija po jedinici, 60% baza + 40% prosjek jedinica.
+Izvan lige bez r izostavljeno. Nejasan minut mogućeg crvenog
+izostavljen po LiveScore Inc-f 44 (D3 Leeds, D2 i D5 Abha,
+G1 Fateh, prema paru). Provjera po datumu u UTC:
+https://prod-public-api.livescore.com/v1/api/app/date/soccer/YYYYMMDD/0?countryCode=GB
+D1 2/4 1.235294/0.913043 0.8
+https://tipsterarea.com/match/al-shabab-riyadh-neom-sc-professional-league-saudi-arabia-960212
+D2 0/0 0.870513/1.250000 1
+https://tipsterarea.com/match/neom-sc-al-taawoun-professional-league-saudi-arabia-959577
+D3 1/3 0.750000/0.936572 1
+https://tipsterarea.com/match/neom-sc-al-kholood-club-professional-league-saudi-arabia-958317
+D4 0/1 1.250000/0.788139 0.8
+https://tipsterarea.com/match/al-ittihad-jeddah-neom-sc-professional-league-saudi-arabia-957060
+G3 3/1 1.009911/1.058002 0.8
+https://tipsterarea.com/match/al-ahli-jeddah-al-ettifaq-dammam-professional-league-saudi-arabia-960167
+G4 1/1 1.250000/0.808235 1
+https://tipsterarea.com/match/al-ittihad-jeddah-al-ahli-jeddah-professional-league-saudi-arabia-959418
+Lite nedovoljno redova po jedinici [4, 4, 2, 2]
 
 4. Al Nassr – Al Hilal
 17:30 BiH | LiveScore 1845729
@@ -322,6 +415,35 @@ https://fairxg.com/sport/football?competition=KSA
 https://fairxg.com/sport/football/match/al-nassr-vs-al-hilal
 https://fairxg.com/team/football/Al%20Nassr
 https://fairxg.com/team/football/Al%20Hilal
+Dopuna 12:06 BiH | paralelni test, bez promjene zvaničnog P.
+form_v1 dcb0eef126d2a9b39492f1a770094c2473a2d8c6
+2027-01-01T16:30:00Z home_base 1.54375 away_base 2.0125
+league_mean 1.5442176870748299 | HA HD AA AD svaka 5×null.
+insufficient, nema težina. Nedostaju uporedivi npxG/npxGA,
+istorijski udjeli minuta i doprinosa, stil i taktika po redu.
+MIX V2 P = λ gore, F i K nedostupni. X nedostupan.
+Lite provjera 12:05–12:06, po redoslijedu forme D/G.
+g za/protiv, r min 0.75 max 1.25 (liga po timu / tadašnji
+prosjek protivnika primljenih/datih), w teren 1 ili 0.8.
+Bez preklapanja minuta i uporedivih šuteva faktor 1.
+Normalizacija po jedinici, 60% baza + 40% prosjek jedinica.
+Izvan lige bez r izostavljeno. Nejasan minut mogućeg crvenog
+izostavljen po LiveScore Inc-f 44 (D3 Leeds, D2 i D5 Abha,
+G1 Fateh, prema paru). Provjera po datumu u UTC:
+https://prod-public-api.livescore.com/v1/api/app/date/soccer/YYYYMMDD/0?countryCode=GB
+D4 4/2 0.937500/1.125000 0.8
+https://tipsterarea.com/match/al-fayha-al-nassr-riyadh-professional-league-saudi-arabia-960213
+D5 2/1 1.250000/0.881818 1
+https://tipsterarea.com/match/al-nassr-riyadh-al-shabab-riyadh-professional-league-saudi-arabia-959579
+G1 4/0 0.750000/1.250000 1
+https://tipsterarea.com/match/al-riyadh-al-hilal-riyadh-professional-league-saudi-arabia-960853
+G2 1/0 0.992439/1.250000 0.8
+https://tipsterarea.com/match/al-hilal-riyadh-abha-club-professional-league-saudi-arabia-960282
+G3 2/2 0.750000/0.908251 1
+https://tipsterarea.com/match/al-kholood-club-al-hilal-riyadh-professional-league-saudi-arabia-959417
+G5 3/0 1.250000/1.250000 0.8
+https://tipsterarea.com/match/al-hilal-riyadh-diriyah-club-professional-league-saudi-arabia-958232
+Lite nedovoljno redova po jedinici [2, 2, 4, 4]
 
 IRAN – PERSIAN GULF PRO LEAGUE
 Za ovaj dan nema mečeva na programu u ovoj ligi.
