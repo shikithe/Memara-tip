@@ -2846,7 +2846,7 @@
   },
   "updated_at_utc": "2027-01-01T12:11:45Z",
   "manual_review": {
-    "status": "github_published_pages_pending",
+    "status": "published",
     "reason": "Ručna dopuna Championship po zahtjevu korisnika, 13 NS. Prethodni presjek ostaje sačuvan.",
     "excluded": [
       "Millwall Wolves",
@@ -2867,6 +2867,114 @@
     "ledger_sha": "86bd2c29f324c90170daa33a90d4bb07e524e33d",
     "bank": 204.9,
     "virtual_stake": 16.94,
-    "workflow": 53150274566
+    "workflow": 53150274566,
+    "checked_at_utc": "2027-01-01T14:17:02Z",
+    "public": "https://shikithe.github.io/Memara-tip/data.json",
+    "live": "https://shikithe.github.io/Memara-tip/live-scores.json",
+    "tracked": 6,
+    "scheduled": 6,
+    "raw_verified": [
+      "69880c547b1ce73b8256ef41630d8472790b3b09",
+      "8e8f6d5ea037d994790cbf179eb139d06b0e252f"
+    ],
+    "A_in_range": 1222,
+    "A_valid": 8,
+    "A_selected": [
+      {
+        "i": 1,
+        "b": "bet365",
+        "k": "2+",
+        "a": "1.28",
+        "p": "0.798976916028716",
+        "m": "0.7455268389662027833001988069",
+        "x": "0.8",
+        "v": "0.7858701677559086958250497017",
+        "s": "0.7609129476329381458250497017",
+        "edge": "0.005913814727563130656063618",
+        "pp": "0.4620167755908695825049701700"
+      },
+      {
+        "i": 9,
+        "b": "bet365",
+        "k": "2+",
+        "a": "1.33",
+        "p": "0.7880544156272822",
+        "m": "0.7188160676532769556025369979",
+        "x": "0.76",
+        "v": "0.7637312247269603389006342495",
+        "s": "0.7376126016091888389006342495",
+        "edge": "0.015762528886857250737843552",
+        "pp": "1.185152547884003814875455030"
+      }
+    ],
+    "B_in_range": 33,
+    "B_valid": 0,
+    "B_nearest": {
+      "b": "Fonbet",
+      "pair": [
+        79,
+        500
+      ],
+      "legs": [
+        [
+          1,
+          "3+"
+        ],
+        [
+          12,
+          "3+"
+        ]
+      ],
+      "a": "2.6455",
+      "p": "0.3760535291535163496663783255",
+      "s": "0.3311100989532781193319859971",
+      "edge": "-0.0051503886243724969575961399",
+      "minimum": "-0.0331049072252156646258064516",
+      "pp": "-0.1946848846861650711622052500"
+    },
+    "B_legs": [
+      {
+        "i": 1,
+        "b": "Fonbet",
+        "k": "3+",
+        "a": "1.85",
+        "p": "0.5740035700349129",
+        "m": "0.5066666666666666666666666666",
+        "x": "0.57",
+        "v": "0.5561684516841231166666666666",
+        "s": "0.5208209230226597166666666666",
+        "edge": "0.028911635615627765833333333",
+        "pp": "1.562791114358257612612612610"
+      },
+      {
+        "i": 12,
+        "b": "Fonbet",
+        "k": "3+",
+        "a": "1.43",
+        "p": "0.6894314677586386",
+        "m": "0.6451612903225806451612903225",
+        "x": null,
+        "v": "0.6761504145278212135483870968",
+        "s": "0.6357465384294330335483870968",
+        "edge": "-0.0331049072252156646258064516",
+        "pp": "-2.315028477287808715091360250"
+      }
+    ],
+    "fixtures": [
+      "Birmingham City",
+      "Bristol City",
+      "Derby County",
+      "Middlesbrough",
+      "Norwich City",
+      "Southampton",
+      "Swansea City",
+      "Watford",
+      "West Bromwich Albion",
+      "Wrexham",
+      "Burnley",
+      "Leeds United",
+      "Al Nassr"
+    ],
+    "method": "P 50%, FairXG 25%, M 25%, bez X 70/30. Decimal. B Fonbet, Al Nassr ispod praga, zbir takođe. A osjetljiv na stres."
   }
 }
