@@ -105,6 +105,24 @@ const fetch = async url => {
   await checkEspnDirectly();
   assert.equal(scoreFor(ticket,leg,0,currentData).score,'1:2');
 
+  // A LiveScore ID must not be interpreted as an ESPN ID. Match by teams + kickoff.
+  leg.fixture_id = 'livescore:football:ned.1:1857579';
+  leg.league = 'ned.1';
+  liveScores = null;
+  events = [event];
+  await checkEspnDirectly();
+  assert.equal(scoreFor(ticket,leg,0,currentData).fixture_id,leg.fixture_id);
+  assert.equal(scoreFor(ticket,leg,0,currentData).event_id,event.id);
+  assert.equal(scoreFor(ticket,leg,0,currentData).score,'1:2');
+  // Cached ESPN ID cannot bypass cross-provider team/time checks.
+  events = [{...event,competitions:[{competitors:[{...home,team:away.team},{...away,team:home.team}]}]}];
+  now+=100000;
+  await checkEspnDirectly();
+  assert.equal(scoreFor(ticket,leg,0,currentData).state,'stale');
+  events = [event,{...event,id:'401875536'}];
+  liveScores = null;
+  await checkEspnDirectly();
+  assert.equal(liveScores.matches.length,0);
   leg.fixture_id = 'livescore:football:egy.1:1857579';
   leg.league = 'egy.1';
   placeholder.fixture_id = leg.fixture_id;
