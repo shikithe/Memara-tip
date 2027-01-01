@@ -1,23 +1,394 @@
 {
   "date": "2027-01-01",
-  "published": "Čeka se današnja ponuda",
-  "publication_type": "awaiting_daily_publication",
+  "published": "01.01.2027. u 15:14 (Europe/Sarajevo)",
+  "publication_type": "independent_ai_fairxg_direct_github_publisher",
   "bank_before": 221.84,
-  "daily_stake": 0,
-  "bank_after": 221.84,
-  "bank_after_stakes": 221.84,
+  "daily_stake": 13.61,
+  "bank_after": 208.23,
+  "bank_after_stakes": 208.23,
   "provisional": false,
-  "settled": true,
+  "settled": false,
   "odds_verified": false,
-  "tickets": [],
+  "tickets": [
+    {
+      "id": "A",
+      "combined_odds": 1.7024,
+      "matches": [
+        {
+          "sport": "football",
+          "fixture_id": "livescore:football:eng.2:1802611",
+          "event_id": "1802611",
+          "league": "eng.2",
+          "home": "Bristol City",
+          "away": "West Ham United",
+          "match": "Bristol City - West Ham United",
+          "start_utc": "2027-01-01T15:00:00+00:00",
+          "pick": "2+",
+          "odd": 1.28,
+          "odds_type": "bookmaker",
+          "bookmaker": "bet365",
+          "source": "https://www.singlebet.net/odds/bristol-city-vs-west-ham-2027-01-01-3874956/",
+          "quote_checked_at_utc": "2027-01-01T14:12:57.246946+00:00",
+          "final_probability_pct": 78.58701677559087,
+          "market_probability_pct": 74.55268389662028,
+          "independent_probability_pct": 79.8976916028716,
+          "analysis": "Sezona 21:45 i 48:29, domaćin kući 8:25, gost vani 25:14. Bez Twinea (zadnja loža) i Bowena (list) oba tima gube kreaciju. Greenwood i Ballard predvode domaće, Castellanos gosta. Bristol je primio 25 u 12 domaćih mečeva, West Ham dao 25 u 12 gostovanja. Dva gola moguća i bez gola domaćina. ESPN i LiveScore saglasni. Poisson 60% sezona i 40% teren, λ 0.9917 + 1.9958. Za 2+ nezavisna 79.898%, tržište 74.553%, konačna 78.587%. Bez dokazane veličine efekta sastava nema korekcije.",
+          "research": {
+            "form": {
+              "home": [
+                {
+                  "date": "2026-12-29",
+                  "competition": "Championship",
+                  "venue": "home",
+                  "opponent": "Stoke",
+                  "gf": 0,
+                  "ga": 3
+                },
+                {
+                  "date": "2026-12-26",
+                  "competition": "Championship",
+                  "venue": "away",
+                  "opponent": "Queens Park Rangers",
+                  "gf": 1,
+                  "ga": 1
+                },
+                {
+                  "date": "2026-12-19",
+                  "competition": "Championship",
+                  "venue": "home",
+                  "opponent": "Cardiff",
+                  "gf": 1,
+                  "ga": 4
+                },
+                {
+                  "date": "2026-12-12",
+                  "competition": "Championship",
+                  "venue": "away",
+                  "opponent": "West Ham",
+                  "gf": 0,
+                  "ga": 2
+                },
+                {
+                  "date": "2026-12-09",
+                  "competition": "Championship",
+                  "venue": "away",
+                  "opponent": "Derby County",
+                  "gf": 0,
+                  "ga": 3
+                }
+              ],
+              "away": [
+                {
+                  "date": "2026-12-29",
+                  "competition": "Championship",
+                  "venue": "away",
+                  "opponent": "Southampton",
+                  "gf": 3,
+                  "ga": 0
+                },
+                {
+                  "date": "2026-12-26",
+                  "competition": "Championship",
+                  "venue": "home",
+                  "opponent": "Norwich",
+                  "gf": 1,
+                  "ga": 1
+                },
+                {
+                  "date": "2026-12-19",
+                  "competition": "Championship",
+                  "venue": "away",
+                  "opponent": "Birmingham",
+                  "gf": 2,
+                  "ga": 0
+                },
+                {
+                  "date": "2026-12-12",
+                  "competition": "Championship",
+                  "venue": "home",
+                  "opponent": "Bristol City",
+                  "gf": 2,
+                  "ga": 0
+                },
+                {
+                  "date": "2026-12-08",
+                  "competition": "Championship",
+                  "venue": "home",
+                  "opponent": "Middlesbrough",
+                  "gf": 0,
+                  "ga": 2
+                }
+              ]
+            },
+            "absences": {
+              "home": [
+                {
+                  "player": "Scott Twine",
+                  "status": "izostanak prema najavi FairXG"
+                },
+                {
+                  "player": "Lorent Tolaj",
+                  "status": "izostanak prema najavi FairXG"
+                },
+                {
+                  "player": "Cameron Pring",
+                  "status": "izostanak prema najavi FairXG"
+                }
+              ],
+              "away": [
+                {
+                  "player": "Jarrod Bowen",
+                  "status": "izostanak prema najavi FairXG"
+                },
+                {
+                  "player": "Manor Solomon",
+                  "status": "izostanak prema najavi FairXG"
+                }
+              ]
+            },
+            "summary": "Sezona 21:45 i 48:29, domaćin kući 8:25, gost vani 25:14.",
+            "injuries": "Bez Twinea (zadnja loža) i Bowena (list) oba tima gube kreaciju. Greenwood i Ballard predvode domaće, Castellanos gosta. Bristol je primio 25 u 12 domaćih mečeva, West Ham dao 25 u 12 gostovanja. Dva gola moguća i bez gola domaćina. ESPN i LiveScore saglasni.",
+            "pros": [
+              "Sezona 21:45 i 48:29, domaćin kući 8:25, gost vani 25:14."
+            ],
+            "risks": [
+              "Bez Twinea (zadnja loža) i Bowena (list) oba tima gube kreaciju. Greenwood i Ballard predvode domaće, Castellanos gosta. Bristol je primio 25 u 12 domaćih mečeva, West Ham dao 25 u 12 gostovanja. Dva gola moguća i bez gola domaćina. ESPN i LiveScore saglasni."
+            ],
+            "sources": [
+              [
+                "www.singlebet.net",
+                "https://www.singlebet.net/odds/bristol-city-vs-west-ham-2027-01-01-3874956/"
+              ],
+              [
+                "prod-public-api.livescore.com",
+                "https://prod-public-api.livescore.com/v1/api/app/date/soccer/20270101/0?countryCode=GB"
+              ],
+              [
+                "prod-public-api.livescore.com",
+                "https://prod-public-api.livescore.com/v1/api/app/lineups/soccer/1802611?countryCode=GB"
+              ],
+              [
+                "tipsterarea.com",
+                "https://tipsterarea.com/match/bristol-city-west-ham-championship-england-961430"
+              ],
+              [
+                "fairxg.com",
+                "https://fairxg.com/sport/football/match/bristol-city-vs-west-ham"
+              ],
+              [
+                "site.api.espn.com",
+                "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/summary?event=401879664"
+              ]
+            ],
+            "conclusion": "Poisson 60% sezona i 40% teren, λ 0.9917 + 1.9958. Za 2+ nezavisna 79.898%, tržište 74.553%, konačna 78.587%. Bez dokazane veličine efekta sastava nema korekcije."
+          },
+          "research_sources": [
+            "https://www.singlebet.net/odds/bristol-city-vs-west-ham-2027-01-01-3874956/",
+            "https://prod-public-api.livescore.com/v1/api/app/date/soccer/20270101/0?countryCode=GB",
+            "https://prod-public-api.livescore.com/v1/api/app/lineups/soccer/1802611?countryCode=GB",
+            "https://tipsterarea.com/match/bristol-city-west-ham-championship-england-961430",
+            "https://fairxg.com/sport/football/match/bristol-city-vs-west-ham",
+            "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/summary?event=401879664"
+          ],
+          "goals_line": 1.5,
+          "fairxg_probability_pct": 80,
+          "fairxg_source": "https://fairxg.com/sport/football/match/bristol-city-vs-west-ham"
+        },
+        {
+          "sport": "football",
+          "fixture_id": "livescore:football:eng.2:1802621",
+          "event_id": "1802621",
+          "league": "eng.2",
+          "home": "Wrexham",
+          "away": "Bolton Wanderers",
+          "match": "Wrexham - Bolton Wanderers",
+          "start_utc": "2027-01-01T15:00:00+00:00",
+          "pick": "2+",
+          "odd": 1.33,
+          "odds_type": "bookmaker",
+          "bookmaker": "bet365",
+          "source": "https://www.singlebet.net/odds/wrexham-vs-bolton-2027-01-01-3874966/",
+          "quote_checked_at_utc": "2027-01-01T14:13:08.930819+00:00",
+          "final_probability_pct": 76.37312247269602,
+          "market_probability_pct": 71.8816067653277,
+          "independent_probability_pct": 78.80544156272822,
+          "analysis": "Sezona 28:26 i 38:44, domaćin kući 18:11, gost vani 21:23. Windass i O’Hare zbog problema sa skočnim zglobom nedostaju u kreaciji. O’Brien i Cadamarteri preuzimaju napad. Boltonovih 21:23 u gostima podržava 2+, ali domaćin je primio samo 11 na svom terenu. Poisson 60% sezona i 40% teren, λ 1.5833 + 1.3333. Za 2+ nezavisna 78.805%, tržište 71.882%, konačna 76.373%. Bez dokazane veličine efekta sastava nema korekcije.",
+          "research": {
+            "form": {
+              "home": [
+                {
+                  "date": "2026-12-29",
+                  "competition": "Championship",
+                  "venue": "home",
+                  "opponent": "Blackburn",
+                  "gf": 0,
+                  "ga": 1
+                },
+                {
+                  "date": "2026-12-26",
+                  "competition": "Championship",
+                  "venue": "away",
+                  "opponent": "Stoke",
+                  "gf": 2,
+                  "ga": 1
+                },
+                {
+                  "date": "2026-12-19",
+                  "competition": "Championship",
+                  "venue": "home",
+                  "opponent": "Queens Park Rangers",
+                  "gf": 2,
+                  "ga": 1
+                },
+                {
+                  "date": "2026-12-11",
+                  "competition": "Championship",
+                  "venue": "away",
+                  "opponent": "Bolton",
+                  "gf": 0,
+                  "ga": 1
+                },
+                {
+                  "date": "2026-12-08",
+                  "competition": "Championship",
+                  "venue": "home",
+                  "opponent": "Charlton",
+                  "gf": 2,
+                  "ga": 0
+                }
+              ],
+              "away": [
+                {
+                  "date": "2026-12-29",
+                  "competition": "Championship",
+                  "venue": "away",
+                  "opponent": "Middlesbrough",
+                  "gf": 2,
+                  "ga": 3
+                },
+                {
+                  "date": "2026-12-26",
+                  "competition": "Championship",
+                  "venue": "home",
+                  "opponent": "Burnley",
+                  "gf": 2,
+                  "ga": 1
+                },
+                {
+                  "date": "2026-12-19",
+                  "competition": "Championship",
+                  "venue": "away",
+                  "opponent": "Watford",
+                  "gf": 2,
+                  "ga": 3
+                },
+                {
+                  "date": "2026-12-11",
+                  "competition": "Championship",
+                  "venue": "home",
+                  "opponent": "Wrexham",
+                  "gf": 1,
+                  "ga": 0
+                },
+                {
+                  "date": "2026-12-08",
+                  "competition": "Championship",
+                  "venue": "away",
+                  "opponent": "Swansea",
+                  "gf": 2,
+                  "ga": 1
+                }
+              ]
+            },
+            "absences": {
+              "home": [
+                {
+                  "player": "Josh Windass",
+                  "status": "izostanak prema najavi FairXG"
+                },
+                {
+                  "player": "Callum O'Hare",
+                  "status": "izostanak prema najavi FairXG"
+                },
+                {
+                  "player": "Sam Smith",
+                  "status": "izostanak prema najavi FairXG"
+                }
+              ],
+              "away": []
+            },
+            "summary": "Sezona 28:26 i 38:44, domaćin kući 18:11, gost vani 21:23.",
+            "injuries": "Windass i O’Hare zbog problema sa skočnim zglobom nedostaju u kreaciji. O’Brien i Cadamarteri preuzimaju napad. Boltonovih 21:23 u gostima podržava 2+, ali domaćin je primio samo 11 na svom terenu.",
+            "pros": [
+              "Sezona 28:26 i 38:44, domaćin kući 18:11, gost vani 21:23."
+            ],
+            "risks": [
+              "Windass i O’Hare zbog problema sa skočnim zglobom nedostaju u kreaciji. O’Brien i Cadamarteri preuzimaju napad. Boltonovih 21:23 u gostima podržava 2+, ali domaćin je primio samo 11 na svom terenu."
+            ],
+            "sources": [
+              [
+                "www.singlebet.net",
+                "https://www.singlebet.net/odds/wrexham-vs-bolton-2027-01-01-3874966/"
+              ],
+              [
+                "prod-public-api.livescore.com",
+                "https://prod-public-api.livescore.com/v1/api/app/date/soccer/20270101/0?countryCode=GB"
+              ],
+              [
+                "prod-public-api.livescore.com",
+                "https://prod-public-api.livescore.com/v1/api/app/lineups/soccer/1802621?countryCode=GB"
+              ],
+              [
+                "tipsterarea.com",
+                "https://tipsterarea.com/match/wrexham-bolton-championship-england-961438"
+              ],
+              [
+                "fairxg.com",
+                "https://fairxg.com/sport/football/match/wrexham-vs-bolton"
+              ],
+              [
+                "site.api.espn.com",
+                "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/summary?event=401880564"
+              ]
+            ],
+            "conclusion": "Poisson 60% sezona i 40% teren, λ 1.5833 + 1.3333. Za 2+ nezavisna 78.805%, tržište 71.882%, konačna 76.373%. Bez dokazane veličine efekta sastava nema korekcije."
+          },
+          "research_sources": [
+            "https://www.singlebet.net/odds/wrexham-vs-bolton-2027-01-01-3874966/",
+            "https://prod-public-api.livescore.com/v1/api/app/date/soccer/20270101/0?countryCode=GB",
+            "https://prod-public-api.livescore.com/v1/api/app/lineups/soccer/1802621?countryCode=GB",
+            "https://tipsterarea.com/match/wrexham-bolton-championship-england-961438",
+            "https://fairxg.com/sport/football/match/wrexham-vs-bolton",
+            "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/summary?event=401880564"
+          ],
+          "goals_line": 1.5,
+          "fairxg_probability_pct": 76,
+          "fairxg_source": "https://fairxg.com/sport/football/match/wrexham-vs-bolton"
+        }
+      ],
+      "analysis": "Nezavisni događaji 60.019%, stres 56.126%. Prihvatljiv uz rizik.",
+      "joint_probability_pct_if_independent": 60.019358569660184,
+      "label": "FIXEVI",
+      "stake": 13.61,
+      "status": "objavljen",
+      "payout": 0
+    }
+  ],
   "total_payout": 0,
   "net_change": 0,
-  "analysis_status": "Prethodni tiket je u arhivi. Današnji tiketi još nisu objavljeni.",
-  "selection_method": "MemaraSix · nezavisna analiza",
+  "analysis_status": "MemaraSix A/B · nezavisna analiza fudbalske ponude",
+  "selection_method": "MemaraSix A/B · FairXG i alternativni izvori",
   "pending_ticket_statuses": {
-    "C": "preskočen"
+    "C": "preskočen",
+    "A": "objavljen"
   },
   "pending_ticket_reasons": {
-    "C": "Manje od četiri provjerena meča za 2+."
-  }
+    "C": "Manje od četiri provjerena meča za 2+.",
+    "A": ""
+  },
+  "published_at_utc": "2027-01-01T14:14:47.658137+00:00",
+  "daily_budget": 22.18,
+  "football_ab_budget": 18.85,
+  "reserved_nba_c_budget": 3.33,
+  "odds_verification_note": "Vrsta i izvor kvote navedeni su uz svaki virtuelni tip."
 }
