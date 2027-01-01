@@ -1,6 +1,6 @@
 {
   "date": "2027-01-01",
-  "phase": "checking",
+  "phase": "checking_pages",
   "started_at_utc": "2027-01-01T12:05:50Z",
   "offer_sha": "e362f4cd712f8f90e0cd810a0119687fea693917",
   "analysis_sha": "9f396bfded74ab978a8b61a407b976ddd5beee47",
@@ -9,5 +9,96 @@
     "expires_at_utc": "2027-01-01T12:35:50Z"
   },
   "fixtures_count": 4,
-  "official": 4
+  "official": 4,
+  "status": "skipped",
+  "audit": {
+    "eligible_count": 3,
+    "rejected": [],
+    "min_probability_pct": 30,
+    "approved_at_utc": "2027-01-01T12:09:10+00:00",
+    "candidate_count": 3,
+    "combination_count": 0,
+    "status": "skipped",
+    "reason": "Manje od četiri provjerena meča za 2+.",
+    "date": "2027-01-01",
+    "timestamp_utc": "2027-01-01T12:09:20.722904+00:00"
+  },
+  "audit_sha": "362568b676af0287bba846fb72af6e38cf8d44e2",
+  "ledger_sha": "2d22dd1c116529715f7801cf9b940ecd629a25b6",
+  "approval_commit": "7a909621106a936fd039c4470648fe9165c1f58e",
+  "workflow": 53136371083,
+  "workflow_conclusion": "success",
+  "available": 4,
+  "checked": 4,
+  "excluded": [
+    "Abha – Al Fateh 13:50 BiH <14:00"
+  ],
+  "eligible": 3,
+  "combinations": 0,
+  "best_product": null,
+  "stake": 0,
+  "github": "C preskočen, Pages još bez razloga",
+  "matches": [
+    {
+      "match": "Leeds United - Everton",
+      "start_utc": "2027-01-01T20:00:00+00:00",
+      "source": "https://www.singlebet.net/odds/leeds-vs-everton-2027-01-01-3868987/",
+      "quote_checked_at_utc": "2027-01-01T12:09:04.150Z",
+      "odd": 1.4,
+      "final_probability_pct": 68.36136472075009,
+      "fixture_id": "espn:football:eng.1:401879182",
+      "research_sources": [
+        "https://www.singlebet.net/odds/leeds-vs-everton-2027-01-01-3868987/",
+        "https://prod-public-api.livescore.com/v1/api/app/date/soccer/20270101/0?countryCode=GB",
+        "https://www.leedsunited.com/en/news/late-calls-to-be-made-admits-daniel-farke-ahead-of-everton-clash",
+        "https://www.evertonfc.com/news/2026/december/31/everton-team-news-for-2027-opener-at-leeds/",
+        "https://www.sportsmole.co.uk/football/leeds-united/top-four-race/team-news/leeds-vs-everton-injury-suspension-list-predicted-xis_612103.html",
+        "https://www.premierleague.com/en/match/2645380/leeds-united-vs-everton/info",
+        "https://moneyball-odds.com/previews/leeds-united-vs-everton-2027-01-01",
+        "https://tipsterarea.com/match/leeds-everton-premier-league-england-961427",
+        "https://fairxg.com/sport/football/match/leeds-vs-everton"
+      ],
+      "status": "NS"
+    },
+    {
+      "match": "NEOM SC - Al Ahli",
+      "start_utc": "2027-01-01T14:00:00+00:00",
+      "source": "https://www.singlebet.net/odds/neom-sc-vs-al-ahli-sc-2027-01-01-3917065/",
+      "quote_checked_at_utc": "2027-01-01T12:09:04.150Z",
+      "odd": 1.24,
+      "final_probability_pct": 83.28314246256892,
+      "fixture_id": "livescore:football:ksa.1:1845731",
+      "research_sources": [
+        "https://www.singlebet.net/odds/neom-sc-vs-al-ahli-sc-2027-01-01-3917065/",
+        "https://prod-public-api.livescore.com/v1/api/app/date/soccer/20270101/0?countryCode=GB",
+        "https://www1.spl.com.sa/en/teams/al-ahli",
+        "https://www.fotmob.com/en-GB/matches/al-ahli-vs-neom-sc/ihex4nds",
+        "https://www.footballant.com/match/al-ahli-sfc-vs-neom-sc/2021-9200/intel",
+        "https://elhasel.com/en/sports/team/al-ahli-saudi",
+        "https://moneyball-odds.com/previews/neom-sc-vs-al-ahli-2027-01-01",
+        "https://tipsterarea.com/match/neom-sc-al-ahli-jeddah-professional-league-saudi-arabia-961460"
+      ],
+      "status": "NS"
+    },
+    {
+      "match": "Al Nassr - Al Hilal",
+      "start_utc": "2027-01-01T16:30:00+00:00",
+      "source": "https://www.singlebet.net/odds/al-nassr-vs-al-hilal-2027-01-01-3917063/",
+      "quote_checked_at_utc": "2027-01-01T12:09:04.150Z",
+      "odd": 1.14,
+      "final_probability_pct": 86.99387887044854,
+      "fixture_id": "livescore:football:ksa.1:1845729",
+      "research_sources": [
+        "https://www.singlebet.net/odds/al-nassr-vs-al-hilal-2027-01-01-3917063/",
+        "https://prod-public-api.livescore.com/v1/api/app/date/soccer/20270101/0?countryCode=GB",
+        "https://www.sportsmole.co.uk/football/al-nassr/preview/al-nassr-vs-al-hilal-prediction-team-news-lineups_612115.html",
+        "https://www1.spl.com.sa/en/teams/al-nassr",
+        "https://www1.spl.com.sa/en/teams/al-hilal",
+        "https://moneyball-odds.com/previews/al-nassr-vs-al-hilal-2027-01-01",
+        "https://tipsterarea.com/match/al-nassr-riyadh-al-hilal-riyadh-professional-league-saudi-arabia-961461"
+      ],
+      "status": "NS"
+    }
+  ],
+  "updated_at_utc": "2027-01-01T12:09:46Z"
 }
