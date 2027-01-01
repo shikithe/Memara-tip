@@ -148,17 +148,43 @@
   ],
   "errors": "Početni format ponude prilagođen lokalno, Fonbet dopunjen direktnim čitanjem. Pages nakon osvježenja potvrđen.",
   "manual_review": {
-    "status": "reviewed",
+    "status": "github_published_pages_pending",
     "reason": "Ručna dopuna Championship po zahtjevu korisnika, 13 NS. Prethodni presjek ostaje sačuvan.",
     "excluded": [
       "Millwall Wolves",
       "Abha Al Fateh",
       "NEOM Al Ahli"
     ],
-    "updated_at_utc": "2027-01-01T14:14:26Z"
-  },
-  "reservation": {
-    "id": "manual-20270101-7-3596f373",
-    "expires_at_utc": "2027-01-01T14:44:26.000Z"
+    "updated_at_utc": "2027-01-01T14:15:28Z",
+    "approval_sha": "62cc2593ecf39f40f2a41b45396da779327a218d",
+    "audit": {
+      "eligible_count": 13,
+      "rejected": [],
+      "min_probability_pct": 30,
+      "approved_at_utc": "2027-01-01T14:14:42+00:00",
+      "candidate_count": 13,
+      "combination_count": 715,
+      "best_probability_pct": 47.29591419742333,
+      "best_probability_pct_exact": "47.29591419742333138514130177",
+      "combined_odds": 1.9092645,
+      "fixtures": [
+        "livescore:football:ksa.1:1845729",
+        "livescore:football:eng.2:1802614",
+        "livescore:football:eng.2:1802612",
+        "livescore:football:eng.2:1802611"
+      ],
+      "status": "published",
+      "tickets": [
+        "C"
+      ],
+      "daily_stake_added": 3.33,
+      "bank_after_stakes": 204.9,
+      "date": "2027-01-01",
+      "timestamp_utc": "2027-01-01T14:15:00.664216+00:00"
+    },
+    "ledger_sha": "86bd2c29f324c90170daa33a90d4bb07e524e33d",
+    "bank": 204.9,
+    "virtual_stake": 16.94,
+    "workflow": 53150281245
   }
 }
