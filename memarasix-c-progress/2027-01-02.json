@@ -2,15 +2,859 @@
   "date": "2027-01-02",
   "scheduled_for": "2027-01-02T12:00:00Z",
   "started_at_utc": "2027-01-02T12:06:32Z",
-  "phase": "quote_refresh",
+  "phase": "github_published_pages_pending",
   "source_fingerprint": {
     "offer": "08bb4801ad575843aceab3e044a6a266d854ca5f",
     "analysis": "65c67c4fe1e2872cfc9f32e7a61310c9b86c3ec7"
   },
-  "fixtures": {},
+  "fixtures": {
+    "1785476": {
+      "league": "ita.1",
+      "home": "AS Roma",
+      "away": "Frosinone",
+      "start_utc": "2027-01-02T17:00:00+00:00",
+      "status": "complete",
+      "open_items": "ukupni šutevi, brojčani efekat zamjene / potvrda službenog sastava; nepopunjeno nije nula. Status: ZVANIČNA.",
+      "quote_status": "scheduled; analyst must confirm source identity and price",
+      "lineup": "Službeni XI nije potvrđen u LiveScore osvježenju.",
+      "quote_count": 1,
+      "rejections": []
+    },
+    "1785485": {
+      "league": "ita.1",
+      "home": "Cagliari",
+      "away": "Genoa",
+      "start_utc": "2027-01-02T11:30:00+00:00",
+      "status": "complete",
+      "open_items": "ukupni šutevi, brojčani efekat zamjene; nepopunjeno nije nula. Status: ZVANIČNA.",
+      "quote_status": "LiveScore state 37'",
+      "lineup": "Službeni XI nije potvrđen u LiveScore osvježenju.",
+      "quote_count": 0,
+      "rejections": [
+        "LiveScore state 37'"
+      ]
+    },
+    "1785487": {
+      "league": "ita.1",
+      "home": "Monza",
+      "away": "AC Milan",
+      "start_utc": "2027-01-02T19:45:00+00:00",
+      "status": "complete",
+      "open_items": "ukupni šutevi, brojčani efekat zamjene / potvrda službenog sastava; nepopunjeno nije nula. Status: ZVANIČNA.",
+      "quote_status": "scheduled; analyst must confirm source identity and price",
+      "lineup": "Službeni XI nije potvrđen u LiveScore osvježenju.",
+      "quote_count": 1,
+      "rejections": []
+    },
+    "1785490": {
+      "league": "ita.1",
+      "home": "Torino",
+      "away": "Venezia",
+      "start_utc": "2027-01-02T14:00:00+00:00",
+      "status": "complete",
+      "open_items": "ukupni šutevi, brojčani efekat zamjene / potvrda službenog sastava; nepopunjeno nije nula. Status: ZVANIČNA.",
+      "quote_status": "scheduled; analyst must confirm source identity and price",
+      "lineup": "Službeni XI nije potvrđen u LiveScore osvježenju.",
+      "quote_count": 2,
+      "rejections": []
+    },
+    "1785492": {
+      "league": "ita.1",
+      "home": "Fiorentina",
+      "away": "Lazio",
+      "start_utc": "2027-01-02T14:00:00+00:00",
+      "status": "complete",
+      "open_items": "ukupni šutevi, brojčani efekat zamjene / potvrda službenog sastava; nepopunjeno nije nula. Status: ZVANIČNA.",
+      "quote_status": "scheduled; analyst must confirm source identity and price",
+      "lineup": "Službeni XI nije potvrđen u LiveScore osvježenju.",
+      "quote_count": 2,
+      "rejections": []
+    },
+    "1793687": {
+      "league": "eng.1",
+      "home": "AFC Bournemouth",
+      "away": "Aston Villa",
+      "start_utc": "2027-01-02T17:30:00+00:00",
+      "status": "complete",
+      "open_items": "ukupni šutevi, brojčani efekat zamjene / potvrda službenog sastava; nepopunjeno nije nula. Status: ZVANIČNA.",
+      "quote_status": "scheduled; analyst must confirm source identity and price",
+      "lineup": "Službeni XI nije potvrđen u LiveScore osvježenju.",
+      "quote_count": 2,
+      "rejections": []
+    },
+    "1793691": {
+      "league": "eng.1",
+      "home": "Brighton",
+      "away": "Manchester United",
+      "start_utc": "2027-01-02T12:30:00+00:00",
+      "status": "complete",
+      "open_items": "ukupni šutevi, brojčani efekat zamjene / potvrda službenog sastava; nepopunjeno nije nula. Status: ZVANIČNA.",
+      "quote_status": "Kickoff before 14:00 or within 20 minutes",
+      "lineup": "LiveScore objavio XI: Bart Verbruggen, Olivier Boscagli, Pascal Struijk, Luka Vuskovic, Ferdi Kadıoğlu,  Chema Andres, Pascal Groß, Maxime De Cuyper, Jack Hinshelwood, Diego Gomez, Charalampos Kostoulas / Senne Lammens, Diogo Dalot, Lisandro Martínez, Harry Maguire, Noussair Mazraoui, Kobbie Mainoo, Youri Tielemans, Patrick Dorgu, Bruno Fernandes, Bryan Mbeumo, Marcus Rashford.",
+      "quote_count": 0,
+      "rejections": [
+        "Kickoff before 14:00 or within 20 minutes"
+      ]
+    },
+    "1793694": {
+      "league": "eng.1",
+      "home": "Brentford",
+      "away": "Crystal Palace",
+      "start_utc": "2027-01-02T15:00:00+00:00",
+      "status": "complete",
+      "open_items": "ukupni šutevi, brojčani efekat zamjene / potvrda službenog sastava; nepopunjeno nije nula. Status: ZVANIČNA.",
+      "quote_status": "scheduled; analyst must confirm source identity and price",
+      "lineup": "Službeni XI nije potvrđen u LiveScore osvježenju.",
+      "quote_count": 2,
+      "rejections": []
+    },
+    "1793695": {
+      "league": "eng.1",
+      "home": "Nottingham Forest",
+      "away": "Fulham",
+      "start_utc": "2027-01-02T15:00:00+00:00",
+      "status": "complete",
+      "open_items": "ukupni šutevi, brojčani efekat zamjene / potvrda službenog sastava; nepopunjeno nije nula. Status: ZVANIČNA.",
+      "quote_status": "scheduled; analyst must confirm source identity and price",
+      "lineup": "Službeni XI nije potvrđen u LiveScore osvježenju.",
+      "quote_count": 2,
+      "rejections": []
+    },
+    "1793697": {
+      "league": "eng.1",
+      "home": "Arsenal",
+      "away": "Ipswich Town",
+      "start_utc": "2027-01-02T15:00:00+00:00",
+      "status": "complete",
+      "open_items": "ukupni šutevi, brojčani efekat zamjene / potvrda službenog sastava; nepopunjeno nije nula. Status: ZVANIČNA.",
+      "quote_status": "scheduled; analyst must confirm source identity and price",
+      "lineup": "Službeni XI nije potvrđen u LiveScore osvježenju.",
+      "quote_count": 2,
+      "rejections": []
+    },
+    "1793702": {
+      "league": "eng.1",
+      "home": "Liverpool",
+      "away": "Coventry City",
+      "start_utc": "2027-01-02T15:00:00+00:00",
+      "status": "complete",
+      "open_items": "ukupni šutevi, brojčani efekat zamjene / potvrda službenog sastava; nepopunjeno nije nula. Status: ZVANIČNA.",
+      "quote_status": "scheduled; analyst must confirm source identity and price",
+      "lineup": "Službeni XI nije potvrđen u LiveScore osvježenju.",
+      "quote_count": 2,
+      "rejections": []
+    },
+    "1793710": {
+      "league": "eng.1",
+      "home": "Sunderland",
+      "away": "Hull City",
+      "start_utc": "2027-01-02T15:00:00+00:00",
+      "status": "complete",
+      "open_items": "ukupni šutevi, brojčani efekat zamjene / potvrda službenog sastava; nepopunjeno nije nula. Status: ZVANIČNA.",
+      "quote_status": "scheduled; analyst must confirm source identity and price",
+      "lineup": "Službeni XI nije potvrđen u LiveScore osvježenju.",
+      "quote_count": 2,
+      "rejections": []
+    },
+    "1794781": {
+      "league": "fra.1",
+      "home": "Brest",
+      "away": "Marseille",
+      "start_utc": "2027-01-02T16:00:00+00:00",
+      "status": "complete",
+      "open_items": "ukupni šutevi, brojčani efekat zamjene / potvrda službenog sastava; nepopunjeno nije nula. Status: ZVANIČNA.",
+      "quote_status": "scheduled; analyst must confirm source identity and price",
+      "lineup": "Službeni XI nije potvrđen u LiveScore osvježenju.",
+      "quote_count": 1,
+      "rejections": []
+    },
+    "1794787": {
+      "league": "fra.1",
+      "home": "Lorient",
+      "away": "Auxerre",
+      "start_utc": "2027-01-02T20:00:00+00:00",
+      "status": "complete",
+      "open_items": "ukupni šutevi, brojčani efekat zamjene / potvrda službenog sastava; nepopunjeno nije nula. Status: ZVANIČNA.",
+      "quote_status": "scheduled; analyst must confirm source identity and price",
+      "lineup": "Službeni XI nije potvrđen u LiveScore osvježenju.",
+      "quote_count": 2,
+      "rejections": []
+    },
+    "1794789": {
+      "league": "fra.1",
+      "home": "Toulouse",
+      "away": "Angers",
+      "start_utc": "2027-01-02T20:00:00+00:00",
+      "status": "complete",
+      "open_items": "ukupni šutevi, brojčani efekat zamjene / potvrda službenog sastava; nepopunjeno nije nula. Status: ZVANIČNA.",
+      "quote_status": "scheduled; analyst must confirm source identity and price",
+      "lineup": "Službeni XI nije potvrđen u LiveScore osvježenju.",
+      "quote_count": 2,
+      "rejections": []
+    },
+    "1794790": {
+      "league": "fra.1",
+      "home": "Troyes",
+      "away": "Rennes",
+      "start_utc": "2027-01-02T20:00:00+00:00",
+      "status": "complete",
+      "open_items": "ukupni šutevi, brojčani efekat zamjene / potvrda službenog sastava; nepopunjeno nije nula. Status: ZVANIČNA.",
+      "quote_status": "scheduled; analyst must confirm source identity and price",
+      "lineup": "Službeni XI nije potvrđen u LiveScore osvježenju.",
+      "quote_count": 1,
+      "rejections": []
+    },
+    "1794791": {
+      "league": "fra.1",
+      "home": "AS Monaco",
+      "away": "Nice",
+      "start_utc": "2027-01-02T20:00:00+00:00",
+      "status": "complete",
+      "open_items": "ukupni šutevi, brojčani efekat zamjene / potvrda službenog sastava; nepopunjeno nije nula. Status: ZVANIČNA.",
+      "quote_status": "scheduled; analyst must confirm source identity and price",
+      "lineup": "Službeni XI nije potvrđen u LiveScore osvježenju.",
+      "quote_count": 2,
+      "rejections": []
+    },
+    "1800728": {
+      "league": "isr.1",
+      "home": "Hapoel Jerusalem",
+      "away": "Ironi Tiberias",
+      "start_utc": "2027-01-02T16:00:00+00:00",
+      "status": "partial",
+      "open_items": "FairXG datiran, xG, xGA, ukupni šutevi, brojčani efekat zamjene / potvrda službenog sastava, nezavisna/primary potvrda ključnih izostanaka, X (FairXG) nije validan za miks; nepopunjeno nije nula. Status: DJELIMIČNA.",
+      "quote_status": "scheduled; analyst must confirm source identity and price",
+      "lineup": "Službeni XI nije potvrđen u LiveScore osvježenju.",
+      "quote_count": 0,
+      "rejections": [
+        "Nema svježe otvorene cijene nakon provjere izvora i aliasa"
+      ]
+    },
+    "1800735": {
+      "league": "isr.1",
+      "home": "Maccabi Haifa",
+      "away": "Hapoel Ironi Kiryat Shmona",
+      "start_utc": "2027-01-02T13:00:00+00:00",
+      "status": "partial",
+      "open_items": "FairXG datiran, xG, xGA, ukupni šutevi, brojčani efekat zamjene / potvrda službenog sastava, nezavisna/primary potvrda ključnih izostanaka, X (FairXG) nije validan za miks; nepopunjeno nije nula. Status: DJELIMIČNA.",
+      "quote_status": "scheduled; analyst must confirm source identity and price",
+      "lineup": "Službeni XI nije potvrđen u LiveScore osvježenju.",
+      "quote_count": 1,
+      "rejections": []
+    },
+    "1800737": {
+      "league": "isr.1",
+      "home": "Maccabi Petach Tikva",
+      "away": "Beitar Jerusalem",
+      "start_utc": "2027-01-02T17:30:00+00:00",
+      "status": "complete",
+      "open_items": "FairXG datiran, xG, xGA, ukupni šutevi, brojčani efekat zamjene / potvrda službenog sastava, X (FairXG) nije validan za miks; nepopunjeno nije nula. Status: ZVANIČNA.",
+      "quote_status": "scheduled; analyst must confirm source identity and price",
+      "lineup": "Službeni XI nije potvrđen u LiveScore osvježenju.",
+      "quote_count": 0,
+      "rejections": [
+        "Nema svježe otvorene cijene nakon provjere izvora i aliasa"
+      ]
+    },
+    "1800740": {
+      "league": "isr.1",
+      "home": "Maccabi Netanya",
+      "away": "Hapoel Ramat Gan",
+      "start_utc": "2027-01-02T15:30:00+00:00",
+      "status": "partial",
+      "open_items": "FairXG datiran, xG, xGA, ukupni šutevi, brojčani efekat zamjene / potvrda službenog sastava, nezavisna/primary potvrda ključnih izostanaka, X (FairXG) nije validan za miks; nepopunjeno nije nula. Status: DJELIMIČNA.",
+      "quote_status": "scheduled; analyst must confirm source identity and price",
+      "lineup": "Službeni XI nije potvrđen u LiveScore osvježenju.",
+      "quote_count": 1,
+      "rejections": []
+    },
+    "1800742": {
+      "league": "isr.1",
+      "home": "Bnei Sakhnin",
+      "away": "Hapoel Haifa",
+      "start_utc": "2027-01-02T16:00:00+00:00",
+      "status": "complete",
+      "open_items": "FairXG datiran, xG, xGA, ukupni šutevi, brojčani efekat zamjene / potvrda službenog sastava, X (FairXG) nije validan za miks; nepopunjeno nije nula. Status: ZVANIČNA.",
+      "quote_status": "scheduled; analyst must confirm source identity and price",
+      "lineup": "Službeni XI nije potvrđen u LiveScore osvježenju.",
+      "quote_count": 1,
+      "rejections": []
+    },
+    "1810810": {
+      "league": "esp.1",
+      "home": "Levante",
+      "away": "Valencia",
+      "start_utc": "2027-01-02T15:15:00+00:00",
+      "status": "complete",
+      "open_items": "ukupni šutevi, brojčani efekat zamjene / potvrda službenog sastava; nepopunjeno nije nula. Status: ZVANIČNA.",
+      "quote_status": "scheduled; analyst must confirm source identity and price",
+      "lineup": "Službeni XI nije potvrđen u LiveScore osvježenju.",
+      "quote_count": 2,
+      "rejections": []
+    },
+    "1810814": {
+      "league": "esp.1",
+      "home": "Rayo Vallecano",
+      "away": "Atletico Madrid",
+      "start_utc": "2027-01-02T13:00:00+00:00",
+      "status": "complete",
+      "open_items": "ukupni šutevi, brojčani efekat zamjene / potvrda službenog sastava; nepopunjeno nije nula. Status: ZVANIČNA.",
+      "quote_status": "scheduled; analyst must confirm source identity and price",
+      "lineup": "LiveScore objavio XI: Emil Audero, Adrià Pedrosa, Pathé Ciss, Marash Kumbulla, Andrei Rațiu, Unai López, Oscar Valentin, Isi Palazón, Alvaro Garcia, Sergio Camello, Jorge de Frutos / Jan Oblak, Álex Grimaldo, Marc Pubill, Cristian Romero, Marcos Llorente, Johnny Cardoso,  Koke, Pablo Barrios, Giuliano Simeone, Jonathan David, Julián Álvarez.",
+      "quote_count": 1,
+      "rejections": []
+    },
+    "1810816": {
+      "league": "esp.1",
+      "home": "Real Sociedad",
+      "away": "Osasuna",
+      "start_utc": "2027-01-02T17:30:00+00:00",
+      "status": "complete",
+      "open_items": "ukupni šutevi, brojčani efekat zamjene / potvrda službenog sastava; nepopunjeno nije nula. Status: ZVANIČNA.",
+      "quote_status": "scheduled; analyst must confirm source identity and price",
+      "lineup": "Službeni XI nije potvrđen u LiveScore osvježenju.",
+      "quote_count": 2,
+      "rejections": []
+    },
+    "1810817": {
+      "league": "esp.1",
+      "home": "Espanyol",
+      "away": "Barcelona",
+      "start_utc": "2027-01-02T20:00:00+00:00",
+      "status": "complete",
+      "open_items": "ukupni šutevi, brojčani efekat zamjene / potvrda službenog sastava; nepopunjeno nije nula. Status: ZVANIČNA.",
+      "quote_status": "scheduled; analyst must confirm source identity and price",
+      "lineup": "Službeni XI nije potvrđen u LiveScore osvježenju.",
+      "quote_count": 2,
+      "rejections": []
+    },
+    "1816523": {
+      "league": "por.1",
+      "home": "Sporting CP",
+      "away": "Santa Clara",
+      "start_utc": "2027-01-02T20:30:00+00:00",
+      "status": "complete",
+      "open_items": "ukupni šutevi, brojčani efekat zamjene / potvrda službenog sastava; nepopunjeno nije nula. Status: ZVANIČNA.",
+      "quote_status": "scheduled; analyst must confirm source identity and price",
+      "lineup": "Službeni XI nije potvrđen u LiveScore osvježenju.",
+      "quote_count": 1,
+      "rejections": []
+    },
+    "1845724": {
+      "league": "ksa.1",
+      "home": "Al Faisaly",
+      "away": "Al Riyadh",
+      "start_utc": "2027-01-02T13:30:00+00:00",
+      "status": "complete",
+      "open_items": "postave/izostanci, FairXG datiran, ukupni šutevi, brojčani efekat zamjene / potvrda službenog sastava, X (FairXG) nije validan za miks; nepopunjeno nije nula. Status: ZVANIČNA.",
+      "quote_status": "scheduled; analyst must confirm source identity and price",
+      "lineup": "Službeni XI nije potvrđen u LiveScore osvježenju.",
+      "quote_count": 1,
+      "rejections": []
+    },
+    "1845730": {
+      "league": "ksa.1",
+      "home": "Al Qadsiah",
+      "away": "Al Khaleej",
+      "start_utc": "2027-01-02T16:30:00+00:00",
+      "status": "partial",
+      "open_items": "FairXG datiran, forma Al-Qadsiah Khobar, ukupni šutevi, brojčani efekat zamjene / potvrda službenog sastava, nezavisna/primary potvrda ključnih izostanaka, X (FairXG) nije validan za miks; nepopunjeno nije nula. Status: DJELIMIČNA.",
+      "quote_status": "scheduled; analyst must confirm source identity and price",
+      "lineup": "Službeni XI nije potvrđen u LiveScore osvježenju.",
+      "quote_count": 1,
+      "rejections": [
+        "Nedostaje pet provjerljivih rezultata oba kluba ili baza P"
+      ]
+    },
+    "1845736": {
+      "league": "ksa.1",
+      "home": "Al Diriyah",
+      "away": "Al Shabab",
+      "start_utc": "2027-01-02T14:55:00+00:00",
+      "status": "partial",
+      "open_items": "FairXG datiran, ukupni šutevi, brojčani efekat zamjene / potvrda službenog sastava, nezavisna/primary potvrda ključnih izostanaka, X (FairXG) nije validan za miks; nepopunjeno nije nula. Status: DJELIMIČNA.",
+      "quote_status": "scheduled; analyst must confirm source identity and price",
+      "lineup": "Službeni XI nije potvrđen u LiveScore osvježenju.",
+      "quote_count": 1,
+      "rejections": []
+    },
+    "1873779": {
+      "league": "tun.1",
+      "home": "Olympique de Beja",
+      "away": "Club Africain",
+      "start_utc": "2027-01-02T13:00:00+00:00",
+      "status": "partial",
+      "open_items": "postave/izostanci, FairXG datiran, xG/xGA/šutevi, ukupni šutevi, brojčani efekat zamjene / potvrda službenog sastava, nezavisna/primary potvrda ključnih izostanaka, X (FairXG) nije validan za miks; nepopunjeno nije nula. Status: DJELIMIČNA.",
+      "quote_status": "scheduled; analyst must confirm source identity and price",
+      "lineup": "Službeni XI nije potvrđen u LiveScore osvježenju.",
+      "quote_count": 1,
+      "rejections": [
+        "Djelimična analiza, ključna provjera kadra nedovoljna"
+      ]
+    },
+    "1873781": {
+      "league": "tun.1",
+      "home": "Esperance",
+      "away": "CA Bizertin",
+      "start_utc": "2027-01-02T13:00:00+00:00",
+      "status": "partial",
+      "open_items": "postave/izostanci, FairXG datiran, xG/xGA/šutevi, ukupni šutevi, brojčani efekat zamjene / potvrda službenog sastava, nezavisna/primary potvrda ključnih izostanaka, X (FairXG) nije validan za miks; nepopunjeno nije nula. Status: DJELIMIČNA.",
+      "quote_status": "scheduled; analyst must confirm source identity and price",
+      "lineup": "Službeni XI nije potvrđen u LiveScore osvježenju.",
+      "quote_count": 1,
+      "rejections": [
+        "Djelimična analiza, ključna provjera kadra nedovoljna"
+      ]
+    },
+    "1873782": {
+      "league": "tun.1",
+      "home": "Etoile Metlaoui",
+      "away": "PS Sakiet Eddaier",
+      "start_utc": "2027-01-02T13:00:00+00:00",
+      "status": "partial",
+      "open_items": "postave/izostanci, FairXG datiran, xG/xGA/šutevi, forma PS Sakiet Eddaier, ukupni šutevi, brojčani efekat zamjene / potvrda službenog sastava, nezavisna/primary potvrda ključnih izostanaka, X (FairXG) nije validan za miks; nepopunjeno nije nula. Status: DJELIMIČNA.",
+      "quote_status": "scheduled; analyst must confirm source identity and price",
+      "lineup": "Službeni XI nije potvrđen u LiveScore osvježenju.",
+      "quote_count": 1,
+      "rejections": [
+        "Nedostaje pet provjerljivih rezultata oba kluba ili baza P"
+      ]
+    },
+    "1873783": {
+      "league": "tun.1",
+      "home": "Avenir de La Marsa",
+      "away": "Stade Tunisien",
+      "start_utc": "2027-01-02T13:00:00+00:00",
+      "status": "partial",
+      "open_items": "postave/izostanci, FairXG datiran, xG, xGA, šutevi u okvir/meč, ukupni šutevi, brojčani efekat zamjene / potvrda službenog sastava, nezavisna/primary potvrda ključnih izostanaka, X (FairXG) nije validan za miks; nepopunjeno nije nula. Status: DJELIMIČNA.",
+      "quote_status": "scheduled; analyst must confirm source identity and price",
+      "lineup": "Službeni XI nije potvrđen u LiveScore osvježenju.",
+      "quote_count": 1,
+      "rejections": [
+        "Djelimična analiza, ključna provjera kadra nedovoljna"
+      ]
+    }
+  },
   "publication": {
-    "status": "in_progress"
+    "status": "github_published_pages_pending",
+    "date": "2027-01-02",
+    "ledger_sha": "282737c956bcd3a3f70affdb88f4c3a9ca7acf6c",
+    "live_sha": "005da197a04ec99588d92b1d1c7176861439d620",
+    "bank_before": 228.07,
+    "daily_stake": 22.8,
+    "bank_after_stakes": 205.27,
+    "public_last_check": "HTTP 200, prethodni prikaz bez tiketa",
+    "tickets": [
+      {
+        "id": "C",
+        "stake": 3.43,
+        "combined_odds": 1.61019378,
+        "matches": [
+          {
+            "fixture_id": "livescore:football:ita.1:1785492",
+            "home": "Fiorentina",
+            "away": "Lazio",
+            "pick": "2+",
+            "odd": 1.18,
+            "start_utc": "2027-01-02T14:00:00+00:00"
+          },
+          {
+            "fixture_id": "livescore:football:ita.1:1785476",
+            "home": "AS Roma",
+            "away": "Frosinone",
+            "pick": "2+",
+            "odd": 1.07,
+            "start_utc": "2027-01-02T17:00:00+00:00"
+          },
+          {
+            "fixture_id": "livescore:football:fra.1:1794790",
+            "home": "Troyes",
+            "away": "Rennes",
+            "pick": "2+",
+            "odd": 1.17,
+            "start_utc": "2027-01-02T20:00:00+00:00"
+          },
+          {
+            "fixture_id": "livescore:football:esp.1:1810817",
+            "home": "Espanyol",
+            "away": "Barcelona",
+            "pick": "2+",
+            "odd": 1.09,
+            "start_utc": "2027-01-02T20:00:00+00:00"
+          }
+        ]
+      }
+    ]
   },
   "offer_count": 34,
-  "official_count": 25
+  "official_count": 25,
+  "updated_at_utc": "2027-01-02T12:12:52Z",
+  "next_step": "Provjera javnih podataka i završna evidencija",
+  "approval": {
+    "commit_sha": "7f3013ee45cf4514c6b2e7906f86e05ebc78487f",
+    "blob_sha": "f81b4149981bf689e04b79fe80d166a165d02817",
+    "approved_at_utc": "2027-01-02T12:10:34Z",
+    "run_id": 53295443747
+  },
+  "audit": {
+    "eligible_count": 25,
+    "rejected": [],
+    "min_probability_pct": 30,
+    "approved_at_utc": "2027-01-02T12:10:34+00:00",
+    "candidate_count": 25,
+    "combination_count": 12650,
+    "best_probability_pct": 59.95631870864235,
+    "best_probability_pct_exact": "59.95631870864234980745176818",
+    "combined_odds": 1.61019378,
+    "fixtures": [
+      "livescore:football:ita.1:1785476",
+      "livescore:football:fra.1:1794790",
+      "livescore:football:esp.1:1810817",
+      "livescore:football:ita.1:1785492"
+    ],
+    "status": "published",
+    "tickets": [
+      "C"
+    ],
+    "daily_stake_added": 3.43,
+    "bank_after_stakes": 205.27,
+    "date": "2027-01-02",
+    "timestamp_utc": "2027-01-02T12:11:15.246808+00:00"
+  },
+  "audit_sha": "e4ac57a900e84517da27e0bb90241adb49c0f349",
+  "counts": {
+    "available": 34,
+    "checked": 34,
+    "eligible": 25,
+    "rejected": 9,
+    "combinations": 12650,
+    "best": "59.95631870864234980745176818"
+  },
+  "candidates": [
+    {
+      "fixture_id": "livescore:football:ita.1:1785476",
+      "home": "AS Roma",
+      "away": "Frosinone",
+      "league": "ita.1",
+      "start_utc": "2027-01-02T17:00:00+00:00",
+      "odd": 1.07,
+      "bookmaker": "Betano",
+      "source": "https://www.singlebet.net/odds/as-roma-vs-frosinone-2027-01-02-3860200/",
+      "checked_at": "2027-01-02T12:08:04.733118+00:00",
+      "p": 90.13068855563024,
+      "analysis": "Roma 16 meč., W-D-L 10-3-3, golovi 41:17; kući 8 meč., W-D-L 6-1-1, golovi 21:8; Frosinone 16 meč., W-D-L 8-3-5, golovi 37:32; u gostima 7 meč., W-D-L 2-2-3, golovi 12:16. Roma 2.587500000000/1.037500000000; Frosinone 2.073214285714/2.114285714286. λ_home=2.350892857143; λ_away=1.555357142857; ukupno=3.906250000000. Mancini i Molina prema FairXG odsutni; protiv dobre gostujuće produkcije Frosinonea to može oslabiti Roma odbranu. Roma izražen domaći napad; bez dokazivog efekta izostanka nema korekcije. Službeni XI nije potvrđen u LiveScore osvježenju. Brojčani efekt zamjene nije dokazan; λ ostaje iz prvog presjeka. Za 2+ P=90.1306885556302500%, FairXG=90.0%, tržište bez marže=89.37437934458788%. Nezavisna baza 60% sezonski GF/GA + 40% teren, nepromijenjena. Pesimistični test sezona/teren 89.3678029999999900%; prag 93.45794392523364485981308411%; očekivani neto po jedinici -0.035601632454756325. Cijena otvorena u presjeku, vrijeme ažuriranja nepoznato."
+    },
+    {
+      "fixture_id": "livescore:football:fra.1:1794790",
+      "home": "Troyes",
+      "away": "Rennes",
+      "league": "fra.1",
+      "start_utc": "2027-01-02T20:00:00+00:00",
+      "odd": 1.17,
+      "bookmaker": "Betano",
+      "source": "https://www.singlebet.net/odds/troyes-vs-rennes-2027-01-02-3862102/",
+      "checked_at": "2027-01-02T12:08:07.789554+00:00",
+      "p": 88.48837196025559,
+      "analysis": "Troyes 14 meč., W-D-L 4-2-8, golovi 13:24; kući 7 meč., W-D-L 2-1-4, golovi 9:14; Rennais 14 meč., W-D-L 7-2-5, golovi 32:30; u gostima 6 meč., W-D-L 1-1-4, golovi 10:18. Troyes 1.071428571429/1.828571428571; Rennais 2.038095238095/2.485714285714. λ_home=1.778571428571; λ_away=1.933333333333; ukupno=3.711904761905. Liga: novo trenersko vođstvo Rennes (Regragui, prvi ligaški meč), tri uzastopne pobjede u svim takmičenjima pred ovaj susret. Troyes ima kadrovske probleme prema FotMob/FairXG. Službeni XI nije potvrđen u LiveScore osvježenju. Brojčani efekt zamjene nije dokazan; λ ostaje iz prvog presjeka. Za 2+ P=88.4883719602555900%, FairXG=81.0%, tržište bez marže=81.03727714748784%. Nezavisna baza 60% sezonski GF/GA + 40% teren, nepromijenjena. Pesimistični test sezona/teren 86.78386400%; prag 85.47008547008547008547008547%; očekivani neto po jedinici 0.035313951934990403. Cijena otvorena u presjeku, vrijeme ažuriranja nepoznato."
+    },
+    {
+      "fixture_id": "livescore:football:esp.1:1810817",
+      "home": "Espanyol",
+      "away": "Barcelona",
+      "league": "esp.1",
+      "start_utc": "2027-01-02T20:00:00+00:00",
+      "odd": 1.09,
+      "bookmaker": "Betano",
+      "source": "https://www.singlebet.net/odds/espanyol-vs-barcelona-2027-01-02-3880785/",
+      "checked_at": "2027-01-02T12:08:07.651953+00:00",
+      "p": 86.86515758086124,
+      "analysis": "Espanyol 17 meč., W-D-L 5-6-6, golovi 19:17; kući 8 meč., W-D-L 1-4-3, golovi 7:8; Barcelona 18 meč., W-D-L 17-0-1, golovi 71:18; u gostima 8 meč., W-D-L 8-0-0, golovi 35:7. Espanyol 1.020588235294/1.000000000000; Barcelona 4.116666666667/0.950000000000. λ_home=0.985294117647; λ_away=2.558333333333; ukupno=3.543627450980. Edu Expósito i Moscardo prema FairXG odsutni, vezna kontrola Espanyola može biti slabija. Barcelona visoka sezonska produktivnost; derbi i raspoloživost napadača važni za GG/3+. Službeni XI nije potvrđen u LiveScore osvježenju. Brojčani efekt zamjene nije dokazan; λ ostaje iz prvog presjeka. Za 2+ P=86.8651575808612300%, FairXG=88.0%, tržište bez marže=87.73903262092239%. Nezavisna baza 60% sezonski GF/GA + 40% teren, nepromijenjena. Pesimistični test sezona/teren 86.73568700%; prag 91.74311926605504587155963303%; očekivani neto po jedinici -0.053169782368612593. Cijena otvorena u presjeku, vrijeme ažuriranja nepoznato."
+    },
+    {
+      "fixture_id": "livescore:football:ita.1:1785492",
+      "home": "Fiorentina",
+      "away": "Lazio",
+      "league": "ita.1",
+      "start_utc": "2027-01-02T14:00:00+00:00",
+      "odd": 1.18,
+      "bookmaker": "Betano",
+      "source": "https://www.singlebet.net/odds/fiorentina-vs-lazio-2027-01-02-3860204/",
+      "checked_at": "2027-01-02T12:08:04.673002+00:00",
+      "p": 86.54270269272624,
+      "analysis": "Fiorentina 16 meč., W-D-L 3-3-10, golovi 21:34; kući 8 meč., W-D-L 1-3-4, golovi 11:17; Lazio 16 meč., W-D-L 13-3-0, golovi 40:15; u gostima 8 meč., W-D-L 7-1-0, golovi 23:7. Fiorentina 1.337500000000/2.125000000000; Lazio 2.650000000000/0.912500000000. λ_home=1.125000000000; λ_away=2.387500000000; ukupno=3.512500000000. Oulai suspendovan u FairXG izvještaju: manjak u veznom redu. Lazio sa znatno boljom sezonskom efikasnošću; domaći rizik primljenih golova. Službeni XI nije potvrđen u LiveScore osvježenju. Brojčani efekt zamjene nije dokazan; λ ostaje iz prvog presjeka. Za 2+ P=86.5427026927262400%, FairXG=81.0%, tržište bez marže=80.59210526315789%. Nezavisna baza 60% sezonski GF/GA + 40% teren, nepromijenjena. Pesimistični test sezona/teren 85.7356800%; prag 84.74576271186440677966101695%; očekivani neto po jedinici 0.021203891774169632. Cijena otvorena u presjeku, vrijeme ažuriranja nepoznato."
+    },
+    {
+      "fixture_id": "livescore:football:esp.1:1810816",
+      "home": "Real Sociedad",
+      "away": "Osasuna",
+      "league": "esp.1",
+      "start_utc": "2027-01-02T17:30:00+00:00",
+      "odd": 1.2,
+      "bookmaker": "bet365",
+      "source": "https://www.singlebet.net/odds/real-sociedad-vs-osasuna-2027-01-02-3880791/",
+      "checked_at": "2027-01-02T12:08:04.746499+00:00",
+      "p": 85.00691326727461,
+      "analysis": "Real Sociedad 18 meč., W-D-L 8-1-9, golovi 28:37; kući 9 meč., W-D-L 5-1-3, golovi 12:15; Osasuna 17 meč., W-D-L 5-4-8, golovi 17:32; u gostima 8 meč., W-D-L 1-1-6, golovi 8:25. Real Sociedad 1.466666666667/1.900000000000; Osasuna 1.000000000000/2.379411764706. λ_home=1.923039215686; λ_away=1.450000000000; ukupno=3.373039215686. Barrenetxea i Soler prema FairXG odsutni; slabija krilna/vezna kreativnost. Osasuna ima slabiji gostujući učinak od ukupnog, ali Sociedad prima dosta golova. Službeni XI nije potvrđen u LiveScore osvježenju. Brojčani efekt zamjene nije dokazan; λ ostaje iz prvog presjeka. Za 2+ P=85.0069132672746100%, FairXG=80.0%, tržište bez marže=78.94736842105263%. Nezavisna baza 60% sezonski GF/GA + 40% teren, nepromijenjena. Pesimistični test sezona/teren 83.47973300%; prag 83.33333333333333333333333333%; očekivani neto po jedinici 0.020082959207295320. Cijena otvorena u presjeku, vrijeme ažuriranja nepoznato."
+    },
+    {
+      "fixture_id": "livescore:football:esp.1:1810814",
+      "home": "Rayo Vallecano",
+      "away": "Atletico Madrid",
+      "league": "esp.1",
+      "start_utc": "2027-01-02T13:00:00+00:00",
+      "odd": 1.14,
+      "bookmaker": "Fonbet",
+      "source": "https://line01w.bk6bba-resources.com/events/list?lang=en&scopeMarket=1600",
+      "checked_at": "2027-01-02T12:07:58.099369+00:00",
+      "p": 82.86196248051407,
+      "analysis": "Rayo Vallecano 17 meč., W-D-L 6-3-8, golovi 21:32; kući 9 meč., W-D-L 5-1-3, golovi 14:16; Atletico Madrid 18 meč., W-D-L 12-2-4, golovi 39:22; u gostima 10 meč., W-D-L 8-0-2, golovi 20:9. Rayo Vallecano 1.363398692810/1.840522875817; Atletico Madrid 2.100000000000/1.093333333333. λ_home=1.228366013072; λ_away=1.970261437908; ukupno=3.198627450980. Batalla (golman) i Luiz Felipe prema FairXG odsutni; zaštita gola može oslabiti, a povratak Juliána Álvareza u kadar prema AS nije potvrda starta. LiveScore objavio XI: Emil Audero, Adrià Pedrosa, Pathé Ciss, Marash Kumbulla, Andrei Rațiu, Unai López, Oscar Valentin, Isi Palazón, Alvaro Garcia, Sergio Camello, Jorge de Frutos / Jan Oblak, Álex Grimaldo, Marc Pubill, Cristian Romero, Marcos Llorente, Johnny Cardoso,  Koke, Pablo Barrios, Giuliano Simeone, Jonathan David, Julián Álvarez. Brojčani efekt zamjene nije dokazan; λ ostaje iz prvog presjeka. Za 2+ P=82.8619624805140700%, FairXG=79.0%, tržište bez marže=81.12582781456953%. Nezavisna baza 60% sezonski GF/GA + 40% teren, nepromijenjena. Pesimistični test sezona/teren 81.7612709999999900%; prag 87.71929824561403508771929825%; očekivani neto po jedinici -0.055373627722139602. Cijena otvorena u presjeku, vrijeme ažuriranja nepoznato."
+    },
+    {
+      "fixture_id": "livescore:football:eng.1:1793694",
+      "home": "Brentford",
+      "away": "Crystal Palace",
+      "league": "eng.1",
+      "start_utc": "2027-01-02T15:00:00+00:00",
+      "odd": 1.22,
+      "bookmaker": "Betano",
+      "source": "https://www.singlebet.net/odds/brentford-vs-crystal-palace-2027-01-02-3868984/",
+      "checked_at": "2027-01-02T12:08:04.827020+00:00",
+      "p": 82.7343873686617,
+      "analysis": "Brentford 18 meč., W-D-L 7-8-3, golovi 32:18; kući 9 meč., W-D-L 4-3-2, golovi 17:9; Crystal Palace 18 meč., W-D-L 3-4-11, golovi 23:41; u gostima 9 meč., W-D-L 1-3-5, golovi 11:21. Brentford 1.822222222222/1.000000000000; Crystal Palace 1.255555555556/2.300000000000. λ_home=2.061111111111; λ_away=1.127777777778; ukupno=3.188888888889. Collins i Hickey: manjka kontinuitet odbrane Brentforda; Palace sa izostancima u više linija. Rizik GG/3+ raste uz slabiju zaštitu gola, ali ne nužno ako se smanji ofanzivna produkcija. Službeni XI nije potvrđen u LiveScore osvježenju. Brojčani efekt zamjene nije dokazan; λ ostaje iz prvog presjeka. Za 2+ P=82.734387368661700%, FairXG=81.0%, tržište bez marže=78.09694793536805%. Nezavisna baza 60% sezonski GF/GA + 40% teren, nepromijenjena. Pesimistični test sezona/teren 82.4400650000000100%; prag 81.96721311475409836065573770%; očekivani neto po jedinici 0.00935952589767274. Cijena otvorena u presjeku, vrijeme ažuriranja nepoznato."
+    },
+    {
+      "fixture_id": "livescore:football:eng.1:1793697",
+      "home": "Arsenal",
+      "away": "Ipswich Town",
+      "league": "eng.1",
+      "start_utc": "2027-01-02T15:00:00+00:00",
+      "odd": 1.18,
+      "bookmaker": "Betano",
+      "source": "https://www.singlebet.net/odds/arsenal-vs-ipswich-2027-01-02-3868982/",
+      "checked_at": "2027-01-02T12:08:04.929044+00:00",
+      "p": 81.76127111806724,
+      "analysis": "Arsenal 18 meč., W-D-L 12-5-1, golovi 31:16; kući 8 meč., W-D-L 7-1-0, golovi 19:7; Ipswich 18 meč., W-D-L 3-4-11, golovi 18:39; u gostima 9 meč., W-D-L 1-1-7, golovi 10:23. Arsenal 1.983333333333/0.883333333333; Ipswich 1.044444444444/2.322222222222. λ_home=2.152777777778; λ_away=0.963888888889; ukupno=3.116666666667. Saka se vratio treninzima, ali nastup nije potvrđen; bez njega se gubi desni krilni prodor, pa su 1 i 3+ osjetljivi na sastav. Arsenal juri naslov, Ipswich bodove za opstanak. Službeni XI nije potvrđen u LiveScore osvježenju. Brojčani efekt zamjene nije dokazan; λ ostaje iz prvog presjeka. Za 2+ P=81.7612711180672400%, FairXG=83.0%, tržište bez marže=80.59210526315789%. Nezavisna baza 60% sezonski GF/GA + 40% teren, nepromijenjena. Pesimistični test sezona/teren 78.36300100%; prag 84.74576271186440677966101695%; očekivani neto po jedinici -0.035217000806806568. Cijena otvorena u presjeku, vrijeme ažuriranja nepoznato."
+    },
+    {
+      "fixture_id": "livescore:football:ita.1:1785487",
+      "home": "Monza",
+      "away": "AC Milan",
+      "league": "ita.1",
+      "start_utc": "2027-01-02T19:45:00+00:00",
+      "odd": 1.3,
+      "bookmaker": "Betano",
+      "source": "https://www.singlebet.net/odds/monza-vs-ac-milan-2027-01-02-3860206/",
+      "checked_at": "2027-01-02T12:08:04.786022+00:00",
+      "p": 81.54229222403208,
+      "analysis": "Monza 16 meč., W-D-L 6-1-9, golovi 26:31; kući 7 meč., W-D-L 4-0-3, golovi 14:9; Milan 16 meč., W-D-L 10-5-1, golovi 32:16; u gostima 8 meč., W-D-L 4-4-0, golovi 12:7. Monza 1.775000000000/1.676785714286; Milan 1.800000000000/0.950000000000. λ_home=1.362500000000; λ_away=1.738392857143; ukupno=3.100892857143. Birindelli i Ciurria prema FairXG izostaju; Milanov napad može koristiti bok, Monza kod kuće ima osjetno bolji napad nego ukupno. Službeni Milanov pregled je dodatni izvor. Službeni XI nije potvrđen u LiveScore osvježenju. Brojčani efekt zamjene nije dokazan; λ ostaje iz prvog presjeka. Za 2+ P=81.5422922240320800%, FairXG=79.0%, tržište bez marže=73.19587628865979%. Nezavisna baza 60% sezonski GF/GA + 40% teren, nepromijenjena. Pesimistični test sezona/teren 77.40404100%; prag 76.92307692307692307692307692%; očekivani neto po jedinici 0.060049798912417040. Cijena otvorena u presjeku, vrijeme ažuriranja nepoznato."
+    },
+    {
+      "fixture_id": "livescore:football:ksa.1:1845724",
+      "home": "Al Faisaly",
+      "away": "Al Riyadh",
+      "league": "ksa.1",
+      "start_utc": "2027-01-02T13:30:00+00:00",
+      "odd": 1.25,
+      "bookmaker": "Betano",
+      "source": "https://www.singlebet.net/odds/al-faisaly-vs-al-riyadh-2027-01-02-3917060/",
+      "checked_at": "2027-01-02T12:08:07.638100+00:00",
+      "p": 80.7291678489201,
+      "analysis": "Al-Faisaly Harmah 16 meč., W-D-L 3-5-8, golovi 19:31; kući 8 meč., W-D-L 2-3-3, golovi 11:14; Al-Riyadh 16 meč., W-D-L 3-4-9, golovi 13:38; u gostima 8 meč., W-D-L 0-4-4, golovi 6:15. Al-Faisaly Harmah 1.262500000000/1.862500000000; Al-Riyadh 0.787500000000/2.175000000000. λ_home=1.718750000000; λ_away=1.325000000000; ukupno=3.043750000000. Injury report: Ahmed Abdu (napadač, 0 nastupa/0 golova u prikazu) vjerovatno odsutan, Al Riyadh bez prijavljenih izostanaka, ne znači svi zdravi. Nema potvrđenih sastava. Službeni XI nije potvrđen u LiveScore osvježenju. Brojčani efekt zamjene nije dokazan; λ ostaje iz prvog presjeka. Za 2+ P=80.729167848920100%, FairXG=N/D%, tržište bez marže=76.19047619047619%. Nezavisna baza 60% sezonski GF/GA + 40% teren, nepromijenjena. Pesimistični test sezona/teren 78.1387459999999900%; prag 8E+1%; očekivani neto po jedinici 0.00911459811150125. Cijena otvorena u presjeku, vrijeme ažuriranja nepoznato."
+    },
+    {
+      "fixture_id": "livescore:football:esp.1:1810810",
+      "home": "Levante",
+      "away": "Valencia",
+      "league": "esp.1",
+      "start_utc": "2027-01-02T15:15:00+00:00",
+      "odd": 1.38,
+      "bookmaker": "Betano",
+      "source": "https://www.singlebet.net/odds/levante-vs-valencia-2027-01-02-3880786/",
+      "checked_at": "2027-01-02T12:08:04.869000+00:00",
+      "p": 80.69180590006984,
+      "analysis": "Levante 17 meč., W-D-L 2-7-8, golovi 22:31; kući 8 meč., W-D-L 2-3-3, golovi 18:19; Valencia 17 meč., W-D-L 4-5-8, golovi 15:25; u gostima 8 meč., W-D-L 4-2-2, golovi 11:8. Levante 1.676470588235/2.044117647059; Valencia 1.079411764706/1.282352941176. λ_home=1.479411764706; λ_away=1.561764705882; ukupno=3.041176470588. Manu Sánchez i Nacho Pérez po FairXG odsutni: potencijalno manja stabilnost Levantea; Valencia bolji gostujući napad nego ukupni. Derbi povećava neizvjesnost tempa. Službeni XI nije potvrđen u LiveScore osvježenju. Brojčani efekt zamjene nije dokazan; λ ostaje iz prvog presjeka. Za 2+ P=80.6918059000698400%, FairXG=73.0%, tržište bez marže=69.5364238410596%. Nezavisna baza 60% sezonski GF/GA + 40% teren, nepromijenjena. Pesimistični test sezona/teren 75.76730800%; prag 72.46376811594202898550724638%; očekivani neto po jedinici 0.113546921420963792. Cijena otvorena u presjeku, vrijeme ažuriranja nepoznato."
+    },
+    {
+      "fixture_id": "livescore:football:fra.1:1794789",
+      "home": "Toulouse",
+      "away": "Angers",
+      "league": "fra.1",
+      "start_utc": "2027-01-02T20:00:00+00:00",
+      "odd": 1.21,
+      "bookmaker": "Betano",
+      "source": "https://www.singlebet.net/odds/toulouse-vs-angers-2027-01-02-3862101/",
+      "checked_at": "2027-01-02T12:08:07.779371+00:00",
+      "p": 79.39922534784462,
+      "analysis": "Toulouse 14 meč., W-D-L 4-6-4, golovi 20:20; kući 7 meč., W-D-L 3-1-3, golovi 9:10; Angers 14 meč., W-D-L 3-2-9, golovi 13:30; u gostima 6 meč., W-D-L 1-1-4, golovi 5:14. Toulouse 1.371428571429/1.428571428571; Angers 0.890476190476/2.219047619048. λ_home=1.795238095238; λ_away=1.159523809524; ukupno=2.954761904762. Nicolaisen upitan (koljeno) prema FairXG, rizik za Toulouseovu odbranu ako ne starta; Angersov loš gostujući napad ipak ograničava GG. Službeni XI nije potvrđen u LiveScore osvježenju. Brojčani efekt zamjene nije dokazan; λ ostaje iz prvog presjeka. Za 2+ P=79.3992253478446200%, FairXG=77.0%, tržište bez marže=78.80910683012259%. Nezavisna baza 60% sezonski GF/GA + 40% teren, nepromijenjena. Pesimistični test sezona/teren 79.1783029999999900%; prag 82.64462809917355371900826446%; očekivani neto po jedinici -0.039269373291080098. Cijena otvorena u presjeku, vrijeme ažuriranja nepoznato."
+    },
+    {
+      "fixture_id": "livescore:football:fra.1:1794781",
+      "home": "Brest",
+      "away": "Marseille",
+      "league": "fra.1",
+      "start_utc": "2027-01-02T16:00:00+00:00",
+      "odd": 1.22,
+      "bookmaker": "Betano",
+      "source": "https://www.singlebet.net/odds/brest-vs-marseille-2027-01-02-3862094/",
+      "checked_at": "2027-01-02T12:08:07.713442+00:00",
+      "p": 79.3258161503692,
+      "analysis": "Brest 14 meč., W-D-L 6-3-5, golovi 23:17; kući 7 meč., W-D-L 3-1-3, golovi 11:7; Marseille 14 meč., W-D-L 9-0-5, golovi 29:18; u gostima 7 meč., W-D-L 5-0-2, golovi 13:7. Brest 1.614285714286/1.128571428571; Marseille 1.985714285714/1.171428571429. λ_home=1.392857142857; λ_away=1.557142857143; ukupno=2.950000000000. Liga potvrđuje Mboup (susp.) i Diambou izostaju, Le Guen se vraća; OM bez Corneliusa i U. Garcije, Emerson se vraća. Marseille pet uzastopnih gostujućih pobjeda (liga). Službeni XI nije potvrđen u LiveScore osvježenju. Brojčani efekt zamjene nije dokazan; λ ostaje iz prvog presjeka. Za 2+ P=79.325816150369200%, FairXG=80.0%, tržište bez marže=77.89855072463769%. Nezavisna baza 60% sezonski GF/GA + 40% teren, nepromijenjena. Pesimistični test sezona/teren 75.3920179999999900%; prag 81.96721311475409836065573770%; očekivani neto po jedinici -0.03222504296549576. Cijena otvorena u presjeku, vrijeme ažuriranja nepoznato."
+    },
+    {
+      "fixture_id": "livescore:football:eng.1:1793687",
+      "home": "AFC Bournemouth",
+      "away": "Aston Villa",
+      "league": "eng.1",
+      "start_utc": "2027-01-02T17:30:00+00:00",
+      "odd": 1.21,
+      "bookmaker": "Betano",
+      "source": "https://www.singlebet.net/odds/bournemouth-vs-aston-villa-2027-01-02-3868983/",
+      "checked_at": "2027-01-02T12:08:04.933761+00:00",
+      "p": 78.98017114902258,
+      "analysis": "Bournemouth 18 meč., W-D-L 7-5-6, golovi 24:23; kući 9 meč., W-D-L 3-4-2, golovi 10:7; Aston Villa 18 meč., W-D-L 7-7-4, golovi 33:28; u gostima 8 meč., W-D-L 4-3-1, golovi 18:12. Bournemouth 1.244444444444/1.077777777778; Aston Villa 2.000000000000/1.533333333333. λ_home=1.388888888889; λ_away=1.538888888889; ukupno=2.927777777778. Christie suspendovan po FairXG: manje opcija u veznom redu i presingu; Villa ima bolji gostujući napad prema golovima, može iskoristiti tranziciju. Službeni XI nije potvrđen u LiveScore osvježenju. Brojčani efekt zamjene nije dokazan; λ ostaje iz prvog presjeka. Za 2+ P=78.9801711490225800%, FairXG=80.0%, tržište bez marže=78.62190812720848%. Nezavisna baza 60% sezonski GF/GA + 40% teren, nepromijenjena. Pesimistični test sezona/teren 77.2211900000000100%; prag 82.64462809917355371900826446%; očekivani neto po jedinici -0.044339929096826782. Cijena otvorena u presjeku, vrijeme ažuriranja nepoznato."
+    },
+    {
+      "fixture_id": "livescore:football:isr.1:1800735",
+      "home": "Maccabi Haifa",
+      "away": "Hapoel Ironi Kiryat Shmona",
+      "league": "isr.1",
+      "start_utc": "2027-01-02T13:00:00+00:00",
+      "odd": 1.14,
+      "bookmaker": "Fonbet",
+      "source": "https://line01w.bk6bba-resources.com/events/list?lang=en&scopeMarket=1600",
+      "checked_at": "2027-01-02T12:07:58.099369+00:00",
+      "p": 78.48388913180393,
+      "analysis": "Maccabi Haifa 16 meč., W-D-L 9-1-6, golovi 32:26; kući 7 meč., W-D-L 3-1-3, golovi 11:16; Ironi Kiryat Shmona 16 meč., W-D-L 3-3-10, golovi 12:22; u gostima 8 meč., W-D-L 1-2-5, golovi 6:10. Maccabi Haifa 1.828571428571/1.889285714286; Ironi Kiryat Shmona 0.750000000000/1.325000000000. λ_home=1.576785714286; λ_away=1.319642857143; ukupno=2.896428571429. FotMob posljednji XI nije današnji sastav; više izostanaka oba tima. Haifa kod kuće prima više nego sezonski prosjek; ne pretpostavljam sigurnu pobjedu. Lokalni izvori 01.01: Haifa bez Bataillea, Bruninha, Brazãoa i Saiefa po ONE; Walla navodi Khalaily na lijevom beku umjesto Saiefa, Luski očekivano krilo. Kiryat Shmona Ljubisavljević suspendovan, Bilal Shahin povreda kvadricepsa po Sport5. Trener Haife upozorava na tranziciju; gubitak beka i stopera mijenja rizik GG/1/3+, ali nema opravdane brojčane korekcije. Footypulse Lista ima Saiefa u XI, taj očekivani XI je zastario/konfliktan. Službeni zapis saveza ne mogu potvrditi. Službeni XI nije potvrđen u LiveScore osvježenju. Brojčani efekt zamjene nije dokazan; λ ostaje iz prvog presjeka. Za 2+ P=78.4838891318039400%, FairXG=N/D%, tržište bez marže=80.13937282229965%. Nezavisna baza 60% sezonski GF/GA + 40% teren, nepromijenjena. Pesimistični test sezona/teren 78.1387459999999900%; prag 87.71929824561403508771929825%; očekivani neto po jedinici -0.105283663897435084. Cijena otvorena u presjeku, vrijeme ažuriranja nepoznato."
+    },
+    {
+      "fixture_id": "livescore:football:por.1:1816523",
+      "home": "Sporting CP",
+      "away": "Santa Clara",
+      "league": "por.1",
+      "start_utc": "2027-01-02T20:30:00+00:00",
+      "odd": 1.21,
+      "bookmaker": "Betano",
+      "source": "https://www.singlebet.net/odds/sporting-cp-vs-santa-clara-2027-01-02-3887440/",
+      "checked_at": "2027-01-02T12:08:07.713732+00:00",
+      "p": 76.8312962953952,
+      "analysis": "Sporting CP 16 meč., W-D-L 10-3-3, golovi 35:19; kući 8 meč., W-D-L 6-1-1, golovi 18:10; Santa Clara 16 meč., W-D-L 8-5-3, golovi 25:13; u gostima 7 meč., W-D-L 5-1-1, golovi 9:4. Sporting CP 2.212500000000/1.212500000000; Santa Clara 1.451785714286/0.716071428571. λ_home=1.464285714286; λ_away=1.332142857143; ukupno=2.796428571429. Debast i Simões prema FairXG odsutni; moguća slabija defanzivna rotacija i kontrola sredine, Sporting ima visok vlastiti domaći GF. Službeni XI nije potvrđen u LiveScore osvježenju. Brojčani efekt zamjene nije dokazan; λ ostaje iz prvog presjeka. Za 2+ P=76.8312962953952100%, FairXG=73.0%, tržište bez marže=78.43137254901961%. Nezavisna baza 60% sezonski GF/GA + 40% teren, nepromijenjena. Pesimistični test sezona/teren 74.74249800%; prag 82.64462809917355371900826446%; očekivani neto po jedinici -0.070341314825717959. Cijena otvorena u presjeku, vrijeme ažuriranja nepoznato."
+    },
+    {
+      "fixture_id": "livescore:football:fra.1:1794787",
+      "home": "Lorient",
+      "away": "Auxerre",
+      "league": "fra.1",
+      "start_utc": "2027-01-02T20:00:00+00:00",
+      "odd": 1.36,
+      "bookmaker": "Betano",
+      "source": "https://www.singlebet.net/odds/lorient-vs-auxerre-2027-01-02-3862098/",
+      "checked_at": "2027-01-02T12:08:07.674498+00:00",
+      "p": 76.64781667069478,
+      "analysis": "Lorient 14 meč., W-D-L 6-4-4, golovi 14:11; kući 7 meč., W-D-L 3-2-2, golovi 8:7; Auxerre 14 meč., W-D-L 3-4-7, golovi 16:29; u gostima 7 meč., W-D-L 1-2-4, golovi 10:20. Lorient 1.057142857143/0.871428571429; Auxerre 1.257142857143/2.385714285714. λ_home=1.721428571429; λ_away=1.064285714286; ukupno=2.785714285714. Bamba upitan prema FairXG, ograničava napadačku dubinu Lorienta; Auxerre prima mnogo u gostima. Ne tretiram upitnog kao odsutnog. Službeni XI nije potvrđen u LiveScore osvježenju. Brojčani efekt zamjene nije dokazan; λ ostaje iz prvog presjeka. Za 2+ P=76.6478166706947800%, FairXG=74.0%, tržište bez marže=70.49891540130152%. Nezavisna baza 60% sezonski GF/GA + 40% teren, nepromijenjena. Pesimistični test sezona/teren 71.2702500%; prag 73.52941176470588235294117647%; očekivani neto po jedinici 0.042410306721449008. Cijena otvorena u presjeku, vrijeme ažuriranja nepoznato."
+    },
+    {
+      "fixture_id": "livescore:football:eng.1:1793702",
+      "home": "Liverpool",
+      "away": "Coventry City",
+      "league": "eng.1",
+      "start_utc": "2027-01-02T15:00:00+00:00",
+      "odd": 1.11,
+      "bookmaker": "Betano",
+      "source": "https://www.singlebet.net/odds/liverpool-vs-coventry-2027-01-02-3868988/",
+      "checked_at": "2027-01-02T12:08:04.793882+00:00",
+      "p": 76.51109092497828,
+      "analysis": "Liverpool 18 meč., W-D-L 9-6-3, golovi 29:19; kući 9 meč., W-D-L 4-3-2, golovi 12:8; Coventry 18 meč., W-D-L 5-1-12, golovi 19:40; u gostima 8 meč., W-D-L 1-1-6, golovi 5:17. Liverpool 1.500000000000/0.988888888889; Coventry 0.883333333333/2.183333333333. λ_home=1.841666666667; λ_away=0.936111111111; ukupno=2.777777777778. Van Dijk upitan, a Isak prema ligi bez gola u sedam ligaških nastupa: prvi utiče na primljene golove, drugi na realizaciju. Liverpool je osam bodova od vrha, Coventry traži opstanak. Službeni XI nije potvrđen u LiveScore osvježenju. Brojčani efekt zamjene nije dokazan; λ ostaje iz prvog presjeka. Za 2+ P=76.5110909249782800%, FairXG=90.0%, tržište bez marže=85.96713021491783%. Nezavisna baza 60% sezonski GF/GA + 40% teren, nepromijenjena. Pesimistični test sezona/teren 70.98404400%; prag 90.09009009009009009009009009%; očekivani neto po jedinici -0.150726890732741092. Cijena otvorena u presjeku, vrijeme ažuriranja nepoznato."
+    },
+    {
+      "fixture_id": "livescore:football:fra.1:1794791",
+      "home": "AS Monaco",
+      "away": "Nice",
+      "league": "fra.1",
+      "start_utc": "2027-01-02T20:00:00+00:00",
+      "odd": 1.26,
+      "bookmaker": "Betano",
+      "source": "https://www.singlebet.net/odds/monaco-vs-nice-2027-01-02-3862099/",
+      "checked_at": "2027-01-02T12:08:07.781762+00:00",
+      "p": 74.78625397690755,
+      "analysis": "Monaco 14 meč., W-D-L 6-5-3, golovi 21:18; kući 6 meč., W-D-L 3-3-0, golovi 10:6; Nice 14 meč., W-D-L 6-2-6, golovi 22:19; u gostima 6 meč., W-D-L 2-0-4, golovi 5:8. Monaco 1.566666666667/1.171428571429; Nice 1.276190476190/1.347619047619. λ_home=1.457142857143; λ_away=1.223809523810; ukupno=2.680952380952. Brunner odsutan, Vanderson upitan prema FairXG. Liga: Monaco neporažen 10 domaćih u svim takmičenjima (7V/3N); derbi, razlika tri boda, ne garantuje otvorenu igru. Službeni XI nije potvrđen u LiveScore osvježenju. Brojčani efekt zamjene nije dokazan; λ ostaje iz prvog presjeka. Za 2+ P=74.7862539769075500%, FairXG=80.0%, tržište bez marže=75.81573896353167%. Nezavisna baza 60% sezonski GF/GA + 40% teren, nepromijenjena. Pesimistični test sezona/teren 69.5170070000000100%; prag 79.36507936507936507936507937%; očekivani neto po jedinici -0.057693199890964870. Cijena otvorena u presjeku, vrijeme ažuriranja nepoznato."
+    },
+    {
+      "fixture_id": "livescore:football:ita.1:1785490",
+      "home": "Torino",
+      "away": "Venezia",
+      "league": "ita.1",
+      "start_utc": "2027-01-02T14:00:00+00:00",
+      "odd": 1.32,
+      "bookmaker": "1xBet",
+      "source": "https://www.singlebet.net/odds/torino-vs-venezia-2027-01-02-3860208/",
+      "checked_at": "2027-01-02T12:08:04.920927+00:00",
+      "p": 74.64380684294495,
+      "analysis": "Torino 16 meč., W-D-L 5-4-7, golovi 22:25; kući 8 meč., W-D-L 3-1-4, golovi 10:13; Venezia 16 meč., W-D-L 3-2-11, golovi 11:28; u gostima 7 meč., W-D-L 0-1-6, golovi 3:14. Torino 1.325000000000/1.587500000000; Venezia 0.583928571429/1.850000000000. λ_home=1.587500000000; λ_away=1.085714285714; ukupno=2.673214285714. Ismajli i Mandragora prema FairXG izostaju, što utiče na kontrolu prostora i zaštitu stopera. Venezia slab gostujući napad; 2+ i GG osjetljivi na njegov doprinos. Službeni XI nije potvrđen u LiveScore osvježenju. Brojčani efekt zamjene nije dokazan; λ ostaje iz prvog presjeka. Za 2+ P=74.6438068429449600%, FairXG=77.0%, tržište bez marže=71.30434782608695%. Nezavisna baza 60% sezonski GF/GA + 40% teren, nepromijenjena. Pesimistični test sezona/teren 74.24572200%; prag 75.75757575757575757575757576%; očekivani neto po jedinici -0.014701749673126528. Cijena otvorena u presjeku, vrijeme ažuriranja nepoznato."
+    },
+    {
+      "fixture_id": "livescore:football:ksa.1:1845736",
+      "home": "Al Diriyah",
+      "away": "Al Shabab",
+      "league": "ksa.1",
+      "start_utc": "2027-01-02T14:55:00+00:00",
+      "odd": 1.19,
+      "bookmaker": "Betano",
+      "source": "https://www.singlebet.net/odds/al-diriyah-vs-al-shabab-2027-01-02-3917058/",
+      "checked_at": "2027-01-02T12:08:07.712196+00:00",
+      "p": 74.2123072329432,
+      "analysis": "Diriyah Club 16 meč., W-D-L 5-5-6, golovi 18:20; kući 8 meč., W-D-L 1-4-3, golovi 5:8; Al-Shabab Riyadh 16 meč., W-D-L 6-6-4, golovi 31:23; u gostima 7 meč., W-D-L 2-3-2, golovi 11:10. Diriyah Club 0.925000000000/1.150000000000; Al-Shabab Riyadh 1.791071428571/1.433928571429. λ_home=1.179464285714; λ_away=1.470535714286; ukupno=2.650000000000. FotMob navodi standardnu postavu, ali LS nije službeni klupski zapis. Izostanci Shababa mogu smanjiti rotaciju, nesiguran učinak zamjena. Dodatno potvrđen isti FotMob izvještaj: Shabab Al Obud, Adel Qasem, Mohammed Essa Hurbush povrede, bez javne potvrde kluba i nezavisnog izvora. Al Diriyah bez navedenih izostanaka nije dokaz punog kadra. Službeni XI nije potvrđen u LiveScore osvježenju. Brojčani efekt zamjene nije dokazan; λ ostaje iz prvog presjeka. Za 2+ P=74.212307232943200%, FairXG=N/D%, tržište bez marže=80.13355592654425%. Nezavisna baza 60% sezonski GF/GA + 40% teren, nepromijenjena. Pesimistični test sezona/teren 67.20180800%; prag 84.03361344537815126050420168%; očekivani neto po jedinici -0.11687354392797592. Cijena otvorena u presjeku, vrijeme ažuriranja nepoznato."
+    },
+    {
+      "fixture_id": "livescore:football:isr.1:1800740",
+      "home": "Maccabi Netanya",
+      "away": "Hapoel Ramat Gan",
+      "league": "isr.1",
+      "start_utc": "2027-01-02T15:30:00+00:00",
+      "odd": 1.15,
+      "bookmaker": "Fonbet",
+      "source": "https://line01w.bk6bba-resources.com/events/list?lang=en&scopeMarket=1600",
+      "checked_at": "2027-01-02T12:07:58.099369+00:00",
+      "p": 71.94149067247385,
+      "analysis": "Maccabi Netanya 16 meč., W-D-L 8-5-3, golovi 28:15; kući 8 meč., W-D-L 4-3-1, golovi 14:6; Hapoel Ramat Gan 16 meč., W-D-L 4-2-10, golovi 12:26; u gostima 7 meč., W-D-L 2-0-5, golovi 7:11. Maccabi Netanya 1.750000000000/0.862500000000; Hapoel Ramat Gan 0.850000000000/1.603571428571. λ_home=1.676785714286; λ_away=0.856250000000; ukupno=2.533035714286. Nezavisni dodatni izvještaj zaključan za pretplatnike; Netanya ima bolji domaći učinak, ali nema potvrđenih današnjih sastava. Lokalni ONE/Walla (01.01): Maor Levy se vraća poslije suspenzije i očekuje se umjesto Simiona; Konaté može ostati desni bek umjesto Azougija (još ne potpuno spreman). Ramat Gan očekivano bez velikih izmjena, izbor Falkushchenko ili Naor uz Mijailovića. Lokalni sekundarni pregled navodi Schwartz/Yitzhaki upitne/odsutne, ali ne potvrđuje ih klub; efekat na stabilnost odbrane i vezu, ne korekcija λ. Službeni XI nije potvrđen u LiveScore osvježenju. Brojčani efekt zamjene nije dokazan; λ ostaje iz prvog presjeka. Za 2+ P=71.9414906724738500%, FairXG=N/D%, tržište bez marže=79.64601769911505%. Nezavisna baza 60% sezonski GF/GA + 40% teren, nepromijenjena. Pesimistični test sezona/teren 71.90554800%; prag 86.95652173913043478260869565%; očekivani neto po jedinici -0.172672857266550725. Cijena otvorena u presjeku, vrijeme ažuriranja nepoznato."
+    },
+    {
+      "fixture_id": "livescore:football:eng.1:1793710",
+      "home": "Sunderland",
+      "away": "Hull City",
+      "league": "eng.1",
+      "start_utc": "2027-01-02T15:00:00+00:00",
+      "odd": 1.55,
+      "bookmaker": "Fonbet",
+      "source": "https://line01w.bk6bba-resources.com/events/list?lang=en&scopeMarket=1600",
+      "checked_at": "2027-01-02T12:07:58.099369+00:00",
+      "p": 68.423074299995,
+      "analysis": "Sunderland 18 meč., W-D-L 4-5-9, golovi 16:27; kući 8 meč., W-D-L 2-3-3, golovi 6:10; Hull City 18 meč., W-D-L 6-7-5, golovi 23:22; u gostima 8 meč., W-D-L 3-1-4, golovi 10:10. Sunderland 0.833333333333/1.400000000000; Hull City 1.266666666667/1.233333333333. λ_home=1.033333333333; λ_away=1.333333333333; ukupno=2.366666666667. Brobbey i Xhaka prema FairXG odsutni (napadač i veza); Hull bez pobjede tri meča, prethodno 0:5 Leeds. Sunderlandu potencijalno slabija progresija i završnica; Hullov težak poraz sam po sebi nije dokaz visokog λ. Službeni XI nije potvrđen u LiveScore osvježenju. Brojčani efekt zamjene nije dokazan; λ ostaje iz prvog presjeka. Za 2+ P=68.4230742999949900%, FairXG=70.0%, tržište bez marže=61.72839506172839%. Nezavisna baza 60% sezonski GF/GA + 40% teren, nepromijenjena. Pesimistični test sezona/teren 65.74525200%; prag 64.51612903225806451612903226%; očekivani neto po jedinici 0.060557651649922345. Cijena otvorena u presjeku, vrijeme ažuriranja nepoznato."
+    },
+    {
+      "fixture_id": "livescore:football:eng.1:1793695",
+      "home": "Nottingham Forest",
+      "away": "Fulham",
+      "league": "eng.1",
+      "start_utc": "2027-01-02T15:00:00+00:00",
+      "odd": 1.36,
+      "bookmaker": "bet365",
+      "source": "https://www.singlebet.net/odds/nottingham-vs-fulham-2027-01-02-3868990/",
+      "checked_at": "2027-01-02T12:08:04.692974+00:00",
+      "p": 65.94241835726318,
+      "analysis": "Nottingham 18 meč., W-D-L 4-7-7, golovi 19:25; kući 8 meč., W-D-L 3-2-3, golovi 8:7; Fulham 18 meč., W-D-L 2-7-9, golovi 16:29; u gostima 9 meč., W-D-L 1-5-3, golovi 7:11. Nottingham 1.033333333333/1.183333333333; Fulham 0.844444444444/1.455555555556. λ_home=1.244444444444; λ_away=1.013888888889; ukupno=2.258333333333. Chris Wood izostanak prema FairXG smanjuje prisustvo u šesnaestercu; Fulham je prema ligi protiv Arsenala koristio tranziciju kroz Rodrigo Muniza. Zato oprez kod 1 i GG. Službeni XI nije potvrđen u LiveScore osvježenju. Brojčani efekt zamjene nije dokazan; λ ostaje iz prvog presjeka. Za 2+ P=65.9424183572631800%, FairXG=73.0%, tržište bez marže=70.17543859649123%. Nezavisna baza 60% sezonski GF/GA + 40% teren, nepromijenjena. Pesimistični test sezona/teren 57.681300%; prag 73.52941176470588235294117647%; očekivani neto po jedinici -0.103183110341220752. Cijena otvorena u presjeku, vrijeme ažuriranja nepoznato."
+    },
+    {
+      "fixture_id": "livescore:football:isr.1:1800742",
+      "home": "Bnei Sakhnin",
+      "away": "Hapoel Haifa",
+      "league": "isr.1",
+      "start_utc": "2027-01-02T16:00:00+00:00",
+      "odd": 1.48,
+      "bookmaker": "Fonbet",
+      "source": "https://line01w.bk6bba-resources.com/events/list?lang=en&scopeMarket=1600",
+      "checked_at": "2027-01-02T12:07:58.099369+00:00",
+      "p": 64.8034054714371,
+      "analysis": "Bnei Sakhnin 16 meč., W-D-L 4-8-4, golovi 11:12; kući 8 meč., W-D-L 3-3-2, golovi 6:4; Hapoel Haifa 16 meč., W-D-L 4-5-7, golovi 18:27; u gostima 7 meč., W-D-L 1-3-3, golovi 9:15. Bnei Sakhnin 0.712500000000/0.650000000000; Hapoel Haifa 1.189285714286/1.869642857143. λ_home=1.291071428571; λ_away=0.919642857143; ukupno=2.210714285714. InjuriesAndSuspensions: Eyad Abu Abaid suspendovan, Cavaré upitan, Cudjoe i Paraschiv van/upitni (neslaganje u kategorijama). Haifa bez Malula, Keite, Rotmana; mogući pad napada i odbrambene stabilnosti obostrano. Službeni XI nije potvrđen u LiveScore osvježenju. Brojčani efekt zamjene nije dokazan; λ ostaje iz prvog presjeka. Za 2+ P=64.803405471437100%, FairXG=N/D%, tržište bez marže=62.340966921119595%. Nezavisna baza 60% sezonski GF/GA + 40% teren, nepromijenjena. Pesimistični test sezona/teren 62.67719700%; prag 67.56756756756756756756756757%; očekivani neto po jedinici -0.04090959902273092. Cijena otvorena u presjeku, vrijeme ažuriranja nepoznato."
+    }
+  ]
 }
