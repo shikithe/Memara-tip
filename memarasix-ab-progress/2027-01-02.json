@@ -2,19 +2,524 @@
   "date": "2027-01-02",
   "scheduled_for": "2027-01-02T12:00:00Z",
   "started_at_utc": "2027-01-02T12:06:32Z",
-  "phase": "quote_refresh",
+  "phase": "github_published_pages_pending",
   "source_fingerprint": {
     "offer": "08bb4801ad575843aceab3e044a6a266d854ca5f",
     "analysis": "65c67c4fe1e2872cfc9f32e7a61310c9b86c3ec7"
   },
-  "fixtures": {},
+  "fixtures": {
+    "1785476": {
+      "league": "ita.1",
+      "home": "AS Roma",
+      "away": "Frosinone",
+      "start_utc": "2027-01-02T17:00:00+00:00",
+      "status": "complete",
+      "open_items": "ukupni šutevi, brojčani efekat zamjene / potvrda službenog sastava; nepopunjeno nije nula. Status: ZVANIČNA.",
+      "quote_status": "scheduled; analyst must confirm source identity and price",
+      "lineup": "Službeni XI nije potvrđen u LiveScore osvježenju.",
+      "quote_count": 1,
+      "rejections": []
+    },
+    "1785485": {
+      "league": "ita.1",
+      "home": "Cagliari",
+      "away": "Genoa",
+      "start_utc": "2027-01-02T11:30:00+00:00",
+      "status": "complete",
+      "open_items": "ukupni šutevi, brojčani efekat zamjene; nepopunjeno nije nula. Status: ZVANIČNA.",
+      "quote_status": "LiveScore state 37'",
+      "lineup": "Službeni XI nije potvrđen u LiveScore osvježenju.",
+      "quote_count": 0,
+      "rejections": [
+        "LiveScore state 37'"
+      ]
+    },
+    "1785487": {
+      "league": "ita.1",
+      "home": "Monza",
+      "away": "AC Milan",
+      "start_utc": "2027-01-02T19:45:00+00:00",
+      "status": "complete",
+      "open_items": "ukupni šutevi, brojčani efekat zamjene / potvrda službenog sastava; nepopunjeno nije nula. Status: ZVANIČNA.",
+      "quote_status": "scheduled; analyst must confirm source identity and price",
+      "lineup": "Službeni XI nije potvrđen u LiveScore osvježenju.",
+      "quote_count": 1,
+      "rejections": []
+    },
+    "1785490": {
+      "league": "ita.1",
+      "home": "Torino",
+      "away": "Venezia",
+      "start_utc": "2027-01-02T14:00:00+00:00",
+      "status": "complete",
+      "open_items": "ukupni šutevi, brojčani efekat zamjene / potvrda službenog sastava; nepopunjeno nije nula. Status: ZVANIČNA.",
+      "quote_status": "scheduled; analyst must confirm source identity and price",
+      "lineup": "Službeni XI nije potvrđen u LiveScore osvježenju.",
+      "quote_count": 2,
+      "rejections": []
+    },
+    "1785492": {
+      "league": "ita.1",
+      "home": "Fiorentina",
+      "away": "Lazio",
+      "start_utc": "2027-01-02T14:00:00+00:00",
+      "status": "complete",
+      "open_items": "ukupni šutevi, brojčani efekat zamjene / potvrda službenog sastava; nepopunjeno nije nula. Status: ZVANIČNA.",
+      "quote_status": "scheduled; analyst must confirm source identity and price",
+      "lineup": "Službeni XI nije potvrđen u LiveScore osvježenju.",
+      "quote_count": 2,
+      "rejections": []
+    },
+    "1793687": {
+      "league": "eng.1",
+      "home": "AFC Bournemouth",
+      "away": "Aston Villa",
+      "start_utc": "2027-01-02T17:30:00+00:00",
+      "status": "complete",
+      "open_items": "ukupni šutevi, brojčani efekat zamjene / potvrda službenog sastava; nepopunjeno nije nula. Status: ZVANIČNA.",
+      "quote_status": "scheduled; analyst must confirm source identity and price",
+      "lineup": "Službeni XI nije potvrđen u LiveScore osvježenju.",
+      "quote_count": 2,
+      "rejections": []
+    },
+    "1793691": {
+      "league": "eng.1",
+      "home": "Brighton",
+      "away": "Manchester United",
+      "start_utc": "2027-01-02T12:30:00+00:00",
+      "status": "complete",
+      "open_items": "ukupni šutevi, brojčani efekat zamjene / potvrda službenog sastava; nepopunjeno nije nula. Status: ZVANIČNA.",
+      "quote_status": "Kickoff before 14:00 or within 20 minutes",
+      "lineup": "LiveScore objavio XI: Bart Verbruggen, Olivier Boscagli, Pascal Struijk, Luka Vuskovic, Ferdi Kadıoğlu,  Chema Andres, Pascal Groß, Maxime De Cuyper, Jack Hinshelwood, Diego Gomez, Charalampos Kostoulas / Senne Lammens, Diogo Dalot, Lisandro Martínez, Harry Maguire, Noussair Mazraoui, Kobbie Mainoo, Youri Tielemans, Patrick Dorgu, Bruno Fernandes, Bryan Mbeumo, Marcus Rashford.",
+      "quote_count": 0,
+      "rejections": [
+        "Kickoff before 14:00 or within 20 minutes"
+      ]
+    },
+    "1793694": {
+      "league": "eng.1",
+      "home": "Brentford",
+      "away": "Crystal Palace",
+      "start_utc": "2027-01-02T15:00:00+00:00",
+      "status": "complete",
+      "open_items": "ukupni šutevi, brojčani efekat zamjene / potvrda službenog sastava; nepopunjeno nije nula. Status: ZVANIČNA.",
+      "quote_status": "scheduled; analyst must confirm source identity and price",
+      "lineup": "Službeni XI nije potvrđen u LiveScore osvježenju.",
+      "quote_count": 2,
+      "rejections": []
+    },
+    "1793695": {
+      "league": "eng.1",
+      "home": "Nottingham Forest",
+      "away": "Fulham",
+      "start_utc": "2027-01-02T15:00:00+00:00",
+      "status": "complete",
+      "open_items": "ukupni šutevi, brojčani efekat zamjene / potvrda službenog sastava; nepopunjeno nije nula. Status: ZVANIČNA.",
+      "quote_status": "scheduled; analyst must confirm source identity and price",
+      "lineup": "Službeni XI nije potvrđen u LiveScore osvježenju.",
+      "quote_count": 2,
+      "rejections": []
+    },
+    "1793697": {
+      "league": "eng.1",
+      "home": "Arsenal",
+      "away": "Ipswich Town",
+      "start_utc": "2027-01-02T15:00:00+00:00",
+      "status": "complete",
+      "open_items": "ukupni šutevi, brojčani efekat zamjene / potvrda službenog sastava; nepopunjeno nije nula. Status: ZVANIČNA.",
+      "quote_status": "scheduled; analyst must confirm source identity and price",
+      "lineup": "Službeni XI nije potvrđen u LiveScore osvježenju.",
+      "quote_count": 2,
+      "rejections": []
+    },
+    "1793702": {
+      "league": "eng.1",
+      "home": "Liverpool",
+      "away": "Coventry City",
+      "start_utc": "2027-01-02T15:00:00+00:00",
+      "status": "complete",
+      "open_items": "ukupni šutevi, brojčani efekat zamjene / potvrda službenog sastava; nepopunjeno nije nula. Status: ZVANIČNA.",
+      "quote_status": "scheduled; analyst must confirm source identity and price",
+      "lineup": "Službeni XI nije potvrđen u LiveScore osvježenju.",
+      "quote_count": 2,
+      "rejections": []
+    },
+    "1793710": {
+      "league": "eng.1",
+      "home": "Sunderland",
+      "away": "Hull City",
+      "start_utc": "2027-01-02T15:00:00+00:00",
+      "status": "complete",
+      "open_items": "ukupni šutevi, brojčani efekat zamjene / potvrda službenog sastava; nepopunjeno nije nula. Status: ZVANIČNA.",
+      "quote_status": "scheduled; analyst must confirm source identity and price",
+      "lineup": "Službeni XI nije potvrđen u LiveScore osvježenju.",
+      "quote_count": 2,
+      "rejections": []
+    },
+    "1794781": {
+      "league": "fra.1",
+      "home": "Brest",
+      "away": "Marseille",
+      "start_utc": "2027-01-02T16:00:00+00:00",
+      "status": "complete",
+      "open_items": "ukupni šutevi, brojčani efekat zamjene / potvrda službenog sastava; nepopunjeno nije nula. Status: ZVANIČNA.",
+      "quote_status": "scheduled; analyst must confirm source identity and price",
+      "lineup": "Službeni XI nije potvrđen u LiveScore osvježenju.",
+      "quote_count": 1,
+      "rejections": []
+    },
+    "1794787": {
+      "league": "fra.1",
+      "home": "Lorient",
+      "away": "Auxerre",
+      "start_utc": "2027-01-02T20:00:00+00:00",
+      "status": "complete",
+      "open_items": "ukupni šutevi, brojčani efekat zamjene / potvrda službenog sastava; nepopunjeno nije nula. Status: ZVANIČNA.",
+      "quote_status": "scheduled; analyst must confirm source identity and price",
+      "lineup": "Službeni XI nije potvrđen u LiveScore osvježenju.",
+      "quote_count": 2,
+      "rejections": []
+    },
+    "1794789": {
+      "league": "fra.1",
+      "home": "Toulouse",
+      "away": "Angers",
+      "start_utc": "2027-01-02T20:00:00+00:00",
+      "status": "complete",
+      "open_items": "ukupni šutevi, brojčani efekat zamjene / potvrda službenog sastava; nepopunjeno nije nula. Status: ZVANIČNA.",
+      "quote_status": "scheduled; analyst must confirm source identity and price",
+      "lineup": "Službeni XI nije potvrđen u LiveScore osvježenju.",
+      "quote_count": 2,
+      "rejections": []
+    },
+    "1794790": {
+      "league": "fra.1",
+      "home": "Troyes",
+      "away": "Rennes",
+      "start_utc": "2027-01-02T20:00:00+00:00",
+      "status": "complete",
+      "open_items": "ukupni šutevi, brojčani efekat zamjene / potvrda službenog sastava; nepopunjeno nije nula. Status: ZVANIČNA.",
+      "quote_status": "scheduled; analyst must confirm source identity and price",
+      "lineup": "Službeni XI nije potvrđen u LiveScore osvježenju.",
+      "quote_count": 1,
+      "rejections": []
+    },
+    "1794791": {
+      "league": "fra.1",
+      "home": "AS Monaco",
+      "away": "Nice",
+      "start_utc": "2027-01-02T20:00:00+00:00",
+      "status": "complete",
+      "open_items": "ukupni šutevi, brojčani efekat zamjene / potvrda službenog sastava; nepopunjeno nije nula. Status: ZVANIČNA.",
+      "quote_status": "scheduled; analyst must confirm source identity and price",
+      "lineup": "Službeni XI nije potvrđen u LiveScore osvježenju.",
+      "quote_count": 2,
+      "rejections": []
+    },
+    "1800728": {
+      "league": "isr.1",
+      "home": "Hapoel Jerusalem",
+      "away": "Ironi Tiberias",
+      "start_utc": "2027-01-02T16:00:00+00:00",
+      "status": "partial",
+      "open_items": "FairXG datiran, xG, xGA, ukupni šutevi, brojčani efekat zamjene / potvrda službenog sastava, nezavisna/primary potvrda ključnih izostanaka, X (FairXG) nije validan za miks; nepopunjeno nije nula. Status: DJELIMIČNA.",
+      "quote_status": "scheduled; analyst must confirm source identity and price",
+      "lineup": "Službeni XI nije potvrđen u LiveScore osvježenju.",
+      "quote_count": 0,
+      "rejections": [
+        "Nema svježe otvorene cijene nakon provjere izvora i aliasa"
+      ]
+    },
+    "1800735": {
+      "league": "isr.1",
+      "home": "Maccabi Haifa",
+      "away": "Hapoel Ironi Kiryat Shmona",
+      "start_utc": "2027-01-02T13:00:00+00:00",
+      "status": "partial",
+      "open_items": "FairXG datiran, xG, xGA, ukupni šutevi, brojčani efekat zamjene / potvrda službenog sastava, nezavisna/primary potvrda ključnih izostanaka, X (FairXG) nije validan za miks; nepopunjeno nije nula. Status: DJELIMIČNA.",
+      "quote_status": "scheduled; analyst must confirm source identity and price",
+      "lineup": "Službeni XI nije potvrđen u LiveScore osvježenju.",
+      "quote_count": 1,
+      "rejections": []
+    },
+    "1800737": {
+      "league": "isr.1",
+      "home": "Maccabi Petach Tikva",
+      "away": "Beitar Jerusalem",
+      "start_utc": "2027-01-02T17:30:00+00:00",
+      "status": "complete",
+      "open_items": "FairXG datiran, xG, xGA, ukupni šutevi, brojčani efekat zamjene / potvrda službenog sastava, X (FairXG) nije validan za miks; nepopunjeno nije nula. Status: ZVANIČNA.",
+      "quote_status": "scheduled; analyst must confirm source identity and price",
+      "lineup": "Službeni XI nije potvrđen u LiveScore osvježenju.",
+      "quote_count": 0,
+      "rejections": [
+        "Nema svježe otvorene cijene nakon provjere izvora i aliasa"
+      ]
+    },
+    "1800740": {
+      "league": "isr.1",
+      "home": "Maccabi Netanya",
+      "away": "Hapoel Ramat Gan",
+      "start_utc": "2027-01-02T15:30:00+00:00",
+      "status": "partial",
+      "open_items": "FairXG datiran, xG, xGA, ukupni šutevi, brojčani efekat zamjene / potvrda službenog sastava, nezavisna/primary potvrda ključnih izostanaka, X (FairXG) nije validan za miks; nepopunjeno nije nula. Status: DJELIMIČNA.",
+      "quote_status": "scheduled; analyst must confirm source identity and price",
+      "lineup": "Službeni XI nije potvrđen u LiveScore osvježenju.",
+      "quote_count": 1,
+      "rejections": []
+    },
+    "1800742": {
+      "league": "isr.1",
+      "home": "Bnei Sakhnin",
+      "away": "Hapoel Haifa",
+      "start_utc": "2027-01-02T16:00:00+00:00",
+      "status": "complete",
+      "open_items": "FairXG datiran, xG, xGA, ukupni šutevi, brojčani efekat zamjene / potvrda službenog sastava, X (FairXG) nije validan za miks; nepopunjeno nije nula. Status: ZVANIČNA.",
+      "quote_status": "scheduled; analyst must confirm source identity and price",
+      "lineup": "Službeni XI nije potvrđen u LiveScore osvježenju.",
+      "quote_count": 1,
+      "rejections": []
+    },
+    "1810810": {
+      "league": "esp.1",
+      "home": "Levante",
+      "away": "Valencia",
+      "start_utc": "2027-01-02T15:15:00+00:00",
+      "status": "complete",
+      "open_items": "ukupni šutevi, brojčani efekat zamjene / potvrda službenog sastava; nepopunjeno nije nula. Status: ZVANIČNA.",
+      "quote_status": "scheduled; analyst must confirm source identity and price",
+      "lineup": "Službeni XI nije potvrđen u LiveScore osvježenju.",
+      "quote_count": 2,
+      "rejections": []
+    },
+    "1810814": {
+      "league": "esp.1",
+      "home": "Rayo Vallecano",
+      "away": "Atletico Madrid",
+      "start_utc": "2027-01-02T13:00:00+00:00",
+      "status": "complete",
+      "open_items": "ukupni šutevi, brojčani efekat zamjene / potvrda službenog sastava; nepopunjeno nije nula. Status: ZVANIČNA.",
+      "quote_status": "scheduled; analyst must confirm source identity and price",
+      "lineup": "LiveScore objavio XI: Emil Audero, Adrià Pedrosa, Pathé Ciss, Marash Kumbulla, Andrei Rațiu, Unai López, Oscar Valentin, Isi Palazón, Alvaro Garcia, Sergio Camello, Jorge de Frutos / Jan Oblak, Álex Grimaldo, Marc Pubill, Cristian Romero, Marcos Llorente, Johnny Cardoso,  Koke, Pablo Barrios, Giuliano Simeone, Jonathan David, Julián Álvarez.",
+      "quote_count": 1,
+      "rejections": []
+    },
+    "1810816": {
+      "league": "esp.1",
+      "home": "Real Sociedad",
+      "away": "Osasuna",
+      "start_utc": "2027-01-02T17:30:00+00:00",
+      "status": "complete",
+      "open_items": "ukupni šutevi, brojčani efekat zamjene / potvrda službenog sastava; nepopunjeno nije nula. Status: ZVANIČNA.",
+      "quote_status": "scheduled; analyst must confirm source identity and price",
+      "lineup": "Službeni XI nije potvrđen u LiveScore osvježenju.",
+      "quote_count": 2,
+      "rejections": []
+    },
+    "1810817": {
+      "league": "esp.1",
+      "home": "Espanyol",
+      "away": "Barcelona",
+      "start_utc": "2027-01-02T20:00:00+00:00",
+      "status": "complete",
+      "open_items": "ukupni šutevi, brojčani efekat zamjene / potvrda službenog sastava; nepopunjeno nije nula. Status: ZVANIČNA.",
+      "quote_status": "scheduled; analyst must confirm source identity and price",
+      "lineup": "Službeni XI nije potvrđen u LiveScore osvježenju.",
+      "quote_count": 2,
+      "rejections": []
+    },
+    "1816523": {
+      "league": "por.1",
+      "home": "Sporting CP",
+      "away": "Santa Clara",
+      "start_utc": "2027-01-02T20:30:00+00:00",
+      "status": "complete",
+      "open_items": "ukupni šutevi, brojčani efekat zamjene / potvrda službenog sastava; nepopunjeno nije nula. Status: ZVANIČNA.",
+      "quote_status": "scheduled; analyst must confirm source identity and price",
+      "lineup": "Službeni XI nije potvrđen u LiveScore osvježenju.",
+      "quote_count": 1,
+      "rejections": []
+    },
+    "1845724": {
+      "league": "ksa.1",
+      "home": "Al Faisaly",
+      "away": "Al Riyadh",
+      "start_utc": "2027-01-02T13:30:00+00:00",
+      "status": "complete",
+      "open_items": "postave/izostanci, FairXG datiran, ukupni šutevi, brojčani efekat zamjene / potvrda službenog sastava, X (FairXG) nije validan za miks; nepopunjeno nije nula. Status: ZVANIČNA.",
+      "quote_status": "scheduled; analyst must confirm source identity and price",
+      "lineup": "Službeni XI nije potvrđen u LiveScore osvježenju.",
+      "quote_count": 1,
+      "rejections": []
+    },
+    "1845730": {
+      "league": "ksa.1",
+      "home": "Al Qadsiah",
+      "away": "Al Khaleej",
+      "start_utc": "2027-01-02T16:30:00+00:00",
+      "status": "partial",
+      "open_items": "FairXG datiran, forma Al-Qadsiah Khobar, ukupni šutevi, brojčani efekat zamjene / potvrda službenog sastava, nezavisna/primary potvrda ključnih izostanaka, X (FairXG) nije validan za miks; nepopunjeno nije nula. Status: DJELIMIČNA.",
+      "quote_status": "scheduled; analyst must confirm source identity and price",
+      "lineup": "Službeni XI nije potvrđen u LiveScore osvježenju.",
+      "quote_count": 1,
+      "rejections": [
+        "Nedostaje pet provjerljivih rezultata oba kluba ili baza P"
+      ]
+    },
+    "1845736": {
+      "league": "ksa.1",
+      "home": "Al Diriyah",
+      "away": "Al Shabab",
+      "start_utc": "2027-01-02T14:55:00+00:00",
+      "status": "partial",
+      "open_items": "FairXG datiran, ukupni šutevi, brojčani efekat zamjene / potvrda službenog sastava, nezavisna/primary potvrda ključnih izostanaka, X (FairXG) nije validan za miks; nepopunjeno nije nula. Status: DJELIMIČNA.",
+      "quote_status": "scheduled; analyst must confirm source identity and price",
+      "lineup": "Službeni XI nije potvrđen u LiveScore osvježenju.",
+      "quote_count": 1,
+      "rejections": []
+    },
+    "1873779": {
+      "league": "tun.1",
+      "home": "Olympique de Beja",
+      "away": "Club Africain",
+      "start_utc": "2027-01-02T13:00:00+00:00",
+      "status": "partial",
+      "open_items": "postave/izostanci, FairXG datiran, xG/xGA/šutevi, ukupni šutevi, brojčani efekat zamjene / potvrda službenog sastava, nezavisna/primary potvrda ključnih izostanaka, X (FairXG) nije validan za miks; nepopunjeno nije nula. Status: DJELIMIČNA.",
+      "quote_status": "scheduled; analyst must confirm source identity and price",
+      "lineup": "Službeni XI nije potvrđen u LiveScore osvježenju.",
+      "quote_count": 1,
+      "rejections": [
+        "Djelimična analiza, ključna provjera kadra nedovoljna"
+      ]
+    },
+    "1873781": {
+      "league": "tun.1",
+      "home": "Esperance",
+      "away": "CA Bizertin",
+      "start_utc": "2027-01-02T13:00:00+00:00",
+      "status": "partial",
+      "open_items": "postave/izostanci, FairXG datiran, xG/xGA/šutevi, ukupni šutevi, brojčani efekat zamjene / potvrda službenog sastava, nezavisna/primary potvrda ključnih izostanaka, X (FairXG) nije validan za miks; nepopunjeno nije nula. Status: DJELIMIČNA.",
+      "quote_status": "scheduled; analyst must confirm source identity and price",
+      "lineup": "Službeni XI nije potvrđen u LiveScore osvježenju.",
+      "quote_count": 1,
+      "rejections": [
+        "Djelimična analiza, ključna provjera kadra nedovoljna"
+      ]
+    },
+    "1873782": {
+      "league": "tun.1",
+      "home": "Etoile Metlaoui",
+      "away": "PS Sakiet Eddaier",
+      "start_utc": "2027-01-02T13:00:00+00:00",
+      "status": "partial",
+      "open_items": "postave/izostanci, FairXG datiran, xG/xGA/šutevi, forma PS Sakiet Eddaier, ukupni šutevi, brojčani efekat zamjene / potvrda službenog sastava, nezavisna/primary potvrda ključnih izostanaka, X (FairXG) nije validan za miks; nepopunjeno nije nula. Status: DJELIMIČNA.",
+      "quote_status": "scheduled; analyst must confirm source identity and price",
+      "lineup": "Službeni XI nije potvrđen u LiveScore osvježenju.",
+      "quote_count": 1,
+      "rejections": [
+        "Nedostaje pet provjerljivih rezultata oba kluba ili baza P"
+      ]
+    },
+    "1873783": {
+      "league": "tun.1",
+      "home": "Avenir de La Marsa",
+      "away": "Stade Tunisien",
+      "start_utc": "2027-01-02T13:00:00+00:00",
+      "status": "partial",
+      "open_items": "postave/izostanci, FairXG datiran, xG, xGA, šutevi u okvir/meč, ukupni šutevi, brojčani efekat zamjene / potvrda službenog sastava, nezavisna/primary potvrda ključnih izostanaka, X (FairXG) nije validan za miks; nepopunjeno nije nula. Status: DJELIMIČNA.",
+      "quote_status": "scheduled; analyst must confirm source identity and price",
+      "lineup": "Službeni XI nije potvrđen u LiveScore osvježenju.",
+      "quote_count": 1,
+      "rejections": [
+        "Djelimična analiza, ključna provjera kadra nedovoljna"
+      ]
+    }
+  },
   "publication": {
-    "status": "in_progress"
+    "status": "github_published_pages_pending",
+    "date": "2027-01-02",
+    "ledger_sha": "282737c956bcd3a3f70affdb88f4c3a9ca7acf6c",
+    "live_sha": "005da197a04ec99588d92b1d1c7176861439d620",
+    "bank_before": 228.07,
+    "daily_stake": 22.8,
+    "bank_after_stakes": 205.27,
+    "public_last_check": "HTTP 200, prethodni prikaz bez tiketa",
+    "tickets": [
+      {
+        "id": "B",
+        "stake": 5.38,
+        "combined_odds": 2.432,
+        "matches": [
+          {
+            "fixture_id": "livescore:football:ita.1:1785492",
+            "home": "Fiorentina",
+            "away": "Lazio",
+            "pick": "3+",
+            "odd": 1.52,
+            "start_utc": "2027-01-02T14:00:00+00:00"
+          },
+          {
+            "fixture_id": "livescore:football:esp.1:1810816",
+            "home": "Real Sociedad",
+            "away": "Osasuna",
+            "pick": "3+",
+            "odd": 1.6,
+            "start_utc": "2027-01-02T17:30:00+00:00"
+          }
+        ]
+      },
+      {
+        "id": "A",
+        "stake": 13.99,
+        "combined_odds": 1.794,
+        "matches": [
+          {
+            "fixture_id": "livescore:football:ita.1:1785487",
+            "home": "Monza",
+            "away": "AC Milan",
+            "pick": "2+",
+            "odd": 1.3,
+            "start_utc": "2027-01-02T19:45:00+00:00"
+          },
+          {
+            "fixture_id": "livescore:football:esp.1:1810810",
+            "home": "Levante",
+            "away": "Valencia",
+            "pick": "2+",
+            "odd": 1.38,
+            "start_utc": "2027-01-02T15:15:00+00:00"
+          }
+        ]
+      }
+    ]
   },
   "offer_count": 34,
   "official_count": 25,
   "lease": {
     "id": "105bab9c-a170-832b-89ca-b19e1a78bdaf",
-    "expires_at_utc": "2027-01-02T12:36:32.000Z"
+    "expires_at_utc": "2027-01-02T12:42:53.000Z"
+  },
+  "updated_at_utc": "2027-01-02T12:12:53Z",
+  "next_step": "Provjera javnih podataka i završna evidencija",
+  "approval": {
+    "commit_sha": "5445595fc622e79caaf9d058c7581850d6785d92",
+    "blob_sha": "d7c1b90837519f222af7e29840ea6bee2a545c6e",
+    "approved_at_utc": "2027-01-02T12:10:32Z",
+    "run_id": 53295441028
+  },
+  "audit": {
+    "status": "published",
+    "tickets": [
+      "B",
+      "A"
+    ],
+    "daily_stake_added": 19.37,
+    "bank_after_stakes": 208.7,
+    "timestamp_utc": "2027-01-02T12:10:42.551588+00:00"
+  },
+  "combination_counts": {
+    "B": 17,
+    "A_after_B": 59,
+    "positive_leg_quotes": 297
   }
 }
