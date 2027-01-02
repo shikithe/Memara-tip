@@ -3,10 +3,10 @@
   "published": "02.01.2027. u 13:10 (Europe/Sarajevo)",
   "publication_type": "independent_ai_fairxg_direct_github_publisher",
   "bank_before": 228.07,
-  "daily_stake": 19.37,
-  "bank_after": 208.7,
-  "bank_after_stakes": 208.7,
-  "provisional": true,
+  "daily_stake": 22.8,
+  "bank_after": 205.27,
+  "bank_after_stakes": 205.27,
+  "provisional": false,
   "settled": false,
   "odds_verified": false,
   "tickets": [
@@ -1008,6 +1008,979 @@
       "stake": 13.99,
       "status": "objavljen",
       "payout": 0
+    },
+    {
+      "id": "C",
+      "label": "GOLOVI 2+ · 4 MEČA",
+      "matches": [
+        {
+          "sport": "football",
+          "fixture_id": "livescore:football:ita.1:1785492",
+          "event_id": "1785492",
+          "league": "ita.1",
+          "home": "Fiorentina",
+          "away": "Lazio",
+          "match": "Fiorentina – Lazio",
+          "start_utc": "2027-01-02T14:00:00+00:00",
+          "pick": "2+",
+          "odd": 1.18,
+          "odds_type": "bookmaker",
+          "bookmaker": "Betano",
+          "source": "https://www.singlebet.net/odds/fiorentina-vs-lazio-2027-01-02-3860204/",
+          "quote_checked_at_utc": "2027-01-02T12:08:04.673002+00:00",
+          "final_probability_pct": 86.54270269272624,
+          "independent_probability_pct": 86.54270269272624,
+          "analysis": "Fiorentina 16 meč., W-D-L 3-3-10, golovi 21:34; kući 8 meč., W-D-L 1-3-4, golovi 11:17; Lazio 16 meč., W-D-L 13-3-0, golovi 40:15; u gostima 8 meč., W-D-L 7-1-0, golovi 23:7. Fiorentina 1.337500000000/2.125000000000; Lazio 2.650000000000/0.912500000000. λ_home=1.125000000000; λ_away=2.387500000000; ukupno=3.512500000000. Oulai suspendovan u FairXG izvještaju: manjak u veznom redu. Lazio sa znatno boljom sezonskom efikasnošću; domaći rizik primljenih golova. Službeni XI nije potvrđen u LiveScore osvježenju. Brojčani efekt zamjene nije dokazan; λ ostaje iz prvog presjeka. Za 2+ P=86.5427026927262400%, FairXG=81.0%, tržište bez marže=80.59210526315789%. Nezavisna baza 60% sezonski GF/GA + 40% teren, nepromijenjena. Pesimistični test sezona/teren 85.7356800%; prag 84.74576271186440677966101695%; očekivani neto po jedinici 0.021203891774169632. Cijena otvorena u presjeku, vrijeme ažuriranja nepoznato.",
+          "research": {
+            "form": {
+              "home": [
+                {
+                  "date": "2026-12-20",
+                  "competition": "Serie A",
+                  "venue": "home",
+                  "opponent": "Bologna",
+                  "gf": 1,
+                  "ga": 3
+                },
+                {
+                  "date": "2026-12-16",
+                  "competition": "Coppa Italy",
+                  "venue": "away",
+                  "opponent": "Napoli",
+                  "gf": 1,
+                  "ga": 1
+                },
+                {
+                  "date": "2026-12-13",
+                  "competition": "Serie A",
+                  "venue": "away",
+                  "opponent": "Parma",
+                  "gf": 0,
+                  "ga": 1
+                },
+                {
+                  "date": "2026-12-07",
+                  "competition": "Serie A",
+                  "venue": "home",
+                  "opponent": "Cagliari",
+                  "gf": 3,
+                  "ga": 1
+                },
+                {
+                  "date": "2026-11-29",
+                  "competition": "Serie A",
+                  "venue": "away",
+                  "opponent": "Udinese",
+                  "gf": 0,
+                  "ga": 1
+                }
+              ],
+              "away": [
+                {
+                  "date": "2026-12-22",
+                  "competition": "Super Cup",
+                  "venue": "away",
+                  "opponent": "Inter",
+                  "gf": 2,
+                  "ga": 1
+                },
+                {
+                  "date": "2026-12-18",
+                  "competition": "Serie A",
+                  "venue": "away",
+                  "opponent": "Frosinone",
+                  "gf": 6,
+                  "ga": 2
+                },
+                {
+                  "date": "2026-12-13",
+                  "competition": "Serie A",
+                  "venue": "home",
+                  "opponent": "Roma",
+                  "gf": 2,
+                  "ga": 1
+                },
+                {
+                  "date": "2026-12-06",
+                  "competition": "Serie A",
+                  "venue": "home",
+                  "opponent": "Atalanta",
+                  "gf": 2,
+                  "ga": 2
+                },
+                {
+                  "date": "2026-11-28",
+                  "competition": "Serie A",
+                  "venue": "away",
+                  "opponent": "Torino",
+                  "gf": 2,
+                  "ga": 1
+                }
+              ]
+            },
+            "absences": {
+              "home": [
+                {
+                  "player": "Pote",
+                  "status": "injury, povratak Mid January 2027 (predmeč FotMob; nije automatski potvrđeno)"
+                },
+                {
+                  "player": "Valde",
+                  "status": "injury, povratak Mid January 2027, golovi sezona 1 (predmeč FotMob; nije automatski potvrđeno)"
+                },
+                {
+                  "player": "Christ Inao Oulaï",
+                  "status": "suspension, povratak Early January 2027, golovi sezona 1 (predmeč FotMob; nije automatski potvrđeno)"
+                },
+                {
+                  "player": "Fabiano Parisi",
+                  "status": "injury, povratak Late January 2027 (predmeč FotMob; nije automatski potvrđeno)"
+                }
+              ],
+              "away": [
+                {
+                  "player": "Alessio Furlanetto",
+                  "status": "injury, povratak Unknown (predmeč FotMob; nije automatski potvrđeno)"
+                },
+                {
+                  "player": "Danilho Doekhi",
+                  "status": "injury, povratak Mid January 2027 (predmeč FotMob; nije automatski potvrđeno)"
+                },
+                {
+                  "player": "Josip Šutalo",
+                  "status": "injury, povratak Mid January 2027 (predmeč FotMob; nije automatski potvrđeno)"
+                },
+                {
+                  "player": "Nicolò Rovella",
+                  "status": "injury, povratak Mid January 2027, golovi sezona 2 (predmeč FotMob; nije automatski potvrđeno)"
+                }
+              ]
+            },
+            "summary": "Fiorentina 16 meč., W-D-L 3-3-10, golovi 21:34; kući 8 meč., W-D-L 1-3-4, golovi 11:17; Lazio 16 meč., W-D-L 13-3-0, golovi 40:15; u gostima 8 meč., W-D-L 7-1-0, golovi 23:7",
+            "injuries": "Oulai suspendovan u FairXG izvještaju: manjak u veznom redu. Lazio sa znatno boljom sezonskom efikasnošću; domaći rizik primljenih golova. Službeni XI nije potvrđen u LiveScore osvježenju. Brojčani efekt zamjene nije dokazan; λ ostaje iz prvog presjeka.",
+            "pros": [
+              "Fiorentina 16 meč., W-D-L 3-3-10, golovi 21:34; kući 8 meč., W-D-L 1-3-4, golovi 11:17; Lazio 16 meč., W-D-L 13-3-0, golovi 40:15; u gostima 8 meč., W-D-L 7-1-0, golovi 23:7",
+              "Fiorentina 1.337500000000/2.125000000000; Lazio 2.650000000000/0.912500000000. λ_home=1.125000000000; λ_away=2.387500000000; ukupno=3.512500000000."
+            ],
+            "risks": [
+              "Oulai suspendovan u FairXG izvještaju: manjak u veznom redu. Lazio sa znatno boljom sezonskom efikasnošću; domaći rizik primljenih golova. Službeni XI nije potvrđen u LiveScore osvježenju. Brojčani efekt zamjene nije dokazan; λ ostaje iz prvog presjeka.",
+              "Nekalibrisana osjetljivost i model; ukupni šutevi, brojčani efekat zamjene / potvrda službenog sastava; nepopunjeno nije nula. Status: ZVANIČNA."
+            ],
+            "conclusion": "Fiorentina 16 meč., W-D-L 3-3-10, golovi 21:34; kući 8 meč., W-D-L 1-3-4, golovi 11:17; Lazio 16 meč., W-D-L 13-3-0, golovi 40:15; u gostima 8 meč., W-D-L 7-1-0, golovi 23:7. Fiorentina 1.337500000000/2.125000000000; Lazio 2.650000000000/0.912500000000. λ_home=1.125000000000; λ_away=2.387500000000; ukupno=3.512500000000. Oulai suspendovan u FairXG izvještaju: manjak u veznom redu. Lazio sa znatno boljom sezonskom efikasnošću; domaći rizik primljenih golova. Službeni XI nije potvrđen u LiveScore osvježenju. Brojčani efekt zamjene nije dokazan; λ ostaje iz prvog presjeka. Za 2+ P=86.5427026927262400%, FairXG=81.0%, tržište bez marže=80.59210526315789%. Nezavisna baza 60% sezonski GF/GA + 40% teren, nepromijenjena. Pesimistični test sezona/teren 85.7356800%; prag 84.74576271186440677966101695%; očekivani neto po jedinici 0.021203891774169632. Cijena otvorena u presjeku, vrijeme ažuriranja nepoznato.",
+            "sources": [
+              [
+                "www.singlebet.net",
+                "https://www.singlebet.net/odds/fiorentina-vs-lazio-2027-01-02-3860204/"
+              ],
+              [
+                "prod-public-api.livescore.com",
+                "https://prod-public-api.livescore.com/v1/api/app/date/soccer/20270102/0?countryCode=GB"
+              ],
+              [
+                "prod-public-api.livescore.com",
+                "https://prod-public-api.livescore.com/v1/api/app/lineups/soccer/1785492?countryCode=GB"
+              ],
+              [
+                "www.sportsmole.co.uk",
+                "https://www.sportsmole.co.uk/football/fiorentina/preview/fiorentina-vs-lazio-prediction-team-news-lineups_612159.html"
+              ],
+              [
+                "injuriesandsuspensions.com",
+                "https://injuriesandsuspensions.com/reports/serie-a-injury-report-2027-01-02-2"
+              ],
+              [
+                "www.legaseriea.it",
+                "https://www.legaseriea.it/serie-a/news/le-designazioni-della-17a-giornata"
+              ],
+              [
+                "fairxg.com",
+                "https://fairxg.com/sport/football/match/fiorentina-vs-lazio"
+              ],
+              [
+                "data.fotmob.com",
+                "https://data.fotmob.com/stats/55/season/36072/expected_goals_team.json"
+              ],
+              [
+                "data.fotmob.com",
+                "https://data.fotmob.com/stats/55/season/36072/expected_goals_conceded_team.json"
+              ],
+              [
+                "data.fotmob.com",
+                "https://data.fotmob.com/stats/55/season/36072/ontarget_scoring_att_team.json"
+              ],
+              [
+                "www.fotmob.com",
+                "https://www.fotmob.com/en-GB/matches/fiorentina-vs-lazio/2etzl8"
+              ],
+              [
+                "tipsterarea.com",
+                "https://tipsterarea.com/match/fiorentina-lazio-serie-a-italy-961490"
+              ],
+              [
+                "www.livescore.com",
+                "https://www.livescore.com/en/football/2027-01-02/"
+              ],
+              [
+                "www.dazn.com",
+                "https://www.dazn.com/en-US/news/soccer/fiorentina-vs-lazio-preview-team-news-prediction-date/612lcm8tl2zu196w7cvrvjgqc"
+              ],
+              [
+                "www.goal.com",
+                "https://www.goal.com/en-gb/news/watch-fiorentina-vs-lazio-live-today-who-is-showing-the-match-on-tv-and-online/blt7679f4dbbfda1632"
+              ],
+              [
+                "www.whoscored.com",
+                "https://www.whoscored.com/matches/1981028/preview/italy-serie-a-2026-2027-fiorentina-lazio"
+              ]
+            ]
+          },
+          "research_sources": [
+            "https://www.singlebet.net/odds/fiorentina-vs-lazio-2027-01-02-3860204/",
+            "https://prod-public-api.livescore.com/v1/api/app/date/soccer/20270102/0?countryCode=GB",
+            "https://prod-public-api.livescore.com/v1/api/app/lineups/soccer/1785492?countryCode=GB",
+            "https://www.sportsmole.co.uk/football/fiorentina/preview/fiorentina-vs-lazio-prediction-team-news-lineups_612159.html",
+            "https://injuriesandsuspensions.com/reports/serie-a-injury-report-2027-01-02-2",
+            "https://www.legaseriea.it/serie-a/news/le-designazioni-della-17a-giornata",
+            "https://fairxg.com/sport/football/match/fiorentina-vs-lazio",
+            "https://data.fotmob.com/stats/55/season/36072/expected_goals_team.json",
+            "https://data.fotmob.com/stats/55/season/36072/expected_goals_conceded_team.json",
+            "https://data.fotmob.com/stats/55/season/36072/ontarget_scoring_att_team.json",
+            "https://www.fotmob.com/en-GB/matches/fiorentina-vs-lazio/2etzl8",
+            "https://tipsterarea.com/match/fiorentina-lazio-serie-a-italy-961490",
+            "https://www.livescore.com/en/football/2027-01-02/",
+            "https://www.dazn.com/en-US/news/soccer/fiorentina-vs-lazio-preview-team-news-prediction-date/612lcm8tl2zu196w7cvrvjgqc",
+            "https://www.goal.com/en-gb/news/watch-fiorentina-vs-lazio-live-today-who-is-showing-the-match-on-tv-and-online/blt7679f4dbbfda1632",
+            "https://www.whoscored.com/matches/1981028/preview/italy-serie-a-2026-2027-fiorentina-lazio"
+          ],
+          "pessimistic_probability_pct": 85.73568,
+          "quote_update_time": "unknown",
+          "market_probability_pct": 80.59210526315789,
+          "fairxg_probability_pct": 81,
+          "fairxg_source": "https://fairxg.com/sport/football/match/fiorentina-vs-lazio",
+          "goals_line": 1.5
+        },
+        {
+          "sport": "football",
+          "fixture_id": "livescore:football:ita.1:1785476",
+          "event_id": "1785476",
+          "league": "ita.1",
+          "home": "AS Roma",
+          "away": "Frosinone",
+          "match": "AS Roma – Frosinone",
+          "start_utc": "2027-01-02T17:00:00+00:00",
+          "pick": "2+",
+          "odd": 1.07,
+          "odds_type": "bookmaker",
+          "bookmaker": "Betano",
+          "source": "https://www.singlebet.net/odds/as-roma-vs-frosinone-2027-01-02-3860200/",
+          "quote_checked_at_utc": "2027-01-02T12:08:04.733118+00:00",
+          "final_probability_pct": 90.13068855563024,
+          "independent_probability_pct": 90.13068855563024,
+          "analysis": "Roma 16 meč., W-D-L 10-3-3, golovi 41:17; kući 8 meč., W-D-L 6-1-1, golovi 21:8; Frosinone 16 meč., W-D-L 8-3-5, golovi 37:32; u gostima 7 meč., W-D-L 2-2-3, golovi 12:16. Roma 2.587500000000/1.037500000000; Frosinone 2.073214285714/2.114285714286. λ_home=2.350892857143; λ_away=1.555357142857; ukupno=3.906250000000. Mancini i Molina prema FairXG odsutni; protiv dobre gostujuće produkcije Frosinonea to može oslabiti Roma odbranu. Roma izražen domaći napad; bez dokazivog efekta izostanka nema korekcije. Službeni XI nije potvrđen u LiveScore osvježenju. Brojčani efekt zamjene nije dokazan; λ ostaje iz prvog presjeka. Za 2+ P=90.1306885556302500%, FairXG=90.0%, tržište bez marže=89.37437934458788%. Nezavisna baza 60% sezonski GF/GA + 40% teren, nepromijenjena. Pesimistični test sezona/teren 89.3678029999999900%; prag 93.45794392523364485981308411%; očekivani neto po jedinici -0.035601632454756325. Cijena otvorena u presjeku, vrijeme ažuriranja nepoznato.",
+          "research": {
+            "form": {
+              "home": [
+                {
+                  "date": "2026-12-19",
+                  "competition": "Serie A",
+                  "venue": "home",
+                  "opponent": "Juventus",
+                  "gf": 0,
+                  "ga": 3
+                },
+                {
+                  "date": "2026-12-13",
+                  "competition": "Serie A",
+                  "venue": "away",
+                  "opponent": "Lazio",
+                  "gf": 1,
+                  "ga": 2
+                },
+                {
+                  "date": "2026-12-08",
+                  "competition": "ChL Group",
+                  "venue": "home",
+                  "opponent": "Sporting CP",
+                  "gf": 0,
+                  "ga": 0
+                },
+                {
+                  "date": "2026-12-04",
+                  "competition": "Serie A",
+                  "venue": "away",
+                  "opponent": "Bologna",
+                  "gf": 0,
+                  "ga": 1
+                },
+                {
+                  "date": "2026-11-29",
+                  "competition": "Serie A",
+                  "venue": "home",
+                  "opponent": "Monza",
+                  "gf": 4,
+                  "ga": 0
+                }
+              ],
+              "away": [
+                {
+                  "date": "2026-12-18",
+                  "competition": "Serie A",
+                  "venue": "home",
+                  "opponent": "Lazio",
+                  "gf": 2,
+                  "ga": 6
+                },
+                {
+                  "date": "2026-12-11",
+                  "competition": "Serie A",
+                  "venue": "away",
+                  "opponent": "Udinese",
+                  "gf": 3,
+                  "ga": 2
+                },
+                {
+                  "date": "2026-12-05",
+                  "competition": "Serie A",
+                  "venue": "home",
+                  "opponent": "Inter",
+                  "gf": 4,
+                  "ga": 4
+                },
+                {
+                  "date": "2026-11-28",
+                  "competition": "Serie A",
+                  "venue": "home",
+                  "opponent": "Parma",
+                  "gf": 3,
+                  "ga": 0
+                },
+                {
+                  "date": "2026-11-22",
+                  "competition": "Serie A",
+                  "venue": "away",
+                  "opponent": "Milan",
+                  "gf": 1,
+                  "ga": 5
+                }
+              ]
+            },
+            "absences": {
+              "home": [
+                {
+                  "player": "Mario Hermoso",
+                  "status": "injury, povratak Doubtful, golovi sezona 2 (predmeč FotMob; nije automatski potvrđeno)"
+                },
+                {
+                  "player": "Gianluca Mancini",
+                  "status": "injury, povratak Mid January 2027 (predmeč FotMob; nije automatski potvrđeno)"
+                },
+                {
+                  "player": "Nahuel Molina",
+                  "status": "injury, povratak Mid January 2027 (predmeč FotMob; nije automatski potvrđeno)"
+                }
+              ],
+              "away": [
+                {
+                  "player": "Anthony Oyono",
+                  "status": "injury, povratak Late January 2027, golovi sezona 1 (predmeč FotMob; nije automatski potvrđeno)"
+                }
+              ]
+            },
+            "summary": "Roma 16 meč., W-D-L 10-3-3, golovi 41:17; kući 8 meč., W-D-L 6-1-1, golovi 21:8; Frosinone 16 meč., W-D-L 8-3-5, golovi 37:32; u gostima 7 meč., W-D-L 2-2-3, golovi 12:16",
+            "injuries": "Mancini i Molina prema FairXG odsutni; protiv dobre gostujuće produkcije Frosinonea to može oslabiti Roma odbranu. Roma izražen domaći napad; bez dokazivog efekta izostanka nema korekcije. Službeni XI nije potvrđen u LiveScore osvježenju. Brojčani efekt zamjene nije dokazan; λ ostaje iz prvog presjeka.",
+            "pros": [
+              "Roma 16 meč., W-D-L 10-3-3, golovi 41:17; kući 8 meč., W-D-L 6-1-1, golovi 21:8; Frosinone 16 meč., W-D-L 8-3-5, golovi 37:32; u gostima 7 meč., W-D-L 2-2-3, golovi 12:16",
+              "Roma 2.587500000000/1.037500000000; Frosinone 2.073214285714/2.114285714286. λ_home=2.350892857143; λ_away=1.555357142857; ukupno=3.906250000000."
+            ],
+            "risks": [
+              "Mancini i Molina prema FairXG odsutni; protiv dobre gostujuće produkcije Frosinonea to može oslabiti Roma odbranu. Roma izražen domaći napad; bez dokazivog efekta izostanka nema korekcije. Službeni XI nije potvrđen u LiveScore osvježenju. Brojčani efekt zamjene nije dokazan; λ ostaje iz prvog presjeka.",
+              "Nekalibrisana osjetljivost i model; ukupni šutevi, brojčani efekat zamjene / potvrda službenog sastava; nepopunjeno nije nula. Status: ZVANIČNA."
+            ],
+            "conclusion": "Roma 16 meč., W-D-L 10-3-3, golovi 41:17; kući 8 meč., W-D-L 6-1-1, golovi 21:8; Frosinone 16 meč., W-D-L 8-3-5, golovi 37:32; u gostima 7 meč., W-D-L 2-2-3, golovi 12:16. Roma 2.587500000000/1.037500000000; Frosinone 2.073214285714/2.114285714286. λ_home=2.350892857143; λ_away=1.555357142857; ukupno=3.906250000000. Mancini i Molina prema FairXG odsutni; protiv dobre gostujuće produkcije Frosinonea to može oslabiti Roma odbranu. Roma izražen domaći napad; bez dokazivog efekta izostanka nema korekcije. Službeni XI nije potvrđen u LiveScore osvježenju. Brojčani efekt zamjene nije dokazan; λ ostaje iz prvog presjeka. Za 2+ P=90.1306885556302500%, FairXG=90.0%, tržište bez marže=89.37437934458788%. Nezavisna baza 60% sezonski GF/GA + 40% teren, nepromijenjena. Pesimistični test sezona/teren 89.3678029999999900%; prag 93.45794392523364485981308411%; očekivani neto po jedinici -0.035601632454756325. Cijena otvorena u presjeku, vrijeme ažuriranja nepoznato.",
+            "sources": [
+              [
+                "www.singlebet.net",
+                "https://www.singlebet.net/odds/as-roma-vs-frosinone-2027-01-02-3860200/"
+              ],
+              [
+                "prod-public-api.livescore.com",
+                "https://prod-public-api.livescore.com/v1/api/app/date/soccer/20270102/0?countryCode=GB"
+              ],
+              [
+                "prod-public-api.livescore.com",
+                "https://prod-public-api.livescore.com/v1/api/app/lineups/soccer/1785476?countryCode=GB"
+              ],
+              [
+                "injuriesandsuspensions.com",
+                "https://injuriesandsuspensions.com/reports/serie-a-injury-report-2027-01-02-2"
+              ],
+              [
+                "www.legaseriea.it",
+                "https://www.legaseriea.it/serie-a/news/le-designazioni-della-17a-giornata"
+              ],
+              [
+                "fairxg.com",
+                "https://fairxg.com/sport/football/match/roma-vs-frosinone"
+              ],
+              [
+                "data.fotmob.com",
+                "https://data.fotmob.com/stats/55/season/36072/expected_goals_team.json"
+              ],
+              [
+                "data.fotmob.com",
+                "https://data.fotmob.com/stats/55/season/36072/expected_goals_conceded_team.json"
+              ],
+              [
+                "data.fotmob.com",
+                "https://data.fotmob.com/stats/55/season/36072/ontarget_scoring_att_team.json"
+              ],
+              [
+                "www.fotmob.com",
+                "https://www.fotmob.com/en-GB/matches/roma-vs-frosinone/2uqt4s"
+              ],
+              [
+                "tipsterarea.com",
+                "https://tipsterarea.com/match/roma-frosinone-serie-a-italy-961492"
+              ],
+              [
+                "www.livescore.com",
+                "https://www.livescore.com/en/football/2027-01-02/"
+              ],
+              [
+                "www.asroma.com",
+                "https://www.asroma.com/it/notizie/76436/roma-frosinone-le-info-per-la-nostra-prima-partita-in-casa-del-2027"
+              ],
+              [
+                "www.whoscored.com",
+                "https://www.whoscored.com/matches/1981020/preview/italy-serie-a-2026-2027-roma-frosinone"
+              ],
+              [
+                "sports.yahoo.com",
+                "https://sports.yahoo.com/soccer/articles/preview-roma-vs-frosinone-team-160000502.html"
+              ],
+              [
+                "thefootballfaithful.com",
+                "https://thefootballfaithful.com/as-roma-vs-frosinone-match-preview/"
+              ],
+              [
+                "www.getfootballnewsitaly.com",
+                "https://www.getfootballnewsitaly.com/2026/roma-defender-mario-hermoso-on-verge-of-missing-frosinone-clash/"
+              ]
+            ]
+          },
+          "research_sources": [
+            "https://www.singlebet.net/odds/as-roma-vs-frosinone-2027-01-02-3860200/",
+            "https://prod-public-api.livescore.com/v1/api/app/date/soccer/20270102/0?countryCode=GB",
+            "https://prod-public-api.livescore.com/v1/api/app/lineups/soccer/1785476?countryCode=GB",
+            "https://injuriesandsuspensions.com/reports/serie-a-injury-report-2027-01-02-2",
+            "https://www.legaseriea.it/serie-a/news/le-designazioni-della-17a-giornata",
+            "https://fairxg.com/sport/football/match/roma-vs-frosinone",
+            "https://data.fotmob.com/stats/55/season/36072/expected_goals_team.json",
+            "https://data.fotmob.com/stats/55/season/36072/expected_goals_conceded_team.json",
+            "https://data.fotmob.com/stats/55/season/36072/ontarget_scoring_att_team.json",
+            "https://www.fotmob.com/en-GB/matches/roma-vs-frosinone/2uqt4s",
+            "https://tipsterarea.com/match/roma-frosinone-serie-a-italy-961492",
+            "https://www.livescore.com/en/football/2027-01-02/",
+            "https://www.asroma.com/it/notizie/76436/roma-frosinone-le-info-per-la-nostra-prima-partita-in-casa-del-2027",
+            "https://www.whoscored.com/matches/1981020/preview/italy-serie-a-2026-2027-roma-frosinone",
+            "https://sports.yahoo.com/soccer/articles/preview-roma-vs-frosinone-team-160000502.html",
+            "https://thefootballfaithful.com/as-roma-vs-frosinone-match-preview/",
+            "https://www.getfootballnewsitaly.com/2026/roma-defender-mario-hermoso-on-verge-of-missing-frosinone-clash/"
+          ],
+          "pessimistic_probability_pct": 89.367803,
+          "quote_update_time": "unknown",
+          "market_probability_pct": 89.37437934458788,
+          "fairxg_probability_pct": 90,
+          "fairxg_source": "https://fairxg.com/sport/football/match/roma-vs-frosinone",
+          "goals_line": 1.5
+        },
+        {
+          "sport": "football",
+          "fixture_id": "livescore:football:fra.1:1794790",
+          "event_id": "1794790",
+          "league": "fra.1",
+          "home": "Troyes",
+          "away": "Rennes",
+          "match": "Troyes – Rennes",
+          "start_utc": "2027-01-02T20:00:00+00:00",
+          "pick": "2+",
+          "odd": 1.17,
+          "odds_type": "bookmaker",
+          "bookmaker": "Betano",
+          "source": "https://www.singlebet.net/odds/troyes-vs-rennes-2027-01-02-3862102/",
+          "quote_checked_at_utc": "2027-01-02T12:08:07.789554+00:00",
+          "final_probability_pct": 88.48837196025559,
+          "independent_probability_pct": 88.48837196025559,
+          "analysis": "Troyes 14 meč., W-D-L 4-2-8, golovi 13:24; kući 7 meč., W-D-L 2-1-4, golovi 9:14; Rennais 14 meč., W-D-L 7-2-5, golovi 32:30; u gostima 6 meč., W-D-L 1-1-4, golovi 10:18. Troyes 1.071428571429/1.828571428571; Rennais 2.038095238095/2.485714285714. λ_home=1.778571428571; λ_away=1.933333333333; ukupno=3.711904761905. Liga: novo trenersko vođstvo Rennes (Regragui, prvi ligaški meč), tri uzastopne pobjede u svim takmičenjima pred ovaj susret. Troyes ima kadrovske probleme prema FotMob/FairXG. Službeni XI nije potvrđen u LiveScore osvježenju. Brojčani efekt zamjene nije dokazan; λ ostaje iz prvog presjeka. Za 2+ P=88.4883719602555900%, FairXG=81.0%, tržište bez marže=81.03727714748784%. Nezavisna baza 60% sezonski GF/GA + 40% teren, nepromijenjena. Pesimistični test sezona/teren 86.78386400%; prag 85.47008547008547008547008547%; očekivani neto po jedinici 0.035313951934990403. Cijena otvorena u presjeku, vrijeme ažuriranja nepoznato.",
+          "research": {
+            "form": {
+              "home": [
+                {
+                  "date": "2026-12-12",
+                  "competition": "Ligue 1",
+                  "venue": "away",
+                  "opponent": "Brest",
+                  "gf": 1,
+                  "ga": 0
+                },
+                {
+                  "date": "2026-12-06",
+                  "competition": "Ligue 1",
+                  "venue": "home",
+                  "opponent": "Lyonnais",
+                  "gf": 1,
+                  "ga": 2
+                },
+                {
+                  "date": "2026-11-28",
+                  "competition": "Ligue 1",
+                  "venue": "away",
+                  "opponent": "Nice",
+                  "gf": 1,
+                  "ga": 4
+                },
+                {
+                  "date": "2026-11-20",
+                  "competition": "Ligue 1",
+                  "venue": "home",
+                  "opponent": "Le Havre",
+                  "gf": 3,
+                  "ga": 1
+                },
+                {
+                  "date": "2026-11-07",
+                  "competition": "Ligue 1",
+                  "venue": "away",
+                  "opponent": "Paris Saint Germain",
+                  "gf": 0,
+                  "ga": 1
+                }
+              ],
+              "away": [
+                {
+                  "date": "2026-12-13",
+                  "competition": "Ligue 1",
+                  "venue": "home",
+                  "opponent": "Monaco",
+                  "gf": 4,
+                  "ga": 2
+                },
+                {
+                  "date": "2026-12-10",
+                  "competition": "EL Group",
+                  "venue": "home",
+                  "opponent": "Dinamo Zagreb",
+                  "gf": 2,
+                  "ga": 1
+                },
+                {
+                  "date": "2026-12-06",
+                  "competition": "Ligue 1",
+                  "venue": "home",
+                  "opponent": "Brest",
+                  "gf": 4,
+                  "ga": 3
+                },
+                {
+                  "date": "2026-11-29",
+                  "competition": "Ligue 1",
+                  "venue": "away",
+                  "opponent": "Toulouse",
+                  "gf": 2,
+                  "ga": 3
+                },
+                {
+                  "date": "2026-11-26",
+                  "competition": "EL Group",
+                  "venue": "away",
+                  "opponent": "NEC Nijmegen",
+                  "gf": 1,
+                  "ga": 3
+                }
+              ]
+            },
+            "absences": {
+              "home": [
+                {
+                  "player": "Ismaël Boura",
+                  "status": "injury, povratak Mid January 2027, golovi sezona 1 (predmeč FotMob; nije automatski potvrđeno)"
+                },
+                {
+                  "player": "Yvann Titi",
+                  "status": "injury, povratak Early March 2027 (predmeč FotMob; nije automatski potvrđeno)"
+                },
+                {
+                  "player": "Jérémy Le Douaron",
+                  "status": "injury, povratak Early January 2027, golovi sezona 1 (predmeč FotMob; nije automatski potvrđeno)"
+                }
+              ],
+              "away": [
+                {
+                  "player": "Brice Samba",
+                  "status": "injury, povratak A few weeks (predmeč FotMob; nije automatski potvrđeno)"
+                },
+                {
+                  "player": "Quentin Merlin",
+                  "status": "injury, povratak About 1-2 weeks (predmeč FotMob; nije automatski potvrđeno)"
+                },
+                {
+                  "player": "Henrick Do Marcolino",
+                  "status": "injury, povratak Mid January 2027 (predmeč FotMob; nije automatski potvrđeno)"
+                }
+              ]
+            },
+            "summary": "Troyes 14 meč., W-D-L 4-2-8, golovi 13:24; kući 7 meč., W-D-L 2-1-4, golovi 9:14; Rennais 14 meč., W-D-L 7-2-5, golovi 32:30; u gostima 6 meč., W-D-L 1-1-4, golovi 10:18",
+            "injuries": "Liga: novo trenersko vođstvo Rennes (Regragui, prvi ligaški meč), tri uzastopne pobjede u svim takmičenjima pred ovaj susret. Troyes ima kadrovske probleme prema FotMob/FairXG. Službeni XI nije potvrđen u LiveScore osvježenju. Brojčani efekt zamjene nije dokazan; λ ostaje iz prvog presjeka.",
+            "pros": [
+              "Troyes 14 meč., W-D-L 4-2-8, golovi 13:24; kući 7 meč., W-D-L 2-1-4, golovi 9:14; Rennais 14 meč., W-D-L 7-2-5, golovi 32:30; u gostima 6 meč., W-D-L 1-1-4, golovi 10:18",
+              "Troyes 1.071428571429/1.828571428571; Rennais 2.038095238095/2.485714285714. λ_home=1.778571428571; λ_away=1.933333333333; ukupno=3.711904761905."
+            ],
+            "risks": [
+              "Liga: novo trenersko vođstvo Rennes (Regragui, prvi ligaški meč), tri uzastopne pobjede u svim takmičenjima pred ovaj susret. Troyes ima kadrovske probleme prema FotMob/FairXG. Službeni XI nije potvrđen u LiveScore osvježenju. Brojčani efekt zamjene nije dokazan; λ ostaje iz prvog presjeka.",
+              "Nekalibrisana osjetljivost i model; ukupni šutevi, brojčani efekat zamjene / potvrda službenog sastava; nepopunjeno nije nula. Status: ZVANIČNA."
+            ],
+            "conclusion": "Troyes 14 meč., W-D-L 4-2-8, golovi 13:24; kući 7 meč., W-D-L 2-1-4, golovi 9:14; Rennais 14 meč., W-D-L 7-2-5, golovi 32:30; u gostima 6 meč., W-D-L 1-1-4, golovi 10:18. Troyes 1.071428571429/1.828571428571; Rennais 2.038095238095/2.485714285714. λ_home=1.778571428571; λ_away=1.933333333333; ukupno=3.711904761905. Liga: novo trenersko vođstvo Rennes (Regragui, prvi ligaški meč), tri uzastopne pobjede u svim takmičenjima pred ovaj susret. Troyes ima kadrovske probleme prema FotMob/FairXG. Službeni XI nije potvrđen u LiveScore osvježenju. Brojčani efekt zamjene nije dokazan; λ ostaje iz prvog presjeka. Za 2+ P=88.4883719602555900%, FairXG=81.0%, tržište bez marže=81.03727714748784%. Nezavisna baza 60% sezonski GF/GA + 40% teren, nepromijenjena. Pesimistični test sezona/teren 86.78386400%; prag 85.47008547008547008547008547%; očekivani neto po jedinici 0.035313951934990403. Cijena otvorena u presjeku, vrijeme ažuriranja nepoznato.",
+            "sources": [
+              [
+                "www.singlebet.net",
+                "https://www.singlebet.net/odds/troyes-vs-rennes-2027-01-02-3862102/"
+              ],
+              [
+                "prod-public-api.livescore.com",
+                "https://prod-public-api.livescore.com/v1/api/app/date/soccer/20270102/0?countryCode=GB"
+              ],
+              [
+                "prod-public-api.livescore.com",
+                "https://prod-public-api.livescore.com/v1/api/app/lineups/soccer/1794790?countryCode=GB"
+              ],
+              [
+                "ligue1.com",
+                "https://ligue1.com/fr/articles/l1_article_5704-les-compositions-probables-l1-2026-2027"
+              ],
+              [
+                "ligue1.com",
+                "https://ligue1.com/en/articles/l1_article_5732-mpp-les-infos-de-la-journee-l1"
+              ],
+              [
+                "fairxg.com",
+                "https://fairxg.com/sport/football/match/troyes-vs-rennes"
+              ],
+              [
+                "data.fotmob.com",
+                "https://data.fotmob.com/stats/53/season/1000001834/expected_goals_team.json"
+              ],
+              [
+                "data.fotmob.com",
+                "https://data.fotmob.com/stats/53/season/1000001834/expected_goals_conceded_team.json"
+              ],
+              [
+                "data.fotmob.com",
+                "https://data.fotmob.com/stats/53/season/1000001834/ontarget_scoring_att_team.json"
+              ],
+              [
+                "www.fotmob.com",
+                "https://www.fotmob.com/matches/rennes-vs-troyes/3c72v2"
+              ],
+              [
+                "tipsterarea.com",
+                "https://tipsterarea.com/match/troyes-rennais-ligue-1-france-961498"
+              ],
+              [
+                "www.livescore.com",
+                "https://www.livescore.com/en/football/2027-01-02/"
+              ],
+              [
+                "ouest-france.fr",
+                "https://ouest-france.fr/sport/football/stade-rennais/troyes-stade-rennais-la-prime-a-la-continuite-dans-les-choix-de-regragui-decouvrez-les-compositions-dequipes-probables-c9c9965c-05fd-11f2-8f3f-4b9fb244b22a"
+              ],
+              [
+                "www.whoscored.com",
+                "https://www.whoscored.com/matches/1984183/preview/france-ligue-1-2026-2027-troyes-rennes"
+              ],
+              [
+                "rdcsport.cd",
+                "https://rdcsport.cd/news/estac-troyes-injury-list-return-dates"
+              ],
+              [
+                "www.soccernews.com",
+                "https://www.soccernews.com/soccer-stats/ligue-1/injuries-suspensions/"
+              ]
+            ]
+          },
+          "research_sources": [
+            "https://www.singlebet.net/odds/troyes-vs-rennes-2027-01-02-3862102/",
+            "https://prod-public-api.livescore.com/v1/api/app/date/soccer/20270102/0?countryCode=GB",
+            "https://prod-public-api.livescore.com/v1/api/app/lineups/soccer/1794790?countryCode=GB",
+            "https://ligue1.com/fr/articles/l1_article_5704-les-compositions-probables-l1-2026-2027",
+            "https://ligue1.com/en/articles/l1_article_5732-mpp-les-infos-de-la-journee-l1",
+            "https://fairxg.com/sport/football/match/troyes-vs-rennes",
+            "https://data.fotmob.com/stats/53/season/1000001834/expected_goals_team.json",
+            "https://data.fotmob.com/stats/53/season/1000001834/expected_goals_conceded_team.json",
+            "https://data.fotmob.com/stats/53/season/1000001834/ontarget_scoring_att_team.json",
+            "https://www.fotmob.com/matches/rennes-vs-troyes/3c72v2",
+            "https://tipsterarea.com/match/troyes-rennais-ligue-1-france-961498",
+            "https://www.livescore.com/en/football/2027-01-02/",
+            "https://ouest-france.fr/sport/football/stade-rennais/troyes-stade-rennais-la-prime-a-la-continuite-dans-les-choix-de-regragui-decouvrez-les-compositions-dequipes-probables-c9c9965c-05fd-11f2-8f3f-4b9fb244b22a",
+            "https://www.whoscored.com/matches/1984183/preview/france-ligue-1-2026-2027-troyes-rennes",
+            "https://rdcsport.cd/news/estac-troyes-injury-list-return-dates",
+            "https://www.soccernews.com/soccer-stats/ligue-1/injuries-suspensions/"
+          ],
+          "pessimistic_probability_pct": 86.783864,
+          "quote_update_time": "unknown",
+          "market_probability_pct": 81.03727714748784,
+          "fairxg_probability_pct": 81,
+          "fairxg_source": "https://fairxg.com/sport/football/match/troyes-vs-rennes",
+          "goals_line": 1.5
+        },
+        {
+          "sport": "football",
+          "fixture_id": "livescore:football:esp.1:1810817",
+          "event_id": "1810817",
+          "league": "esp.1",
+          "home": "Espanyol",
+          "away": "Barcelona",
+          "match": "Espanyol – Barcelona",
+          "start_utc": "2027-01-02T20:00:00+00:00",
+          "pick": "2+",
+          "odd": 1.09,
+          "odds_type": "bookmaker",
+          "bookmaker": "Betano",
+          "source": "https://www.singlebet.net/odds/espanyol-vs-barcelona-2027-01-02-3880785/",
+          "quote_checked_at_utc": "2027-01-02T12:08:07.651953+00:00",
+          "final_probability_pct": 86.86515758086124,
+          "independent_probability_pct": 86.86515758086124,
+          "analysis": "Espanyol 17 meč., W-D-L 5-6-6, golovi 19:17; kući 8 meč., W-D-L 1-4-3, golovi 7:8; Barcelona 18 meč., W-D-L 17-0-1, golovi 71:18; u gostima 8 meč., W-D-L 8-0-0, golovi 35:7. Espanyol 1.020588235294/1.000000000000; Barcelona 4.116666666667/0.950000000000. λ_home=0.985294117647; λ_away=2.558333333333; ukupno=3.543627450980. Edu Expósito i Moscardo prema FairXG odsutni, vezna kontrola Espanyola može biti slabija. Barcelona visoka sezonska produktivnost; derbi i raspoloživost napadača važni za GG/3+. Službeni XI nije potvrđen u LiveScore osvježenju. Brojčani efekt zamjene nije dokazan; λ ostaje iz prvog presjeka. Za 2+ P=86.8651575808612300%, FairXG=88.0%, tržište bez marže=87.73903262092239%. Nezavisna baza 60% sezonski GF/GA + 40% teren, nepromijenjena. Pesimistični test sezona/teren 86.73568700%; prag 91.74311926605504587155963303%; očekivani neto po jedinici -0.053169782368612593. Cijena otvorena u presjeku, vrijeme ažuriranja nepoznato.",
+          "research": {
+            "form": {
+              "home": [
+                {
+                  "date": "2026-12-19",
+                  "competition": "Primera Division",
+                  "venue": "away",
+                  "opponent": "Valencia",
+                  "gf": 2,
+                  "ga": 0
+                },
+                {
+                  "date": "2026-12-14",
+                  "competition": "Primera Division",
+                  "venue": "home",
+                  "opponent": "Celta Vigo",
+                  "gf": 1,
+                  "ga": 1
+                },
+                {
+                  "date": "2026-12-04",
+                  "competition": "Primera Division",
+                  "venue": "away",
+                  "opponent": "Deportivo Alaves",
+                  "gf": 2,
+                  "ga": 2
+                },
+                {
+                  "date": "2026-11-30",
+                  "competition": "Primera Division",
+                  "venue": "home",
+                  "opponent": "Getafe",
+                  "gf": 0,
+                  "ga": 0
+                },
+                {
+                  "date": "2026-11-20",
+                  "competition": "Primera Division",
+                  "venue": "away",
+                  "opponent": "Athletic Bilbao",
+                  "gf": 1,
+                  "ga": 0
+                }
+              ],
+              "away": [
+                {
+                  "date": "2026-12-19",
+                  "competition": "Primera Division",
+                  "venue": "home",
+                  "opponent": "Real Sociedad",
+                  "gf": 3,
+                  "ga": 0
+                },
+                {
+                  "date": "2026-12-15",
+                  "competition": "Copa del Rey",
+                  "venue": "away",
+                  "opponent": "Real Zaragoza",
+                  "gf": 3,
+                  "ga": 0
+                },
+                {
+                  "date": "2026-12-12",
+                  "competition": "Primera Division",
+                  "venue": "away",
+                  "opponent": "Malaga",
+                  "gf": 6,
+                  "ga": 0
+                },
+                {
+                  "date": "2026-12-08",
+                  "competition": "ChL Group",
+                  "venue": "home",
+                  "opponent": "Manchester City",
+                  "gf": 2,
+                  "ga": 1
+                },
+                {
+                  "date": "2026-12-05",
+                  "competition": "Primera Division",
+                  "venue": "home",
+                  "opponent": "Celta Vigo",
+                  "gf": 4,
+                  "ga": 1
+                }
+              ]
+            },
+            "absences": {
+              "home": [
+                {
+                  "player": "Edu Expósito",
+                  "status": "injury, povratak Late January 2027, golovi sezona 1 (predmeč FotMob; nije automatski potvrđeno)"
+                },
+                {
+                  "player": "Gabriel Moscardo",
+                  "status": "injury, povratak Out for season (predmeč FotMob; nije automatski potvrđeno)"
+                },
+                {
+                  "player": "Álex Calatrava",
+                  "status": "injury, povratak Out for season, golovi sezona 1 (predmeč FotMob; nije automatski potvrđeno)"
+                }
+              ],
+              "away": [
+                {
+                  "player": "Hamza Abdelkarim",
+                  "status": "injury, povratak Mid January 2027 (predmeč FotMob; nije automatski potvrđeno)"
+                },
+                {
+                  "player": "Andreas Christensen",
+                  "status": "injury, povratak Mid January 2027 (predmeč FotMob; nije automatski potvrđeno)"
+                },
+                {
+                  "player": "Gerard Martín",
+                  "status": "suspension, povratak Early January 2027, golovi sezona 1 (predmeč FotMob; nije automatski potvrđeno)"
+                },
+                {
+                  "player": "Frenkie de Jong",
+                  "status": "injury, povratak Mid January 2027 (predmeč FotMob; nije automatski potvrđeno)"
+                },
+                {
+                  "player": "Roony Bardghji",
+                  "status": "injury, povratak Late February 2027 (predmeč FotMob; nije automatski potvrđeno)"
+                }
+              ]
+            },
+            "summary": "Espanyol 17 meč., W-D-L 5-6-6, golovi 19:17; kući 8 meč., W-D-L 1-4-3, golovi 7:8; Barcelona 18 meč., W-D-L 17-0-1, golovi 71:18; u gostima 8 meč., W-D-L 8-0-0, golovi 35:7",
+            "injuries": "Edu Expósito i Moscardo prema FairXG odsutni, vezna kontrola Espanyola može biti slabija. Barcelona visoka sezonska produktivnost; derbi i raspoloživost napadača važni za GG/3+. Službeni XI nije potvrđen u LiveScore osvježenju. Brojčani efekt zamjene nije dokazan; λ ostaje iz prvog presjeka.",
+            "pros": [
+              "Espanyol 17 meč., W-D-L 5-6-6, golovi 19:17; kući 8 meč., W-D-L 1-4-3, golovi 7:8; Barcelona 18 meč., W-D-L 17-0-1, golovi 71:18; u gostima 8 meč., W-D-L 8-0-0, golovi 35:7",
+              "Espanyol 1.020588235294/1.000000000000; Barcelona 4.116666666667/0.950000000000. λ_home=0.985294117647; λ_away=2.558333333333; ukupno=3.543627450980."
+            ],
+            "risks": [
+              "Edu Expósito i Moscardo prema FairXG odsutni, vezna kontrola Espanyola može biti slabija. Barcelona visoka sezonska produktivnost; derbi i raspoloživost napadača važni za GG/3+. Službeni XI nije potvrđen u LiveScore osvježenju. Brojčani efekt zamjene nije dokazan; λ ostaje iz prvog presjeka.",
+              "Nekalibrisana osjetljivost i model; ukupni šutevi, brojčani efekat zamjene / potvrda službenog sastava; nepopunjeno nije nula. Status: ZVANIČNA."
+            ],
+            "conclusion": "Espanyol 17 meč., W-D-L 5-6-6, golovi 19:17; kući 8 meč., W-D-L 1-4-3, golovi 7:8; Barcelona 18 meč., W-D-L 17-0-1, golovi 71:18; u gostima 8 meč., W-D-L 8-0-0, golovi 35:7. Espanyol 1.020588235294/1.000000000000; Barcelona 4.116666666667/0.950000000000. λ_home=0.985294117647; λ_away=2.558333333333; ukupno=3.543627450980. Edu Expósito i Moscardo prema FairXG odsutni, vezna kontrola Espanyola može biti slabija. Barcelona visoka sezonska produktivnost; derbi i raspoloživost napadača važni za GG/3+. Službeni XI nije potvrđen u LiveScore osvježenju. Brojčani efekt zamjene nije dokazan; λ ostaje iz prvog presjeka. Za 2+ P=86.8651575808612300%, FairXG=88.0%, tržište bez marže=87.73903262092239%. Nezavisna baza 60% sezonski GF/GA + 40% teren, nepromijenjena. Pesimistični test sezona/teren 86.73568700%; prag 91.74311926605504587155963303%; očekivani neto po jedinici -0.053169782368612593. Cijena otvorena u presjeku, vrijeme ažuriranja nepoznato.",
+            "sources": [
+              [
+                "www.singlebet.net",
+                "https://www.singlebet.net/odds/espanyol-vs-barcelona-2027-01-02-3880785/"
+              ],
+              [
+                "prod-public-api.livescore.com",
+                "https://prod-public-api.livescore.com/v1/api/app/date/soccer/20270102/0?countryCode=GB"
+              ],
+              [
+                "prod-public-api.livescore.com",
+                "https://prod-public-api.livescore.com/v1/api/app/lineups/soccer/1810817?countryCode=GB"
+              ],
+              [
+                "www.sportsmole.co.uk",
+                "https://www.sportsmole.co.uk/football/barcelona/injury-news/team-news/espanyol-vs-barcelona-injury-suspension-list-predicted-xis_612206.html"
+              ],
+              [
+                "injuriesandsuspensions.com",
+                "https://injuriesandsuspensions.com/reports/la-liga-injury-report-2027-01-02"
+              ],
+              [
+                "fairxg.com",
+                "https://fairxg.com/sport/football/match/espanol-vs-barcelona"
+              ],
+              [
+                "data.fotmob.com",
+                "https://data.fotmob.com/stats/87/season/38843/expected_goals_team.json"
+              ],
+              [
+                "data.fotmob.com",
+                "https://data.fotmob.com/stats/87/season/38843/expected_goals_conceded_team.json"
+              ],
+              [
+                "data.fotmob.com",
+                "https://data.fotmob.com/stats/87/season/38843/ontarget_scoring_att_team.json"
+              ],
+              [
+                "www.fotmob.com",
+                "https://www.fotmob.com/matches/espanyol-vs-barcelona/2fzuy6"
+              ],
+              [
+                "tipsterarea.com",
+                "https://tipsterarea.com/match/espanyol-barcelona-primera-division-spain-961488"
+              ],
+              [
+                "www.livescore.com",
+                "https://www.livescore.com/en/football/2027-01-02/"
+              ],
+              [
+                "thehardtackle.com",
+                "https://thehardtackle.com/round-up/2027/01/01/espanyol-vs-barcelona-preview-prediction-probable-lineups-tactics-team-news-key-stats/"
+              ],
+              [
+                "sports.yahoo.com",
+                "https://sports.yahoo.com/soccer/articles/espanyol-vs-barcelona-match-preview-060100144.html"
+              ],
+              [
+                "sports.yahoo.com",
+                "https://sports.yahoo.com/soccer/articles/preview-espanyol-vs-barcelona-team-192000018.html"
+              ]
+            ]
+          },
+          "research_sources": [
+            "https://www.singlebet.net/odds/espanyol-vs-barcelona-2027-01-02-3880785/",
+            "https://prod-public-api.livescore.com/v1/api/app/date/soccer/20270102/0?countryCode=GB",
+            "https://prod-public-api.livescore.com/v1/api/app/lineups/soccer/1810817?countryCode=GB",
+            "https://www.sportsmole.co.uk/football/barcelona/injury-news/team-news/espanyol-vs-barcelona-injury-suspension-list-predicted-xis_612206.html",
+            "https://injuriesandsuspensions.com/reports/la-liga-injury-report-2027-01-02",
+            "https://fairxg.com/sport/football/match/espanol-vs-barcelona",
+            "https://data.fotmob.com/stats/87/season/38843/expected_goals_team.json",
+            "https://data.fotmob.com/stats/87/season/38843/expected_goals_conceded_team.json",
+            "https://data.fotmob.com/stats/87/season/38843/ontarget_scoring_att_team.json",
+            "https://www.fotmob.com/matches/espanyol-vs-barcelona/2fzuy6",
+            "https://tipsterarea.com/match/espanyol-barcelona-primera-division-spain-961488",
+            "https://www.livescore.com/en/football/2027-01-02/",
+            "https://thehardtackle.com/round-up/2027/01/01/espanyol-vs-barcelona-preview-prediction-probable-lineups-tactics-team-news-key-stats/",
+            "https://sports.yahoo.com/soccer/articles/espanyol-vs-barcelona-match-preview-060100144.html",
+            "https://sports.yahoo.com/soccer/articles/preview-espanyol-vs-barcelona-team-192000018.html"
+          ],
+          "pessimistic_probability_pct": 86.735687,
+          "quote_update_time": "unknown",
+          "market_probability_pct": 87.73903262092239,
+          "fairxg_probability_pct": 88,
+          "fairxg_source": "https://fairxg.com/sport/football/match/espanol-vs-barcelona",
+          "goals_line": 1.5
+        }
+      ],
+      "combined_odds": 1.61019378,
+      "joint_probability_pct_if_independent": 59.95631870864235,
+      "analysis": "Procjena za četiri meča s najmanje dva gola iznosi 59.96% uz pretpostavku nezavisnosti.",
+      "stake": 3.43,
+      "status": "objavljen",
+      "payout": 0,
+      "published_at_utc": "2027-01-02T12:11:15.246808+00:00"
     }
   ],
   "total_payout": 0.0,
@@ -1020,11 +1993,13 @@
   "reserved_nba_c_budget": 3.43,
   "pending_ticket_statuses": {
     "B": "objavljen",
-    "A": "objavljen"
+    "A": "objavljen",
+    "C": "objavljen"
   },
   "pending_ticket_reasons": {
     "B": "",
-    "A": ""
+    "A": "",
+    "C": ""
   },
   "odds_verification_note": "Vrsta i izvor kvote navedeni su uz svaki virtuelni tip."
 }
