@@ -1,6 +1,6 @@
 {
   "date": "2027-01-02",
-  "updated_at_utc": "2027-01-02T12:11:24.840976+00:00",
+  "updated_at_utc": "2027-01-02T14:31:11.130371+00:00",
   "source": "espn-public-unofficial",
   "errors_count": 0,
   "matches": [
@@ -9,13 +9,15 @@
       "index": 0,
       "home": "Fiorentina",
       "away": "Lazio",
-      "state": "scheduled",
+      "state": "live",
       "fixture_id": "livescore:football:ita.1:1785492",
       "source": "livescore-public",
       "event_id": "1785492",
       "league": "ita.1",
-      "minute": null,
-      "observed_at_utc": "2027-01-02T12:11:24.840976+00:00"
+      "minute": "30",
+      "observed_at_utc": "2027-01-02T14:31:11.130371+00:00",
+      "score": "2:1",
+      "result_status": "pogođen"
     },
     {
       "ticket": "B",
@@ -28,7 +30,7 @@
       "event_id": "1810816",
       "league": "esp.1",
       "minute": null,
-      "observed_at_utc": "2027-01-02T12:11:24.840976+00:00"
+      "observed_at_utc": "2027-01-02T14:31:11.130371+00:00"
     },
     {
       "ticket": "A",
@@ -41,7 +43,7 @@
       "event_id": "1785487",
       "league": "ita.1",
       "minute": null,
-      "observed_at_utc": "2027-01-02T12:11:24.840976+00:00"
+      "observed_at_utc": "2027-01-02T14:31:11.130371+00:00"
     },
     {
       "ticket": "A",
@@ -54,20 +56,22 @@
       "event_id": "1810810",
       "league": "esp.1",
       "minute": null,
-      "observed_at_utc": "2027-01-02T12:11:24.840976+00:00"
+      "observed_at_utc": "2027-01-02T14:31:11.130371+00:00"
     },
     {
       "ticket": "C",
       "index": 0,
       "home": "Fiorentina",
       "away": "Lazio",
-      "state": "scheduled",
+      "state": "live",
       "fixture_id": "livescore:football:ita.1:1785492",
       "source": "livescore-public",
       "event_id": "1785492",
       "league": "ita.1",
-      "minute": null,
-      "observed_at_utc": "2027-01-02T12:11:24.840976+00:00"
+      "minute": "30",
+      "observed_at_utc": "2027-01-02T14:31:11.130371+00:00",
+      "score": "2:1",
+      "result_status": "pogođen"
     },
     {
       "ticket": "C",
@@ -80,7 +84,7 @@
       "event_id": "1785476",
       "league": "ita.1",
       "minute": null,
-      "observed_at_utc": "2027-01-02T12:11:24.840976+00:00"
+      "observed_at_utc": "2027-01-02T14:31:11.130371+00:00"
     },
     {
       "ticket": "C",
@@ -93,7 +97,7 @@
       "event_id": "1794790",
       "league": "fra.1",
       "minute": null,
-      "observed_at_utc": "2027-01-02T12:11:24.840976+00:00"
+      "observed_at_utc": "2027-01-02T14:31:11.130371+00:00"
     },
     {
       "ticket": "C",
@@ -106,7 +110,7 @@
       "event_id": "1810817",
       "league": "esp.1",
       "minute": null,
-      "observed_at_utc": "2027-01-02T12:11:24.840976+00:00"
+      "observed_at_utc": "2027-01-02T14:31:11.130371+00:00"
     }
   ],
   "bank_unchanged": true
